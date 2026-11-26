@@ -21,7 +21,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || (contains(github.event.issue.labels.*.name, 'deposit') && github.event.issue.state == 'open')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - uses: actions/setup-python@v5
@@ -58,7 +58,7 @@ jobs:
           echo "private_repo=$(python -c "import json;print(json.load(open('atlas.config.json')).get('private_repo',''))")" >> "$GITHUB_OUTPUT"
       - name: Check out the private repository
         if: steps.load.outputs.skip != 'true' && steps.kind.outputs.sealed == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ steps.kind.outputs.private_repo }}
           token: ${{ secrets.AOA_PRIVATE_TOKEN }}
