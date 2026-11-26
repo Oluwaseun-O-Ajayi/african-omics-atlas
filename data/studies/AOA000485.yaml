@@ -1,0 +1,59 @@
+id: AOA000485
+schema_version: '1.3'
+status: indexed
+title: 'Metabolic Profile of Senegalese Sole (&lt;i&gt;Solea senegalensis&lt;/i&gt;) Muscle: Effect of
+  Fish-Macroalgae IMTA-RAS Aquaculture'
+year: 2025
+journal: Molecules (Basel, Switzerland)
+identifiers:
+  doi: 10.3390/molecules30122518
+  pmid: '40572484'
+  pmcid: PMC12196385
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+organism_group: animal
+sample_origin:
+  countries:
+  - SEN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Cesara Marincola F
+    countries:
+    - ITA
+    institution: Department of Chemical and Geological Sciences
+  senior_author:
+    name: Picone G
+    countries:
+    - ITA
+    institution: Department of Agricultural and Food Sciences (DISTAL)
+  corresponding_authors: []
+  author_count: 8
+  authors_with_african_affiliation: 0
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

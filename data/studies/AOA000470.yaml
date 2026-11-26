@@ -1,0 +1,65 @@
+id: AOA000470
+schema_version: '1.3'
+status: indexed
+title: Metabolic insights into the pathophysiology of tuberculous meningitis in FFPE postmortem human
+  brain tissue
+year: 2026
+journal: Metabolomics
+identifiers:
+  doi: 10.1007/s11306-026-02511-8
+  pmid: '42565936'
+  pmcid: PMC13451238
+  openalex: W7201844196
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Abisola R. Isaiah
+    countries:
+    - ZAF
+    institution: North-West University
+  senior_author:
+    name: Shayne Mason
+    countries:
+    - ZAF
+    orcid: 0000-0002-2945-5768
+    institution: North-West University
+  corresponding_authors:
+  - name: Shayne Mason
+    countries:
+    - ZAF
+    orcid: 0000-0002-2945-5768
+    institution: North-West University
+  author_count: 7
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  separation: gcxgc

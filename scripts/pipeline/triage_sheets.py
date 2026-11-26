@@ -17,10 +17,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import atlas_lib as lib  # noqa: E402
+from pipeline import terms as T  # noqa: E402
 
 SHEETS_DIR = lib.ROOT / "candidates" / "sheets"
 EXCLUDED = lib.CANDIDATES_DIR / "excluded.csv"
 EXCLUDED_FIELDS = ["doi", "pmid", "openalex", "title", "year", "reason", "note", "curator", "date"]
+AMBIGUOUS_CHECK = {"GIN", "SDN", "NER"}  # country names that are also common words in omics papers
 REASONS = {"R1": "review, editorial or commentary", "R2": "no new omics measurements",
            "R3": "below omics scale", "R4": "no African connection", "R5": "preprint or duplicate",
            "R6": "other (explain in note)", "R7": "laboratory strain kept outside Africa"}
@@ -100,13 +102,24 @@ def _person(p):
 
 
 def export(store, size: int = 200, min_score: float = 0, curator: str = "", region: str | None = None,
-           snippets: bool = True) -> list[Path]:
+           snippets: bool = True, undecided: bool = False, max_score: float | None = None) -> list[Path]:
     """Write the next batches of 'new' candidates to sheets, highest score first.
 
+    undecided=True also takes candidates already written to earlier sheets but not yet decided, and moves
+    the earlier sheets to candidates/sheets/old/, so one fresh set is ordered by score across all harvests.
     snippets=False leaves out article excerpts (use it wherever sheets could become public).
     """
     SHEETS_DIR.mkdir(parents=True, exist_ok=True)
-    rows = store.rows("state='new' AND (score IS NULL OR score >= ?)", (min_score,))
+    states = "state IN ('new', 'sheet')" if undecided else "state='new'"
+    rows = store.rows(f"{states} AND (score IS NULL OR score >= ?)", (min_score,))
+    if max_score is not None:
+        rows = [r for r in rows if r.get("score") is None or r["score"] < max_score]
+    rows.sort(key=lambda r: -(r.get("score") or 0))
+    if undecided:
+        old = SHEETS_DIR / "old"
+        old.mkdir(exist_ok=True)
+        for f in SHEETS_DIR.glob("triage-*.csv"):
+            f.replace(old / f.name)
     if region:
         countries = {c["iso3"] for c in lib.load_countries() if c["m49_subregion"] == region}
         rows = [r for r in rows if set((r.get("guesses") or {}).get("sample_countries_mentioned") or []) & countries
@@ -285,6 +298,7 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
     from triage import candidate_to_record
     africa = lib.african_iso3()
     terms = lib.load_terms()
+    ctx_countries = lib.load_countries()
     made = []
     # 'sheet' candidates are still undecided: a sheet exported earlier must not keep a sure case from being indexed.
     # Importing that sheet later skips the row, because the candidate is then already included.
@@ -307,8 +321,14 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         cand = {**c, "corresponding_authors": c.get("corresponding") or [],
                 "authors_with_african_affiliation": c.get("african_authors")}
         rid = lib.next_id({p.stem for p in lib.record_paths()})
+        # Country names stored at harvest time are re-read from the title with the current patterns, so a study of
+        # guinea pigs, or one using Sudan stains, is never indexed as Guinean or Sudanese without a person checking.
+        mentioned = [x for x in g.get("sample_countries_mentioned") or [] if x in africa]
+        if any(x in AMBIGUOUS_CHECK for x in mentioned):
+            in_title = set(T.mentioned_countries(c.get("title") or "", [k for k in ctx_countries if k["iso3"] in AMBIGUOUS_CHECK]))
+            mentioned = [x for x in mentioned if x not in AMBIGUOUS_CHECK or x in in_title]
         rec = candidate_to_record(cand, rid, "atlas-auto", omics_types=omics, platforms=platforms,
-                                  organism_group=organism, sample_countries=[x for x in g.get("sample_countries_mentioned") or [] if x in africa])
+                                  organism_group=organism, sample_countries=mentioned)
         if not lib.is_african_connected(rec, africa):
             continue
         rec["tags"] = ["auto-indexed"]

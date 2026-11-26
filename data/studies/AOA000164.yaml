@@ -1,0 +1,70 @@
+id: AOA000164
+schema_version: '1.3'
+status: indexed
+title: SPME and solvent-based GC–MS metabolite profiling of Egyptian marketed Saussurea costus (Falc.)
+  Lipsch. concerning its anticancer activity
+year: 2021
+journal: Phytomedicine Plus
+identifiers:
+  doi: 10.1016/j.phyplu.2021.100209
+  openalex: W4200439782
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Engy Mohsen
+    countries:
+    - EGY
+    orcid: 0009-0007-5723-9476
+    institution: Cairo University
+  senior_author:
+    name: Inas Youssef Younis
+    countries:
+    - EGY
+    orcid: 0000-0002-3084-0161
+    institution: Cairo University
+  corresponding_authors:
+  - name: Ali H. El‐Far
+    countries:
+    - EGY
+    orcid: 0000-0001-9721-4360
+    institution: Damanhour University
+  - name: Shaker A. Mousa
+    countries:
+    - USA
+    orcid: 0000-0002-9294-015X
+    institution: Albany College of Pharmacy and Health Sciences
+  author_count: 6
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

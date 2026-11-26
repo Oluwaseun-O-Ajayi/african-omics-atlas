@@ -1,0 +1,67 @@
+id: AOA000270
+schema_version: '1.3'
+status: indexed
+title: 'Plicosepalus acacia Extract and Its Major Constituents, Methyl Gallate and Quercetin, Potentiate
+  Therapeutic Angiogenesis in Diabetic Hind Limb Ischemia: HPTLC Quantification and LC-MS/MS Metabolic
+  Profiling'
+year: 2021
+journal: Antioxidants
+identifiers:
+  doi: 10.3390/antiox10111701
+  pmid: '34829572'
+  pmcid: PMC8614836
+  openalex: W3209131680
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Asmaa R. Abdel-Hamed
+    countries:
+    - EGY
+    orcid: 0000-0003-2951-6046
+    institution: Suez Canal University
+  senior_author:
+    name: Marwa S. Goda
+    countries:
+    - EGY
+    orcid: 0000-0001-9291-8940
+    institution: Suez Canal University
+  corresponding_authors:
+  - name: Maged Saad Abdel-Kader
+    countries:
+    - EGY
+    - SAU
+    orcid: 0000-0002-5128-2656
+    institution: Prince Sattam Bin Abdulaziz University
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

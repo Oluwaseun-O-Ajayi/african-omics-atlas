@@ -1,0 +1,63 @@
+id: AOA000455
+schema_version: '1.3'
+status: indexed
+title: 'Proteomics Using Draft Genomes: A Case Study in Spotted Hyena'
+year: 2026
+journal: Journal of Proteome Research
+identifiers:
+  doi: 10.1021/acs.jproteome.5c00873
+  pmid: '41508561'
+  openalex: W7119481814
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: David L. Tabb
+    countries:
+    - NLD
+    - ZAF
+    orcid: 0000-0001-7223-578X
+    institution: South African Medical Research Council
+  senior_author:
+    name: Michele Ann Miller
+    countries:
+    - ZAF
+    orcid: 0000-0002-5883-6076
+    institution: South African Medical Research Council
+  corresponding_authors:
+  - name: David L. Tabb
+    countries:
+    - NLD
+    - ZAF
+    orcid: 0000-0001-7223-578X
+    institution: South African Medical Research Council
+  author_count: 6
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

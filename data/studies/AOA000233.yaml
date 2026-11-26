@@ -1,0 +1,66 @@
+id: AOA000233
+schema_version: '1.3'
+status: indexed
+title: Extensive alterations of blood metabolites in pediatric cerebral malaria
+year: 2017
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0175686
+  pmid: '28426698'
+  pmcid: PMC5398544
+  openalex: W2606983560
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - MWI
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Sanchit Gupta
+    countries:
+    - USA
+    orcid: 0000-0002-6059-4352
+    institution: Albert Einstein College of Medicine
+  senior_author:
+    name: Johanna Patricia Daily
+    countries:
+    - USA
+    orcid: 0000-0003-2506-1072
+    institution: Albert Einstein College of Medicine
+  corresponding_authors:
+  - name: Johanna Patricia Daily
+    countries:
+    - USA
+    orcid: 0000-0003-2506-1072
+    institution: Albert Einstein College of Medicine
+  author_count: 9
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

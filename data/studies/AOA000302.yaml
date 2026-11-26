@@ -1,0 +1,70 @@
+id: AOA000302
+schema_version: '1.3'
+status: indexed
+title: Green Biosynthesis of Silver Nanoparticles Using Annona glabra and Annona squamosa Extracts with
+  Antimicrobial, Anticancer, Apoptosis Potentials, Assisted by In Silico Modeling, and Metabolic Profiling
+year: 2022
+journal: Pharmaceuticals
+identifiers:
+  doi: 10.3390/ph15111354
+  pmid: '36355526'
+  pmcid: PMC9692630
+  openalex: W4308770588
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Fatma Alzahraa Mokhtar
+    countries:
+    - EGY
+    orcid: 0000-0002-6909-7440
+    institution: Al Salam University
+  senior_author:
+    name: Rana M. Ibrahim
+    countries:
+    - EGY
+    orcid: 0000-0002-2525-5021
+    institution: Cairo University
+  corresponding_authors:
+  - name: Fatma Alzahraa Mokhtar
+    countries:
+    - EGY
+    orcid: 0000-0002-6909-7440
+    institution: Al Salam University
+  - name: Nabil M. Selim
+    countries:
+    - EGY
+    orcid: 0000-0001-6252-000X
+    institution: Cairo University
+  author_count: 11
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

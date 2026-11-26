@@ -1,0 +1,162 @@
+{
+ "id": "AOA000130",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Metabolic profiling and antioxidant activity of fenugreek seeds cultivars ‘Giza 2’ and ‘Giza 30’ compared to other geographically-related seeds",
+ "year": 2024,
+ "journal": "Food Chemistry X",
+ "identifiers": {
+  "doi": "10.1016/j.fochx.2024.101819",
+  "pmid": "39328377",
+  "pmcid": "PMC11426063",
+  "openalex": "W4402327424"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Reham Hassan Mekky",
+   "countries": [
+    "EGY",
+    "ESP"
+   ],
+   "orcid": "0000-0001-5613-5666",
+   "institution": "Egyptian Russian University"
+  },
+  "senior_author": {
+   "name": "María del Mar Contreras",
+   "countries": [
+    "ESP"
+   ],
+   "orcid": "0000-0002-3407-0088",
+   "institution": "Universidad de Jaén"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Reham Hassan Mekky",
+    "countries": [
+     "EGY",
+     "ESP"
+    ],
+    "orcid": "0000-0001-5613-5666",
+    "institution": "Egyptian Russian University"
+   },
+   {
+    "name": "Wagdy Mohamed Eldehna",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0001-6996-4017",
+    "institution": "Kafrelsheikh University"
+   },
+   {
+    "name": "María del Mar Contreras",
+    "countries": [
+     "ESP"
+    ],
+    "orcid": "0000-0002-3407-0088",
+    "institution": "Universidad de Jaén"
+   }
+  ],
+  "author_count": 7,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Egyptian Russian University"
+  },
+  {
+   "role": "senior_author",
+   "name": "Universidad de Jaén",
+   "ror": "https://ror.org/0122p5f64",
+   "ror_name": "Universidad de Jaén",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Egyptian Russian University"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Kafrelsheikh University",
+   "ror": "https://ror.org/04a97mm30",
+   "ror_name": "Kafrelsheikh University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Universidad de Jaén",
+   "ror": "https://ror.org/0122p5f64",
+   "ror_name": "Universidad de Jaén",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

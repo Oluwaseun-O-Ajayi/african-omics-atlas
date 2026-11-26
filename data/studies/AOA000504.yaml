@@ -1,0 +1,66 @@
+id: AOA000504
+schema_version: '1.3'
+status: indexed
+title: Functional lipidomics of Egyptian scorpions Androctonus amoreuxi and Androctonus bicolor venom
+  reveals bioactive lipid signatures with translational potential in cancer and neuroimmune modulation
+year: 2025
+journal: Toxin Reviews
+identifiers:
+  doi: 10.1080/15569543.2025.2597243
+  openalex: W4417159734
+publication_type: research_article
+omics_types:
+- lipidomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Ahmed A. K. Osman
+    countries:
+    - EGY
+    - CHN
+    institution: Suez Canal University
+  senior_author:
+    name: Xueqing Xu
+    countries:
+    - CHN
+    orcid: 0000-0002-4525-5803
+    institution: Southern Medical University
+  corresponding_authors:
+  - name: Xueqing Xu
+    countries:
+    - CHN
+    orcid: 0000-0002-4525-5803
+    institution: Southern Medical University
+  author_count: 4
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: lipidomics
+  platform: LC-MS
+  evidence: inferred
+  polarity: both_separate

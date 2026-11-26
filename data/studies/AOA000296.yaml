@@ -1,0 +1,73 @@
+id: AOA000296
+schema_version: '1.3'
+status: indexed
+title: Metabolomic Profiling, In Vitro Antimalarial Investigation and In Silico Modeling of the Marine
+  Actinobacterium Strain Rhodococcus sp. UR111 Associated with the Soft Coral Nephthea sp.
+year: 2022
+journal: Antibiotics
+identifiers:
+  doi: 10.3390/antibiotics11111631
+  pmid: '36421275'
+  pmcid: PMC9686727
+  openalex: W4309314348
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Noha M. Gamaleldin
+    countries:
+    - EGY
+    orcid: 0000-0002-0611-651X
+    institution: British University in Egypt
+  senior_author:
+    name: Wael Nabil Hozzein
+    countries:
+    - EGY
+    orcid: 0000-0003-2467-9719
+    institution: Beni-Suef University
+  corresponding_authors:
+  - name: Amr El Zawily
+    countries:
+    - USA
+    - EGY
+    orcid: 0000-0002-2447-808X
+    institution: University of Iowa
+  - name: Usama Ramadan Abdelmohsen
+    countries:
+    - EGY
+    orcid: 0000-0002-1014-6922
+    institution: Deraya University
+  author_count: 11
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst

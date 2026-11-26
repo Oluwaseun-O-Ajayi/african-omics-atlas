@@ -2,7 +2,6 @@
 import copy
 import datetime as dt
 import json
-import shutil
 import sys
 from pathlib import Path
 
@@ -15,6 +14,7 @@ import atlas_lib as lib  # noqa: E402
 import intake  # noqa: E402
 import records  # noqa: E402
 import release_embargo  # noqa: E402
+from conftest import copy_seed_repo  # noqa: E402
 
 BASE = {
     "format": "aoa-deposit/1",
@@ -53,8 +53,7 @@ def dep(**over):
 
 @pytest.fixture()
 def sandbox(tmp_path, monkeypatch):
-    for d in ("data", "schema"):
-        shutil.copytree(ROOT / d, tmp_path / d)
+    copy_seed_repo(tmp_path, ("data", "schema"))
     monkeypatch.setattr(lib, "STUDIES_DIR", tmp_path / "data" / "studies")
     monkeypatch.setattr(lib, "LEDGER", tmp_path / "data" / "ids.csv")
     return tmp_path

@@ -1,0 +1,77 @@
+id: AOA000292
+schema_version: '1.3'
+status: indexed
+title: 'The Potential Neuroprotective Effect of Cyperus esculentus L. Extract in Scopolamine-Induced Cognitive
+  Impairment in Rats: Extensive Biological and Metabolomics Approaches'
+year: 2022
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules27207118
+  pmid: '36296710'
+  pmcid: PMC9606906
+  openalex: W4307190005
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Marwa M. Saeed
+    countries:
+    - EGY
+    orcid: 0000-0001-8616-4521
+    institution: Heliopolis University
+  senior_author:
+    name: Rania I. Nadeem
+    countries:
+    - EGY
+    orcid: 0000-0002-4619-685X
+    institution: Heliopolis University
+  corresponding_authors:
+  - name: Álvaro Fernández‐Ochoa
+    countries:
+    - ESP
+    orcid: 0000-0001-5547-3209
+    institution: Universidad de Granada
+  - name: Rabab Hamed Sayed
+    countries:
+    - EGY
+    orcid: 0000-0002-5337-3658
+    institution: Cairo University
+  - name: María de la Luz Cádiz‐Gurrea
+    countries:
+    - ESP
+    orcid: 0000-0002-2613-4889
+    institution: Universidad de Granada
+  author_count: 9
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi

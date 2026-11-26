@@ -1,0 +1,202 @@
+{
+ "id": "AOA000014",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Isolation, Characterization and Chemical Synthesis of Large Spectrum Antimicrobial Cyclic Dipeptide (l-leu-l-pro) from Streptomyces misionensis V16R3Y1 Bacteria Extracts. A Novel 1H NMR Metabolomic Approach",
+ "year": 2020,
+ "journal": "Antibiotics",
+ "identifiers": {
+  "doi": "10.3390/antibiotics9050270",
+  "pmid": "32455784",
+  "pmcid": "PMC7277807",
+  "openalex": "W3026456860"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS",
+  "NMR"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [
+   "TUN"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Ilhem Saadouli",
+   "countries": [
+    "TUN"
+   ],
+   "orcid": "0000-0002-5055-1754",
+   "institution": "Tunis University"
+  },
+  "senior_author": {
+   "name": "Hadda‐Imene Ouzari",
+   "countries": [
+    "TUN"
+   ],
+   "orcid": "0000-0002-3237-554X",
+   "institution": "Tunis University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Jean‐Marc Sabatier",
+    "countries": [
+     "FRA"
+    ],
+    "orcid": "0000-0002-9040-5647",
+    "institution": "Aix-Marseille Université"
+   },
+   {
+    "name": "Hadda‐Imene Ouzari",
+    "countries": [
+     "TUN"
+    ],
+    "orcid": "0000-0002-3237-554X",
+    "institution": "Tunis University"
+   }
+  ],
+  "author_count": 11,
+  "authors_with_african_affiliation": 9,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "NMR",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 6,
+  "filled": 2,
+  "total": 32,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Spectrometer frequency (1H, MHz)",
+   "Assay 2: Nuclei observed",
+   "Assay 2: NMR experiments",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS",
+   "NMR"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Tunis University",
+   "ror": "https://ror.org/02q1spa57",
+   "ror_name": "Tunis University",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Tunis University",
+   "ror": "https://ror.org/02q1spa57",
+   "ror_name": "Tunis University",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Aix-Marseille Université",
+   "ror": "https://ror.org/035xkbk20",
+   "ror_name": "Aix-Marseille Université",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Tunis University",
+   "ror": "https://ror.org/02q1spa57",
+   "ror_name": "Tunis University",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "TUN"
+ ]
+}

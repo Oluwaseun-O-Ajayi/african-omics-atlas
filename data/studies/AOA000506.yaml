@@ -1,0 +1,72 @@
+id: AOA000506
+schema_version: '1.3'
+status: indexed
+title: GC-MS based metabolomic profiling of synbiotic action of probiotic lactobacilli with aqueous garlic
+  extract against Salmonella spp.
+year: 2025
+journal: The Microbe
+identifiers:
+  doi: 10.1016/j.microb.2025.100494
+  openalex: W4413036653
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Olalekan Shadrach Fadare
+    countries:
+    - NGA
+    orcid: 0000-0002-1749-2238
+    institution: Elizade University
+  senior_author:
+    name: Diwas Pradhan
+    countries:
+    - IND
+    orcid: 0000-0002-9174-6056
+    institution: National Dairy Research Institute
+  corresponding_authors:
+  - name: Olalekan Shadrach Fadare
+    countries:
+    - NGA
+    orcid: 0000-0002-1749-2238
+    institution: Elizade University
+  - name: Diwas Pradhan
+    countries:
+    - IND
+    orcid: 0000-0002-9174-6056
+    institution: National Dairy Research Institute
+  author_count: 4
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst

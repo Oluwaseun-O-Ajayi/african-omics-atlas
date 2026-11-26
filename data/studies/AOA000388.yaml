@@ -1,0 +1,63 @@
+id: AOA000388
+schema_version: '1.3'
+status: indexed
+title: Eco-physiological adaptations, metabolomic profiles and genetic diversity across varied habitats
+  in four medicinal plant species
+year: 2025
+journal: BMC Plant Biology
+identifiers:
+  doi: 10.1186/s12870-025-07521-7
+  pmid: '41239223'
+  pmcid: PMC12616984
+  openalex: W4416224800
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Gamal Eldin A
+    countries:
+    - EGY
+    institution: Ain Shams University
+  senior_author:
+    name: Saleh H.A.
+    countries:
+    - EGY
+    institution: Ain Shams University
+  corresponding_authors:
+  - name: Mohamed Ibrahim
+    countries:
+    - EGY
+    orcid: 0000-0002-5401-5115
+    institution: Ain Shams University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

@@ -1,0 +1,65 @@
+id: AOA000077
+schema_version: '1.3'
+status: indexed
+title: Metabolomics-guided identification of bioactive phytometabolites from South African plants targeting
+  neuroblastoma
+year: 2026
+journal: Experimental Biology and Medicine
+identifiers:
+  doi: 10.3389/ebm.2026.10867
+  pmid: '41868600'
+  pmcid: PMC13001226
+  openalex: W7133872323
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mmei Cheryl Motshudi
+    countries:
+    - ZAF
+    institution: Sefako Makgatho Health Sciences University
+  senior_author:
+    name: Nqobile Monate Mkolo
+    countries:
+    - ZAF
+    orcid: 0000-0003-3631-4522
+    institution: Sefako Makgatho Health Sciences University
+  corresponding_authors:
+  - name: Mmei Cheryl Motshudi
+    countries:
+    - ZAF
+    institution: Sefako Makgatho Health Sciences University
+  author_count: 7
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

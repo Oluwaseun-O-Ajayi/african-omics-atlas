@@ -1,0 +1,67 @@
+id: AOA000418
+schema_version: '1.3'
+status: indexed
+title: 'The sertraline metabolite, desmethylsertraline, may be implicated in adverse outcomes reported
+  after gestational sertraline use: insights from a study in zebrafish'
+year: 2025
+journal: Pharmacological Reports
+identifiers:
+  doi: 10.1007/s43440-025-00765-y
+  pmid: '40719844'
+  pmcid: PMC12443929
+  openalex: W4412725311
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Cassius M. Phogole
+    countries:
+    - ZAF
+    orcid: 0000-0003-2973-0878
+    institution: Stellenbosch University
+  senior_author:
+    name: Carine Smith
+    countries:
+    - ZAF
+    orcid: 0000-0001-5924-9204
+    institution: Stellenbosch University
+  corresponding_authors:
+  - name: Carine Smith
+    countries:
+    - ZAF
+    orcid: 0000-0001-5924-9204
+    institution: Stellenbosch University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  quantification:
+  - label_free

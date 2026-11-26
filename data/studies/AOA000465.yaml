@@ -1,0 +1,69 @@
+id: AOA000465
+schema_version: '1.3'
+status: indexed
+title: Yield improvement, grain mineral accumulation, and lipidome alteration in Triticum durum following
+  Nannochloropsis gaditana and Isochrysis galbana application
+year: 2026
+journal: Frontiers in Plant Science
+identifiers:
+  doi: 10.3389/fpls.2026.1868553
+  pmid: '42534868'
+  pmcid: PMC13422453
+  openalex: W7168786832
+publication_type: research_article
+omics_types:
+- lipidomics
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Sana Mounaimi
+    countries:
+    - MAR
+    orcid: 0009-0007-6446-7098
+    institution: Université Mohammed VI Polytechnique
+  senior_author:
+    name: Hicham El Arroussi
+    countries:
+    - MAR
+    orcid: 0000-0002-9020-3586
+    institution: Université Mohammed VI Polytechnique
+  corresponding_authors:
+  - name: Karim Lyamlouli
+    countries:
+    - MAR
+    orcid: 0000-0003-2223-8362
+    institution: Université Mohammed VI Polytechnique
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+- omics_type: lipidomics
+  platform: GC-MS
+  evidence: inferred

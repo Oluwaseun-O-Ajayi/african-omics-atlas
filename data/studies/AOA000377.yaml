@@ -1,0 +1,75 @@
+id: AOA000377
+schema_version: '1.3'
+status: indexed
+title: Metabolomics, antioxidant, and enzyme inhibitory effects of Citrus aurantium fruits
+year: 2025
+journal: Frontiers in Chemistry
+identifiers:
+  doi: 10.3389/fchem.2025.1613827
+  pmid: '40661854'
+  pmcid: PMC12257952
+  openalex: W4411805079
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Omayma A. Eldahshan
+    countries:
+    - EGY
+    orcid: 0000-0002-0972-0560
+    institution: Ain Shams University
+  senior_author:
+    name: Nada M. Mostafa
+    countries:
+    - EGY
+    orcid: 0000-0003-1602-2725
+    institution: Ain Shams University
+  corresponding_authors:
+  - name: Mahmoud A. El Hassab
+    countries:
+    - EGY
+    orcid: 0000-0002-6795-4816
+    institution: King Salman International University
+  - name: Ahmed T. Negmeldin
+    countries:
+    - EGY
+    - ARE
+    orcid: 0000-0003-3399-3435
+    institution: Cairo University
+  - name: Nada M. Mostafa
+    countries:
+    - EGY
+    orcid: 0000-0003-1602-2725
+    institution: Ain Shams University
+  author_count: 9
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

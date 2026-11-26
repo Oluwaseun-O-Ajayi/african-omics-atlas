@@ -1,0 +1,73 @@
+id: AOA000303
+schema_version: '1.3'
+status: indexed
+title: 'Marrubium alysson L. Ameliorated Methotrexate-Induced Testicular Damage in Mice through Regulation
+  of Apoptosis and miRNA-29a Expression: LC-MS/MS Metabolic Profiling'
+year: 2022
+journal: Plants
+identifiers:
+  doi: 10.3390/plants11172309
+  pmid: '36079691'
+  pmcid: PMC9460399
+  openalex: W4295077764
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Reda F. A. Abdelhameed
+    countries:
+    - EGY
+    orcid: 0000-0002-1743-0942
+    institution: Suez Canal University
+  senior_author:
+    name: Nermeen Azmy Eltahawy
+    countries:
+    - EGY
+    orcid: 0009-0007-0249-6838
+    institution: Suez Canal University
+  corresponding_authors:
+  - name: Sameh S. Elhady
+    countries:
+    - SAU
+    orcid: 0000-0003-3799-0581
+    institution: King Abdulaziz University
+  - name: Jihan M. Badr
+    countries:
+    - EGY
+    orcid: 0000-0002-5869-5242
+    institution: Suez Canal University
+  author_count: 10
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+  polarity: both_separate

@@ -1,0 +1,65 @@
+id: AOA000494
+schema_version: '1.3'
+status: indexed
+title: Extraction and Solubilization Methods Suitable for Proteomic Analysis of Common Bean Seed of Ivory
+  Coast
+year: 2016
+journal: Food and Nutrition Sciences
+identifiers:
+  doi: 10.4236/fns.2016.714121
+  openalex: W2560110451
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - CIV
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Louise Anin Atchibri
+    countries:
+    - CIV
+    orcid: 0009-0000-6180-2574
+    institution: Université Nangui Abrogoua
+  senior_author:
+    name: Benoit Sarazin
+    countries:
+    - FRA
+  corresponding_authors:
+  - name: Étienne Dako
+    countries:
+    - CAN
+    orcid: 0000-0003-4888-8451
+    institution: Université de Moncton
+  author_count: 3
+  authors_with_african_affiliation: 1
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  digestion_enzyme:
+  - trypsin

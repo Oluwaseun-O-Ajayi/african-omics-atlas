@@ -1,0 +1,67 @@
+id: AOA000391
+schema_version: '1.3'
+status: indexed
+title: Unveiling the pharmacological mechanisms of Spirulina platensis in rheumatoid arthritis rats through
+  the integration of serum metabolomics, pathways analysis, and experimental validation
+year: 2025
+journal: Naunyn-Schmiedeberg s Archives of Pharmacology
+identifiers:
+  doi: 10.1007/s00210-025-04191-y
+  pmid: '40332553'
+  pmcid: PMC12552235
+  openalex: W4410190679
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Dina S. Ghallab
+    countries:
+    - EGY
+    orcid: 0009-0008-3864-4297
+    institution: Alexandria University
+  senior_author:
+    name: Reham S. Ibrahim
+    countries:
+    - EGY
+    orcid: 0000-0002-8208-5014
+    institution: Alexandria University
+  corresponding_authors:
+  - name: Dina S. Ghallab
+    countries:
+    - EGY
+    orcid: 0009-0008-3864-4297
+    institution: Alexandria University
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst

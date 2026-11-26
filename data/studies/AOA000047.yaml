@@ -1,0 +1,71 @@
+id: AOA000047
+schema_version: '1.3'
+status: indexed
+title: LC/MS/MS and GC/MS/MS metabolic profiling of Leontodon hispidulus, in vitro and in silico anticancer
+  activity evaluation targeting hexokinase 2 enzyme
+year: 2024
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-024-57288-4
+  pmid: '38519553'
+  pmcid: PMC10959984
+  openalex: W4393089967
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Noha Mokhtar Abd-El-Aziz
+    countries:
+    - EGY
+    orcid: 0000-0002-2950-5825
+    institution: Desert Research Center
+  senior_author:
+    name: Inas Youssef Younis
+    countries:
+    - EGY
+    orcid: 0000-0002-3084-0161
+    institution: Cairo University
+  corresponding_authors:
+  - name: Noha Mokhtar Abd-El-Aziz
+    countries:
+    - EGY
+    orcid: 0000-0002-2950-5825
+    institution: Desert Research Center
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

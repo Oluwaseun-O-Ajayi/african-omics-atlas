@@ -1,0 +1,65 @@
+id: AOA000138
+schema_version: '1.3'
+status: indexed
+title: 'Streptomyces zaomycetitus strain GH90: a source of violet pigment with metabolic profiling and
+  potential application in textile: in vitro supported by in silico studies and molecular docking'
+year: 2025
+journal: BMC Microbiology
+identifiers:
+  doi: 10.1186/s12866-025-04329-1
+  pmid: '41044476'
+  pmcid: PMC12492711
+  openalex: W4414796530
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: G. H. SAYED
+    countries:
+    - EGY
+    institution: National Research Centre
+  senior_author:
+    name: Ahmed Abdelghani Hamed
+    countries:
+    - EGY
+    orcid: 0000-0002-9997-9284
+    institution: National Research Centre
+  corresponding_authors:
+  - name: G. H. SAYED
+    countries:
+    - EGY
+    institution: National Research Centre
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

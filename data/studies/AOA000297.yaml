@@ -1,0 +1,70 @@
+id: AOA000297
+schema_version: '1.3'
+status: indexed
+title: 'GC-MS metabolites profiling of anethole-rich oils by different extraction techniques: antioxidant,
+  cytotoxicity and in-silico enzymes inhibitory insights'
+year: 2022
+journal: Journal of Enzyme Inhibition and Medicinal Chemistry
+identifiers:
+  doi: 10.1080/14756366.2022.2097445
+  pmid: '35850583'
+  pmcid: PMC9302011
+  openalex: W4285983628
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Dina M. El‐Kersh
+    countries:
+    - EGY
+    orcid: 0000-0002-4782-8396
+    institution: British University in Egypt
+  senior_author:
+    name: Mohamed A. Salem
+    countries:
+    - EGY
+    orcid: 0000-0003-0332-3860
+    institution: Menoufia University
+  corresponding_authors:
+  - name: Dina M. El‐Kersh
+    countries:
+    - EGY
+    orcid: 0000-0002-4782-8396
+    institution: British University in Egypt
+  - name: Nada M. Mostafa
+    countries:
+    - EGY
+    orcid: 0000-0003-1602-2725
+    institution: Ain Shams University
+  author_count: 7
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

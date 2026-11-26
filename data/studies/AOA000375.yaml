@@ -1,0 +1,66 @@
+id: AOA000375
+schema_version: '1.3'
+status: indexed
+title: Plasma metabolites in childhood Burkitt lymphoma cases and cancer-free controls in Uganda
+year: 2024
+journal: Metabolomics
+identifiers:
+  doi: 10.1007/s11306-024-02130-1
+  pmid: '38940866'
+  pmcid: PMC11213758
+  openalex: W4400128319
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - UGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Jiaqi Huang
+    countries:
+    - CHN
+    orcid: 0000-0002-9662-0399
+    institution: Central South University
+  senior_author:
+    name: Sam M. Mbulaiteye
+    countries:
+    - USA
+    orcid: 0000-0002-8273-9831
+    institution: United States Department of Health and Human Services
+  corresponding_authors:
+  - name: Sam M. Mbulaiteye
+    countries:
+    - USA
+    orcid: 0000-0002-8273-9831
+    institution: United States Department of Health and Human Services
+  author_count: 18
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

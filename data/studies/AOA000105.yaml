@@ -1,0 +1,66 @@
+id: AOA000105
+schema_version: '1.3'
+status: indexed
+title: GC-MS Based Metabolic Profiling of Parkinson’s Disease with Glutathione S-transferase M1 and T1
+  Polymorphism in Tunisian Patients
+year: 2020
+journal: Combinatorial Chemistry & High Throughput Screening
+identifiers:
+  doi: 10.2174/1386207323666200428082815
+  pmid: '32342808'
+  openalex: W3018128011
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - TUN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Amal Rebai
+    countries:
+    - TUN
+    orcid: 0000-0002-0937-2674
+    institution: University of Sousse
+  senior_author:
+    name: Saâd Saguem
+    countries:
+    - TUN
+    orcid: 0000-0002-4461-6283
+    institution: University of Sousse
+  corresponding_authors:
+  - name: Amal Rebai
+    countries:
+    - TUN
+    orcid: 0000-0002-0937-2674
+    institution: University of Sousse
+  author_count: 9
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

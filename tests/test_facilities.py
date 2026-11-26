@@ -1,6 +1,5 @@
 """Facility registry: registration file -> checked entry with an AOAF identifier, linked to studies."""
 import json
-import shutil
 import sys
 from pathlib import Path
 
@@ -11,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import atlas_lib as lib  # noqa: E402
 import facilities as F  # noqa: E402
+from conftest import copy_seed_repo  # noqa: E402
 
 GOOD = {"format": "aoa-facility/1", "name": "Centre for Human Metabolomics", "institution": "North-West University",
         "country": "ZAF", "city": "Potchefstroom", "website": "https://example.org/chm", "contact_email": "chm@example.org",
@@ -26,7 +26,7 @@ GOOD = {"format": "aoa-facility/1", "name": "Centre for Human Metabolomics", "in
 
 @pytest.fixture()
 def sandbox(tmp_path, monkeypatch):
-    shutil.copytree(ROOT / "data", tmp_path / "data")
+    copy_seed_repo(tmp_path, ("data",))
     monkeypatch.setattr(F, "DIR", tmp_path / "data" / "facilities")
     monkeypatch.setattr(F, "LEDGER", tmp_path / "data" / "facility_ids.csv")
     monkeypatch.setattr(lib, "STUDIES_DIR", tmp_path / "data" / "studies")

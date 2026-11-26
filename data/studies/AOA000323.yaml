@@ -1,0 +1,65 @@
+id: AOA000323
+schema_version: '1.3'
+status: indexed
+title: HR LC-MS/MS metabolomic profiling of Yucca aloifolia fruit and the potential neuroprotective effect
+  on rotenone-induced Parkinson’s disease in rats
+year: 2023
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0282246
+  pmid: '36854038'
+  pmcid: PMC9974117
+  openalex: W4322624624
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Dalia E. Ali
+    countries:
+    - EGY
+    orcid: 0000-0001-5959-733X
+    institution: Pharos University in Alexandria
+  senior_author:
+    name: Essam A. Abdel-Sattar
+    countries:
+    - EGY
+    orcid: 0000-0002-0617-1420
+    institution: Cairo University
+  corresponding_authors:
+  - name: Essam A. Abdel-Sattar
+    countries:
+    - EGY
+    orcid: 0000-0002-0617-1420
+    institution: Cairo University
+  author_count: 9
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

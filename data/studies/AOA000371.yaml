@@ -1,0 +1,74 @@
+id: AOA000371
+schema_version: '1.3'
+status: indexed
+title: 'Bioactivity and metabolic profiling of crude extracts from endophytic bacteria linked to Solanum
+  mauritianum scope: Discovery of antibacterial and anticancer properties'
+year: 2024
+journal: Heliyon
+identifiers:
+  doi: 10.1016/j.heliyon.2024.e40525
+  pmid: '39897816'
+  pmcid: PMC11786630
+  openalex: W4404512446
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Abraham Goodness Ogofure
+    countries:
+    - ZAF
+    orcid: 0000-0002-6012-0405
+    institution: University of Johannesburg
+  senior_author:
+    name: Ezekiel Green
+    countries:
+    - ZAF
+    orcid: 0000-0002-4962-0724
+    institution: University of Johannesburg
+  corresponding_authors:
+  - name: Abraham Goodness Ogofure
+    countries:
+    - ZAF
+    orcid: 0000-0002-6012-0405
+    institution: University of Johannesburg
+  - name: Ezekiel Green
+    countries:
+    - ZAF
+    orcid: 0000-0002-4962-0724
+    institution: University of Johannesburg
+  author_count: 2
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

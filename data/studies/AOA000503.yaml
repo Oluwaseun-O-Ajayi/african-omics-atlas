@@ -1,0 +1,66 @@
+id: AOA000503
+schema_version: '1.3'
+status: indexed
+title: 'Metabolomic profiling of a dementia cohort in Egypt: a step towards a neuro-exposome model'
+year: 2025
+journal: npj Dementia
+identifiers:
+  doi: 10.1038/s44400-025-00021-3
+  openalex: W4411784051
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mai Othman
+    countries:
+    - EGY
+    orcid: 0000-0002-8368-9848
+    institution: American University in Cairo
+  senior_author:
+    name: Mohamed Salama
+    countries:
+    - IRL
+    - EGY
+    orcid: 0000-0002-0002-9108
+    institution: Mansoura University
+  corresponding_authors:
+  - name: Mohamed Salama
+    countries:
+    - IRL
+    - EGY
+    orcid: 0000-0002-0002-9108
+    institution: Mansoura University
+  author_count: 24
+  authors_with_african_affiliation: 23
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

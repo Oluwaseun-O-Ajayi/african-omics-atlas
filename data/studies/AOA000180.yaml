@@ -1,0 +1,72 @@
+id: AOA000180
+schema_version: '1.3'
+status: indexed
+title: Isolation and Characterization of Some Potential Antibacterial Metabolites from Marine Microorganisms
+  Collected in Egypt
+year: 2024
+journal: Egyptian Journal of Microbiology
+identifiers:
+  doi: 10.21608/ejm.2024.328584.1263
+  openalex: W4403653340
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- MALDI-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Esraa Abd Elhameed
+    countries:
+    - EGY
+    institution: Al-Azhar University
+  senior_author:
+    name: Aly El Refy
+    countries:
+    - EGY
+    - IDN
+    - QAT
+    institution: Al-Azhar University
+  corresponding_authors:
+  - name: Esraa Abd Elhameed
+    countries:
+    - EGY
+    institution: Al-Azhar University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  ionization:
+  - maldi
+- omics_type: metabolomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi

@@ -1,0 +1,56 @@
+id: AOA000476
+schema_version: '1.3'
+status: indexed
+title: Proteomic analysis of microparticles isolated from malaria positive blood samples
+year: 2016
+journal: Proteome science
+identifiers:
+  doi: 10.1186/s12953-017-0113-5
+  pmid: '28352210'
+  pmcid: PMC5366142
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Antwi-Baffour S
+    countries:
+    - GHA
+    institution: Department of Medical Laboratory Sciences
+  senior_author:
+    name: Gyan B
+    countries:
+    - GHA
+    institution: Noguchi Memorial Institute of Medical Research
+  corresponding_authors: []
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred

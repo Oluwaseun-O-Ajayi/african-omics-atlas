@@ -1,0 +1,66 @@
+id: AOA000251
+schema_version: '1.3'
+status: indexed
+title: Metabolomic Fingerprinting of Potato Cultivars Differing in Susceptibility to Spongospora subterranea
+  f. sp. subterranea Root Infection
+year: 2020
+journal: International Journal of Molecular Sciences
+identifiers:
+  doi: 10.3390/ijms21113788
+  pmid: '32471154'
+  pmcid: PMC7312161
+  openalex: W3032265897
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Moleboheng Lekota
+    countries:
+    - LSO
+    - ZAF
+    orcid: 0000-0002-6041-0904
+    institution: National University of Lesotho
+  senior_author:
+    name: Jacquie E. Van der Waals
+    countries:
+    - ZAF
+    orcid: 0000-0001-5737-6277
+    institution: Forestry and Agricultural Biotechnology Institute
+  corresponding_authors:
+  - name: Jacquie E. Van der Waals
+    countries:
+    - ZAF
+    orcid: 0000-0001-5737-6277
+    institution: Forestry and Agricultural Biotechnology Institute
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

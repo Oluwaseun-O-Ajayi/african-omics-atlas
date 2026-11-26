@@ -1,0 +1,66 @@
+id: AOA000282
+schema_version: '1.3'
+status: indexed
+title: Serum Metabolomic and Lipoprotein Profiling of Pancreatic Ductal Adenocarcinoma Patients of African
+  Ancestry
+year: 2021
+journal: Metabolites
+identifiers:
+  doi: 10.3390/metabo11100663
+  pmid: '34677378'
+  pmcid: PMC8540259
+  openalex: W3202758560
+publication_type: research_article
+omics_types:
+- lipidomics
+- metabolomics
+platforms:
+- NMR
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Nnenna Elebo
+    countries:
+    - ZAF
+    orcid: 0000-0001-9368-9166
+    institution: University of the Witwatersrand
+  senior_author:
+    name: Ekene Emmanuel Nweke
+    countries:
+    - ZAF
+    orcid: 0000-0003-4026-1697
+    institution: University of the Witwatersrand
+  corresponding_authors:
+  - name: Ekene Emmanuel Nweke
+    countries:
+    - ZAF
+    orcid: 0000-0003-4026-1697
+    institution: University of the Witwatersrand
+  author_count: 11
+  authors_with_african_affiliation: 11
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

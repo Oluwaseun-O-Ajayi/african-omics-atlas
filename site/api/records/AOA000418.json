@@ -1,0 +1,171 @@
+{
+ "id": "AOA000418",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "The sertraline metabolite, desmethylsertraline, may be implicated in adverse outcomes reported after gestational sertraline use: insights from a study in zebrafish",
+ "year": 2025,
+ "journal": "Pharmacological Reports",
+ "identifiers": {
+  "doi": "10.1007/s43440-025-00765-y",
+  "pmid": "40719844",
+  "pmcid": "PMC12443929",
+  "openalex": "W4412725311"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Cassius M. Phogole",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0003-2973-0878",
+   "institution": "Stellenbosch University"
+  },
+  "senior_author": {
+   "name": "Carine Smith",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-5924-9204",
+   "institution": "Stellenbosch University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Carine Smith",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-5924-9204",
+    "institution": "Stellenbosch University"
+   }
+  ],
+  "author_count": 5,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 9,
+  "filled": 2,
+  "total": 22,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "quantification": [
+   "label_free"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ]
+}

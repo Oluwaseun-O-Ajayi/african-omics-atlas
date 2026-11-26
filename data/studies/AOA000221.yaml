@@ -1,0 +1,70 @@
+id: AOA000221
+schema_version: '1.3'
+status: indexed
+title: LC‐MS/MS‐based serum proteomics for identification of candidate biomarkers for hepatocellular carcinoma
+year: 2015
+journal: PROTEOMICS
+identifiers:
+  doi: 10.1002/pmic.201400364
+  pmid: '25778709'
+  pmcid: PMC4490019
+  openalex: W2096801725
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Tsung‐Heng Tsai
+    countries:
+    - USA
+    orcid: 0000-0001-5211-2985
+    institution: Georgetown University Medical Center
+  senior_author:
+    name: Habtom W. Ressom
+    countries:
+    - USA
+    orcid: 0000-0001-9296-2132
+    institution: Georgetown University Medical Center
+  corresponding_authors:
+  - name: Habtom W. Ressom
+    countries:
+    - USA
+    orcid: 0000-0001-9296-2132
+    institution: Georgetown University Medical Center
+  author_count: 13
+  authors_with_african_affiliation: 1
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  acquisition:
+  - srm_mrm
+  quantification:
+  - label_free

@@ -1,0 +1,64 @@
+id: AOA000286
+schema_version: '1.3'
+status: indexed
+title: Metabolite profile of Bambara groundnut (Vigna subterranea) and dawadawa (an African fermented
+  condiment) investigation using gas chromatography high resolution time-of-flight mass spectrometry (GC-HRTOF-MS)
+year: 2021
+journal: Heliyon
+identifiers:
+  doi: 10.1016/j.heliyon.2021.e06666
+  pmid: '33889778'
+  pmcid: PMC8050003
+  openalex: W3142596110
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: food
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Janet Adeyinka Adebiyi
+    countries:
+    - ZAF
+    institution: University of Johannesburg
+  senior_author:
+    name: Eugénie Kayitesi
+    countries:
+    - ZAF
+    orcid: 0000-0002-1808-763X
+    institution: University of Pretoria
+  corresponding_authors:
+  - name: Janet Adeyinka Adebiyi
+    countries:
+    - ZAF
+    institution: University of Johannesburg
+  - name: Eugénie Kayitesi
+    countries:
+    - ZAF
+    orcid: 0000-0002-1808-763X
+    institution: University of Pretoria
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

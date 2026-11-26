@@ -1,0 +1,169 @@
+{
+ "id": "AOA000473",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Identification of metabolic biomarkers and pathways associated with Ichthyophonus hoferi infection in White stumpnose (Rhabdosargus globiceps)",
+ "year": 2026,
+ "journal": "Frontiers in Physiology",
+ "identifiers": {
+  "doi": "10.3389/fphys.2026.1826309",
+  "pmid": "42454077",
+  "pmcid": "PMC13364621",
+  "openalex": "W7166744069"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Innocent Siyanda Ndlovu",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0002-1384-2026",
+   "institution": "South African Medical Research Council"
+  },
+  "senior_author": {
+   "name": "André Vosloo",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0002-1191-4217",
+   "institution": "University of KwaZulu-Natal"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Innocent Siyanda Ndlovu",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-1384-2026",
+    "institution": "South African Medical Research Council"
+   }
+  ],
+  "author_count": 4,
+  "authors_with_african_affiliation": 4,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "separation": [
+    {
+     "value": "gcxgc",
+     "label": "Comprehensive two-dimensional GC (GC×GC)"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 10,
+  "filled": 2,
+  "total": 21,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ],
+  "separation": [
+   "gcxgc"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of KwaZulu-Natal",
+   "ror": "https://ror.org/04qzfn040",
+   "ror_name": "University of KwaZulu-Natal",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ]
+}

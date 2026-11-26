@@ -1,0 +1,68 @@
+id: AOA000237
+schema_version: '1.3'
+status: indexed
+title: Proteomic Analysis of Differentially-Expressed Proteins in the Liver of Streptozotocin-Induced
+  Diabetic Rats Treated with Parkia biglobosa Protein Isolate
+year: 2018
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules23020156
+  pmid: '29364169'
+  pmcid: PMC6017719
+  openalex: W2788966449
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Bolajoko Idiat Ogunyinka
+    countries:
+    - ZAF
+    institution: University of Zululand
+  senior_author:
+    name: Abidemi Paul Kappo
+    countries:
+    - ZAF
+    orcid: 0000-0003-2521-8957
+    institution: University of Zululand
+  corresponding_authors:
+  - name: Abidemi Paul Kappo
+    countries:
+    - ZAF
+    orcid: 0000-0003-2521-8957
+    institution: University of Zululand
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi
+  software:
+  - Mascot

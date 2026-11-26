@@ -1,0 +1,61 @@
+id: AOA000294
+schema_version: '1.3'
+status: indexed
+title: Identification of Antibacterial Metabolites from Endophytic Fungus Aspergillus fumigatus, Isolated
+  from Albizia lucidior Leaves (Fabaceae), Utilizing Metabolomic and Molecular Docking Techniques
+year: 2022
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules27031117
+  pmid: '35164382'
+  pmcid: PMC8839868
+  openalex: W4211038711
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mai E. Hussein
+    countries:
+    - EGY
+    orcid: 0000-0002-8838-8147
+    institution: Cairo University
+  senior_author:
+    name: Ahmed Abdelghani Hamed
+    countries:
+    - EGY
+    orcid: 0000-0002-9997-9284
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Mai E. Hussein
+    countries:
+    - EGY
+    orcid: 0000-0002-8838-8147
+    institution: Cairo University
+  author_count: 11
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

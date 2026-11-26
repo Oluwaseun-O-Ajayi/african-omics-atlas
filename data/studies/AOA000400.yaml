@@ -1,0 +1,62 @@
+id: AOA000400
+schema_version: '1.3'
+status: indexed
+title: 'Metabolomics analyses and comparative insight to neuroprotective potential of unripe fruits and
+  leaves of Citrus aurantium ethanolic extracts against cadmium-induced rat brain dysfunction: involvement
+  of oxidative stress and akt-mediated CREB/BDNF and GSK3β/NF-κB signaling pathways'
+year: 2025
+journal: Metabolic Brain Disease
+identifiers:
+  doi: 10.1007/s11011-024-01513-6
+  pmid: '39760898'
+  pmcid: PMC11703990
+  openalex: W4406109199
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Doaa Abd Elhady Deabes
+    countries:
+    - EGY
+    orcid: 0000-0001-7327-086X
+    institution: National Research Centre
+  senior_author:
+    name: Marwa Mahmoud Elbatanony
+    countries:
+    - EGY
+    orcid: 0000-0002-0483-7874
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Sara M. Baraka
+    countries:
+    - EGY
+    orcid: 0000-0002-3714-2120
+    institution: National Research Centre
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

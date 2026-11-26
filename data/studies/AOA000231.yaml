@@ -1,0 +1,66 @@
+id: AOA000231
+schema_version: '1.3'
+status: indexed
+title: Metabolomics analyses identify platelet activating factors and heme breakdown products as Lassa
+  fever biomarkers
+year: 2017
+journal: PLoS neglected tropical diseases
+identifiers:
+  doi: 10.1371/journal.pntd.0005943
+  pmid: '28922385'
+  pmcid: PMC5619842
+  openalex: W2754757414
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - SLE
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Trevor V. Gale
+    countries:
+    - USA
+    institution: Tulane University
+  senior_author:
+    name: Robert F. Garry
+    countries:
+    - USA
+    orcid: 0000-0002-5683-3250
+    institution: Tulane University
+  corresponding_authors:
+  - name: Robert F. Garry
+    countries:
+    - USA
+    orcid: 0000-0002-5683-3250
+    institution: Tulane University
+  author_count: 4
+  authors_with_african_affiliation: 1
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

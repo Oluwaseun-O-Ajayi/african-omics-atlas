@@ -1,0 +1,72 @@
+id: AOA000065
+schema_version: '1.3'
+status: indexed
+title: Metabolomics and databases driven approach of identification of phytochemicals from seed of Salvia
+  schimperi using high-performance liquid chromatography tandem mass spectrometry
+year: 2025
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0335929
+  pmid: '41183088'
+  pmcid: PMC12582500
+  openalex: W4415822628
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ETH
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Meseret Azene
+    countries:
+    - ETH
+    orcid: 0000-0003-3793-1071
+    institution: Addis Ababa University
+  senior_author:
+    name: Kaleab Baye
+    countries:
+    - ETH
+    orcid: 0000-0001-7298-1096
+    institution: Addis Ababa University
+  corresponding_authors:
+  - name: Oyinlola Oluwunmi Olaokun
+    countries:
+    - ZAF
+    orcid: 0000-0002-8004-3187
+    institution: Sefako Makgatho Health Sciences University
+  author_count: 10
+  authors_with_african_affiliation: 10
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - XCMS
+  - MZmine
+  - MetaboAnalyst
+  - SIRIUS

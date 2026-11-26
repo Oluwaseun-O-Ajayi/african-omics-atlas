@@ -1,0 +1,68 @@
+id: AOA000121
+schema_version: '1.3'
+status: indexed
+title: A solid‐phase microextraction gas chromatography–mass spectrometry technique for urinary metabolomics
+  of human samples infected with schistosomiasis—Case of the Okavango Delta, Botswana
+year: 2023
+journal: Biomedical Chromatography
+identifiers:
+  doi: 10.1002/bmc.5718
+  pmid: '37632284'
+  openalex: W4386188168
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - BWA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Sedireng M. Ndolo
+    countries:
+    - BWA
+    orcid: 0000-0002-3663-4422
+    institution: University of Botswana
+  senior_author:
+    name: Kwenga Sichilongo
+    countries:
+    - BWA
+    orcid: 0000-0003-2965-3067
+    institution: University of Botswana
+  corresponding_authors:
+  - name: Sedireng M. Ndolo
+    countries:
+    - BWA
+    orcid: 0000-0002-3663-4422
+    institution: University of Botswana
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  software:
+  - AMDIS

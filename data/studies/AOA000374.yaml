@@ -1,0 +1,65 @@
+id: AOA000374
+schema_version: '1.3'
+status: indexed
+title: Exploring the metabolic changes of Ceratitis capitata Vienna 8 strain across three developmental
+  stages through probiotic larval diet supplementation
+year: 2024
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0313894
+  pmid: '39621595'
+  pmcid: PMC11611148
+  openalex: W4404916982
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Meriem Msaad Guerfali
+    countries:
+    - TUN
+    orcid: 0000-0001-9662-1116
+    institution: Centre National des Sciences et Technologies Nucléaires
+  senior_author:
+    name: Amor Mosbah
+    countries:
+    - TUN
+    orcid: 0000-0001-5642-8805
+    institution: Manouba University
+  corresponding_authors:
+  - name: Meriem Msaad Guerfali
+    countries:
+    - TUN
+    orcid: 0000-0001-9662-1116
+    institution: Centre National des Sciences et Technologies Nucléaires
+  author_count: 9
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

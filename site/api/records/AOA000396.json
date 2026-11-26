@@ -1,0 +1,114 @@
+{
+ "id": "AOA000396",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Eco-friendly fabrication of ZnO quantum dots using Brassica rapa (L.): metabolomic profiling and antimicrobial efficacy against foodborne pathogens supported by in-silico insights",
+ "year": 2025,
+ "journal": "Scientific Reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-025-13925-0",
+  "pmid": "40770035",
+  "pmcid": "PMC12329021",
+  "openalex": "W4413005449"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "doaa kamel Alsayed",
+   "countries": [
+    "EGY"
+   ]
+  },
+  "senior_author": {
+   "name": "Amira K. Elmotayam",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0001-5742-7126",
+   "institution": "Cairo University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "doaa kamel Alsayed",
+    "countries": [
+     "EGY"
+    ]
+   }
+  ],
+  "author_count": 9,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "senior_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

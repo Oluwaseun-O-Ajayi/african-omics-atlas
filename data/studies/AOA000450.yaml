@@ -1,0 +1,60 @@
+id: AOA000450
+schema_version: '1.3'
+status: indexed
+title: Guazuma ulmifolia butanol extract protects against cadmium-induced hepatotoxicity via HO-1/Sirt-1
+  activation, miRNA–lncRNA modulation, and metabolic reprogramming
+year: 2026
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0355464
+  pmid: '42560997'
+  pmcid: PMC13446703
+  openalex: W7196944051
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Osama A. El-Sabagh
+    countries:
+    - EGY
+    institution: Misr University for Science and Technology
+  senior_author:
+    name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  author_count: 12
+  authors_with_african_affiliation: 12
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

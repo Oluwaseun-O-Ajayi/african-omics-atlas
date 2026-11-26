@@ -1,0 +1,61 @@
+id: AOA000166
+schema_version: '1.3'
+status: indexed
+title: Metabolite Profiling of Different Tissues of Barleria dinteri through the GC-MS Analysis
+year: 2021
+journal: Asian Journal of Chemistry
+identifiers:
+  doi: 10.14233/ajchem.2021.23192
+  openalex: W3166031938
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - BWA
+  - NAM
+  - SWZ
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Sechene Stanley Gololo
+    countries:
+    - ZAF
+    orcid: 0000-0002-8059-1941
+    institution: Sefako Makgatho Health Sciences University
+  senior_author:
+    name: Rejoice Bethusile Maseko
+    countries:
+    - ZAF
+    institution: Sefako Makgatho Health Sciences University
+  corresponding_authors: []
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

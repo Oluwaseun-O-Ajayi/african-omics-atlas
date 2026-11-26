@@ -1,0 +1,160 @@
+{
+ "id": "AOA000494",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Extraction and Solubilization Methods Suitable for Proteomic Analysis of Common Bean Seed of Ivory Coast",
+ "year": 2016,
+ "journal": "Food and Nutrition Sciences",
+ "identifiers": {
+  "doi": "10.4236/fns.2016.714121",
+  "openalex": "W2560110451"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "CIV"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Louise Anin Atchibri",
+   "countries": [
+    "CIV"
+   ],
+   "orcid": "0009-0000-6180-2574",
+   "institution": "Université Nangui Abrogoua"
+  },
+  "senior_author": {
+   "name": "Benoit Sarazin",
+   "countries": [
+    "FRA"
+   ]
+  },
+  "corresponding_authors": [
+   {
+    "name": "Étienne Dako",
+    "countries": [
+     "CAN"
+    ],
+    "orcid": "0000-0003-4888-8451",
+    "institution": "Université de Moncton"
+   }
+  ],
+  "author_count": 3,
+  "authors_with_african_affiliation": 1,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "digestion_enzyme": [
+    {
+     "value": "trypsin",
+     "label": "Trypsin"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 14,
+  "filled": 3,
+  "total": 22,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "digestion_enzyme": [
+   "trypsin"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Université Nangui Abrogoua",
+   "ror": "https://ror.org/0462xwv27",
+   "ror_name": "Université Nangui Abrogoua",
+   "ror_country": "CI",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Université de Moncton",
+   "ror": "https://ror.org/029tnqt29",
+   "ror_name": "Université de Moncton",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "CIV"
+ ]
+}

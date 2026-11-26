@@ -1,0 +1,161 @@
+{
+ "id": "AOA000381",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "A Pilot Metabolomic Study for Diagnosing Aspergillus Infection in Immunocompromised Pediatric Cancer Patients",
+ "year": 2025,
+ "journal": "International Journal of Molecular Sciences",
+ "identifiers": {
+  "doi": "10.3390/ijms26135926",
+  "pmid": "40649706",
+  "pmcid": "PMC12249737",
+  "openalex": "W4411495747"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Taghreed Khaled Abdelmoneim",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0001-9171-863X",
+   "institution": "Children Cancer Hospital"
+  },
+  "senior_author": {
+   "name": "Sameh Magdeldin",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-7507-9935",
+   "institution": "Suez Canal University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Sameh Magdeldin",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-7507-9935",
+    "institution": "Suez Canal University"
+   }
+  ],
+  "author_count": 15,
+  "authors_with_african_affiliation": 15,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 5,
+  "filled": 1,
+  "total": 21,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Children Cancer Hospital",
+   "ror": "https://ror.org/054dhw748",
+   "ror_name": "Children Cancer Hospital",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Suez Canal University",
+   "ror": "https://ror.org/02m82p074",
+   "ror_name": "Suez Canal University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Suez Canal University",
+   "ror": "https://ror.org/02m82p074",
+   "ror_name": "Suez Canal University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

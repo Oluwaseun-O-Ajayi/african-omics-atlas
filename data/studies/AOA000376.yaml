@@ -1,0 +1,63 @@
+id: AOA000376
+schema_version: '1.3'
+status: indexed
+title: Metabolomic analysis reveals key changes in amino acid metabolism in colorectal cancer patients
+year: 2025
+journal: Amino Acids
+identifiers:
+  doi: 10.1007/s00726-025-03448-3
+  pmid: '40314699'
+  pmcid: PMC12048468
+  openalex: W4410041966
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Asmaa Ramzy
+    countries:
+    - EGY
+    institution: Children Cancer Hospital
+  senior_author:
+    name: Shymaa Enany
+    countries:
+    - EGY
+    orcid: 0000-0002-7827-6504
+    institution: Suez Canal University
+  corresponding_authors:
+  - name: Shymaa Enany
+    countries:
+    - EGY
+    orcid: 0000-0002-7827-6504
+    institution: Suez Canal University
+  author_count: 9
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

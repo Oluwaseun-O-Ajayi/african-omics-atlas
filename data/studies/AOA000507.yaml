@@ -1,0 +1,70 @@
+id: AOA000507
+schema_version: '1.3'
+status: indexed
+title: 'Volatilome and derivatized metabolome via GC-MS of Heliotropium europaeum: antioxidant potential
+  and anti-inflammatory activity with in-silico study'
+year: 2026
+journal: Chemical Papers
+identifiers:
+  doi: 10.1007/s11696-026-05635-2
+  openalex: W7213529018
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - DZA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Roukia Zatout
+    countries:
+    - DZA
+    orcid: 0000-0003-4420-4374
+    institution: University of Blida
+  senior_author:
+    name: Stefanıa Garzoli
+    countries:
+    - ITA
+    orcid: 0000-0001-8535-0533
+    institution: Sapienza University of Rome
+  corresponding_authors:
+  - name: Roukia Zatout
+    countries:
+    - DZA
+    orcid: 0000-0003-4420-4374
+    institution: University of Blida
+  - name: Stefanıa Garzoli
+    countries:
+    - ITA
+    orcid: 0000-0001-8535-0533
+    institution: Sapienza University of Rome
+  author_count: 5
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

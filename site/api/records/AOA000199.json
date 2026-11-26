@@ -1,0 +1,177 @@
+{
+ "id": "AOA000199",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Antimicrobial and Anti-Inflammatory Activities and Metabolomic Profiling Through Feature-Based Molecular Networking of Five Medicinal Plants Traditionally Used to Treat Dermatosis in Southern Benin",
+ "year": 2026,
+ "journal": "Applied Sciences",
+ "identifiers": {
+  "doi": "10.3390/app162110654",
+  "openalex": "W7224092589"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "BEN"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Kossi Donatien Ahodegnon",
+   "countries": [
+    "BEN"
+   ],
+   "orcid": "0009-0007-4441-6314",
+   "institution": "National University of Sciences, Technologies, Engineering and Mathematics"
+  },
+  "senior_author": {
+   "name": "Fifa Théomaine Diane Bothon",
+   "countries": [
+    "BEN"
+   ],
+   "orcid": "0000-0003-2135-0918",
+   "institution": "National University of Sciences, Technologies, Engineering and Mathematics"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Marc Maresca",
+    "countries": [
+     "FRA"
+    ],
+    "orcid": "0000-0002-3585-4765",
+    "institution": "Centre National de la Recherche Scientifique"
+   },
+   {
+    "name": "Fifa Théomaine Diane Bothon",
+    "countries": [
+     "BEN"
+    ],
+    "orcid": "0000-0003-2135-0918",
+    "institution": "National University of Sciences, Technologies, Engineering and Mathematics"
+   }
+  ],
+  "author_count": 8,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 10,
+  "filled": 2,
+  "total": 21,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "National University of Sciences, Technologies, Engineering and Mathematics",
+   "ror": "https://ror.org/0421qr997",
+   "ror_name": "National University of Sciences, Technologies, Engineering and Mathematics",
+   "ror_country": "BJ",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "National University of Sciences, Technologies, Engineering and Mathematics",
+   "ror": "https://ror.org/0421qr997",
+   "ror_name": "National University of Sciences, Technologies, Engineering and Mathematics",
+   "ror_country": "BJ",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Centre National de la Recherche Scientifique",
+   "ror": "https://ror.org/02feahw73",
+   "ror_name": "Centre National de la Recherche Scientifique",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "National University of Sciences, Technologies, Engineering and Mathematics",
+   "ror": "https://ror.org/0421qr997",
+   "ror_name": "National University of Sciences, Technologies, Engineering and Mathematics",
+   "ror_country": "BJ",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "BEN"
+ ]
+}

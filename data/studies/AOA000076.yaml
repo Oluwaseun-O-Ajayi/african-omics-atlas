@@ -1,0 +1,66 @@
+id: AOA000076
+schema_version: '1.3'
+status: indexed
+title: Constitutive Metabolomic Profiles Linked to Seasonal Climate Niche Adaptation and Resilience to
+  Black Rot in Cabbage
+year: 2026
+journal: Plant Cell & Environment
+identifiers:
+  doi: 10.1111/pce.70850
+  pmid: '42708963'
+  pmcid: PMC13725247
+  openalex: W7211936286
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Refiloe M. M. Motsatsi
+    countries:
+    - ZAF
+    institution: University of Johannesburg
+  senior_author:
+    name: Msizi Innocent Mhlongo
+    countries:
+    - ZAF
+    orcid: 0000-0002-6418-6620
+    institution: University of Johannesburg
+  corresponding_authors:
+  - name: Msizi Innocent Mhlongo
+    countries:
+    - ZAF
+    orcid: 0000-0002-6418-6620
+    institution: University of Johannesburg
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

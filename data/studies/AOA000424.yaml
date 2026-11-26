@@ -1,0 +1,69 @@
+id: AOA000424
+schema_version: '1.3'
+status: indexed
+title: Microbial biopriming and germination cooperatively remodel brown lentil seeds (Lens culinaris L.)
+  metabolome and antidiabetic functionality
+year: 2026
+journal: npj Science of Food
+identifiers:
+  doi: 10.1038/s41538-026-00824-5
+  pmid: '41974744'
+  pmcid: PMC13194844
+  openalex: W7154091309
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Dina S. Ghallab
+    countries:
+    - EGY
+    orcid: 0009-0008-3864-4297
+    institution: Alexandria University
+  senior_author:
+    name: Mariam M. Elattar
+    countries:
+    - EGY
+    institution: Alexandria University
+  corresponding_authors:
+  - name: Dina S. Ghallab
+    countries:
+    - EGY
+    orcid: 0009-0008-3864-4297
+    institution: Alexandria University
+  - name: Doaa A. Ghareeb
+    countries:
+    - EGY
+    orcid: 0000-0003-3327-4377
+    institution: Pharos University in Alexandria
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

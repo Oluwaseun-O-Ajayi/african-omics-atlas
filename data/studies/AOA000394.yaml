@@ -1,0 +1,67 @@
+id: AOA000394
+schema_version: '1.3'
+status: indexed
+title: 'Amaranthus spinosus Linn. Extract as an Innovative Strategy to Regulate Biomarkers for Ovarian
+  Hyperthecosis via Circular RNA (hsa‐circ‐0001577): Evidence From Biochemical, Metabolomics, Histological,
+  and Phytochemical Profiling'
+year: 2025
+journal: Food Science & Nutrition
+identifiers:
+  doi: 10.1002/fsn3.70314
+  pmid: '40395717'
+  pmcid: PMC12091212
+  openalex: W4410537131
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Naglaa M. Ammar
+    countries:
+    - EGY
+    orcid: 0000-0001-5798-6833
+    institution: National Research Centre
+  senior_author:
+    name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Tuba Esatbeyoglu
+    countries:
+    - DEU
+    orcid: 0000-0003-2413-6925
+    institution: Leibniz University Hannover
+  - name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  author_count: 10
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

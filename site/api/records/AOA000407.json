@@ -1,0 +1,203 @@
+{
+ "id": "AOA000407",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Metabolomics profiling of hypervitaminosis A in South African preschoolers is characterised by modified serum lysophospholipids and oxylipins",
+ "year": 2025,
+ "journal": "British Journal Of Nutrition",
+ "identifiers": {
+  "doi": "10.1017/s0007114525103656",
+  "pmid": "40524570",
+  "pmcid": "PMC12303720",
+  "openalex": "W4411385284"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "lipidomics",
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Rairaja Cohen",
+   "countries": [
+    "USA"
+   ],
+   "institution": "California Polytechnic State University"
+  },
+  "senior_author": {
+   "name": "Michael R. La Frano",
+   "countries": [
+    "USA"
+   ],
+   "orcid": "0000-0002-2269-1688",
+   "institution": "Salk Institute for Biological Studies"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Alex Brito",
+    "countries": [
+     "CHL"
+    ],
+    "orcid": "0000-0002-6212-8814",
+    "institution": "Universidad San Sebastián"
+   },
+   {
+    "name": "Michael R. La Frano",
+    "countries": [
+     "USA"
+    ],
+    "orcid": "0000-0002-2269-1688",
+    "institution": "Salk Institute for Biological Studies"
+   }
+  ],
+  "author_count": 10,
+  "authors_with_african_affiliation": 2,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  },
+  {
+   "omics_type": "lipidomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 6,
+  "filled": 2,
+  "total": 35,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Lipid extraction",
+   "Assay 2: Lipid annotation level",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "California Polytechnic State University",
+   "ror": "https://ror.org/001gpfp45",
+   "ror_name": "California Polytechnic State University",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Salk Institute for Biological Studies",
+   "ror": "https://ror.org/03xez1567",
+   "ror_name": "Salk Institute for Biological Studies",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Universidad San Sebastián",
+   "ror": "https://ror.org/04jrwm652",
+   "ror_name": "Universidad San Sebastián",
+   "ror_country": "CL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Salk Institute for Biological Studies",
+   "ror": "https://ror.org/03xez1567",
+   "ror_name": "Salk Institute for Biological Studies",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "external",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ]
+}

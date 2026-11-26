@@ -1,0 +1,65 @@
+id: AOA000293
+schema_version: '1.3'
+status: indexed
+title: Protective Effects of Naringenin from Citrus sinensis (var. Valencia) Peels against CCl4-Induced
+  Hepatic and Renal Injuries in Rats Assessed by Metabolomics, Histological and Biochemical Analyses
+year: 2022
+journal: Nutrients
+identifiers:
+  doi: 10.3390/nu14040841
+  pmid: '35215494'
+  pmcid: PMC8924893
+  openalex: W4213323393
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Naglaa M. Ammar
+    countries:
+    - EGY
+    orcid: 0000-0001-5798-6833
+    institution: National Research Centre
+  senior_author:
+    name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  author_count: 9
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

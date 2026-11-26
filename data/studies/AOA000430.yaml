@@ -1,0 +1,70 @@
+id: AOA000430
+schema_version: '1.3'
+status: indexed
+title: Comparative metabolomic and physiological analysis uncovers distinct drought tolerance mechanisms
+  in four rice cultivars
+year: 2026
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-026-41243-6
+  pmid: '41864989'
+  pmcid: PMC13009496
+  openalex: W7139990978
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Nagy S. Radwan
+    countries:
+    - EGY
+    orcid: 0000-0002-9149-6085
+    institution: Alexandria University
+  senior_author:
+    name: Nader R. Abdelsalam
+    countries:
+    - EGY
+    orcid: 0000-0002-4937-4017
+    institution: Alexandria University
+  corresponding_authors:
+  - name: Sobhi F. Lamlom
+    countries:
+    - EGY
+    orcid: 0000-0002-5003-9275
+    institution: Alexandria University
+  - name: Nader R. Abdelsalam
+    countries:
+    - EGY
+    orcid: 0000-0002-4937-4017
+    institution: Alexandria University
+  author_count: 5
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

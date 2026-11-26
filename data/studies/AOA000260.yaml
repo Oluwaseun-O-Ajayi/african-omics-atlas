@@ -1,0 +1,64 @@
+id: AOA000260
+schema_version: '1.3'
+status: indexed
+title: Screening of microalgae liquid extracts for their bio stimulant properties on plant growth, nutrient
+  uptake and metabolite profile of Solanum lycopersicum L.
+year: 2020
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-020-59840-4
+  pmid: '32071360'
+  pmcid: PMC7028939
+  openalex: W3008451913
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mutale joan Chanda
+    countries:
+    - MAR
+    institution: Mohammed V University
+  senior_author:
+    name: Hicham El Arroussi
+    countries:
+    - MAR
+    orcid: 0000-0002-9020-3586
+    institution: Moroccan Foundation for Advanced Science, Innovation and Research
+  corresponding_authors:
+  - name: Hicham El Arroussi
+    countries:
+    - MAR
+    orcid: 0000-0002-9020-3586
+    institution: Moroccan Foundation for Advanced Science, Innovation and Research
+  author_count: 8
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

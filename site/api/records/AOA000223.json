@@ -1,0 +1,134 @@
+{
+ "id": "AOA000223",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Metabolomics driven analysis of Erythrina lysistemon cell suspension culture in response to methyl jasmonate elicitation",
+ "year": 2016,
+ "journal": "Journal of Advanced Research",
+ "identifiers": {
+  "doi": "10.1016/j.jare.2016.07.002",
+  "pmid": "27504198",
+  "pmcid": "PMC4969090",
+  "openalex": "W2469533535"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Mohamed Ali Farag",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0001-5139-1863",
+   "institution": "Cairo University"
+  },
+  "senior_author": {
+   "name": "Sawsan El‐Masry",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0003-2932-3017",
+   "institution": "Alexandria University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Mohamed Ali Farag",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0001-5139-1863",
+    "institution": "Cairo University"
+   }
+  ],
+  "author_count": 3,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Alexandria University",
+   "ror": "https://ror.org/00mzz1w90",
+   "ror_name": "Alexandria University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

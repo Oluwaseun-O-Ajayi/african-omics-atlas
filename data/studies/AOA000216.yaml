@@ -1,0 +1,73 @@
+id: AOA000216
+schema_version: '1.3'
+status: indexed
+title: Comparative Analysis of Sorghum bicolor Proteome in Response to Drought Stress and following Recovery
+year: 2014
+journal: International Journal of Proteomics
+identifiers:
+  doi: 10.1155/2014/395905
+  pmid: '25349737'
+  pmcid: PMC4198819
+  openalex: W2036992049
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+- gel_based
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Christoph Jedmowski
+    countries:
+    - DEU
+    orcid: 0000-0003-4647-4896
+    institution: Goethe University Frankfurt
+  senior_author:
+    name: Wolfgang Brüggemann
+    countries:
+    - DEU
+    orcid: 0000-0002-4071-3609
+    institution: Goethe University Frankfurt
+  corresponding_authors:
+  - name: Ahmed Ashoub
+    countries:
+    - EGY
+    - DEU
+    orcid: 0000-0003-3494-5881
+    institution: Goethe University Frankfurt
+  author_count: 6
+  authors_with_african_affiliation: 1
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi
+- omics_type: proteomics
+  platform: gel_based
+  evidence: inferred

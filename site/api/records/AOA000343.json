@@ -1,0 +1,134 @@
+{
+ "id": "AOA000343",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "The metabolic consequences of HIV/TB co-infection",
+ "year": 2023,
+ "journal": "BMC Infectious Diseases",
+ "identifiers": {
+  "doi": "10.1186/s12879-023-08505-4",
+  "pmid": "37592227",
+  "pmcid": "PMC10436461",
+  "openalex": "W4385969499"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Chandré Liebenberg",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0002-9668-8369",
+   "institution": "North-West University"
+  },
+  "senior_author": {
+   "name": "Aurelia A. Williams",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0003-0982-5829",
+   "institution": "North-West University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Aurelia A. Williams",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0003-0982-5829",
+    "institution": "North-West University"
+   }
+  ],
+  "author_count": 4,
+  "authors_with_african_affiliation": 4,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ],
+ "assays": []
+}

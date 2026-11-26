@@ -1,0 +1,64 @@
+id: AOA000181
+schema_version: '1.3'
+status: indexed
+title: Phytochemical and Metabolomic Profiles of Ethanolic Extract of Curculigo pilosa Rhizomes for Animal
+  Health
+year: 2024
+journal: ANIMAL PRODUCTION
+identifiers:
+  doi: 10.20884/1.jap.2024.26.3.328
+  openalex: W4406470642
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Adenike Abosede Adebisi
+    countries:
+    - NGA
+    institution: Babcock University
+  senior_author:
+    name: Rufus Olusegun Animashaun
+    countries:
+    - NGA
+    orcid: 0009-0007-2729-1492
+    institution: Babcock University
+  corresponding_authors:
+  - name: Adeyinka Oye Akintunde
+    countries:
+    - NGA
+    orcid: 0000-0002-6013-0902
+    institution: Babcock University
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

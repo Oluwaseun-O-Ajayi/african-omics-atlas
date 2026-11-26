@@ -1,0 +1,66 @@
+id: AOA000473
+schema_version: '1.3'
+status: indexed
+title: Identification of metabolic biomarkers and pathways associated with Ichthyophonus hoferi infection
+  in White stumpnose (Rhabdosargus globiceps)
+year: 2026
+journal: Frontiers in Physiology
+identifiers:
+  doi: 10.3389/fphys.2026.1826309
+  pmid: '42454077'
+  pmcid: PMC13364621
+  openalex: W7166744069
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Innocent Siyanda Ndlovu
+    countries:
+    - ZAF
+    orcid: 0000-0002-1384-2026
+    institution: South African Medical Research Council
+  senior_author:
+    name: André Vosloo
+    countries:
+    - ZAF
+    orcid: 0000-0002-1191-4217
+    institution: University of KwaZulu-Natal
+  corresponding_authors:
+  - name: Innocent Siyanda Ndlovu
+    countries:
+    - ZAF
+    orcid: 0000-0002-1384-2026
+    institution: South African Medical Research Council
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  separation: gcxgc

@@ -1,0 +1,60 @@
+id: AOA000352
+schema_version: '1.3'
+status: indexed
+title: Cytotoxic and antiviral activities of Jatropha variegata and Jatropha spinosa in relation to their
+  metabolite profile
+year: 2024
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-024-55196-1
+  pmid: '38418513'
+  pmcid: PMC10902333
+  openalex: W4392238958
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Khawlah Shari
+    countries:
+    - EGY
+    institution: Cairo University
+  senior_author:
+    name: Rania A. El Gedaily
+    countries:
+    - EGY
+    orcid: 0000-0002-2876-5393
+    institution: Cairo University
+  corresponding_authors:
+  - name: Essam A. Abdel-Sattar
+    countries:
+    - EGY
+    orcid: 0000-0002-0617-1420
+    institution: Cairo University
+  author_count: 7
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

@@ -1,0 +1,80 @@
+id: AOA000390
+schema_version: '1.3'
+status: indexed
+title: Multi-targeted MS-based metabolomics fingerprinting of black and white pepper coupled with molecular
+  networking in relation to their in vitro antioxidant and antidiabetic effects
+year: 2025
+journal: RSC Advances
+identifiers:
+  doi: 10.1039/d5ra03714j
+  pmid: '40761908'
+  pmcid: PMC12320482
+  openalex: W4412891983
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: food
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mostafa H. Baky
+    countries:
+    - EGY
+    orcid: 0000-0002-8597-7974
+    institution: Egyptian Russian University
+  senior_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  corresponding_authors:
+  - name: Mostafa H. Baky
+    countries:
+    - EGY
+    orcid: 0000-0002-8597-7974
+    institution: Egyptian Russian University
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 5
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  polarity: both_separate
+  software:
+  - GNPS
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  polarity: both_separate
+  software:
+  - GNPS

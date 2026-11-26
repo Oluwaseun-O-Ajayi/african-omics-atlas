@@ -1,0 +1,61 @@
+id: AOA000170
+schema_version: '1.3'
+status: indexed
+title: Morphomolecular identification, metabolic profile, anticancer, and antioxidant capacities of Penicillium
+  sp. NRC F1 and Penicillium sp. NRC F16 isolated from an Egyptian remote cave
+year: 2022
+journal: Egyptian Pharmaceutical Journal
+identifiers:
+  doi: 10.4103/epj.epj_72_21
+  openalex: W4214844329
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Waill A. Elkhateeb
+    countries:
+    - EGY
+    orcid: 0000-0002-3303-4245
+    institution: National Research Centre
+  senior_author:
+    name: Ghoson Mosbah Daba
+    countries:
+    - EGY
+    orcid: 0000-0002-0908-6811
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Ghoson Mosbah Daba
+    countries:
+    - EGY
+    orcid: 0000-0002-0908-6811
+    institution: National Research Centre
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

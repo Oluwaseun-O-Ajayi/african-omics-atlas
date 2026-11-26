@@ -1,0 +1,64 @@
+id: AOA000458
+schema_version: '1.3'
+status: indexed
+title: A time-resolved metabolomics study of potato cultivar responses to Pseudomonas syringae
+year: 2026
+journal: Frontiers in Plant Science
+identifiers:
+  doi: 10.3389/fpls.2026.1760708
+  pmid: '41756667'
+  pmcid: PMC12934511
+  openalex: W7128597142
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Lindiwe Mahlangu
+    countries:
+    - ZAF
+    orcid: 0000-0002-1478-1149
+    institution: University of South Africa
+  senior_author:
+    name: Phumzile Pretty Sibisi
+    countries:
+    - ZAF
+    orcid: 0000-0002-4847-3902
+    institution: University of South Africa
+  corresponding_authors:
+  - name: Phumzile Pretty Sibisi
+    countries:
+    - ZAF
+    orcid: 0000-0002-4847-3902
+    institution: University of South Africa
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

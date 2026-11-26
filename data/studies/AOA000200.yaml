@@ -1,0 +1,78 @@
+id: AOA000200
+schema_version: '1.3'
+status: indexed
+title: 'GC–MS metabolite profiling, elemental composition, and molecular docking analysis of camel milk
+  extracts: insights into antioxidant and antibacterial activities'
+year: 2026
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-026-79150-5
+  openalex: W7227031590
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - ETH
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Gashaw Nigussie
+    countries:
+    - ETH
+    orcid: 0000-0002-7758-6367
+    institution: Armauer Hansen Research Institute
+  senior_author:
+    name: Menberework Chanyalew
+    countries:
+    - ETH
+    orcid: 0000-0002-4154-2100
+    institution: Armauer Hansen Research Institute
+  corresponding_authors:
+  - name: Gashaw Nigussie
+    countries:
+    - ETH
+    orcid: 0000-0002-7758-6367
+    institution: Armauer Hansen Research Institute
+  - name: Aman Dekebo
+    countries:
+    - ETH
+    institution: Adama Science and Technology University
+  - name: Milkyas Endale
+    countries:
+    - ETH
+    institution: Armauer Hansen Research Institute
+  - name: Menberework Chanyalew
+    countries:
+    - ETH
+    orcid: 0000-0002-4154-2100
+    institution: Armauer Hansen Research Institute
+  author_count: 12
+  authors_with_african_affiliation: 10
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

@@ -1,0 +1,108 @@
+{
+ "id": "AOA000087",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Metabolites and Lipoproteins May Predict the Severity of Early Acute Pancreatitis in a South African Cohort",
+ "year": 2024,
+ "journal": "Biomedicines",
+ "identifiers": {
+  "doi": "10.3390/biomedicines12112431",
+  "pmid": "39594998",
+  "pmcid": "PMC11592248"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "lipidomics"
+ ],
+ "platforms": [
+  "NMR"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Mazibuko J",
+   "countries": [
+    "ZAF"
+   ],
+   "institution": "Department of Surgery"
+  },
+  "senior_author": {
+   "name": "Fru PN",
+   "countries": [
+    "ZAF"
+   ],
+   "institution": "Department of Surgery"
+  },
+  "corresponding_authors": [],
+  "author_count": 8,
+  "authors_with_african_affiliation": 8,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 90.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Department of Surgery"
+  },
+  {
+   "role": "senior_author",
+   "name": "Department of Surgery"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ],
+ "assays": []
+}

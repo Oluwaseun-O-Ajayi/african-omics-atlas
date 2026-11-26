@@ -1,0 +1,55 @@
+id: AOA000189
+schema_version: '1.3'
+status: indexed
+title: 'Impact of Cymbopogon citratus Stapf Essential Oil on the Metabolic Profile of Culex pipiens S
+  L: A Vector of West Nile Virus'
+year: 2025
+journal: Indian Journal of Entomology
+identifiers:
+  doi: 10.55446/ije.2025.3394
+  openalex: W4415174426
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - DZA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Lamia Aribi
+    countries:
+    - DZA
+    institution: University Ferhat Abbas of Setif
+  senior_author:
+    name: Abdelhalim Khenchouche
+    countries:
+    - DZA
+    orcid: 0000-0002-0713-0153
+    institution: University Ferhat Abbas of Setif
+  corresponding_authors: []
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

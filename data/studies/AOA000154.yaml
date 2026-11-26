@@ -1,0 +1,61 @@
+id: AOA000154
+schema_version: '1.3'
+status: indexed
+title: A metabolomics study for the quality control of Black seed oil (Nigella sativa) based on Gas Chromatography-Mass
+  Spectrometry
+year: 2015
+journal: Planta Medica
+identifiers:
+  doi: 10.1055/s-0035-1565805
+  openalex: W2419561543
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  - ETH
+  - LBY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: HA Gad
+    countries:
+    - EGY
+    institution: Ain Shams University
+  senior_author:
+    name: Sherweit Hamed El-Ahmady
+    countries:
+    - EGY
+    orcid: 0000-0001-5350-9239
+    institution: Ain Shams University
+  corresponding_authors: []
+  author_count: 2
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

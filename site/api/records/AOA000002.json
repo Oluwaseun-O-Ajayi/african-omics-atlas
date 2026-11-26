@@ -178,23 +178,43 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Nigeria, Nsukka"
+   "name": "University of Nigeria, Nsukka",
+   "ror": "https://ror.org/01sn1yx84",
+   "ror_name": "University of Nigeria",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "University of Pretoria"
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of Nigeria, Nsukka"
+   "name": "University of Nigeria, Nsukka",
+   "ror": "https://ror.org/01sn1yx84",
+   "ror_name": "University of Nigeria",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",
-   "name": "Centre for Human Metabolomics, North-West University, Potchefstroom"
+   "name": "Centre for Human Metabolomics, North-West University, Potchefstroom",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",
-   "name": "Agricultural Research Council, Onderstepoort Veterinary Research (BSL-3 extraction)"
+   "name": "Agricultural Research Council, Onderstepoort Veterinary Research (BSL-3 extraction)",
+   "ror": "https://ror.org/03tcppy59",
+   "ror_name": "The Research Council",
+   "ror_country": "OM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

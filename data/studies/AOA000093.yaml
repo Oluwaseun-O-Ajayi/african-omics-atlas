@@ -1,0 +1,68 @@
+id: AOA000093
+schema_version: '1.3'
+status: indexed
+title: Characterization of the Primary Metabolome of Brachystegia boehmii and Colophospermum mopane under
+  Different Fire Regimes in Miombo and Mopane African Woodlands
+year: 2017
+journal: Frontiers in Plant Science
+identifiers:
+  doi: 10.3389/fpls.2017.02130
+  pmid: '29312388'
+  pmcid: PMC5735074
+  openalex: W2772034604
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - MOZ
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Jossias Alberto Duvane
+    countries:
+    - MOZ
+    - PRT
+    orcid: 0009-0008-6595-3415
+    institution: Eduardo Mondlane University
+  senior_author:
+    name: Carla António
+    countries:
+    - PRT
+    orcid: 0000-0001-6747-1243
+    institution: Instituto de Tecnologia Química e Biológica António Xavier
+  corresponding_authors:
+  - name: Carla António
+    countries:
+    - PRT
+    orcid: 0000-0001-6747-1243
+    institution: Instituto de Tecnologia Química e Biológica António Xavier
+  author_count: 6
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

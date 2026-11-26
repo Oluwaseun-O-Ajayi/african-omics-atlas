@@ -284,23 +284,43 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Epicentre"
+   "name": "Epicentre",
+   "ror": "https://ror.org/034w22c34",
+   "ror_name": "Epicentre",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Ghent University"
+   "name": "Ghent University",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Ghent University"
+   "name": "Ghent University",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",
-   "name": "Ghent University (proteomics and metabolomics, inferred from author affiliations)"
+   "name": "Ghent University (proteomics and metabolomics, inferred from author affiliations)",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",
-   "name": "University of Cambridge MRC laboratories (lipidomics, inferred from author affiliations)"
+   "name": "University of Cambridge MRC laboratories (lipidomics, inferred from author affiliations)",
+   "ror": "https://ror.org/013meh722",
+   "ror_name": "University of Cambridge",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -312,7 +332,11 @@
   },
   {
    "role": "funder",
-   "name": "Ghent University Global Minds Fund"
+   "name": "Ghent University Global Minds Fund",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

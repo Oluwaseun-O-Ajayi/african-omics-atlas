@@ -1,0 +1,71 @@
+id: AOA000422
+schema_version: '1.3'
+status: indexed
+title: 'Postmalnutrition weight gain is associated with changes to muscle and energy metabolism in adolescence:
+  a cohort analysis'
+year: 2025
+journal: American Journal of Clinical Nutrition
+identifiers:
+  doi: 10.1016/j.ajcnut.2025.101130
+  pmid: '41325979'
+  pmcid: PMC12917220
+  openalex: W4416812953
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: human
+sample_origin:
+  countries:
+  - MWI
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Elizabeth A Wimborne
+    countries:
+    - GBR
+    orcid: 0000-0001-8471-4489
+    institution: University of Southampton
+  senior_author:
+    name: Jonathan Richard Swann
+    countries:
+    - GBR
+    orcid: 0000-0002-6485-4529
+    institution: University of Southampton
+  corresponding_authors:
+  - name: Jonathan Richard Swann
+    countries:
+    - GBR
+    orcid: 0000-0002-6485-4529
+    institution: University of Southampton
+  author_count: 9
+  authors_with_african_affiliation: 0
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

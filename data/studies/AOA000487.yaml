@@ -1,0 +1,63 @@
+id: AOA000487
+schema_version: '1.3'
+status: indexed
+title: Metabolomics-constrained modelling reveals dominant oxidative metabolism in the Egyptian fruit
+  bat myocardium
+year: 2026
+journal: PloS one
+identifiers:
+  doi: 10.1371/journal.pone.0349571
+  pmid: '42228647'
+  pmcid: PMC13229291
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: animal
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Karlstaedt A
+    countries:
+    - USA
+    institution: Department of Cardiology
+  senior_author:
+    name: Aksentijevic D
+    countries:
+    - GBR
+    institution: William Harvey Research Institute
+  corresponding_authors: []
+  author_count: 8
+  authors_with_african_affiliation: 0
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

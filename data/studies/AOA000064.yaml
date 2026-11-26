@@ -1,0 +1,75 @@
+id: AOA000064
+schema_version: '1.3'
+status: indexed
+title: Integrated Proteomic and Molecular Identification of Thermophilic Geobacillus Strains from Algerian
+  Desert Sands and Their Enzymatic Potential
+year: 2025
+journal: Life
+identifiers:
+  doi: 10.3390/life15081327
+  pmid: '40868974'
+  pmcid: PMC12387256
+  openalex: W4413402742
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - DZA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Amaria Ilhem Hammadi
+    countries:
+    - DZA
+    orcid: 0009-0001-3777-7505
+    institution: Ecole Supérieure en Sciences Biologiques d’Oran
+  senior_author:
+    name: Djamal Saidi
+    countries:
+    - DZA
+    orcid: 0000-0002-3253-7414
+    institution: Ecole Supérieure en Sciences Biologiques d’Oran
+  corresponding_authors:
+  - name: Mohamed Merzoug
+    countries:
+    - DZA
+    orcid: 0000-0001-7861-2435
+    institution: Ecole Supérieure en Sciences Biologiques d’Oran
+  - name: Svetoslav Dimitrov Todorov
+    countries:
+    - RUS
+    - BRA
+    orcid: 0000-0002-6377-3305
+    institution: Sechenov University
+  author_count: 9
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi

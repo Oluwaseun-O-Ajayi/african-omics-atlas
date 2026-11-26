@@ -1,0 +1,70 @@
+id: AOA000358
+schema_version: '1.3'
+status: indexed
+title: Induction of antimicrobial, antioxidant metabolites production by co-cultivation of two red-sea-sponge-associated
+  Aspergillus sp. CO2 and Bacillus sp. COBZ21
+year: 2024
+journal: BMC Biotechnology
+identifiers:
+  doi: 10.1186/s12896-024-00830-z
+  pmid: '38233817'
+  pmcid: PMC10795289
+  openalex: W4390944168
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Ahmed Abdelghani Hamed
+    countries:
+    - EGY
+    orcid: 0000-0002-9997-9284
+    institution: National Research Centre
+  senior_author:
+    name: Mohamed E. El Awady
+    countries:
+    - EGY
+    orcid: 0000-0001-5155-3949
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Ahmed Abdelghani Hamed
+    countries:
+    - EGY
+    orcid: 0000-0002-9997-9284
+    institution: National Research Centre
+  - name: Mosad Ahmed Ghareeb
+    countries:
+    - EGY
+    orcid: 0000-0002-8398-1937
+    institution: Theodor Bilharz Research Institute
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

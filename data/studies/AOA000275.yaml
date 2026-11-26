@@ -1,0 +1,61 @@
+id: AOA000275
+schema_version: '1.3'
+status: indexed
+title: 'Metabolomics for Biomarker Discovery: Key Signatory Metabolic Profiles for the Identification
+  and Discrimination of Oat Cultivars'
+year: 2021
+journal: Metabolites
+identifiers:
+  doi: 10.3390/metabo11030165
+  pmid: '33809127'
+  pmcid: PMC8001698
+  openalex: W3139272059
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Chanel J. Pretorius
+    countries:
+    - ZAF
+    orcid: 0000-0001-7567-2803
+    institution: University of Johannesburg
+  senior_author:
+    name: Ian A. Dubery
+    countries:
+    - ZAF
+    orcid: 0000-0002-9079-4769
+    institution: University of Johannesburg
+  corresponding_authors:
+  - name: Ian A. Dubery
+    countries:
+    - ZAF
+    orcid: 0000-0002-9079-4769
+    institution: University of Johannesburg
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

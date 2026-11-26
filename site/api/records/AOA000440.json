@@ -1,0 +1,188 @@
+{
+ "id": "AOA000440",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Proteomic analysis of heat stress response and population diversity in Zygophyllum coccineum using hierarchical clustering and superoxide dismutase as a molecular biomarker",
+ "year": 2026,
+ "journal": "Scientific Reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-026-58208-4",
+  "pmid": "42374067",
+  "openalex": "W7166510362"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Amal Mohamed AlGarawi",
+   "countries": [
+    "SAU"
+   ],
+   "orcid": "0009-0006-2668-9696",
+   "institution": "King Saud University"
+  },
+  "senior_author": {
+   "name": "Magda Elsayed Abd-Elgawad",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-7834-639X",
+   "institution": "Beni-Suef University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Amal Mohamed AlGarawi",
+    "countries": [
+     "SAU"
+    ],
+    "orcid": "0009-0006-2668-9696",
+    "institution": "King Saud University"
+   },
+   {
+    "name": "Magda Elsayed Abd-Elgawad",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-7834-639X",
+    "institution": "Beni-Suef University"
+   }
+  ],
+  "author_count": 3,
+  "authors_with_african_affiliation": 1,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 14,
+  "filled": 3,
+  "total": 22,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "quantification": [
+   "label_free"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "King Saud University",
+   "ror": "https://ror.org/02f81g417",
+   "ror_name": "King Saud University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Beni-Suef University",
+   "ror": "https://ror.org/05pn4yv70",
+   "ror_name": "Beni-Suef University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "King Saud University",
+   "ror": "https://ror.org/02f81g417",
+   "ror_name": "King Saud University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Beni-Suef University",
+   "ror": "https://ror.org/05pn4yv70",
+   "ror_name": "Beni-Suef University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

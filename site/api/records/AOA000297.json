@@ -1,0 +1,177 @@
+{
+ "id": "AOA000297",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "GC-MS metabolites profiling of anethole-rich oils by different extraction techniques: antioxidant, cytotoxicity and in-silico enzymes inhibitory insights",
+ "year": 2022,
+ "journal": "Journal of Enzyme Inhibition and Medicinal Chemistry",
+ "identifiers": {
+  "doi": "10.1080/14756366.2022.2097445",
+  "pmid": "35850583",
+  "pmcid": "PMC9302011",
+  "openalex": "W4285983628"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Dina M. El‐Kersh",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-4782-8396",
+   "institution": "British University in Egypt"
+  },
+  "senior_author": {
+   "name": "Mohamed A. Salem",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0003-0332-3860",
+   "institution": "Menoufia University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Dina M. El‐Kersh",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-4782-8396",
+    "institution": "British University in Egypt"
+   },
+   {
+    "name": "Nada M. Mostafa",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0003-1602-2725",
+    "institution": "Ain Shams University"
+   }
+  ],
+  "author_count": 7,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 5,
+  "filled": 1,
+  "total": 21,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "British University in Egypt",
+   "ror": "https://ror.org/0066fxv63",
+   "ror_name": "British University in Egypt",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Menoufia University",
+   "ror": "https://ror.org/05sjrb944",
+   "ror_name": "Menoufia University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "British University in Egypt",
+   "ror": "https://ror.org/0066fxv63",
+   "ror_name": "British University in Egypt",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

@@ -1,0 +1,67 @@
+id: AOA000108
+schema_version: '1.3'
+status: indexed
+title: Metabolic profiling, in vitro propagation, and genetic assessment of the endangered rare plant
+  Anarrhinum pubescens
+year: 2021
+journal: Journal of Genetic Engineering and Biotechnology
+identifiers:
+  doi: 10.1186/s43141-021-00210-6
+  pmid: '34309751'
+  pmcid: PMC8313610
+  openalex: W3185105888
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Asmaa Abdelsalam
+    countries:
+    - EGY
+    orcid: 0000-0002-1798-0004
+    institution: Capital University
+  senior_author:
+    name: Arezue F. B. Boroujerdi
+    countries:
+    - USA
+    orcid: 0000-0001-8121-1886
+    institution: Claflin University
+  corresponding_authors:
+  - name: Kamal Chowdhury
+    countries:
+    - USA
+    orcid: 0000-0003-3763-1204
+    institution: Claflin University
+  author_count: 4
+  authors_with_african_affiliation: 1
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

@@ -1,0 +1,75 @@
+id: AOA000325
+schema_version: '1.3'
+status: indexed
+title: 'Fingerprinting Chemical Markers in the Mediterranean Orange Blossom Honey: UHPLC-HRMS Metabolomics
+  Study Integrating Melissopalynological Analysis, GC-MS and HPLC-PDA-ESI/MS'
+year: 2023
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules28093967
+  pmid: '37175378'
+  pmcid: PMC10180536
+  openalex: W4376630393
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: food
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Konstantinos M. Kasiotis
+    countries:
+    - GRC
+    orcid: 0000-0001-6631-0667
+    institution: Benaki Phytopathological Institute
+  senior_author:
+    name: Kyriaki A. Machera
+    countries:
+    - GRC
+    orcid: 0000-0001-6499-3468
+    institution: Benaki Phytopathological Institute
+  corresponding_authors:
+  - name: Konstantinos M. Kasiotis
+    countries:
+    - GRC
+    orcid: 0000-0001-6631-0667
+    institution: Benaki Phytopathological Institute
+  author_count: 17
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  ionization:
+  - esi

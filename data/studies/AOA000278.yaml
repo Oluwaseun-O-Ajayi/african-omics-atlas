@@ -1,0 +1,66 @@
+id: AOA000278
+schema_version: '1.3'
+status: indexed
+title: Evaluation of microalgae polysaccharides as biostimulants of tomato plant defense using metabolomics
+  and biochemical approaches
+year: 2021
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-020-78820-2
+  pmid: '33441599'
+  pmcid: PMC7806925
+  openalex: W3120814014
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Farid Rachidi
+    countries:
+    - MAR
+    orcid: 0000-0002-7047-6691
+    institution: Mohammed V University
+  senior_author:
+    name: Hicham El Arroussi
+    countries:
+    - MAR
+    orcid: 0000-0002-9020-3586
+    institution: Moroccan Foundation for Advanced Science, Innovation and Research
+  corresponding_authors:
+  - name: Hicham El Arroussi
+    countries:
+    - MAR
+    orcid: 0000-0002-9020-3586
+    institution: Moroccan Foundation for Advanced Science, Innovation and Research
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  separation: gc

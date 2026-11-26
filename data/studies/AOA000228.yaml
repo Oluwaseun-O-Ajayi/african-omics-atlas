@@ -1,0 +1,65 @@
+id: AOA000228
+schema_version: '1.3'
+status: indexed
+title: Characterization of the Theileria parva sporozoite proteome
+year: 2017
+journal: International Journal for Parasitology
+identifiers:
+  doi: 10.1016/j.ijpara.2017.09.007
+  pmid: '29258832'
+  pmcid: PMC5854367
+  openalex: W2774833767
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: James Nyagwange
+    countries:
+    - KEN
+    - NLD
+    orcid: 0000-0001-5430-6011
+    institution: International Livestock Research Institute
+  senior_author:
+    name: Vishvanath M. Nene
+    countries:
+    - KEN
+    orcid: 0000-0001-7066-4169
+    institution: International Livestock Research Institute
+  corresponding_authors:
+  - name: Vishvanath M. Nene
+    countries:
+    - KEN
+    orcid: 0000-0001-7066-4169
+    institution: International Livestock Research Institute
+  author_count: 8
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
