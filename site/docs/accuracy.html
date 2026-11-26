@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Measuring accuracy · African Omics Atlas</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><h1>Measuring accuracy</h1>
+<p>Two numbers say how far the Atlas can be trusted, and both are published with their sample sizes, dates and 95% confidence intervals.</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Question</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Precision</strong></td>
+<td>Of the studies indexed automatically, what share are correct?</td>
+<td>A random sample of auto-indexed records, checked by hand against the articles.</td>
+</tr>
+<tr>
+<td><strong>Recall</strong></td>
+<td>Of the studies that should be in the Atlas, what share did the harvest find?</td>
+<td>Comparison with an independent reference list that the harvest did not use.</td>
+</tr>
+</tbody>
+</table>
+<p>Results are stored in <code>data/accuracy.json</code>; the website's Method section and the launch report show them automatically after the next build.</p>
+<h2>Precision</h2>
+<p>Program: Terminal (macOS) or PowerShell (Windows), in the repository folder.</p>
+<ol>
+<li>Draw the sample. The seed is fixed, so anyone can draw the same records and repeat the check:
+   <code>python scripts/evaluate.py sample --n 200</code>
+   Check: <code>candidates/sheets/precision_sample.csv</code> exists and has 200 rows (fewer if fewer records are auto-indexed).</li>
+<li>Open the sheet in Excel or LibreOffice. Each row links to the article and shows what the Atlas recorded. For each <code>ok_</code> column write <code>yes</code> or <code>no</code>; leave it empty if the article does not let you decide. Save as CSV.</li>
+<li>For the strongest result, a second person checks the same rows independently on a copy of the sheet.</li>
+<li>Score:
+   <code>python scripts/evaluate.py score candidates/sheets/precision_sample.csv</code>
+   With a second checker: add <code>--second &lt;their file&gt;</code>. Agreement is reported as Cohen's kappa; values above 0.8 indicate strong agreement.</li>
+<li>Rebuild (<code>python scripts/build.py</code>), commit and push.</li>
+</ol>
+<p>Every error found in the sample is also a correction: fix those records with the usual correction process, so the sample improves the Atlas as well as measuring it. Quote the precision of the sample as drawn, before corrections.</p>
+<p>Why 200: at a true precision near 90%, a sample of 200 gives a 95% confidence interval of about ±4 percentage points. A sample of 100 gives about ±6.</p>
+<h2>Recall</h2>
+<ol>
+<li>Choose a reference list made independently of the Atlas harvest, for example a research consortium's or funder's publication list, or the included-studies table of a published systematic review of African omics. Save it as CSV with a <code>doi</code> or <code>pmid</code> column.</li>
+<li>Remove studies outside the Atlas scope (reviews, single-analyte work), so recall is measured only against studies the Atlas should hold.</li>
+<li>Run:
+   <code>python scripts/evaluate.py recall reference.csv --name "Name of the list"</code></li>
+<li>The result gives two figures: the share already in the Atlas, and the share found by the harvest (in the Atlas or awaiting triage). <code>candidates/sheets/recall_missed.csv</code> lists each missed study, with the triage state and reason when the harvest saw it but did not index it. Studies the harvest never saw point to search terms or sources to add.</li>
+</ol>
+<p>Report recall separately for each reference list; lists differ in what they cover, and pooling them would hide that.</p></div></main>
+<footer class="site-footer"><div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <a href="privacy.html">Privacy</a>.</div></footer></body></html>

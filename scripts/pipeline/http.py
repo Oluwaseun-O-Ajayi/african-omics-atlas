@@ -16,7 +16,8 @@ from urllib.parse import urlencode, urlparse
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = Path(os.environ.get("AOA_CACHE_DIR", ROOT / ".cache" / "http"))
 MIN_INTERVAL = {"api.openalex.org": 0.12, "www.ebi.ac.uk": 0.12, "eutils.ncbi.nlm.nih.gov": 0.35,
-                "api.datacite.org": 0.25, "www.metabolomicsworkbench.org": 0.5}
+                "api.datacite.org": 0.25, "www.metabolomicsworkbench.org": 0.5,
+                "api.ror.org": 0.2}
 
 
 class HttpError(RuntimeError):

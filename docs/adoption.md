@@ -17,14 +17,15 @@ The goal: researchers cite AOA identifiers in data availability statements as ro
 - [ ] Have the six seed records reviewed by a second curator (they currently list `oluwaseun-o-ajayi` as the only curator).
 - [ ] Open the website's Deposit page on a phone and a laptop and complete one deposit of each kind (public, embargoed).
 - [ ] Connect the repository to Zenodo and publish release v1.0.0; add the Zenodo concept DOI to `CITATION.cff` and the website.
-- [ ] Do one test deposit yourself through the form, end to end, and withdraw it as `registration_abandoned`.
+- [ ] Do one test deposit of each kind through the form, end to end, in the separate private repository `aoa-test` (docs/launch-plan.md, step 9), so test identifiers never enter the permanent ledger.
 
 ## 2. Make AOA identifiers resolvable everywhere
 
 - **Bioregistry** (bioregistry.io): propose the prefix `aoa` with pattern `^AOA\d{6}$` and the URI format `<site_url>/s/$1.html`. Proposals are made through its GitHub issue form.
 - **identifiers.org**: request a namespace for the same pattern, so `identifiers.org/aoa:AOA000123` redirects to the record page.
 - **FAIRsharing**: register the Atlas as a database, with the schema and curation guide as its standards.
-- **Google Dataset Search**: already enabled; every record page carries schema.org `Dataset` markup and the sitemap lists every page once `site_url` is set. Submit the sitemap in Google Search Console.
+- **re3data** (re3data.org): suggest the Atlas through its "Suggest" form. re3data lists research data repositories; its editors decide whether a catalog of study metadata qualifies. A listing in FAIRsharing or re3data is what journals and funders check when they ask whether a resource is recognised. The Atlas holds study metadata, not the raw data, so AOA identifiers are cited beside repository accessions, not instead of them.
+- **Google Dataset Search**: already enabled; the home page describes the Atlas as a whole (schema.org `DataCatalog` and `Dataset`, with the download links and your ORCID as creator), every record page carries its own `Dataset` markup, and the sitemap lists every page once `site_url` is set. Verify the site in Google Search Console and submit `sitemap.xml`.
 
 ## 3. Be where researchers already are
 

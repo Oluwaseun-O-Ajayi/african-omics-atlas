@@ -14,7 +14,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_DIR = ROOT / "schema"
-STUDY_SCHEMA_VERSION = "1.2"  # current version of schema/study.schema.json; new and updated records use it
+STUDY_SCHEMA_VERSION = "1.3"  # current version of schema/study.schema.json; new and updated records use it
 VOCAB_DIR = SCHEMA_DIR / "vocab"
 STUDIES_DIR = ROOT / "data" / "studies"
 CANDIDATES_DIR = ROOT / "candidates"
@@ -181,12 +181,38 @@ DIMENSIONS = {
 }
 
 
+def ethics_oversight(record: dict) -> str:
+    """Where the study's ethics approval was given, relative to where samples were collected.
+
+    Descriptive only; not part of the Omics Sovereignty Index.
+    """
+    e = record.get("ethics")
+    if not e:
+        return "not_reviewed"
+    if e.get("approval") in ("not_required", "not_stated"):
+        return e["approval"]
+    approved_in = {a.get("country") for a in e.get("approvals") or [] if a.get("country")}
+    sampled_in = set((record.get("sample_origin") or {}).get("countries") or [])
+    if not approved_in:
+        return "not_stated"
+    if not sampled_in:
+        return "approved"
+    return "in_sample_country" if approved_in & sampled_in else "outside_sample_country"
+
+
+def benefit_sharing(record: dict) -> str:
+    e = record.get("ethics")
+    return (e or {}).get("benefit_sharing") or "not_reviewed"
+
+
 def indicators(record: dict, africa: set[str], repositories: dict[str, dict]) -> dict:
     return {
         "leadership": leadership(record, africa),
         "measurement": measurement(record, africa),
         "data_custody": data_custody(record, africa, repositories),
         "funding": funding(record, africa),
+        "ethics": ethics_oversight(record),
+        "benefit_sharing": benefit_sharing(record),
     }
 
 

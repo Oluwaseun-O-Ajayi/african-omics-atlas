@@ -23,7 +23,7 @@ EXCLUDED = lib.CANDIDATES_DIR / "excluded.csv"
 EXCLUDED_FIELDS = ["doi", "pmid", "openalex", "title", "year", "reason", "note", "curator", "date"]
 REASONS = {"R1": "review, editorial or commentary", "R2": "no new omics measurements",
            "R3": "below omics scale", "R4": "no African connection", "R5": "preprint or duplicate",
-           "R6": "other (explain in note)"}
+           "R6": "other (explain in note)", "R7": "laboratory strain kept outside Africa"}
 
 EDITABLE = ["decision", "reason", "omics_types", "platforms", "organism_group", "sample_countries",
             "publication_type", "curator_note"]
@@ -286,7 +286,9 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
     africa = lib.african_iso3()
     terms = lib.load_terms()
     made = []
-    for c in store.rows("state='new' AND score >= ?", (min_score,)):
+    # 'sheet' candidates are still undecided: a sheet exported earlier must not keep a sure case from being indexed.
+    # Importing that sheet later skips the row, because the candidate is then already included.
+    for c in store.rows("state IN ('new', 'sheet') AND score >= ?", (min_score,)):
         if limit is not None and len(made) >= limit:
             break
         g, flags = c.get("guesses") or {}, set(c.get("flags") or [])

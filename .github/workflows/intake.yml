@@ -88,6 +88,7 @@ jobs:
         if: steps.load.outputs.skip != 'true'
         run: |
           if [ -z "$(git status --porcelain data/)" ]; then echo "No new record."; exit 0; fi
+          python scripts/run_pipeline.py ror --max 40 || echo "ROR lookups incomplete; they continue on the next run."
           python scripts/validate.py
           python scripts/build.py
           git config user.name "atlas-intake"

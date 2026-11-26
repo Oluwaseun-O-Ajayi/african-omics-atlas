@@ -175,11 +175,39 @@
    "tof"
   ]
  },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Nigeria, Nsukka"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Pretoria"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Nigeria, Nsukka"
+  },
+  {
+   "role": "facility",
+   "name": "Centre for Human Metabolomics, North-West University, Potchefstroom"
+  },
+  {
+   "role": "facility",
+   "name": "Agricultural Research Council, Onderstepoort Veterinary Research (BSL-3 extraction)"
+  },
+  {
+   "role": "funder",
+   "name": "Africa Research Excellence Fund, Research Development Fellowship 2022/23 (AREF-312-EZE-F-C0953)"
+  }
+ ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "in_africa",
   "data_custody": "not_deposited",
-  "funding": "external"
+  "funding": "external",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
   "NGA"

@@ -24,7 +24,7 @@ from pipeline import store as ST  # noqa: E402
 from pipeline import terms as T  # noqa: E402
 from pipeline import triage_sheets as TS  # noqa: E402
 
-OA = json.loads((ROOT / "tests/fixtures/openalex_works.json").read_text())
+OA = json.loads((ROOT / "tests/fixtures/openalex_works.json").read_text(encoding="utf-8"))
 
 EPMC = {"nextCursorMark": "*", "resultList": {"result": [{
     "id": "41547749", "source": "MED", "pmid": "41547749", "doi": "10.1186/S12014-025-09580-2",
@@ -235,6 +235,7 @@ def test_auto_include_and_link_registrations(sandbox, monkeypatch):
     c = oa.work_to_candidate(w, ctx, "q")
     st.upsert(c, "openalex", "q")
     TS.rescore_and_autoexclude(st)
+    st.set(st.find(c), state="sheet", sheet="triage-x.csv")  # already exported to a sheet: still eligible
     made = TS.auto_include(st, min_score=60)
     assert made == ["AOA000007"]
     rec = lib.load_record(lib.STUDIES_DIR / "AOA000007.yaml")
@@ -305,6 +306,6 @@ def test_source_watch_reports_unknown_hosts(tmp_path):
             return [{"enrichment": {"data_hosts": ["data.uct.ac.za", "www.ebi.ac.uk"]}},
                     {"enrichment": json.dumps({"data_hosts": ["data.uct.ac.za"]})},
                     {"enrichment": {"data_hosts": ["zenodo.org"]}}]
-    repos = json.loads((ROOT / "schema/vocab/repositories.json").read_text())["repositories"]
+    repos = json.loads((ROOT / "schema/vocab/repositories.json").read_text(encoding="utf-8"))["repositories"]
     rows = source_watch.report(Store(), repos, tmp_path / "new.csv", min_count=2)
     assert rows == [("data.uct.ac.za", 2)]

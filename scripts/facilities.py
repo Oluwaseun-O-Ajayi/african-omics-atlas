@@ -187,7 +187,7 @@ def link_studies(fac: dict, records: list[dict]) -> list[str]:
 def validate_all(directory: Path | None = None, ledger: Path | None = None) -> list[str]:
     directory, ledger = directory or DIR, ledger or LEDGER
     import jsonschema
-    schema = json.loads(SCHEMA.read_text())
+    schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
     errs, ids = [], {r["id"] for r in read_ledger(ledger)}
     for p in sorted(directory.glob("AOAF*.yaml")) if directory.exists() else []:
         f = yaml.safe_load(p.read_text(encoding="utf-8"))

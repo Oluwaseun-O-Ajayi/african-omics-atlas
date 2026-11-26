@@ -19,6 +19,7 @@ Studies with samples from an African country, or with a first, last or correspon
 | Methods (one block per assay) | Omics type and platform, then the questions for that platform | See below. |
 | Data | Where the data are, and each repository accession | Not deposited yet: "Will be deposited at publication"; add the accession later with a correction. No suitable repository: upload to Zenodo (free, any file type, up to 50 GB per record) and give its DOI. |
 | Funding | Each funder and its country, or "No external funding" | International organisations: their headquarters country. |
+| Ethics and permits | Whether a committee approved the study, each committee and its country, the kind of consent, and any permits for non-human biological material collected in a country | Several committees (for example one in each country): list each. Collected plants, animals or microbes: give each access and benefit-sharing, collection or export permit and the issuing country. |
 | Visibility | Public now, or embargo until a date (unpublished studies, up to three years) | See below. |
 
 ### Methods

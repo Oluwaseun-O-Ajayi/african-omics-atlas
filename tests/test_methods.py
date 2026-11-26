@@ -9,7 +9,7 @@ import atlas_lib as lib  # noqa: E402
 import methods  # noqa: E402
 from pipeline import methods_mine as MM  # noqa: E402
 
-VOC = json.loads((ROOT / "schema/vocab/methods.json").read_text())
+VOC = json.loads((ROOT / "schema/vocab/methods.json").read_text(encoding="utf-8"))
 TERMS = lib.load_terms()
 
 

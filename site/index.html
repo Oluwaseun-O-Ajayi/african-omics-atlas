@@ -13,6 +13,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#174a7c">
 <link rel="stylesheet" href="styles.css">
+<!-- catalog-ld: written by scripts/build.py -->
+<script type="application/ld+json" id="catalog-ld">{"@context": "https://schema.org", "@graph": [{"@type": "DataCatalog", "name": "African Omics Atlas", "creator": {"@type": "Person", "name": "Oluwaseun O. Ajayi", "identifier": "https://orcid.org/0000-0003-0040-7217", "sameAs": "https://orcid.org/0000-0003-0040-7217"}, "dataset": {"@id": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/#dataset"}, "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"}, {"@type": "Dataset", "@id": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/#dataset", "name": "African Omics Atlas: catalog of omics studies involving Africa", "description": "Curated catalog of 6 omics studies (proteomics, metabolomics, lipidomics, glycomics, genomics and related fields) involving 4 African countries, recording who leads, measures, holds and funds each study, with ethics approval and benefit-sharing permits where stated. Each study has a permanent AOA identifier.", "creator": {"@type": "Person", "name": "Oluwaseun O. Ajayi", "identifier": "https://orcid.org/0000-0003-0040-7217", "sameAs": "https://orcid.org/0000-0003-0040-7217"}, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "keywords": ["omics", "Africa", "proteomics", "metabolomics", "lipidomics", "glycomics", "genomics", "research equity", "data sovereignty"], "spatialCoverage": {"@type": "Place", "name": "Africa"}, "dateModified": "2026-11-25", "inLanguage": "en", "citation": "African Omics Atlas (founded by Oluwaseun O. Ajayi), release 0.3.0. https://oluwaseun-o-ajayi.github.io/african-omics-atlas", "url": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/data/atlas-studies.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/api/index.json"}], "version": "0.3.0", "includedInDataCatalog": {"@type": "DataCatalog", "name": "African Omics Atlas"}}]}</script>
+<!-- /catalog-ld -->
+<script src="i18n.js" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -26,6 +30,7 @@
         <li><a href="#contribution">Contribution</a></li>
         <li><a href="#catalog">Catalog</a></li>
         <li><a href="#method">Method</a></li>
+        <li><a href="report.html">Report</a></li>
         <li><a href="facilities.html">Facilities</a></li>
         <li><a href="deposit.html">Deposit</a></li>
         <li><a href="#contribute">Contribute</a></li>
@@ -185,6 +190,11 @@
       <h3>Omics Sovereignty Index</h3>
       <p>For any group of studies, each dimension scores (African + 0.5 × partly African) ÷ studies assessed, leaving out studies where the article does not say or the field is not yet reviewed. The index is the mean of the four scores on a 0 to 100 scale. It is published only once every dimension has at least 10 assessed studies, and always with its denominators.</p>
       <p>Records have four statuses: <strong>registered</strong> (deposited by authors before publication, not counted in indicators), <strong>indexed</strong>, <strong>verified</strong>, and <strong>withdrawn</strong> (a tombstone). Indexed records are tagged by route of entry: <em>author-submitted</em> through the deposit form, <em>auto-indexed</em> by the harvesting pipeline from structured metadata, or added by a curator.</p>
+      <h3>Ethics and benefit-sharing</h3>
+      <p>Each record states whether an ethics committee approved the study and in which country, the kind of consent, and, for plants, animals, microbes and other non-human material, whether access and benefit-sharing or collection permits were held. The Atlas reports whether approval was given in a country where the samples were collected. These are descriptive fields and are not part of the index.</p>
+      <h3>Accuracy</h3>
+      <p id="accuracy">The accuracy of automatic indexing and the completeness of the harvest are measured on a random sample checked by hand and against independent reference lists, and reported here with 95% confidence intervals. The first measurement is in progress.</p>
+      <p class="note">How it is measured, and how to repeat it: <a href="docs/accuracy.html">accuracy method</a>.</p>
       <p>The complete rules, including the treatment of commercial service laboratories, dual affiliations and international funders, are set out in the <a href="docs/curation-guide.html" id="guide-link">curation guide</a>.</p>
     </section>
 
@@ -242,7 +252,7 @@
       <h3>Reach and use</h3>
       <p class="note">Compiled monthly from public sources and the Atlas records. No visitor is tracked; only aggregate totals are retained.</p>
       <div class="stats" id="reach"></div>
-      <p>Details: <a href="docs/sustainability.html">sustainability statement</a> and <a href="docs/ownership-and-continuity.html">ownership and continuity</a>.</p>
+      <p>Details: <a href="docs/sustainability.html">sustainability statement</a>, <a href="docs/ownership-and-continuity.html">ownership and continuity</a>, <a href="docs/governance.html">governance and advisory board</a>.</p>
     </section>
   </div>
 </main>

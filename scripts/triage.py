@@ -32,6 +32,7 @@ EXCLUSION_REASONS = {
     "R4": "no African sample origin or African-affiliated lead author",
     "R5": "preprint or duplicate of an indexed article",
     "R6": "other (explain in note)",
+    "R7": "laboratory strain, colony or cell line kept outside Africa (no other African connection)",
 }
 
 

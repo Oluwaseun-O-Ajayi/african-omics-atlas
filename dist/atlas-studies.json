@@ -209,11 +209,47 @@
     "R"
    ]
   },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Covenant University"
+   },
+   {
+    "role": "senior_author",
+    "name": "Covenant University"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Covenant University"
+   },
+   {
+    "role": "funder",
+    "name": "US Department of Defense CDMRP Prostate Cancer Research Program (W81XWH2210972)"
+   },
+   {
+    "role": "funder",
+    "name": "US National Cancer Institute, NIH (P50CA116201 via Mayo Clinic Breast Cancer SPORE subaward)"
+   },
+   {
+    "role": "funder",
+    "name": "US National Human Genome Research Institute, NIH (5U01HG013442)"
+   },
+   {
+    "role": "funder",
+    "name": "Fogarty International Center and NCI, NIH (K43TW011942)"
+   },
+   {
+    "role": "funder",
+    "name": "African Centre for Translational Genomics (doctoral scholarship)"
+   }
+  ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "unknown",
    "data_custody": "abroad",
-   "funding": "mixed"
+   "funding": "mixed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
    "NGA"
@@ -380,11 +416,39 @@
     "tof"
    ]
   },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Nigeria, Nsukka"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Pretoria"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of Nigeria, Nsukka"
+   },
+   {
+    "role": "facility",
+    "name": "Centre for Human Metabolomics, North-West University, Potchefstroom"
+   },
+   {
+    "role": "facility",
+    "name": "Agricultural Research Council, Onderstepoort Veterinary Research (BSL-3 extraction)"
+   },
+   {
+    "role": "funder",
+    "name": "Africa Research Excellence Fund, Research Development Fellowship 2022/23 (AREF-312-EZE-F-C0953)"
+   }
+  ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "in_africa",
    "data_custody": "not_deposited",
-   "funding": "external"
+   "funding": "external",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
    "NGA"
@@ -591,11 +655,39 @@
     "Scaffold"
    ]
   },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Université Joseph KI-ZERBO"
+   },
+   {
+    "role": "senior_author",
+    "name": "Université Joseph KI-ZERBO"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of Arkansas for Medical Sciences"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Université Joseph KI-ZERBO"
+   },
+   {
+    "role": "facility",
+    "name": "National Proteomics Core, University of Arkansas for Medical Sciences"
+   },
+   {
+    "role": "funder",
+    "name": "National Fund for Research and Innovation for Development of Burkina Faso (FONRID)"
+   }
+  ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "abroad",
    "data_custody": "not_deposited",
-   "funding": "african"
+   "funding": "african",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
    "BFA"
@@ -838,11 +930,47 @@
     "other"
    ]
   },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Epicentre"
+   },
+   {
+    "role": "senior_author",
+    "name": "Ghent University"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Ghent University"
+   },
+   {
+    "role": "facility",
+    "name": "Ghent University (proteomics and metabolomics, inferred from author affiliations)"
+   },
+   {
+    "role": "facility",
+    "name": "University of Cambridge MRC laboratories (lipidomics, inferred from author affiliations)"
+   },
+   {
+    "role": "funder",
+    "name": "Médecins Sans Frontières International Innovation Fund"
+   },
+   {
+    "role": "funder",
+    "name": "Research Foundation Flanders (FWO) (3E020617, 31501220)"
+   },
+   {
+    "role": "funder",
+    "name": "Ghent University Global Minds Fund"
+   }
+  ],
   "indicators": {
    "leadership": "external",
    "measurement": "abroad",
    "data_custody": "not_deposited",
-   "funding": "external"
+   "funding": "external",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
    "NER"
@@ -1036,11 +1164,35 @@
     "QTRAP 5500"
    ]
   },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Abu Dhabi University"
+   },
+   {
+    "role": "senior_author",
+    "name": "New York University Abu Dhabi"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "New York University Abu Dhabi"
+   },
+   {
+    "role": "facility",
+    "name": "Metabolon Inc., Durham, North Carolina (commercial complex lipid platform, Sciex 5500 QTRAP with differential mobility)"
+   },
+   {
+    "role": "funder",
+    "name": "New York University Abu Dhabi (ADHPG AD105, ADHPG-RE105)"
+   }
+  ],
   "indicators": {
    "leadership": "external",
    "measurement": "abroad",
    "data_custody": "abroad",
-   "funding": "external"
+   "funding": "external",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
    "BFA"
@@ -1291,11 +1443,39 @@
     "negative"
    ]
   },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Aix Marseille Université"
+   },
+   {
+    "role": "senior_author",
+    "name": "Aix Marseille Université"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Aix Marseille Université"
+   },
+   {
+    "role": "facility",
+    "name": "IMBE, Aix Marseille Université (UHPLC-Q-TOF)"
+   },
+   {
+    "role": "facility",
+    "name": "MALLABAR platform, Marseille (acknowledged)"
+   },
+   {
+    "role": "funder",
+    "name": "Mediterranean Institute of Marine and Terrestrial Biodiversity and Ecology (IMBE)"
+   }
+  ],
   "indicators": {
    "leadership": "external",
    "measurement": "abroad",
    "data_custody": "abroad",
-   "funding": "external"
+   "funding": "external",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
    "SEN"

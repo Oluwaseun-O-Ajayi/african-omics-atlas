@@ -80,7 +80,8 @@
       "enum": [
         "1.0",
         "1.1",
-        "1.2"
+        "1.2",
+        "1.3"
       ]
     },
     "status": {
@@ -590,6 +591,110 @@
         }
       },
       "description": "Other outputs linked to the study: preprint, protocol, code, datasets, related articles, theses, websites."
+    },
+    "ethics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "approval",
+        "evidence"
+      ],
+      "description": "Ethics approval, consent and, for non-human biological material, access and benefit-sharing permits, as the article or depositor states them.",
+      "properties": {
+        "approval": {
+          "type": "string",
+          "enum": [
+            "approved",
+            "not_required",
+            "not_stated"
+          ],
+          "description": "Whether an ethics or animal-care committee approved the study."
+        },
+        "approvals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "body",
+              "country"
+            ],
+            "properties": {
+              "body": {
+                "type": "string",
+                "minLength": 2,
+                "description": "Name of the committee or board."
+              },
+              "country": {
+                "$ref": "#/$defs/iso3"
+              },
+              "reference": {
+                "type": "string",
+                "maxLength": 120,
+                "description": "Approval number, if stated."
+              }
+            }
+          }
+        },
+        "consent": {
+          "type": "string",
+          "enum": [
+            "individual",
+            "community_and_individual",
+            "waived",
+            "not_applicable",
+            "not_stated"
+          ],
+          "description": "Consent of human participants. not_applicable: no human participants."
+        },
+        "benefit_sharing": {
+          "type": "string",
+          "enum": [
+            "permits_held",
+            "no_permit_required",
+            "not_applicable",
+            "not_stated"
+          ],
+          "description": "For plants, animals, microbes or other non-human biological material collected in a country: whether access and benefit-sharing or collection permits were held (Nagoya Protocol and national law). not_applicable: no such material."
+        },
+        "permits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "country"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "nagoya_ircc",
+                  "national_abs_permit",
+                  "research_or_collection_permit",
+                  "export_or_import_permit",
+                  "material_transfer_agreement",
+                  "other"
+                ]
+              },
+              "country": {
+                "$ref": "#/$defs/iso3"
+              },
+              "reference": {
+                "type": "string",
+                "maxLength": 120
+              }
+            }
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        }
+      }
     }
   },
   "allOf": [

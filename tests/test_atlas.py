@@ -17,7 +17,7 @@ import harvest_openalex as h  # noqa: E402
 import triage  # noqa: E402
 import validate  # noqa: E402
 
-FIXTURE = json.loads((ROOT / "tests" / "fixtures" / "openalex_works.json").read_text())
+FIXTURE = json.loads((ROOT / "tests" / "fixtures" / "openalex_works.json").read_text(encoding="utf-8"))
 
 
 @pytest.fixture(scope="module")
@@ -165,7 +165,8 @@ def test_indicator_categories():
              deposits=[{"repository": "MetaboLights", "accession": "MTBLS1"}], fund=["USA", "NGA"])
     ind = lib.indicators(r, africa, repos)
     assert ind == {"leadership": "co_led", "measurement": "in_africa",
-                   "data_custody": "abroad", "funding": "mixed"}
+                   "data_custody": "abroad", "funding": "mixed",
+                   "ethics": "not_reviewed", "benefit_sharing": "not_reviewed"}
     r2 = _rec(["NGA"], ["GHA"], data_status="not_stated")
     ind2 = lib.indicators(r2, africa, repos)
     assert ind2["leadership"] == "african_led"
@@ -213,3 +214,17 @@ def test_all_published_records_validate():
                             capture_output=True, text=True)
     assert result.returncode == 0, result.stdout
 
+
+
+def test_ethics_oversight_relative_to_sampling_country():
+    r = _rec(["NGA"], ["NGA"])
+    r["ethics"] = {"approval": "approved", "approvals": [{"body": "A", "country": "GBR"}], "consent": "individual",
+                   "benefit_sharing": "not_applicable", "evidence": "stated"}
+    assert lib.ethics_oversight(r) == "outside_sample_country"
+    r["ethics"]["approvals"].append({"body": "B", "country": "NGA"})
+    assert lib.ethics_oversight(r) == "in_sample_country"
+    r["ethics"] = {"approval": "not_required", "evidence": "stated"}
+    assert lib.ethics_oversight(r) == "not_required"
+    r["sample_origin"]["countries"] = []
+    r["ethics"] = {"approval": "approved", "approvals": [{"body": "A", "country": "GBR"}], "evidence": "stated"}
+    assert lib.ethics_oversight(r) == "approved"
