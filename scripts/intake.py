@@ -38,6 +38,11 @@ FORM_PATH = lib.ROOT / ".github" / "ISSUE_TEMPLATE" / "deposit.yml"
 STAGES = {"published", "accepted", "preparing", "dataset"}
 DATA_STATUS = {"public_repository", "controlled_access", "pending", "supplement_only", "on_request", "not_available"}
 MAX_EMBARGO_DAYS = 3 * 366
+ETHICS_APPROVAL = {"approved", "not_required"}
+ETHICS_CONSENT = {"individual", "community_and_individual", "waived", "not_applicable"}
+ETHICS_BENEFIT = {"permits_held", "no_permit_required", "not_applicable"}
+PERMIT_KINDS = {"nagoya_ircc", "national_abs_permit", "research_or_collection_permit", "export_or_import_permit",
+                "material_transfer_agreement", "other"}
 
 
 # ------------------------------------------------------------------ issue form
@@ -304,6 +309,28 @@ def build_record(d: dict, issue: int, gh_user: str, doi_meta: dict | None, orcid
     for f in funders:
         need(f.get("country") in iso, f"Funder '{f.get('name')}': choose its country.")
 
+    eth = d.get("ethics") or {}
+    approval = eth.get("approval")
+    need(approval in ETHICS_APPROVAL, "Ethics: say whether a committee approved the study.")
+    approvals = [{"body": (a.get("body") or "").strip()[:200], "country": a.get("country"),
+                  **({"reference": a["reference"].strip()[:120]} if (a.get("reference") or "").strip() else {})}
+                 for a in eth.get("approvals") or [] if (a.get("body") or "").strip() or a.get("country")]
+    if approval == "approved":
+        need(bool(approvals), "Ethics: name at least one committee and its country.")
+        for a in approvals:
+            need(len(a["body"]) >= 2 and a["country"] in iso, f"Ethics committee '{a['body'] or 'unnamed'}': give its name and country.")
+    consent = eth.get("consent")
+    need(consent in ETHICS_CONSENT, "Ethics: choose the kind of consent, or 'No human participants'.")
+    benefit = eth.get("benefit_sharing")
+    need(benefit in ETHICS_BENEFIT, "Permits: say whether non-human biological material was collected.")
+    permits = [{"kind": x.get("kind"), "country": x.get("country"),
+                **({"reference": x["reference"].strip()[:120]} if (x.get("reference") or "").strip() else {})}
+               for x in eth.get("permits") or [] if x.get("kind") or x.get("country")]
+    if benefit == "permits_held":
+        need(bool(permits), "Permits: list at least one permit and the country that issued it.")
+        for x in permits:
+            need(x["kind"] in PERMIT_KINDS and x["country"] in iso, "Permits: give the kind of each permit and the country that issued it.")
+
     emb = (d.get("embargo_until") or "").strip()
     if emb:
         try:
@@ -366,6 +393,10 @@ def build_record(d: dict, issue: int, gh_user: str, doi_meta: dict | None, orcid
         "funding": {"countries": list(dict.fromkeys(f["country"] for f in funders)), "funders": [f["name"].strip() for f in funders],
                     "evidence": "stated", "note": note + (". Depositor reports no external funding." if fund.get("none") else ".")},
         "assays": clean_assays,
+        "ethics": {"approval": approval, **({"approvals": approvals} if approval == "approved" else {}),
+                   "consent": consent, "benefit_sharing": benefit,
+                   **({"permits": permits} if benefit == "permits_held" else {}),
+                   "evidence": "stated", "note": note + "."},
         "provenance": {"source": "community_submission" if rec_published(published, stage) else "author_registration",
                        "created": today.isoformat(), "curators": [f"github:{gh_user}"], "note": f"Deposited via issue #{issue}."},
     }
@@ -543,7 +574,7 @@ def main(argv=None) -> int:
                     public = stub_for(rec)
                 path = lib.STUDIES_DIR / f"{rid}.yaml"
                 lib.dump_record(public, path)
-                v = subprocess.run([sys.executable, str(lib.ROOT / "scripts" / "validate.py"), str(path)], capture_output=True, text=True)
+                v = subprocess.run([sys.executable, str(lib.ROOT / "scripts" / "validate.py"), str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace")
                 if v.returncode != 0:
                     path.unlink()
                     _rollback_last_mint()

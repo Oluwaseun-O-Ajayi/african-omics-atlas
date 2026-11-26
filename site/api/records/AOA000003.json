@@ -235,11 +235,39 @@
    "Scaffold"
   ]
  },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Université Joseph KI-ZERBO"
+  },
+  {
+   "role": "senior_author",
+   "name": "Université Joseph KI-ZERBO"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Arkansas for Medical Sciences"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Université Joseph KI-ZERBO"
+  },
+  {
+   "role": "facility",
+   "name": "National Proteomics Core, University of Arkansas for Medical Sciences"
+  },
+  {
+   "role": "funder",
+   "name": "National Fund for Research and Innovation for Development of Burkina Faso (FONRID)"
+  }
+ ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "abroad",
   "data_custody": "not_deposited",
-  "funding": "african"
+  "funding": "african",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
   "BFA"

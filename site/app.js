@@ -32,12 +32,24 @@
     ["ionization", "Ion source"], ["polarity", "Polarity"], ["separation", "Separation"], ["mass_analyzer", "Mass analyzer"],
     ["acquisition", "Acquisition"], ["quantification", "Quantification"], ["nmr_experiments", "NMR experiments"],
     ["digestion_enzyme", "Digestion enzyme"], ["software", "Software"], ["sample_types", "Sample type"],
-    ["data_status", "Data availability"], ["tags", "How it entered the Atlas"],
+    ["data_status", "Data availability"], ["ethics", "Ethics approval"], ["benefit_sharing", "Benefit-sharing permits"],
+    ["tags", "How it entered the Atlas"],
   ];
+  const ETHICS = {
+    in_sample_country: "Approved in a country where samples were collected", outside_sample_country: "Approved only outside the sampling countries",
+    approved: "Approved (sampling country not recorded)", not_required: "Not required", not_stated: "Not stated in the article",
+    not_reviewed: "Not yet reviewed",
+  };
+  const BENEFIT = {
+    permits_held: "Permits obtained", no_permit_required: "No permit required", not_applicable: "No non-human material collected",
+    not_stated: "Not stated in the article", not_reviewed: "Not yet reviewed",
+  };
   function facetValues(r, key) {
     if (key === "platform") return [...new Set([...(r.platforms || []), ...((r.facets || {}).platform || [])])];
     if (key === "sample_types") return r.sample_types || [];
     if (key === "data_status") return [r.data.status];
+    if (key === "ethics") return [r.indicators.ethics || "not_reviewed"];
+    if (key === "benefit_sharing") return [r.indicators.benefit_sharing || "not_reviewed"];
     if (key === "tags") return r.tags && r.tags.length ? r.tags : ["curated"];
     return (r.facets || {})[key] || [];
   }
@@ -46,6 +58,8 @@
     const t = spec && (spec.terms || []).find((x) => x.value === v);
     if (t) return t.label;
     if (field === "data_status") return DATA_STATUS[v] || v;
+    if (field === "ethics") return ETHICS[v] || v;
+    if (field === "benefit_sharing") return BENEFIT[v] || v;
     if (field === "tags") return ({ "author-submitted": "Deposited by authors", "auto-indexed": "Indexed automatically", curated: "Added by a curator" })[v] || v;
     return String(v).replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase());
   }
@@ -365,8 +379,10 @@
       [(state.facilities || []).length, "facilities in the directory"],
     ];
     $("#breadth").innerHTML = tiles.map(([v, l]) => `<div class="stat"><div class="value">${v}</div><div class="label">${esc(l)}${l.startsWith("facilities") ? ' · <a href="facilities.html">view</a>' : ""}</div></div>`).join("");
-    const facilities = count(R.filter((r) => isAfr(r.measurement && r.measurement.countries)).flatMap((r) => r.measurement.facilities || []));
-    const leadInst = count(R.flatMap((r) => { const a = r.authorship || {}; return [a.first_author, a.senior_author].filter((p) => p && p.institution && isAfr(p.countries)).map((p) => p.institution); }));
+    // One name per organisation: the ROR name when the printed name has been matched, so spellings are counted together.
+    const orgName = (r, role, name) => { const o = (r.organisations || []).find((x) => x.role === role && x.name === name && x.ror); return o ? (o.ror_name || name) : name; };
+    const facilities = count(R.filter((r) => isAfr(r.measurement && r.measurement.countries)).flatMap((r) => [...new Set((r.measurement.facilities || []).map((f) => orgName(r, "facility", f)))]));
+    const leadInst = count(R.flatMap((r) => { const a = r.authorship || {}; return [...new Set([["first_author", a.first_author], ["senior_author", a.senior_author]].filter(([, p]) => p && p.institution && isAfr(p.countries)).map(([role, p]) => orgName(r, role, p.institution)))]; }));
     const methods = R.filter((r) => r.study_design === "method_development" && ["african_led", "co_led"].includes(r.indicators.leadership));
     const repos = count(R.flatMap((r) => (r.data.deposits || []).filter((d) => africa.has(d.operator_country || (state.repoCountry || {})[d.repository])).map((d) => d.name || d.repository)));
     const funders = count(R.flatMap((r) => (r.funding.countries || []).filter((c) => africa.has(c)).map(cname)));
@@ -649,6 +665,16 @@
       document.querySelectorAll('input[name="ex-dim"]').forEach((n) => n.addEventListener("change", renderExplore));
       setupFilters();
       renderCatalog();
+      const acc = summary.accuracy || {};
+      const pct = (x) => (100 * x).toFixed(1) + "%";
+      const accParts = [];
+      if (acc.precision) {
+        const f = acc.precision.fields || {};
+        const shown = Object.values(f).filter((v) => v.assessed).map((v) => `${v.short || v.label}: ${pct(v.rate)} (95% CI ${pct(v.ci95[0])} to ${pct(v.ci95[1])}; ${v.correct} of ${v.assessed})`);
+        if (shown.length) accParts.push(`Automatic indexing, checked by hand on ${acc.precision.sample_size} randomly chosen records (${acc.precision.date}): ${shown.join("; ")}.`);
+      }
+      (acc.recall || []).forEach((r) => accParts.push(`Against ${r.name} (${r.reference_size} studies, ${r.date}): ${pct(r.recall_harvest)} found by the harvest (95% CI ${pct(r.ci95_harvest[0])} to ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} already in the Atlas.`));
+      if (accParts.length) $("#accuracy").textContent = accParts.join(" ");
       $("#build-info").textContent = `Data built ${summary.generated} from revision ${summary.revision}: ${summary.totals.studies} studies (${summary.totals.verified} verified, ${summary.totals.indexed} indexed).`;
       const openFromHash = () => { const m = /^#(AOA\d{6})$/.exec(location.hash); if (m) openDetail(m[1]); };
       window.addEventListener("hashchange", openFromHash);

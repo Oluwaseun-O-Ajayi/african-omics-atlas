@@ -42,7 +42,7 @@ SMALL_BARS = 13   # fewer, wider bars stay legible at 16 to 32 pixels
 
 def mark_paths(size: float, n_bars: int = None) -> tuple[list[tuple[float, float, float, float]], float, float]:
     """Capsules (x, y, w, h) in a size x size box."""
-    feats = json.loads(GEO.read_text())["features"]
+    feats = json.loads(GEO.read_text(encoding="utf-8"))["features"]
     land = unary_union([shape(f["geometry"]) for f in feats]).buffer(0)
     minx, miny, maxx, maxy = land.bounds
     w, h = maxx - minx, maxy - miny

@@ -17,6 +17,16 @@ LABELS = {
     "funding": {"african": "African-funded", "mixed": "Mixed African and external funding", "external": "Funded from outside Africa", "unknown": "Not stated in article", "not_reviewed": "Not yet reviewed"},
 }
 DIM_NAMES = {"leadership": "Leadership", "measurement": "Measurement", "data_custody": "Data custody", "funding": "Funding"}
+ETHICS_TEXT = {"approved": "Approved", "not_required": "Not required", "not_stated": "Not stated in the article"}
+ETHICS_OVERSIGHT = {"in_sample_country": "Approved in a country where samples were collected",
+                    "outside_sample_country": "No approval from a country where samples were collected is recorded"}
+CONSENT_TEXT = {"individual": "Individual informed consent", "community_and_individual": "Community or group consent in addition to individual consent",
+                "waived": "Waived by the committee", "not_applicable": "No human participants", "not_stated": "Not stated in the article"}
+BENEFIT_TEXT = {"permits_held": "Permits obtained", "no_permit_required": "No permit required", "not_applicable": "No non-human biological material collected",
+                "not_stated": "Not stated in the article"}
+PERMIT_TEXT = {"nagoya_ircc": "Internationally recognised certificate of compliance (Nagoya Protocol)", "national_abs_permit": "National access and benefit-sharing permit",
+               "research_or_collection_permit": "Research or collection permit", "export_or_import_permit": "Export or import permit",
+               "material_transfer_agreement": "Material transfer agreement", "other": "Other permit"}
 STATUS_TEXT_EMBARGO = "Registered by its authors and under embargo. Details become public on the embargo date."
 STATUS_TEXT = {
     "verified": "Verified against the full text by Atlas curators.",
@@ -86,7 +96,19 @@ def jsonld(r: dict, base: str, name: str, countries: dict) -> dict:
         doc["spatialCoverage"] = [{"@type": "Place", "name": n} for n in sp]
     if r.get("year"):
         doc["temporalCoverage"] = str(r["year"])
+    funders = [{"@type": "Organization", "name": o["name"], **({"identifier": o["ror"], "sameAs": o["ror"]} if o.get("ror") else {})}
+               for o in r.get("organisations") or [] if o["role"] == "funder"]
+    if funders:
+        doc["funder"] = funders
     return doc
+
+
+def ror_link(r: dict, role: str, name: str) -> str:
+    """A link to the organisation's ROR record, when the name has been matched."""
+    for o in r.get("organisations") or []:
+        if o["role"] == role and o["name"] == name and o.get("ror"):
+            return f' <a class="ror" href="{e(o["ror"])}" title="Research Organization Registry: {e(o.get("ror_name") or name)}">ROR</a>'
+    return ""
 
 
 def assays_html(r: dict) -> str:
@@ -179,8 +201,8 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
                 + (f'<p>See <a href="{e(sup)}.html">{e(sup)}</a>.</p>' if sup else ""))
     else:
         if ind:
-            own = "".join(f'<div class="own"><span class="k">{DIM_NAMES[k]}</span><span class="v">{e(LABELS[k].get(v, v))}</span></div>'
-                          for k, v in ind.items())
+            own = "".join(f'<div class="own"><span class="k">{DIM_NAMES[k]}</span><span class="v">{e(LABELS[k].get(ind[k], ind[k]))}</span></div>'
+                          for k in DIM_NAMES if k in ind)
         else:
             own = ""
         row("Omics", e(", ".join(o.capitalize() for o in r.get("omics_types") or [])) + (f"; {e(', '.join(r.get('platforms') or []))}" if r.get("platforms") else ""))
@@ -195,18 +217,33 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
         for key, label in (("first_author", "First author"), ("senior_author", "Last author")):
             p = a.get(key)
             if p:
-                row(label, e(p["name"]) + (f", {e(p.get('institution'))}" if p.get("institution") else "")
+                row(label, e(p["name"]) + (f", {e(p.get('institution'))}{ror_link(r, key, p['institution'])}" if p.get("institution") else "")
                     + f" ({e(' / '.join(cname(c) for c in p.get('countries', [])) or 'country unknown')})")
         m = r.get("measurement")
         if m:
             row("Measured in", e(", ".join(cname(c) for c in m.get("countries", [])) or m["evidence"].replace("_", " ")))
+            if m.get("facilities"):
+                row("Facilities", "; ".join(e(x) + ror_link(r, "facility", x) for x in m["facilities"]))
         d = r.get("data")
         if d:
             deps = "; ".join(f"{x['repository']} {x['accession']}" for x in d.get("deposits") or [])
             row("Data", e(d["status"].replace("_", " ").capitalize()) + (f": {e(deps)}" if deps else ""))
         f = r.get("funding")
         if f:
-            row("Funding", e("; ".join(f.get("funders") or []) or ", ".join(cname(c) for c in f.get("countries", [])) or f["evidence"].replace("_", " ")))
+            row("Funding", "; ".join(e(x) + ror_link(r, "funder", x) for x in f.get("funders") or [])
+                or e(", ".join(cname(c) for c in f.get("countries", [])) or f["evidence"].replace("_", " ")))
+        eth = r.get("ethics")
+        if eth:
+            appr = "; ".join(f"{a['body']} ({cname(a['country'])})" + (f", {a['reference']}" if a.get("reference") else "")
+                             for a in eth.get("approvals") or [])
+            row("Ethics approval", e(ETHICS_TEXT.get(eth["approval"], eth["approval"])) + (f": {e(appr)}" if appr else "")
+                + (f'. {e(ETHICS_OVERSIGHT[ind["ethics"]])}' if ind and ind.get("ethics") in ETHICS_OVERSIGHT else ""))
+            if eth.get("consent"):
+                row("Consent", e(CONSENT_TEXT.get(eth["consent"], eth["consent"])))
+            if eth.get("benefit_sharing"):
+                permits = "; ".join(f"{PERMIT_TEXT.get(x['kind'], x['kind'])} ({cname(x['country'])})" + (f", {x['reference']}" if x.get("reference") else "")
+                                    for x in eth.get("permits") or [])
+                row("Benefit-sharing and permits", e(BENEFIT_TEXT.get(eth["benefit_sharing"], eth["benefit_sharing"])) + (f": {e(permits)}" if permits else ""))
         reg = r.get("registration")
         if reg:
             row("Registered", f"{e(reg['submitted'])} by {e(reg['submitter'])} (ORCID {e(reg['submitter_orcid'])})"
@@ -230,7 +267,7 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
 {canonical}<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css">
 <script type="application/ld+json">{ld}</script></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> {e(name)}</a>
-<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
 <main class="wrap" style="padding:32px 20px">
 <p class="note">{e(r['id'])} · <span class="badge {e(r['status'])}">{e(r['status'])}</span> · {e(STATUS_TEXT_EMBARGO if r.get('embargo') else STATUS_TEXT[r['status']])}</p>
 <h1 style="font-size:clamp(22px,3vw,30px);line-height:1.25;margin:6px 0 8px">{e(r['title'])}</h1>
@@ -250,7 +287,9 @@ def write_pages(site_dir: Path, records: list[dict], base: str, name: str, count
     lines = ["User-agent: *", "Allow: /"]
     if base:
         lines.append(f"Sitemap: {base.rstrip('/')}/sitemap.xml")
-        urls = [f"{base.rstrip('/')}/index.html"] + [record_url(base, r["id"]) for r in records]
+        b = base.rstrip("/")
+        urls = [f"{b}/{p}" for p in ("index.html", "report.html", "report.fr.html", "facilities.html", "deposit.html")] + \
+               [f"{b}/docs/{d}.html" for d in ("curation-guide", "deposit-guide", "accuracy")] + [record_url(base, r["id"]) for r in records]
         xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         xml += [f"  <url><loc>{html.escape(u)}</loc><lastmod>{revision_date}</lastmod></url>" for u in urls]
         xml.append("</urlset>")

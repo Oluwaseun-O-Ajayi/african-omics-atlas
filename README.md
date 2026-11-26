@@ -15,6 +15,8 @@ For every study the Atlas records four facts that existing databases do not:
 
 Together they give the **Omics Sovereignty Index (OSI)**, a 0 to 100 score for any country, region, year or field, published only with its denominators. Definitions are in [`docs/curation-guide.md`](docs/curation-guide.md).
 
+Each record also states ethics approval and consent, and, for plants, animals and microbes, access and benefit-sharing permits, so the Atlas shows whether approval came from a country where the samples were collected. Institutions, facilities and funders are linked to ROR identifiers. The accuracy of the catalog is measured on hand-checked random samples and published with confidence intervals ([`docs/accuracy.md`](docs/accuracy.md)). A report of what the Atlas shows is written from the data at every build, in English and French ([`docs/translation.md`](docs/translation.md)).
+
 The Atlas accepts every omics type. Its automatic search concentrates on the molecular omics that no African resource indexes yet, on every platform: LC-, GC-, CE-, MALDI-, ambient, ion-mobility and ICP-MS; NMR; LC and CE with optical detection; infrared and Raman spectroscopy; microarrays; mass cytometry; affinity panels; gel-based proteomics; and any other technique a depositor names. Genomic, transcriptomic, epigenomic and microbiome studies are accepted by deposit and curator addition, with sequencing methods recorded in the same way.
 
 Founded by Oluwaseun O. Ajayi. See [`NOTICE`](NOTICE) and [`docs/ownership-and-continuity.md`](docs/ownership-and-continuity.md).
@@ -24,7 +26,7 @@ Founded by Oluwaseun O. Ajayi. See [`NOTICE`](NOTICE) and [`docs/ownership-and-c
 | Route | Who | Person needed? | Result |
 |---|---|---|---|
 | **Deposit form** (website page `deposit.html`, submitted as a GitHub issue; embargoed deposits are encrypted in the browser) | Authors, before or after publication; dataset-only deposits too | No: answers are checked, an ID is minted, the record and page are published, and the depositor gets a reply, automatically | `registered` (unpublished) or `indexed` |
-| **Harvesting pipeline** | OpenAlex, Europe PMC, PubMed, MetaboLights and PRIDE, 1900 to today, with method details text-mined from abstracts and open-access Methods sections | No for high-confidence studies (`auto-indexed`); yes for borderline ones (spreadsheet triage) | `indexed` |
+| **Harvesting pipeline** | OpenAlex, Europe PMC, PubMed, DataCite, MetaboLights, PRIDE, BioStudies and Metabolomics Workbench, 1900 to today, with method details text-mined from abstracts and open-access Methods sections | No for high-confidence studies (`auto-indexed`); yes for borderline ones (spreadsheet triage) | `indexed` |
 | **Curators** | Country curators | Yes | `verified` |
 
 Every included study gets a permanent AOA identifier (`AOA000123`) with its own page, minted through the append-only ledger `data/ids.csv`. Identifiers are never reused; withdrawn records stay as tombstones. Registered studies are linked to their DOI automatically once published.
@@ -35,12 +37,14 @@ Every included study gets a permanent AOA identifier (`AOA000123`) with its own 
 schema/            study.schema.json and controlled vocabularies (countries, terms, repositories, funders)
 data/studies/      one YAML file per study (AOA000001.yaml ...); the source of truth
 data/ids.csv       the identifier ledger (append-only)
+data/ror.json      links from institution, facility and funder names to ROR identifiers
+data/ror_overrides.csv  curator corrections to those links
 candidates/        exclusion log; local candidate store and triage sheets (not committed)
-scripts/           pipeline, deposit intake, records tool, validator and build
+scripts/           pipeline, deposit intake, records tool, validator, build and accuracy study (evaluate.py)
 run/               ready-made runners for any computer (macOS, Linux, Windows) and any terminal or code editor
 site/              the static website, including one page per AOA identifier (site/s/)
 docs/              curation guide, harvesting, deposit guide, adoption plan, governance, roadmap
-.github/           issue forms; intake, facility-intake, requeue, harvest, validate, pages, mirror, snapshot, health, metrics and release-embargo workflows
+.github/           issue forms; intake, facility-intake, requeue, harvest, validate, pages, mirror, snapshot, health, metrics, release-embargo and windows workflows
 private-intake/    setup guide for the private repository that stores embargoed records
 tests/             automated tests (run: python -m pytest -q)
 ```

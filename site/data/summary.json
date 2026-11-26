@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-25",
- "revision": "cb367f5",
+ "revision": "4593b41",
  "osi_min_assessed": 10,
  "totals": {
   "studies": 6,
@@ -691,6 +691,11 @@
    }
   }
  },
+ "organisations": {},
+ "ror_linked": {
+  "names": 39,
+  "linked": 0
+ },
  "reach": {
   "deposits": {
    "value": 0,
@@ -700,5 +705,6 @@
    "value": 0,
    "date": "2026-11-25"
   }
- }
+ },
+ "accuracy": {}
 }

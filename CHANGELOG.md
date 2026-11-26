@@ -4,6 +4,17 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## 0.3.0 (2026-11-25)
 
+- **Ethics and benefit-sharing (schema 1.3):** each record can state ethics approval (committees and their countries), consent (including community consent), and access and benefit-sharing or collection permits for non-human material; a derived indicator shows whether approval came from a country where samples were collected; deposit form section 8; explore filters; record pages; curation guide rules.
+- **ROR links:** institution, facility and funder names are linked to the Research Organization Registry (`data/ror.json`, curator overrides in `data/ror_overrides.csv`); counts by organisation use the ROR name; ROR links on record pages and in exports.
+- **Accuracy study:** `scripts/evaluate.py` draws a reproducible random sample of auto-indexed records, scores hand checks with 95% Wilson intervals and Cohen's kappa, and measures recall against reference lists; results appear on the website and in the report (`docs/accuracy.md`).
+- **Report:** `report.html` and `report.fr.html`, written from the data at each build, with denominators on every figure.
+- **French:** language switch on every public page (`site/i18n/fr.json`, `docs/translation.md`); awaiting native review.
+- **Discoverability:** schema.org DataCatalog and Dataset markup for the Atlas as a whole; main pages and guides in the sitemap; re3data, FAIRsharing and Search Console in the launch steps.
+- **Governance:** scientific advisory board terms of reference and invitation template; draft contributor terms for counsel; data-protection basis (Nigeria Data Protection Act 2023) in the privacy notice.
+- **Scope:** established laboratory strains, colonies and cell lines kept outside Africa are out of scope unless another African condition holds (exclusion code R7). Auto-indexing now also considers candidates already written to triage sheets.
+- **Windows:** every file is read as UTF-8, so the tests and tools run on Windows as on Linux; a `windows` workflow runs the tests on Windows at every push.
+- **Accessibility:** every deposit form control has an accessible name; automated WCAG 2.1 AA checks pass on all public pages in both languages and colour schemes.
+
 - **Methods (schema 1.2, curation guide 1.2):** per-assay method blocks with 40 questions from `schema/vocab/methods.json`, PSI-MS 4.2.18 instruments (503 models) and software; Other with text on every list; free-text method field; completeness score.
 - **Platforms:** ICP-MS, ambient MS, LC with optical detection, CE-LIF, infrared and Raman, microarrays, mass cytometry added; omics types metallomics and other; more sample types.
 - **Deposit page:** website form built from the vocabularies with live checks, drafts, load-and-edit, and pre-filled GitHub submission; issue form reduced to one deposit-file field; embargo through a private intake with automatic release.

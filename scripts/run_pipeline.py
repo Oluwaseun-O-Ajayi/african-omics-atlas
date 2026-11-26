@@ -167,11 +167,26 @@ def cmd_auto(a) -> int:
     return 0
 
 
+def cmd_ror(a) -> int:
+    from pipeline import ror
+    from pipeline.http import BudgetExhausted
+    try:
+        res = ror.resolve(lib.load_records(), max_lookups=a.max)
+    except BudgetExhausted as exc:
+        log(str(exc))
+        return 0
+    log(f"ROR: looked up {res['looked_up']} names, matched {res['matched']}; {res['pending']} left for the next run.")
+    return 0
+
+
 def cmd_status(a) -> int:
     st = open_store()
     counts = st.counts()
     runs = st.db.execute("SELECT source, COUNT(*) n, MAX(completed) last FROM runs GROUP BY source").fetchall()
-    print(json.dumps({"candidates": counts, "runs": {r["source"]: {"queries": r["n"], "last": r["last"]} for r in runs},
+    bands = st.db.execute("SELECT CASE WHEN score >= 70 THEN '70+' WHEN score >= 50 THEN '50-69' WHEN score >= 30 THEN '30-49' "
+                          "ELSE 'under 30' END band, COUNT(*) n FROM candidates WHERE state IN ('new', 'sheet') GROUP BY band").fetchall()
+    print(json.dumps({"candidates": counts, "undecided_by_score": {b["band"]: b["n"] for b in bands},
+                      "runs": {r["source"]: {"queries": r["n"], "last": r["last"]} for r in runs},
                       "records": len(lib.record_paths()), "ledger_ids": len(lib.read_ledger())}, indent=2))
     st.close()
     return 0
@@ -231,6 +246,9 @@ def main(argv=None) -> int:
     p = sub.add_parser("export"); export_args(p); p.set_defaults(fn=cmd_export)
     p = sub.add_parser("import"); p.add_argument("sheet"); p.add_argument("--curator"); p.set_defaults(fn=cmd_import)
     sub.add_parser("status").set_defaults(fn=cmd_status)
+    p = sub.add_parser("ror", help="link institution, facility and funder names to ROR identifiers")
+    p.add_argument("--max", type=int, default=500, help="most lookups in this run")
+    p.set_defaults(fn=cmd_ror)
     p = sub.add_parser("auto", help="link registered studies to DOIs and auto-index high-confidence candidates")
     p.add_argument("--min-score", type=float, default=70)
     p.add_argument("--limit", type=int)

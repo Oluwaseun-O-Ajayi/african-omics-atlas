@@ -30,20 +30,23 @@ Each step names the program to use. Complete them in order.
 ## Sunday: continue the harvest, index the sure cases
 
 6. **Terminal:** run `bash run/harvest_local.sh` again; it continues where it stopped (OpenAlex allowance resets at midnight UTC, 7 pm Eastern).
-7. **Terminal:** `python scripts/run_pipeline.py auto` to index high-confidence studies, then `python scripts/run_pipeline.py status` to see the totals. Commit and push: the site rebuilds automatically.
+7. **Terminal:** `python scripts/run_pipeline.py auto` to index high-confidence studies, `python scripts/run_pipeline.py ror` to link institutions, facilities and funders to ROR, then `python scripts/run_pipeline.py status` to see the totals. Before pushing, run `git pull --rebase origin main` (GitHub has changes your computer does not), then commit and push: the site rebuilds automatically.
 
 ## Following week: finish and review
 
 8. Day 3 of the harvest if needed (same command). Triage the spreadsheets for West Africa first (`docs/harvesting.md`).
 9. Make one test deposit of each kind (public and embargoed) in a second private repository, `aoa-test`, created from the same package with steps 1, 3 and 4. Test IDs then never enter the real ledger, which is permanent. Then ask one colleague to review the six seed records and a sample of auto-indexed records.
+9a. **Accuracy study** (`docs/accuracy.md`): `python scripts/evaluate.py sample --n 200`, check the sheet against the articles (ideally with a second person), then `python scripts/evaluate.py score ...`. The result appears on the website and in the report.
+9b. **Ethics fields on the six seed records:** add the `ethics` block to each from its article's ethics statement (curation guide, "Ethics and permits").
+9c. **People:** send the advisory board invitations (`docs/advisory-board-invitation.md`) and ask a francophone colleague to review the French pages (`docs/translation.md`).
 10. Set up the embargo keys (`private-intake/README.md`) and the Zenodo community (`docs/zenodo-community.md`).
 
 ## Launch (target: mid-December, before 31 December at the latest)
 
 11. **Browser:** make the repository public. Settings > Pages > Source: GitHub Actions. Settings > Secrets and variables > Actions > Variables: add `AOA_GITHUB_HARVEST` = `on`, so the continual harvest runs on GitHub from now on. Then complete the launch-day items in `docs/security.md` (branch ruleset; secret scanning and push protection). Check: the site opens at the Pages address, and the `harvest` workflow can be started by hand.
-12. **Text editor:** remove the word `beta` from the header of `site/index.html`, `site/deposit.html` and `site/facilities.html` (the `<span>beta</span>` after the name).
+12. **Text editor:** remove the word `beta` from the header of `site/index.html`, `site/deposit.html` and `site/facilities.html` (the `<span>beta</span>` after the name), and delete the line `"stage": "beta",` from `atlas.config.json` (it labels the report page).
 13. **Browser, zenodo.org:** connect the repository. In `CITATION.cff` set `version: "1.0.0"` and `date-released`, commit, then create release `v1.0.0` on GitHub. Check: Zenodo shows a DOI. Add it to `CITATION.cff` as a line `doi: "10.5281/zenodo.<number>"` (use the concept DOI, which always resolves to the latest release) and the record number as `zenodo_record` in `atlas.config.json`. Commit: the citation text on the website and on every record page updates itself.
-14. Register the `aoa` prefix with Bioregistry (`docs/adoption.md`); post the preprint; announce.
+14. **Browser:** register the Atlas where funders, journals and search engines look (`docs/adoption.md`, section 2): Bioregistry and identifiers.org (the `aoa` prefix), FAIRsharing, re3data, and Google Search Console (submit `sitemap.xml`). Then publish the launch report and announce.
 
 ## After launch: the search keeps running
 

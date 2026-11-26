@@ -10,6 +10,20 @@
   const URL_LIMIT = 7000;
 
   const LABELS = {
+    approval: { approved: "Approved by one or more ethics or animal-care committees", not_required: "Not required (no human participants, no vertebrate animals, or only public data)" },
+    consent: {
+      individual: "Individual informed consent", community_and_individual: "Community or group consent in addition to individual consent",
+      waived: "Consent waived by the committee", not_applicable: "No human participants",
+    },
+    benefit: {
+      permits_held: "Yes, and permits were obtained", no_permit_required: "Yes, and no permit was required",
+      not_applicable: "No, the study used no such material",
+    },
+    permit: {
+      nagoya_ircc: "Internationally recognised certificate of compliance (Nagoya Protocol)", national_abs_permit: "National access and benefit-sharing permit",
+      research_or_collection_permit: "Research or collection permit", export_or_import_permit: "Export or import permit",
+      material_transfer_agreement: "Material transfer agreement", other: "Other",
+    },
     stage: {
       published: "Published (it has a DOI)",
       accepted: "Accepted, not yet published",
@@ -336,7 +350,29 @@
       repeater("funders", fund.funders || [], (f) => el("div", { class: "inline" },
         field("Funder", input("fund_name", f.name, { placeholder: "For example TETFund, Wellcome, NIH" })), field("Funder country", countrySelect("fund_country", f.country))), { addLabel: "Add a funder" }),
     );
-    // 8. more
+    // 8. ethics and permits
+    const eth = d.ethics || {};
+    const s8e = $("#sec-ethics");
+    s8e.replaceChildren(s8e.firstElementChild);
+    s8e.append(
+      el("p", { class: "help", text: "As stated in the article or protocol. These answers show whether approval was given in the country where samples were collected, and whether benefit-sharing rules were followed." }),
+      field("Ethics approval", radios("eth_approval", Object.entries(LABELS.approval), eth.approval), { req: true }),
+      el("div", { id: "approvals-box", hidden: eth.approval === "approved" ? null : true },
+        repeater("approvals", eth.approvals || [], (a) => el("div", { class: "inline" },
+          field("Committee or board", input("appr_body", a.body, { placeholder: "For example UI/UCH Ethics Committee" })),
+          field("Country", countrySelect("appr_country", a.country)),
+          field("Approval number (optional)", input("appr_ref", a.reference, { maxlength: 120 }))), { addLabel: "Add a committee" })),
+      field("Consent of human participants", radios("eth_consent", Object.entries(LABELS.consent), eth.consent), { req: true }),
+      field("Did the study use plants, animals, microbes or other non-human biological material collected in a country?",
+        radios("eth_benefit", Object.entries(LABELS.benefit), eth.benefit_sharing), { req: true,
+          help: "This covers access and benefit-sharing under the Nagoya Protocol and national law, and collection or export permits." }),
+      el("div", { id: "permits-box", hidden: eth.benefit_sharing === "permits_held" ? null : true },
+        repeater("permits", eth.permits || [], (x) => el("div", { class: "inline" },
+          field("Kind of permit", select("permit_kind", Object.entries(LABELS.permit), x.kind)),
+          field("Issuing country", countrySelect("permit_country", x.country)),
+          field("Reference (optional)", input("permit_ref", x.reference, { maxlength: 120 }))), { addLabel: "Add a permit" })),
+    );
+    // 9. more
     const s8m = $("#sec-more");
     s8m.replaceChildren(s8m.firstElementChild);
     const REL = [["preprint", "Preprint"], ["protocol", "Protocol"], ["code", "Code or software"], ["dataset", "Another dataset"],
@@ -344,7 +380,7 @@
     const info = textarea("additional_information", d.additional_information, { rows: 6, maxlength: 3000 });
     const counter = el("p", { class: "help", id: "info-count" });
     s8m.append(
-      el("p", { class: "help", text: "Optional. Use this section for anything the questions above did not ask: what is new about the work, community or patient involvement, training and capacity built, local partners, ethics, limitations, or follow-up studies. Everything here is shown on the record page and is searchable." }),
+      el("p", { class: "help", text: "Optional. Use this section for anything the questions above did not ask: what is new about the work, community or patient involvement, training and capacity built, local partners, limitations, or follow-up studies. Everything here is shown on the record page and is searchable." }),
       field("Keywords", input("keywords", (d.keywords || []).join(", "), { placeholder: "For example: sickle cell disease, Yoruba cohort, HILIC, biomarker" }), { help: "Separate with commas. Up to 15." }),
       field("Additional information", el("div", {}, info, counter)),
       el("h4", { text: "Related outputs" }),
@@ -353,7 +389,7 @@
         field("DOI or link", input("rel_id", x.identifier, { placeholder: "10.xxxx/… or https://…", spellcheck: "false" })),
         field("Note (optional)", input("rel_note", x.note, { maxlength: 200 }))), { addLabel: "Add a related output" }),
     );
-    // 8. visibility
+    // 10. visibility
     const s8 = $("#sec-visibility");
     s8.replaceChildren(s8.firstElementChild);
     const min = new Date(today.getTime() + 86400000).toISOString().slice(0, 10);
@@ -364,7 +400,7 @@
       el("div", { class: "other-box", hidden: d.embargo_until ? null : true, id: "embargo-box" },
         field("Embargo until", input("embargo_until", d.embargo_until, { type: "date", min, max }), { help: "At most three years from today." })),
     );
-    // 9. declarations
+    // 11. declarations
     const decl = d.declarations || {};
     const s9 = $("#sec-decl");
     s9.replaceChildren(s9.firstElementChild);
@@ -413,6 +449,13 @@
       funding: {
         none: !!$('[name="fund_none"]', form).checked,
         funders: rows("funders").map((r) => ({ name: val(r, "fund_name"), country: val(r, "fund_country") })).filter((f) => f.name || f.country),
+      },
+      ethics: {
+        approval: radioVal(form, "eth_approval"),
+        approvals: rows("approvals").map((r) => ({ body: val(r, "appr_body"), country: val(r, "appr_country"), reference: val(r, "appr_ref") })).filter((a) => a.body || a.country),
+        consent: radioVal(form, "eth_consent"),
+        benefit_sharing: radioVal(form, "eth_benefit"),
+        permits: rows("permits").map((r) => ({ kind: val(r, "permit_kind"), country: val(r, "permit_country"), reference: val(r, "permit_ref") })).filter((x) => x.kind || x.country),
       },
       keywords: [...new Set(val(form, "keywords").split(/[,;\n]/).map((k) => k.trim()).filter((k) => k.length >= 2))].slice(0, 15),
       additional_information: val(form, "additional_information"),
@@ -490,6 +533,16 @@
         need(days <= MAX_EMBARGO_DAYS, "sec-visibility", "Embargo: at most three years from today.");
       }
     }
+    need(!!d.ethics.approval, "sec-ethics", "Ethics: say whether a committee approved the study.");
+    if (d.ethics.approval === "approved") {
+      need(d.ethics.approvals.some((a) => a.body && iso.has(a.country)), "sec-ethics", "Ethics: name at least one committee and its country.");
+      d.ethics.approvals.forEach((a) => need(!!a.body && iso.has(a.country), "sec-ethics", `Ethics committee '${a.body || "unnamed"}': give its name and country.`));
+    }
+    need(!!d.ethics.consent, "sec-ethics", "Ethics: choose the kind of consent, or 'No human participants'.");
+    need(!!d.ethics.benefit_sharing, "sec-ethics", "Permits: say whether non-human biological material was collected.");
+    if (d.ethics.benefit_sharing === "permits_held") {
+      need(d.ethics.permits.some((x) => x.kind && iso.has(x.country)), "sec-ethics", "Permits: list at least one permit and the country that issued it.");
+    }
     need(d.additional_information.length <= 3000, "sec-more", "Additional information: keep it under 3,000 characters.");
     d.related.forEach((x) => need(!!x.relation, "sec-more", `Related output ${x.identifier}: choose what kind of output it is.`));
     need(d.declarations.author && d.declarations.accurate && d.declarations.license, "sec-decl", "Declarations: tick all three boxes.");
@@ -532,7 +585,20 @@
     }
     return o;
   }
+  /* Every control needs an accessible name: controls inside a repeated row or a wrapper take the
+     text of their question as their label for screen readers. */
+  function nameControls() {
+    $$("#deposit-form input:not([type=hidden]), #deposit-form select, #deposit-form textarea").forEach((n) => {
+      if ((n.labels && n.labels.length) || n.getAttribute("aria-label")) return;
+      const f = n.closest(".field");
+      const lab = f && $(":scope > label", f);
+      const t = lab ? lab.textContent.replace(/\s*\*\s*$/, "").trim() : (n.placeholder || "");
+      if (t) n.setAttribute("aria-label", t);
+    });
+  }
+
   function changed(initial = false) {
+    nameControls();
     const d = collect();
     const errs = check(d);
     const out = clean(d);
@@ -642,6 +708,8 @@
       }
       if (t.name === "dep_repo") $(".other-box", t.closest(".rep-row")).hidden = t.value !== "other";
       if (t.name === "visibility") $("#embargo-box").hidden = t.value !== "embargo";
+      if (t.name === "eth_approval") $("#approvals-box").hidden = t.value !== "approved";
+      if (t.name === "eth_benefit") $("#permits-box").hidden = t.value !== "permits_held";
       if (t.name === "has_material") $("#material-box").hidden = !t.checked;
       if (t.name === "fund_none" && t.checked) rows("funders").forEach((r) => { $$("input,select", r).forEach((n) => { n.value = ""; }); });
       changed();

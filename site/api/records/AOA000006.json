@@ -315,11 +315,39 @@
    "negative"
   ]
  },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Aix Marseille Université"
+  },
+  {
+   "role": "senior_author",
+   "name": "Aix Marseille Université"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Aix Marseille Université"
+  },
+  {
+   "role": "facility",
+   "name": "IMBE, Aix Marseille Université (UHPLC-Q-TOF)"
+  },
+  {
+   "role": "facility",
+   "name": "MALLABAR platform, Marseille (acknowledged)"
+  },
+  {
+   "role": "funder",
+   "name": "Mediterranean Institute of Marine and Terrestrial Biodiversity and Ecology (IMBE)"
+  }
+ ],
  "indicators": {
   "leadership": "external",
   "measurement": "abroad",
   "data_custody": "abroad",
-  "funding": "external"
+  "funding": "external",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
   "SEN"

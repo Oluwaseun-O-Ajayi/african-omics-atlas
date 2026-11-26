@@ -17,6 +17,7 @@
 </ol>
 <p><strong>Out of scope in version 1:</strong> reviews, meta-analyses, editorials, conference abstracts, preprints with no peer-reviewed version, and computational work that uses no omics data. Genomic studies listed in other African resources (for example through H3ABioNet) are welcome here too; the Atlas links to them rather than competing, and adds method details and the four ownership facts.</p>
 <p>When a preprint is later published, index the peer-reviewed version only.</p>
+<p><strong>Laboratory strains and colonies.</strong> The African-origin clause covers material that came from Africa for the study or a closely related programme: field-collected samples, recent isolates, collected seed or germplasm, and biobank samples with recorded African provenance. It does not cover established laboratory strains, colonies or cell lines that have been kept outside Africa for many generations, even when the species or the founding stock is African (for example inbred killifish or <em>Drosophila</em> lines, laboratory <em>Plasmodium falciparum</em> reference strains, or long-established cell lines). Such a study is in scope only through another condition: samples collected in Africa, or an African first, last or corresponding author. When the article does not say how recently the material left Africa, exclude it with reason R7 (laboratory strain) and note the strain name, so the decision can be reviewed.</p>
 <p><strong>Computational studies.</strong> Secondary analyses of existing omics data (reanalysis, pooled analysis, integration, modelling) are in scope when they meet condition 3. They use the platform <code>computational</code>, list the datasets reanalysed, and are left out of the measurement indicator because nothing new was measured.</p>
 <p><strong>No start date.</strong> Studies from any year are in scope. Work published before the "-omics" names existed (for example two-dimensional gel proteome maps or metabolic profiling of the 1970s to 1990s) is included when it meets conditions 1 to 3.</p>
 <h2>2. Identifiers and record status</h2>
@@ -96,6 +97,17 @@
 </ul>
 <h3>Funding</h3>
 <p>Record the countries of every funder named in the funding statement or acknowledgements. International organizations are recorded under the country of their headquarters, and the organization is named in <code>funders</code>. A study with no funding statement after full-text review is <code>not_stated</code>. A statement that the work received no funding is recorded as <code>countries: []</code>, evidence <code>stated</code>, note "no external funding"; it counts as African-funded only if the article says the work was supported by an African institution's own resources.</p>
+<h3>Organisations (ROR)</h3>
+<p>Institution, facility and funder names are recorded exactly as printed. The pipeline links each distinct name to the Research Organization Registry (ROR) and stores the match in <code>data/ror.json</code>; only ROR's own single best match is accepted, so some names stay unlinked rather than risk a wrong link. Counts by institution, facility or funder use the ROR name, so different spellings of one organisation are counted together. To correct a link, add a line to <code>data/ror_overrides.csv</code>: the name as printed and the correct ROR identifier (<code>https://ror.org/...</code>), or <code>none</code> to remove a wrong match. Overrides take effect at the next build.</p>
+<h3>Ethics and permits</h3>
+<p>Record what the ethics statement says; do not infer approval from silence.</p>
+<ul>
+<li><code>approval</code>: <code>approved</code> when a committee is named or approval is stated; list each committee in <code>approvals</code> with the country where it sits and the approval number if printed. <code>not_required</code> only when the article says approval was not needed, or the study has no human participants, no vertebrate animals and no identifiable data. <code>not_stated</code> when the full text has no ethics statement.</li>
+<li><code>consent</code>: <code>individual</code>, <code>community_and_individual</code> (the article describes community, chiefs', elders' or group consent in addition to individual consent), <code>waived</code> (the committee waived consent), <code>not_applicable</code> (no human participants) or <code>not_stated</code>.</li>
+<li><code>benefit_sharing</code> covers plants, animals, microbes and other non-human biological material collected in a country: <code>permits_held</code> (list each permit in <code>permits</code>: Nagoya Protocol certificate of compliance, national access and benefit-sharing permit, research or collection permit, export or import permit, material transfer agreement), <code>no_permit_required</code> (the article says so), <code>not_applicable</code> (no such material) or <code>not_stated</code>.</li>
+<li>A record without an <code>ethics</code> block is shown as "Not yet reviewed". Auto-indexed records start that way; add the block at verification.</li>
+</ul>
+<p>The build derives one descriptive indicator from these fields: whether approval was given in a country where samples were collected (<code>in_sample_country</code>), only elsewhere (<code>outside_sample_country</code>), approved with no sampling country recorded (<code>approved</code>), <code>not_required</code>, <code>not_stated</code> or <code>not_reviewed</code>. It is reported beside the four ownership indicators and is not part of the OSI.</p>
 <h3>Methods (assays)</h3>
 <p>Record one assay per analytical run type, following <code>schema/vocab/methods.json</code> (questions, allowed values, which platforms and omics types each field applies to, and PSI-MS accessions). Rules:</p>
 <ul>
@@ -105,7 +117,7 @@
 <li>Completeness (shown on each record) is the share of applicable checklist items filled. It measures reporting, not quality, and is never used in the indicators.</li>
 </ul>
 <h2>4. Ownership indicators</h2>
-<p><code>scripts/build.py</code> derives four indicators for every record. They are never typed by hand.</p>
+<p><code>scripts/build.py</code> derives four indicators for every record. They are never typed by hand. Two descriptive fields, ethics oversight and benefit-sharing (section 3), are derived the same way but are not part of the OSI.</p>
 <table>
 <thead>
 <tr>

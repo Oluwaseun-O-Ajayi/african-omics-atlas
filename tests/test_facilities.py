@@ -38,13 +38,13 @@ def run(tmp, d):
     f.write_text("### Registration file\n\n```json\n" + json.dumps(d) + "\n```\n", encoding="utf-8")
     out = tmp / "r.json"
     F.main(["--body-file", str(f), "--issue", "3", "--author", "ada", "--out", str(out), "--offline"])
-    return json.loads(out.read_text())
+    return json.loads(out.read_text(encoding="utf-8"))
 
 
 def test_register_link_and_update(sandbox):
     res = run(sandbox, GOOD)
     assert res["ok"] and res["created"] and res["id"] == "AOAF00001"
-    fac = yaml.safe_load((F.DIR / "AOAF00001.yaml").read_text())
+    fac = yaml.safe_load((F.DIR / "AOAF00001.yaml").read_text(encoding="utf-8"))
     assert fac["studies"] == ["AOA000002"]          # the rabies metabolomics study was measured there
     assert fac["instruments"][0]["count"] == 2
     assert fac["access_terms"]["students"] == "free" and fac["access_terms"]["industry"] == "commercial_rate"

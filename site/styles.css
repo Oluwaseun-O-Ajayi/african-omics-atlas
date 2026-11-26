@@ -298,3 +298,15 @@ table.terms td { font-weight: 600; }
   input, select, textarea { max-width: 100%; min-width: 0; }
 }
 code { overflow-wrap: anywhere; }
+/* Report page */
+.report h2 { margin-top: 36px; }
+.report .findings li { margin: 8px 0; }
+.rchart { width: 100%; max-width: 720px; height: auto; display: block; margin: 8px 0 4px; }
+.rchart .rlab { font: 13px var(--font); fill: var(--ink); }
+.rchart .rnum { font: 12px var(--font); fill: var(--ink-2); font-variant-numeric: tabular-nums; }
+.rchart .rgrid { stroke: var(--grid); stroke-width: 1; }
+.rlegend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--ink-2); margin: 4px 0; }
+.rlegend span { display: inline-flex; align-items: center; gap: 6px; }
+.rlegend i { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
+.table-wrap { overflow-x: auto; }
+.den { color: var(--ink-2); font-size: 12px; }

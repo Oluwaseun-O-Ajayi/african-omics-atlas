@@ -38,6 +38,8 @@ BASE = {
                 "additional_methods": "Custom solid-state nanopore, 10 kHz sampling"}],
     "data": {"status": "pending"},
     "funding": {"funders": [{"name": "Tertiary Education Trust Fund", "country": "NGA"}]},
+    "ethics": {"approval": "approved", "approvals": [{"body": "UI/UCH Ethics Committee", "country": "NGA", "reference": "UI/EC/21/0123"}],
+               "consent": "individual", "benefit_sharing": "not_applicable", "permits": []},
     "declarations": {"author": True, "accurate": True, "license": True},
 }
 
@@ -64,7 +66,7 @@ def run(tmp, d, *extra, fenced=True):
     f.write_text(f"### Deposit file\n\n```json\n{text}\n```\n" if fenced else text, encoding="utf-8")
     out = tmp / "result.json"
     intake.main(["--body-file", str(f), "--issue", "7", "--author", "ada", "--out", str(out), "--offline", *extra])
-    return json.loads(out.read_text())
+    return json.loads(out.read_text(encoding="utf-8"))
 
 
 def test_orcid_checksum():
@@ -169,17 +171,17 @@ def test_non_deposit_issue_is_rejected(sandbox):
     f.write_text("Hello, please add my paper", encoding="utf-8")
     out = sandbox / "r.json"
     intake.main(["--body-file", str(f), "--out", str(out), "--offline"])
-    assert not json.loads(out.read_text())["ok"]
+    assert not json.loads(out.read_text(encoding="utf-8"))["ok"]
 
 
 def test_issue_form_has_single_deposit_field():
-    form = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE/deposit.yml").read_text())
+    form = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE/deposit.yml").read_text(encoding="utf-8"))
     ids = [b["id"] for b in form["body"] if b["type"] != "markdown"]
     assert ids == ["deposit"], "the deposit page prefills ?deposit=…; keep the field id 'deposit'"
 
 
 def test_web_form_uses_same_format_and_vocab():
-    js = (ROOT / "site" / "deposit.js").read_text()
+    js = (ROOT / "site" / "deposit.js").read_text(encoding="utf-8")
     assert f'"{intake.FORMAT}"' in js
     for v in intake.DATA_STATUS:
         assert f"{v}:" in js, v
@@ -278,3 +280,15 @@ def test_computational_study_needs_no_facility(sandbox):
     assert res["ok"], res
     rec = lib.load_record(lib.STUDIES_DIR / f"{res['id']}.yaml")
     assert lib.measurement(rec, lib.african_iso3()) == "not_applicable"
+
+
+def test_ethics_and_permits(sandbox):
+    bad = run(sandbox, dep(ethics={"approval": "approved", "approvals": [], "consent": "", "benefit_sharing": "permits_held", "permits": []}))
+    assert not bad["ok"]
+    text = " ".join(bad["errors"])
+    assert "name at least one committee" in text and "kind of consent" in text and "list at least one permit" in text
+    assert run(sandbox, dep())["ok"]
+    rec = yaml.safe_load(sorted((sandbox / "data" / "studies").glob("AOA*.yaml"))[-1].read_text(encoding="utf-8"))
+    assert rec["ethics"]["approval"] == "approved"
+    assert rec["ethics"]["approvals"][0] == {"body": "UI/UCH Ethics Committee", "country": "NGA", "reference": "UI/EC/21/0123"}
+    assert rec["ethics"]["benefit_sharing"] == "not_applicable" and "permits" not in rec["ethics"]

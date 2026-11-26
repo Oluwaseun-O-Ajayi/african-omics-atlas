@@ -242,11 +242,47 @@
    "R"
   ]
  },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Covenant University"
+  },
+  {
+   "role": "senior_author",
+   "name": "Covenant University"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Covenant University"
+  },
+  {
+   "role": "funder",
+   "name": "US Department of Defense CDMRP Prostate Cancer Research Program (W81XWH2210972)"
+  },
+  {
+   "role": "funder",
+   "name": "US National Cancer Institute, NIH (P50CA116201 via Mayo Clinic Breast Cancer SPORE subaward)"
+  },
+  {
+   "role": "funder",
+   "name": "US National Human Genome Research Institute, NIH (5U01HG013442)"
+  },
+  {
+   "role": "funder",
+   "name": "Fogarty International Center and NCI, NIH (K43TW011942)"
+  },
+  {
+   "role": "funder",
+   "name": "African Centre for Translational Genomics (doctoral scholarship)"
+  }
+ ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "unknown",
   "data_custody": "abroad",
-  "funding": "mixed"
+  "funding": "mixed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
   "NGA"

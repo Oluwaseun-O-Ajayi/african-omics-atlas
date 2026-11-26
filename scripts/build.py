@@ -81,6 +81,10 @@ def flat_row(r: dict, ind: dict, countries: list[str]) -> dict:
         "ind_measurement": ind["measurement"],
         "ind_data_custody": ind["data_custody"],
         "ind_funding": ind["funding"],
+        "ethics_approval_countries": ";".join(dict.fromkeys(a["country"] for a in (r.get("ethics") or {}).get("approvals") or [])),
+        "ind_ethics": ind["ethics"],
+        "consent": (r.get("ethics") or {}).get("consent", ""),
+        "ind_benefit_sharing": ind["benefit_sharing"],
     }
 
 
@@ -120,7 +124,7 @@ def write_api(site_records: list[dict], generated: str):
         (api / "records" / f"{r['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
         index.append({"id": r["id"], "status": r["status"], "title": r.get("title"), "year": r.get("year"),
                       "doi": (r.get("identifiers") or {}).get("doi"), "url": f"records/{r['id']}.json"})
-    (api / "index.json").write_text(json.dumps({"generated": generated, "schema": "urn:african-omics-atlas:schema:study:1.2",
+    (api / "index.json").write_text(json.dumps({"generated": generated, "schema": f"urn:african-omics-atlas:schema:study:{lib.STUDY_SCHEMA_VERSION}",
                                                 "count": len(index), "records": index}, ensure_ascii=False, indent=1), encoding="utf-8")
     fields = ["record_id", "assay", "omics_type", "platform", "instrument_vendor", "instrument_model", "instrument_cv",
               "separation", "ionization", "polarity", "mass_analyzer", "ion_mobility", "acquisition", "quantification",
@@ -166,7 +170,54 @@ def absolutize_social(site: Path, base: str) -> None:
             p.write_text(t2, encoding="utf-8")
 
 
-DOC_PAGES = ["privacy", "curation-guide", "deposit-guide", "ownership-and-continuity", "critique", "sustainability", "security"]
+def catalog_jsonld(config: dict, summary: dict) -> dict:
+    """schema.org description of the Atlas as a whole, for Google Dataset Search and other indexes."""
+    base = (config.get("site_url") or "").rstrip("/")
+    name = config.get("name", "African Omics Atlas")
+    founder = {"@type": "Person", "name": "Oluwaseun O. Ajayi", "identifier": "https://orcid.org/0000-0003-0040-7217",
+               "sameAs": "https://orcid.org/0000-0003-0040-7217"}
+    cite = config.get("cite") or {}
+    t = summary["totals"]
+    dataset = {
+        "@type": "Dataset", "@id": f"{base}/#dataset" if base else "#dataset",
+        "name": f"{name}: catalog of omics studies involving Africa",
+        "description": (f"Curated catalog of {t['studies']} omics studies (proteomics, metabolomics, lipidomics, glycomics, genomics and related fields) "
+                        f"involving {t['countries']} African countries, recording who leads, measures, holds and funds each study, "
+                        "with ethics approval and benefit-sharing permits where stated. Each study has a permanent AOA identifier."),
+        "creator": founder, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True,
+        "keywords": ["omics", "Africa", "proteomics", "metabolomics", "lipidomics", "glycomics", "genomics", "research equity", "data sovereignty"],
+        "spatialCoverage": {"@type": "Place", "name": "Africa"},
+        "dateModified": summary["generated"], "inLanguage": "en",
+        "citation": cite.get("atlas", ""),
+    }
+    if base:
+        dataset["url"] = f"{base}/"
+        dataset["distribution"] = [
+            {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{base}/data/atlas-studies.csv"},
+            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base}/api/index.json"},
+        ]
+    if cite.get("version"):
+        dataset["version"] = cite["version"]
+    if cite.get("doi"):
+        dataset["identifier"] = f"https://doi.org/{cite['doi']}"
+    catalog = {"@type": "DataCatalog", "name": name, "creator": founder, "dataset": {"@id": dataset["@id"]},
+               "license": dataset["license"], **({"url": f"{base}/"} if base else {})}
+    dataset["includedInDataCatalog"] = {"@type": "DataCatalog", "name": name}
+    return {"@context": "https://schema.org", "@graph": [catalog, dataset]}
+
+
+def write_catalog_jsonld(site: Path, config: dict, summary: dict) -> None:
+    import re as _re
+    p = site / "index.html"
+    t = p.read_text(encoding="utf-8")
+    ld = json.dumps(catalog_jsonld(config, summary), ensure_ascii=False).replace("</", "<\\/")
+    t2 = _re.sub(r'<script type="application/ld\+json" id="catalog-ld">.*?</script>',
+                 lambda m: f'<script type="application/ld+json" id="catalog-ld">{ld}</script>', t, flags=_re.S)
+    if t2 != t:
+        p.write_text(t2, encoding="utf-8")
+
+
+DOC_PAGES = ["accuracy", "translation", "governance", "contributor-terms", "privacy", "curation-guide", "deposit-guide", "ownership-and-continuity", "critique", "sustainability", "security"]
 
 
 def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
@@ -205,7 +256,7 @@ def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
 
 def main() -> int:
     validate = subprocess.run([sys.executable, str(lib.ROOT / "scripts" / "validate.py")],
-                              capture_output=True, text=True)
+                              capture_output=True, text=True, encoding="utf-8", errors="replace")
     if validate.returncode != 0:
         print(validate.stdout)
         print("Build stopped: fix the validation errors above first.")
@@ -222,6 +273,9 @@ def main() -> int:
     rows, site_records = [], []
     groups = defaultdict(list)
     modified = git_dates()
+    from pipeline import ror
+    ror_cache, ror_overrides = ror.load_cache(), ror.load_overrides()
+    org_counts = defaultdict(lambda: defaultdict(set))  # role group -> ROR id -> study ids
 
     def enrich(r):
         r = dict(r)
@@ -230,6 +284,7 @@ def main() -> int:
             r["provenance"] = {**r["provenance"], "last_modified": modified[r["id"]]}
         r["completeness"] = methods.completeness(r) if r.get("status") != "withdrawn" and not r.get("embargo") else None
         r["facets"] = methods.facets(r)
+        r["organisations"] = ror.organisations(r, ror_cache, ror_overrides)
         return r
 
     for r in other_records:
@@ -240,8 +295,18 @@ def main() -> int:
         countries = attributed_countries(r, africa)
         row = flat_row(r, ind, countries)
         row["completeness_percent"] = methods.completeness(r)["percent"]
+        site = {**enrich(r), "indicators": ind, "atlas_countries": countries}
+        orgs = site["organisations"]
+        for role in ("first_author", "senior_author"):
+            row[f"{role}_ror"] = next((o.get("ror", "") for o in orgs if o["role"] == role), "")
+        row["facility_rors"] = ";".join(dict.fromkeys(o["ror"] for o in orgs if o["role"] == "facility" and o.get("ror")))
+        row["funder_rors"] = ";".join(dict.fromkeys(o["ror"] for o in orgs if o["role"] == "funder" and o.get("ror")))
+        for o in orgs:
+            if o.get("ror"):
+                grp = {"first_author": "leading", "senior_author": "leading", "corresponding_author": "leading"}.get(o["role"], o["role"])
+                org_counts[grp][(o["ror"], o.get("ror_name") or o["name"], o.get("ror_country", ""))].add(r["id"])
         rows.append(row)
-        site_records.append({**enrich(r), "indicators": ind, "atlas_countries": countries})
+        site_records.append(site)
         groups[("all", "all")].append(ind)
         groups[("status", r["status"])].append(ind)
         # How the record arrived, so author-declared values can be compared with curated ones.
@@ -271,7 +336,14 @@ def main() -> int:
                           "indexed": sum(1 for r in records if r["status"] == "indexed"),
                           "countries": len({c for row in rows for c in row["atlas_countries"].split(";") if c})},
                "groups": {},
-               "reach": __import__("metrics").latest()}
+               "organisations": {grp: [{"ror": k[0], "name": k[1], "country": k[2], "studies": len(v)}
+                                       for k, v in sorted(d.items(), key=lambda kv: (-len(kv[1]), kv[0][1]))[:100]]
+                                 for grp, d in sorted(org_counts.items())},
+               "ror_linked": {"names": sum(1 for r in site_records for o in r.get("organisations") or []),
+                              "linked": sum(1 for r in site_records for o in r.get("organisations") or [] if o.get("ror"))},
+               "reach": __import__("metrics").latest(),
+               "accuracy": json.loads((lib.ROOT / "data" / "accuracy.json").read_text(encoding="utf-8"))
+               if (lib.ROOT / "data" / "accuracy.json").exists() else {}}
     for (kind, key), inds in sorted(groups.items()):
         summary["groups"].setdefault(kind, {})[key] = lib.osi(inds)
 
@@ -308,6 +380,7 @@ def main() -> int:
     (lib.ROOT / "site" / "docs").mkdir(exist_ok=True)
     shutil.copy(lib.ROOT / "docs" / "curation-guide.md", lib.ROOT / "site" / "docs" / "curation-guide.md")
     absolutize_social(lib.ROOT / "site", (config.get("site_url") or "").rstrip("/"))
+    write_catalog_jsonld(lib.ROOT / "site", config, summary)
     # Facility registry: linked studies are recomputed at every build, so new studies attach themselves.
     import facilities as fac_mod
     facs = [f for f in fac_mod.load_all() if f.get("status") != "withdrawn"]
@@ -328,6 +401,8 @@ def main() -> int:
     # World country list for the deposit form (people, facilities and funders can be anywhere).
     with open(SITE_DATA / "world.json", "w", encoding="utf-8") as fh:
         json.dump(sorted(({"iso3": k, "name": v} for k, v in names.items()), key=lambda x: x["name"]), fh, ensure_ascii=False)
+    import report
+    report.write_report(lib.ROOT / "site", site_records, summary, config, names)
     pages.write_pages(lib.ROOT / "site", site_records, config.get("site_url", ""),
                       config.get("name", "African Omics Atlas"), names, summary["generated"])
 

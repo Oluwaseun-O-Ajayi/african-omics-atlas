@@ -17,6 +17,8 @@ A study is **in scope** when all three conditions hold.
 
 When a preprint is later published, index the peer-reviewed version only.
 
+**Laboratory strains and colonies.** The African-origin clause covers material that came from Africa for the study or a closely related programme: field-collected samples, recent isolates, collected seed or germplasm, and biobank samples with recorded African provenance. It does not cover established laboratory strains, colonies or cell lines that have been kept outside Africa for many generations, even when the species or the founding stock is African (for example inbred killifish or *Drosophila* lines, laboratory *Plasmodium falciparum* reference strains, or long-established cell lines). Such a study is in scope only through another condition: samples collected in Africa, or an African first, last or corresponding author. When the article does not say how recently the material left Africa, exclude it with reason R7 (laboratory strain) and note the strain name, so the decision can be reviewed.
+
 **Computational studies.** Secondary analyses of existing omics data (reanalysis, pooled analysis, integration, modelling) are in scope when they meet condition 3. They use the platform `computational`, list the datasets reanalysed, and are left out of the measurement indicator because nothing new was measured.
 
 **No start date.** Studies from any year are in scope. Work published before the "-omics" names existed (for example two-dimensional gel proteome maps or metabolic profiling of the 1970s to 1990s) is included when it meets conditions 1 to 3.
@@ -89,6 +91,21 @@ This is the country where the omics instrument that produced the data is located
 
 Record the countries of every funder named in the funding statement or acknowledgements. International organizations are recorded under the country of their headquarters, and the organization is named in `funders`. A study with no funding statement after full-text review is `not_stated`. A statement that the work received no funding is recorded as `countries: []`, evidence `stated`, note "no external funding"; it counts as African-funded only if the article says the work was supported by an African institution's own resources.
 
+### Organisations (ROR)
+
+Institution, facility and funder names are recorded exactly as printed. The pipeline links each distinct name to the Research Organization Registry (ROR) and stores the match in `data/ror.json`; only ROR's own single best match is accepted, so some names stay unlinked rather than risk a wrong link. Counts by institution, facility or funder use the ROR name, so different spellings of one organisation are counted together. To correct a link, add a line to `data/ror_overrides.csv`: the name as printed and the correct ROR identifier (`https://ror.org/...`), or `none` to remove a wrong match. Overrides take effect at the next build.
+
+### Ethics and permits
+
+Record what the ethics statement says; do not infer approval from silence.
+
+- `approval`: `approved` when a committee is named or approval is stated; list each committee in `approvals` with the country where it sits and the approval number if printed. `not_required` only when the article says approval was not needed, or the study has no human participants, no vertebrate animals and no identifiable data. `not_stated` when the full text has no ethics statement.
+- `consent`: `individual`, `community_and_individual` (the article describes community, chiefs', elders' or group consent in addition to individual consent), `waived` (the committee waived consent), `not_applicable` (no human participants) or `not_stated`.
+- `benefit_sharing` covers plants, animals, microbes and other non-human biological material collected in a country: `permits_held` (list each permit in `permits`: Nagoya Protocol certificate of compliance, national access and benefit-sharing permit, research or collection permit, export or import permit, material transfer agreement), `no_permit_required` (the article says so), `not_applicable` (no such material) or `not_stated`.
+- A record without an `ethics` block is shown as "Not yet reviewed". Auto-indexed records start that way; add the block at verification.
+
+The build derives one descriptive indicator from these fields: whether approval was given in a country where samples were collected (`in_sample_country`), only elsewhere (`outside_sample_country`), approved with no sampling country recorded (`approved`), `not_required`, `not_stated` or `not_reviewed`. It is reported beside the four ownership indicators and is not part of the OSI.
+
 ### Methods (assays)
 
 Record one assay per analytical run type, following `schema/vocab/methods.json` (questions, allowed values, which platforms and omics types each field applies to, and PSI-MS accessions). Rules:
@@ -100,7 +117,7 @@ Record one assay per analytical run type, following `schema/vocab/methods.json` 
 
 ## 4. Ownership indicators
 
-`scripts/build.py` derives four indicators for every record. They are never typed by hand.
+`scripts/build.py` derives four indicators for every record. They are never typed by hand. Two descriptive fields, ethics oversight and benefit-sharing (section 3), are derived the same way but are not part of the OSI.
 
 | Dimension | Positive | Partial | Negative | Not assessed |
 |---|---|---|---|---|

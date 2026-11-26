@@ -35,7 +35,7 @@ def release(private_dir: Path, now_ids: set[str], today: dt.date) -> list[str]:
             print(f"{rec['id']}: no public stub found; skipped")
             continue
         lib.dump_record(public, target)
-        v = subprocess.run([sys.executable, str(lib.ROOT / "scripts/validate.py"), str(target)], capture_output=True, text=True)
+        v = subprocess.run([sys.executable, str(lib.ROOT / "scripts/validate.py"), str(target)], capture_output=True, text=True, encoding="utf-8", errors="replace")
         if v.returncode != 0:
             print(v.stdout)
             raise SystemExit(f"{rec['id']}: released record failed validation; nothing else changed")

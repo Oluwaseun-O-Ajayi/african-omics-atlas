@@ -281,11 +281,47 @@
    "other"
   ]
  },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Epicentre"
+  },
+  {
+   "role": "senior_author",
+   "name": "Ghent University"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Ghent University"
+  },
+  {
+   "role": "facility",
+   "name": "Ghent University (proteomics and metabolomics, inferred from author affiliations)"
+  },
+  {
+   "role": "facility",
+   "name": "University of Cambridge MRC laboratories (lipidomics, inferred from author affiliations)"
+  },
+  {
+   "role": "funder",
+   "name": "Médecins Sans Frontières International Innovation Fund"
+  },
+  {
+   "role": "funder",
+   "name": "Research Foundation Flanders (FWO) (3E020617, 31501220)"
+  },
+  {
+   "role": "funder",
+   "name": "Ghent University Global Minds Fund"
+  }
+ ],
  "indicators": {
   "leadership": "external",
   "measurement": "abroad",
   "data_custody": "not_deposited",
-  "funding": "external"
+  "funding": "external",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
   "NER"
