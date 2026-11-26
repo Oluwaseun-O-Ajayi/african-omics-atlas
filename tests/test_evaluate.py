@@ -51,3 +51,10 @@ def test_sample_sheet_is_reproducible(tmp_path, monkeypatch):
         ids.append([r["id"] for r in rows])
         assert rows[0]["link"].startswith("https://doi.org/") and rows[0]["atlas_senior_author_country"] == "GBR"
     assert ids[0] == ids[1] and len(ids[0]) == 10
+
+
+def test_score_refuses_an_empty_sheet(tmp_path, monkeypatch):
+    sheet = tmp_path / "s.csv"
+    sheet.write_text("id,ok_in_scope\nAOA000007,\n", encoding="utf-8")
+    monkeypatch.setattr(ev, "ACCURACY", tmp_path / "accuracy.json")
+    assert ev.main(["score", str(sheet)]) == 1 and not (tmp_path / "accuracy.json").exists()

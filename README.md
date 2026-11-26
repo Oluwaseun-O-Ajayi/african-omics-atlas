@@ -26,7 +26,7 @@ Founded by Oluwaseun O. Ajayi. See [`NOTICE`](NOTICE) and [`docs/ownership-and-c
 | Route | Who | Person needed? | Result |
 |---|---|---|---|
 | **Deposit form** (website page `deposit.html`, submitted as a GitHub issue; embargoed deposits are encrypted in the browser) | Authors, before or after publication; dataset-only deposits too | No: answers are checked, an ID is minted, the record and page are published, and the depositor gets a reply, automatically | `registered` (unpublished) or `indexed` |
-| **Harvesting pipeline** | OpenAlex, Europe PMC, PubMed, DataCite, MetaboLights, PRIDE, BioStudies and Metabolomics Workbench, 1900 to today, with method details text-mined from abstracts and open-access Methods sections | No for high-confidence studies (`auto-indexed`); yes for borderline ones (spreadsheet triage) | `indexed` |
+| **Harvesting pipeline** | OpenAlex, Europe PMC, PubMed, DataCite, MetaboLights, PRIDE, BioStudies, Metabolomics Workbench, ProteomeXchange and ENA/SRA, 1900 to today, with method details text-mined from abstracts and open-access Methods sections | No for high-confidence studies (`auto-indexed`); yes for borderline ones (spreadsheet triage) | `indexed` |
 | **Curators** | Country curators | Yes | `verified` |
 
 Every included study gets a permanent AOA identifier (`AOA000123`) with its own page, minted through the append-only ledger `data/ids.csv`. Identifiers are never reused; withdrawn records stay as tombstones. Registered studies are linked to their DOI automatically once published.

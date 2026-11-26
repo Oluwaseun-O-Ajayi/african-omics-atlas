@@ -134,6 +134,10 @@ def score_rows(rows: list[dict]) -> dict:
 def cmd_score(a) -> int:
     rows = read_sheet(a.sheet)
     fields = score_rows(rows)
+    checked = sum(1 for r in rows if any(_yes_no(r.get(f, "")) for f, _, _ in FIELDS))
+    if not checked:
+        print(f"No answers yet in {a.sheet}: fill the ok_ columns with yes or no, save as CSV, then score again. Nothing was saved.")
+        return 1
     result = {"date": dt.date.today().isoformat(), "sample_size": len(rows), "seed": a.seed, "fields": fields}
     if a.second:
         other = {r["id"]: r for r in read_sheet(a.second)}
@@ -142,7 +146,7 @@ def cmd_score(a) -> int:
     acc = json.loads(ACCURACY.read_text(encoding="utf-8")) if ACCURACY.exists() else {}
     acc["precision"] = result
     ACCURACY.write_text(json.dumps(acc, indent=1) + "\n", encoding="utf-8")
-    print(f"Precision of automatic indexing ({len(rows)} records checked):")
+    print(f"Precision of automatic indexing ({checked} of {len(rows)} sampled records checked so far):")
     for k, v in fields.items():
         if v["assessed"]:
             print(f"  {v['label']}: {v['correct']}/{v['assessed']} = {100 * v['rate']:.1f}% "

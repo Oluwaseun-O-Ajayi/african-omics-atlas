@@ -12,10 +12,14 @@ The pipeline searches six sources, merges what they find into one candidate per 
 | **DataCite** | Datasets, theses, reports and preprints registered with DOIs by Zenodo, Figshare, Dryad, Mendeley Data and university repositories, including African universities, matched by creator affiliation, place or description. |
 | **Repositories** (EBI Search: MetaboLights, PRIDE, BioStudies) | Public datasets with African samples, including ones never linked to a paper. |
 | **Metabolomics Workbench** | Studies whose title or depositing institute names an African country. |
+| **ProteomeXchange** (ProteomeCentral: PRIDE, MassIVE, jPOST, iProX, PeptideAtlas, Panorama Public) | Proteomics datasets naming an African country in title, keywords or species, with the linked article's DOI when there is one, so dataset and article merge into one candidate. |
+| **ENA** (European Nucleotide Archive, which mirrors NCBI SRA and DDBJ) | Sequencing studies whose samples record an African collection country: genomics, transcriptomics and metagenomics, with instrument model and, when the submitter gave it, the sequencing location (where the measurement was made). Searched from 2005. |
 
 Search terms cover English, French and Portuguese (for example *métabolomique*, *protéomique*, *metabolômica*), and country names include French and Portuguese forms and demonyms. Names that are substrings of others (Niger in Nigeria, Guinea in Guinea-Bissau, Sudan in South Sudan) are handled by guarded patterns. There is no start year: the default backfill begins in 1900. Years before 1990 are searched by decade, 1990 to 2009 in five-year windows, and later years one at a time. Searches for years before 2005 add the wording used before the "-omics" names were common (for example *two-dimensional gel electrophoresis*, *peptide mass fingerprinting*, *organic acid profiling*, *pyrolysis mass spectrometry*), so early African work is found. A PubMed window with more results than one query can return is split in halves automatically until every result is retrieved.
 
 Indexing coverage before about 1990 is thinner in every bibliographic database, and some early articles have no abstract online. Those studies enter through author deposits, curator additions and the correction form, which accept any year.
+
+To search only some sources, name them: `python scripts/run_pipeline.py harvest --sources proteomexchange,ena`.
 
 ## Known limits
 
