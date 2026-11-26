@@ -3,5 +3,5 @@ jsonschema>=4.20
 pycountry>=23.12
 requests>=2.31
 pytest>=8.0
-cryptography>=42
+cryptography>=50.0.2
 markdown>=3.5
