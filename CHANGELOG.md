@@ -12,6 +12,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 - **Discoverability:** schema.org DataCatalog and Dataset markup for the Atlas as a whole; main pages and guides in the sitemap; re3data, FAIRsharing and Search Console in the launch steps.
 - **Governance:** scientific advisory board terms of reference and invitation template; draft contributor terms for counsel; data-protection basis (Nigeria Data Protection Act 2023) in the privacy notice.
 - **Scope:** established laboratory strains, colonies and cell lines kept outside Africa are out of scope unless another African condition holds (exclusion code R7). Auto-indexing now also considers candidates already written to triage sheets.
+- **New sources:** ProteomeXchange (all member repositories) and ENA (with NCBI SRA and DDBJ), both in the harvest check; a search that fails is not marked done, so the next run repeats it. Empty responses from a service no longer stop the harvest.
+- **Accuracy scoring** refuses an unfilled sheet instead of saving an empty result.
 - **Tests:** run on a fixed copy of the six seed records, so they pass however large the catalog grows, and skip the candidate database, so they take seconds.
 - **Triage by priority:** `export --undecided --min-score 50 --max-score 70` re-sheets every undecided candidate across all harvests in one score-ordered set (earlier sheets move to `candidates/sheets/old/`).
 - **Country matching:** "guinea pig", "guinea fowl", "Guinea worm" and the Sudan lipid stains no longer count as mentions of Guinea or Sudan; before auto-indexing, Guinea, Sudan and Niger matches stored by earlier harvests are re-checked against the title, so such studies go to a person instead.

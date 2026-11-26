@@ -17,7 +17,8 @@ ROOT = Path(__file__).resolve().parents[2]
 CACHE = Path(os.environ.get("AOA_CACHE_DIR", ROOT / ".cache" / "http"))
 MIN_INTERVAL = {"api.openalex.org": 0.12, "www.ebi.ac.uk": 0.12, "eutils.ncbi.nlm.nih.gov": 0.35,
                 "api.datacite.org": 0.25, "www.metabolomicsworkbench.org": 0.5,
-                "api.ror.org": 0.2}
+                "api.ror.org": 0.2,
+                "proteomecentral.proteomexchange.org": 0.5}
 
 
 class HttpError(RuntimeError):
@@ -79,7 +80,10 @@ class Client:
                 return None
             if resp.status_code >= 400:
                 raise HttpError(f"{resp.status_code} from {url}: {resp.text[:200]}")
-            body = resp.json() if kind == "json" else resp.text
+            if resp.status_code == 204 or not resp.content.strip():
+                body = None  # some services answer an empty search with no body at all
+            else:
+                body = resp.json() if kind == "json" else resp.text
             self.stats["network"] += 1
             if self.cache:
                 path.parent.mkdir(parents=True, exist_ok=True)
@@ -95,7 +99,9 @@ def check_connectivity(hosts=("https://api.openalex.org/works?per-page=1",
                               "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=proteomics&format=json&pageSize=1",
                               "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/einfo.fcgi?retmode=json",
                               "https://api.datacite.org/dois?page[size]=1",
-                              "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000001/summary")) -> dict:
+                              "https://www.metabolomicsworkbench.org/rest/study/study_id/ST000001/summary",
+                              "https://proteomecentral.proteomexchange.org/api/proxi/v0.1/datasets?resultType=compact&pageSize=1",
+                              "https://www.ebi.ac.uk/ena/portal/api/search?result=study&limit=1&format=json")) -> dict:
     import requests
     out = {}
     for url in hosts:

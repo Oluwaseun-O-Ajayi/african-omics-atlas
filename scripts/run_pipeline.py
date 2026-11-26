@@ -36,7 +36,8 @@ from pipeline import triage_sheets as TS  # noqa: E402
 from pipeline.http import Client, check_connectivity  # noqa: E402
 from pipeline.store import Store  # noqa: E402
 
-ALL_SOURCES = ("openalex", "europepmc", "pubmed", "datacite", "repositories", "metabolomics_workbench")
+ALL_SOURCES = ("openalex", "europepmc", "pubmed", "datacite", "repositories", "metabolomics_workbench",
+               "proteomexchange", "ena")
 
 
 def log(msg: str):
@@ -89,6 +90,10 @@ def cmd_harvest(a) -> int:
             gens = [S.datacite(client, ctx, countries)]
         elif source == "metabolomics_workbench":
             gens = [S.metabolomics_workbench(client, ctx, countries)]
+        elif source == "proteomexchange":
+            gens = [S.proteomexchange(client, ctx, countries)]
+        elif source == "ena":
+            gens = [S.ena(client, ctx, slices, countries)]
         else:
             log(f"unknown source {source}")
             return 1

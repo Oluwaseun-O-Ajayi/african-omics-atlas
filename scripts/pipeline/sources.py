@@ -9,10 +9,17 @@ Sources and what each adds:
                records without DOIs.
   repositories EBI Search over MetaboLights and PRIDE: datasets with African samples, including
                ones not yet linked to a paper (beta; field names are checked at run time).
+  proteomexchange  ProteomeCentral (all ProteomeXchange members: PRIDE, MassIVE, jPOST, iProX,
+               PeptideAtlas, Panorama Public): proteomics datasets naming an African country,
+               with the linked article's DOI when the dataset has one.
+  ena          European Nucleotide Archive, which mirrors NCBI SRA and DDBJ: sequencing studies with
+               samples whose recorded collection country is African (genomics, transcriptomics,
+               metagenomics), with platform and, where given, the sequencing location.
 """
 from __future__ import annotations
 
 import datetime as dt
+import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -21,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import harvest_openalex as oa  # noqa: E402
 from pipeline import terms as T  # noqa: E402
 from pipeline import methods_mine as MM  # noqa: E402
+from pipeline.http import HttpError  # noqa: E402
 
 
 def year_slices(start: int, end: int) -> list[tuple[int, int]]:
@@ -392,6 +400,130 @@ def metabolomics_workbench(client, ctx: dict, countries):
                                   "guesses": _guesses(f"{title} metabolomics {r.get('analysis_type') or ''} {r.get('species') or ''}", ctx),
                                   "flags": ["dataset"]})
         yield f"mwb:{c['iso3']}", "all", cands
+
+
+PROXI = "https://proteomecentral.proteomexchange.org/api/proxi/v0.1/datasets"
+_DOI = re.compile(r"10\.\d{4,9}/[^\s\"'<>]+")
+
+
+def article_dois(text: str) -> list[str]:
+    """Article DOIs in a ProteomeCentral 'publications' cell; dataset DOIs (10.6019/PXD...) are left out."""
+    out = []
+    for d in _DOI.findall(text or ""):
+        d = d.rstrip(".,;)").lower()
+        if not d.startswith("10.6019/") and d not in out:
+            out.append(d)
+    return out
+
+
+def proteomexchange(client, ctx: dict, countries, page_size: int = 500):
+    """ProteomeXchange datasets whose title, keywords or species name an African country."""
+    for c in countries:
+        seen, cands, failed = set(), [], False
+        for n in T.country_names(c["iso3"], c["name"]):
+            page_no = 1
+            while True:
+                try:
+                    page = client.get(PROXI, {"resultType": "compact", "pageSize": page_size, "pageNumber": page_no, "search": n})
+                except HttpError as exc:
+                    print(f"  proteomexchange {c['iso3']} '{n}': {exc}", flush=True)
+                    failed = True
+                    break
+                cols = (page or {}).get("datasets_title_list") or []
+                rows = (page or {}).get("datasets") or []
+                for row in rows:
+                    rec = dict(zip(cols, row)) if isinstance(row, list) else (row or {})
+                    pid = rec.get("dataset identifier")
+                    if not pid or pid in seen:
+                        continue
+                    text = " ".join(str(rec.get(k) or "") for k in ("title", "keywords", "species"))
+                    if c["iso3"] not in T.mentioned_countries(text, ctx["countries"]):
+                        continue  # the search also matches words that only contain the name
+                    seen.add(pid)
+                    dois = article_dois(str(rec.get("publications") or ""))
+                    year = str(rec.get("announce date") or "")[:4]
+                    title = str(rec.get("title") or "")
+                    g = _guesses(f"{title} proteomics {rec.get('instrument') or ''} {rec.get('species') or ''}", ctx)
+                    cand = {"accession": pid, "title": title, "year": int(year) if year.isdigit() else None,
+                            "journal": f"{rec.get('repository') or 'ProteomeXchange'} ({pid})", "pub_type": "dataset",
+                            "corresponding_authors": [], "first_author": None, "senior_author": None, "author_count": 0,
+                            "authors_with_african_affiliation": 0, "guesses": g, "flags": ["dataset"]}
+                    if dois:  # merges with the article's own candidate, which carries its authors and year
+                        cand.update(doi=dois[0], pub_type=None, flags=[])
+                    cands.append(cand)
+                if len(rows) < page_size:
+                    break
+                page_no += 1
+        if not failed:  # a failed search is not marked as done, so the next run repeats it
+            yield f"pxc:{c['iso3']}", "all", cands
+
+
+ENA = "https://www.ebi.ac.uk/ena/portal/api/search"
+ENA_FIELDS = ("study_accession,study_title,first_public,country,library_source,library_strategy,instrument_platform,"
+              "instrument_model,center_name,sequencing_location,scientific_name")
+# INSDC country names that differ from the Atlas names; both are searched.
+INSDC_NAMES = {"CIV": ["Cote d'Ivoire"], "CPV": ["Cape Verde"], "SWZ": ["Swaziland"], "GMB": ["Gambia"],
+               "STP": ["Sao Tome and Principe"], "COD": ["Democratic Republic of the Congo"], "COG": ["Republic of the Congo"]}
+ENA_OMICS = {"GENOMIC": "genomics", "GENOMIC SINGLE CELL": "genomics", "VIRAL RNA": "genomics",
+             "TRANSCRIPTOMIC": "transcriptomics", "TRANSCRIPTOMIC SINGLE CELL": "transcriptomics",
+             "METAGENOMIC": "metagenomics", "METATRANSCRIPTOMIC": "metagenomics"}
+
+
+def ena_country_query(c: dict) -> str:
+    names = [c["name"]] + INSDC_NAMES.get(c["iso3"], [])
+    names = list(dict.fromkeys(n.replace('"', "") for n in names))
+    return "(" + " OR ".join(f'country="{n}*"' for n in names) + ")"
+
+
+def ena_rows_to_candidates(rows: list[dict], c: dict, ctx: dict) -> list[dict]:
+    """One candidate per ENA study; run-level values (platform, source) are pooled."""
+    by_study: dict[str, dict] = {}
+    for r in rows or []:
+        acc = r.get("study_accession")
+        if not acc:
+            continue
+        s = by_study.setdefault(acc, {"title": r.get("study_title") or "", "first_public": r.get("first_public") or "",
+                                      "sources": set(), "platforms": set(), "models": set(), "seq_loc": set(),
+                                      "centers": set(), "species": set()})
+        for key, field in (("sources", "library_source"), ("platforms", "instrument_platform"), ("models", "instrument_model"),
+                           ("seq_loc", "sequencing_location"), ("centers", "center_name"), ("species", "scientific_name")):
+            for v in str(r.get(field) or "").split(";"):
+                if v.strip():
+                    s[key].add(v.strip())
+        if r.get("first_public") and (not s["first_public"] or r["first_public"] < s["first_public"]):
+            s["first_public"] = r["first_public"]
+    out = []
+    for acc, s in sorted(by_study.items()):
+        omics = sorted({ENA_OMICS[x.upper()] for x in s["sources"] if x.upper() in ENA_OMICS})
+        text = f"{s['title']} {' '.join(sorted(s['species']))}"
+        g = _guesses(text, ctx)
+        g["omics_types"] = sorted(set(g.get("omics_types") or []) | set(omics))
+        g["platforms"] = sorted(set(g.get("platforms") or []) | {"sequencing"})
+        g["sample_countries_mentioned"] = sorted(set(g.get("sample_countries_mentioned") or []) | {c["iso3"]})
+        g["sequencing_location"] = sorted(s["seq_loc"])
+        g["sequencing_countries"] = sorted({x for x in (oa.country_from_text(loc, ctx["name_to_iso3"]) for loc in s["seq_loc"]) if x})
+        g["instruments"] = sorted(s["models"])[:10]
+        year = s["first_public"][:4]
+        out.append({"accession": acc, "title": s["title"], "year": int(year) if year.isdigit() else None,
+                    "journal": f"ENA/SRA ({acc})", "pub_type": "dataset", "corresponding_authors": [], "first_author": None,
+                    "senior_author": None, "author_count": 0, "authors_with_african_affiliation": 0,
+                    "guesses": g, "flags": ["dataset"]})
+    return out
+
+
+def ena(client, ctx: dict, slices, countries):
+    """Sequencing studies in ENA (with NCBI SRA and DDBJ) whose samples were collected in an African country."""
+    for lo, hi in slices:
+        if hi < 2005:  # the archives hold almost no public read data before then
+            continue
+        for c in countries:
+            q = f"{ena_country_query(c)} AND first_public>={lo}-01-01 AND first_public<={hi}-12-31"
+            try:
+                rows = client.get(ENA, {"result": "read_study", "query": q, "fields": ENA_FIELDS, "format": "json", "limit": 0})
+            except HttpError as exc:  # not marked as done, so the next run tries this query again
+                print(f"  ena {c['iso3']} {lo}-{hi}: {exc}", flush=True)
+                continue
+            yield f"ena:{c['iso3']}", f"{lo}-{hi}", ena_rows_to_candidates(rows if isinstance(rows, list) else [], c, ctx)
 
 
 def current_year() -> int:
