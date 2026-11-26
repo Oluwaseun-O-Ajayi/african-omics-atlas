@@ -4,4 +4,4 @@ pycountry>=23.12
 requests>=2.34.2
 pytest>=8.0
 cryptography>=50.0.2
-markdown>=3.5
+markdown>=3.11.3
