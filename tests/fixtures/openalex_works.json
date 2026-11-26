@@ -1,0 +1,79 @@
+{
+  "$comment": "Two works as returned by the OpenAlex API (fields trimmed to those the harvester reads; values copied from api.openalex.org on 2026-11-25). The abstract index is a short synthetic test string, not the article's abstract.",
+  "results": [
+    {
+      "id": "https://openalex.org/W7134266208",
+      "doi": "https://doi.org/10.1007/s11306-026-02554-x",
+      "display_name": "Untargeted serum and cerebrospinal fluid metabolomics of apparently healthy rabies virus-positive dogs in Nigeria",
+      "publication_year": 2026,
+      "type": "article",
+      "primary_location": {"source": {"display_name": "Metabolomics", "type": "journal"}},
+      "ids": {
+        "openalex": "https://openalex.org/W7134266208",
+        "doi": "https://doi.org/10.1007/s11306-026-02554-x",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/43026460",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13768401"
+      },
+      "abstract_inverted_index": {"Serum": [0], "from": [1], "dogs": [2], "in": [3], "Nigeria": [4], "was": [5], "analysed": [6], "by": [7], "GC-MS": [8], "metabolomics.": [9]},
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {"display_name": "Ukamaka U. Eze", "orcid": "https://orcid.org/0000-0002-0584-6932"},
+          "institutions": [{"id": "https://openalex.org/I11892038", "display_name": "University of Nigeria", "country_code": "NG"}],
+          "countries": ["NG"],
+          "is_corresponding": true,
+          "raw_author_name": "U. U. Eze",
+          "affiliations": [{"raw_affiliation_string": "Department of Veterinary Medicine, Faculty of Veterinary Medicine, University of Nigeria, Nsukka, 41001, Nigeria.", "institution_ids": ["https://openalex.org/I11892038"]}]
+        },
+        {
+          "author_position": "middle",
+          "author": {"display_name": "Monique Opperman", "orcid": "https://orcid.org/0000-0002-5202-9097"},
+          "institutions": [{"id": "https://openalex.org/I27765905", "display_name": "North-West University", "country_code": "ZA"}],
+          "countries": ["ZA"],
+          "is_corresponding": false,
+          "raw_author_name": "M. Opperman",
+          "affiliations": [{"raw_affiliation_string": "Centre for Human Metabolomics, Desmond Tutu School of Medicine, Faculty of Health Sciences, North-West University, Potchefstroom, South Africa", "institution_ids": ["https://openalex.org/I27765905"]}]
+        },
+        {
+          "author_position": "last",
+          "author": {"display_name": "Claude Taurai Sabeta", "orcid": "https://orcid.org/0000-0001-7842-7985"},
+          "institutions": [{"id": "https://openalex.org/I69552723", "display_name": "University of Pretoria", "country_code": "ZA"}],
+          "countries": ["ZA"],
+          "is_corresponding": false,
+          "raw_author_name": "C. T. Sabeta",
+          "affiliations": [{"raw_affiliation_string": "Department of Veterinary Tropical Diseases, Faculty of Veterinary Science, University of Pretoria, Pretoria, 0110, South Africa", "institution_ids": ["https://openalex.org/I69552723"]}]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7237203941",
+      "doi": "https://doi.org/10.5281/zenodo.24391672",
+      "display_name": "Mapping the Fate of Chromatin-Derived Metabolites under Variable Nutrient Conditions: A Stable-Isotope Tracing Framework to Distinguish Gene-Regulatory from Metabolic-Rheostat Functions in Nutritional Biochemistry",
+      "publication_year": 2026,
+      "type": "article",
+      "primary_location": {"source": {"display_name": "Zenodo (CERN European Organization for Nuclear Research)", "type": "repository"}},
+      "ids": {"openalex": "https://openalex.org/W7237203941", "doi": "https://doi.org/10.5281/zenodo.24391672"},
+      "abstract_inverted_index": null,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {"display_name": "M. Tafida", "orcid": null},
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Tafida, M.",
+          "affiliations": [{"raw_affiliation_string": "Federal College of Horticulture Dadinkowa, Gombe State, Nigeria", "institution_ids": []}]
+        },
+        {
+          "author_position": "last",
+          "author": {"display_name": "A. Usman", "orcid": null},
+          "institutions": [{"id": "https://openalex.org/I4405253586", "display_name": "Federal University of Technology, Babura", "country_code": "NG"}],
+          "countries": ["NG"],
+          "is_corresponding": false,
+          "raw_author_name": "Usman, A.",
+          "affiliations": [{"raw_affiliation_string": "Department of Applied Biology, Faculty of Applied Sciences, Federal University of Technology Babura, Jigawa State, Nigeria", "institution_ids": ["https://openalex.org/I4405253586"]}]
+        }
+      ]
+    }
+  ]
+}

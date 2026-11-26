@@ -1,0 +1,732 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:african-omics-atlas:schema:study:1.2",
+  "title": "African Omics Atlas study record",
+  "description": "One published study that generated proteomic, metabolomic, lipidomic, glycomic or related omics measurements on African samples, by African-affiliated researchers, or both. Facts are stored here; ownership indicators are derived from them by scripts/build.py so that every indicator can be traced back to its inputs. Every record carries a permanent AOA identifier minted in data/ids.csv; identifiers are never reused, and withdrawn records stay as tombstones.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "schema_version",
+    "status",
+    "title",
+    "identifiers",
+    "provenance"
+  ],
+  "$defs": {
+    "iso3": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "iso3_list": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/iso3"
+      },
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "string",
+      "enum": [
+        "stated",
+        "inferred",
+        "structured_metadata",
+        "not_stated",
+        "not_reviewed"
+      ]
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "countries"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "orcid": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$"
+        },
+        "institution": {
+          "type": "string"
+        },
+        "countries": {
+          "$ref": "#/$defs/iso3_list",
+          "description": "Affiliation countries in the order the article lists them. The first entry is the primary affiliation."
+        }
+      }
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AOA\\d{6}$",
+      "description": "Permanent identifier. Never reused, never renumbered."
+    },
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "1.0",
+        "1.1",
+        "1.2"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "registered",
+        "indexed",
+        "verified",
+        "withdrawn"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 10
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1900,
+      "maximum": 2100
+    },
+    "journal": {
+      "type": "string"
+    },
+    "identifiers": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "doi": {
+          "type": "string",
+          "pattern": "^10\\.\\d{4,9}/\\S+$"
+        },
+        "pmid": {
+          "type": "string",
+          "pattern": "^\\d{1,9}$"
+        },
+        "pmcid": {
+          "type": "string",
+          "pattern": "^PMC\\d+$"
+        },
+        "openalex": {
+          "type": "string",
+          "pattern": "^W\\d+$"
+        },
+        "accession": {
+          "type": "string",
+          "minLength": 3,
+          "description": "Repository accession for a dataset-only record (no article yet)."
+        },
+        "preprint_doi": {
+          "type": "string",
+          "pattern": "^10\\.\\d{4,9}/\\S+$"
+        }
+      }
+    },
+    "publication_type": {
+      "type": "string"
+    },
+    "omics_types": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "platforms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "uniqueItems": true
+    },
+    "organism_group": {
+      "type": "string"
+    },
+    "organisms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "ncbi_taxid": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "topic": {
+      "type": "string",
+      "maxLength": 120,
+      "description": "Disease, condition or research focus in a few words."
+    },
+    "study_design": {
+      "type": "string"
+    },
+    "sample_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "sample_size": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "total": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "detail": {
+          "type": "string"
+        }
+      }
+    },
+    "sample_origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "countries",
+        "evidence"
+      ],
+      "properties": {
+        "countries": {
+          "$ref": "#/$defs/iso3_list"
+        },
+        "sites": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        },
+        "material_origin": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "countries",
+            "description"
+          ],
+          "description": "Biological material of African origin studied outside Africa: a species native to Africa, or strains, isolates, cultivars, seeds, cell lines or biobank samples that came from Africa.",
+          "properties": {
+            "countries": {
+              "$ref": "#/$defs/iso3_list"
+            },
+            "description": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 300
+            }
+          }
+        }
+      }
+    },
+    "authorship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "first_author",
+        "senior_author",
+        "evidence"
+      ],
+      "properties": {
+        "first_author": {
+          "$ref": "#/$defs/person"
+        },
+        "senior_author": {
+          "$ref": "#/$defs/person",
+          "description": "Last-listed author."
+        },
+        "corresponding_authors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/person"
+          }
+        },
+        "author_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "authors_with_african_affiliation": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        }
+      }
+    },
+    "measurement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "countries",
+        "evidence"
+      ],
+      "description": "Where the omics measurements were acquired (instrument location), not where samples were collected or data analysed.",
+      "properties": {
+        "countries": {
+          "$ref": "#/$defs/iso3_list"
+        },
+        "facilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "evidence"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "deposits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "repository",
+              "accession"
+            ],
+            "properties": {
+              "repository": {
+                "type": "string"
+              },
+              "accession": {
+                "type": "string",
+                "minLength": 3
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "operator_country": {
+                "$ref": "#/$defs/iso3",
+                "description": "Only for repositories not listed in schema/vocab/repositories.json."
+              }
+            }
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        }
+      }
+    },
+    "funding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "countries",
+        "evidence"
+      ],
+      "properties": {
+        "countries": {
+          "$ref": "#/$defs/iso3_list",
+          "description": "Countries of the funding bodies named in the funding statement."
+        },
+        "funders": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "created",
+        "curators"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "manual",
+            "openalex_harvest",
+            "europepmc_harvest",
+            "pubmed_harvest",
+            "repository_harvest",
+            "community_submission",
+            "author_registration"
+          ]
+        },
+        "created": {
+          "$ref": "#/$defs/date"
+        },
+        "last_reviewed": {
+          "$ref": "#/$defs/date"
+        },
+        "curators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        },
+        "last_modified": {
+          "$ref": "#/$defs/date"
+        }
+      }
+    },
+    "registration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "submitted"
+      ],
+      "description": "Set when authors register a study to obtain an AOA ID before or at publication.",
+      "properties": {
+        "submitter": {
+          "type": "string"
+        },
+        "submitter_orcid": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$"
+        },
+        "submitted": {
+          "$ref": "#/$defs/date"
+        },
+        "planned_venue": {
+          "type": "string"
+        },
+        "expected_publication": {
+          "type": "string",
+          "pattern": "^\\d{4}(-\\d{2})?$"
+        }
+      }
+    },
+    "withdrawal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "date",
+        "reason"
+      ],
+      "description": "Tombstone. The ID stays resolvable and is never reused.",
+      "properties": {
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "reason": {
+          "type": "string",
+          "enum": [
+            "duplicate",
+            "out_of_scope",
+            "retracted",
+            "registration_abandoned",
+            "merged",
+            "other"
+          ]
+        },
+        "superseded_by": {
+          "type": "string",
+          "pattern": "^AOA\\d{6}$"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        }
+      }
+    },
+    "assays": {
+      "type": "array",
+      "description": "One entry per analytical assay (for example LC-MS positive mode and LC-MS negative mode are two assays if run separately, or one assay with polarity 'both_separate'). Field rules and terms are in schema/vocab/methods.json and are checked by scripts/validate.py.",
+      "items": {
+        "type": "object",
+        "required": [
+          "omics_type",
+          "platform",
+          "evidence"
+        ]
+      }
+    },
+    "embargo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "until"
+      ],
+      "description": "Pre-publication embargo. While set, only the identifier, the embargo date and the registration date are public; the full record is held in the private intake repository.",
+      "properties": {
+        "until": {
+          "$ref": "#/$defs/date"
+        },
+        "requested": {
+          "$ref": "#/$defs/date"
+        },
+        "note": {
+          "$ref": "#/$defs/note"
+        }
+      }
+    },
+    "study_design_other": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "sample_types_other": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 60
+      },
+      "maxItems": 15,
+      "uniqueItems": true,
+      "description": "Free keywords from the authors or curators (diseases, compounds, places, populations, techniques)."
+    },
+    "additional_information": {
+      "type": "string",
+      "maxLength": 3000,
+      "description": "Anything about the study that the structured fields do not capture: context, novelty, community involvement, capacity building, ethics, limitations. Shown on the record page and searchable."
+    },
+    "related": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "relation",
+          "identifier"
+        ],
+        "properties": {
+          "relation": {
+            "enum": [
+              "preprint",
+              "protocol",
+              "code",
+              "dataset",
+              "related_article",
+              "thesis",
+              "website",
+              "other"
+            ]
+          },
+          "identifier": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 300
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 200
+          }
+        }
+      },
+      "description": "Other outputs linked to the study: preprint, protocol, code, datasets, related articles, theses, websites."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "indexed",
+              "verified"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "year",
+          "publication_type",
+          "omics_types",
+          "platforms",
+          "organism_group",
+          "sample_origin",
+          "authorship",
+          "measurement",
+          "data",
+          "funding"
+        ],
+        "properties": {
+          "year": {
+            "type": "integer"
+          },
+          "identifiers": {
+            "anyOf": [
+              {
+                "required": [
+                  "doi"
+                ]
+              },
+              {
+                "required": [
+                  "pmid"
+                ]
+              },
+              {
+                "required": [
+                  "accession"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "withdrawn"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "withdrawal"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "registered"
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "not": {
+          "required": [
+            "embargo"
+          ]
+        }
+      },
+      "then": {
+        "required": [
+          "registration",
+          "omics_types",
+          "organism_group",
+          "sample_origin",
+          "authorship"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "embargo"
+        ]
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "registered"
+          }
+        },
+        "required": [
+          "registration"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "registered"
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "not": {
+          "required": [
+            "embargo"
+          ]
+        }
+      },
+      "then": {
+        "properties": {
+          "registration": {
+            "required": [
+              "submitter",
+              "submitter_orcid",
+              "submitted"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

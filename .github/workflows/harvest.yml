@@ -1,0 +1,139 @@
+name: harvest
+# Weekly incremental harvest (current and previous year); a quarterly full re-sweep from 1900 over
+# the first five days of January, April, July and October (it resumes each day within the OpenAlex
+# daily allowance, re-querying pages older than 60 days to pick up newly indexed older studies);
+# and an on-demand full backfill.
+# The candidate store and HTTP cache persist between runs through the Actions cache.
+# Two jobs: the long collection runs on its own, so deposits are never held up behind it; only the
+# short indexing job, which assigns AOA IDs, waits its turn with the deposit intake.
+# High-confidence studies are indexed automatically and registered studies are linked to their
+# DOIs; everything else goes to triage sheets, uploaded as a downloadable artifact.
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC: incremental
+    - cron: "41 4 1-5 1,4,7,10 *"   # quarterly full re-sweep, days 1 to 5
+    - cron: "23 5 * * *"   # daily: continue any unfinished full harvest (finishes in seconds when nothing is pending)
+  workflow_dispatch:
+    inputs:
+      from_year:
+        description: "First year (use 1900 for the full backfill)"
+        default: ""
+      to_year:
+        description: "Last year (blank = this year)"
+        default: ""
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency:
+  group: aoa-harvest
+  cancel-in-progress: false
+jobs:
+  collect:
+    # Scheduled runs start only once the repository variable AOA_GITHUB_HARVEST is set to "on"
+    # (at launch). Before that the founding harvest runs on your own computer, and the two would
+    # share one OpenAlex daily allowance. Manual runs always start.
+    if: github.event_name == 'workflow_dispatch' || vars.AOA_GITHUB_HARVEST == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .cache
+            candidates/atlas_candidates.sqlite
+          key: aoa-pipeline-${{ github.run_id }}-collect
+          restore-keys: aoa-pipeline-
+      - name: Check sources
+        env:
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+        run: python scripts/run_pipeline.py check
+      - name: Harvest
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+        run: |
+          Y=$(date +%Y)
+          FROM="${{ github.event.inputs.from_year }}"; TO="${{ github.event.inputs.to_year }}"
+          EXTRA=
+          if [ "${{ github.event.schedule }}" = "23 5 * * *" ]; then
+            FROM=1900   # no --refresh: completed queries are skipped, unfinished ones continue
+          elif [ "${{ github.event.schedule }}" = "41 4 1-5 1,4,7,10 *" ]; then
+            FROM=1900; EXTRA="--cache-days 60"
+            if [ "$(date +%d)" = "01" ]; then EXTRA="$EXTRA --refresh"; fi
+          elif [ -z "$FROM" ]; then FROM=$((Y-1)); EXTRA=--refresh; fi
+          if [ -z "$TO" ]; then TO=$Y; fi
+          python scripts/run_pipeline.py harvest --from "$FROM" --to "$TO" $EXTRA
+      - run: python scripts/run_pipeline.py enrich
+      - run: python scripts/run_pipeline.py score
+
+  index:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency:
+      group: aoa-id-minting
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .cache
+            candidates/atlas_candidates.sqlite
+          key: aoa-pipeline-${{ github.run_id }}-index
+          restore-keys: aoa-pipeline-${{ github.run_id }}-collect
+      - name: Auto-index sure cases and link registrations
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+        run: python scripts/run_pipeline.py auto
+      - name: Report data sources not yet searched
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/run_pipeline.py sources
+          if [ "$(wc -l < candidates/new_sources.csv)" -gt 1 ]; then
+            gh label create new-source --color 0E8A16 --description "Data source seen in articles" 2>/dev/null || true
+            BODY="Hosts named in data availability statements that the Atlas does not search yet (host, number of studies). Review each; add it to schema/vocab/repositories.json or as a pipeline source if it holds omics data.
+
+          $(sed 's/,/: /' candidates/new_sources.csv | tail -n +2 | sed 's/^/- /')"
+            OPEN=$(gh issue list --label new-source --state open --json number -q '.[0].number')
+            if [ -n "$OPEN" ]; then gh issue edit "$OPEN" --body "$BODY"; else gh issue create --title "Data sources to review" --label new-source --body "$BODY"; fi
+          fi
+      - name: Validate, build, commit and deploy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/validate.py
+          python scripts/build.py
+          if [ -n "$(git status --porcelain data/ candidates/excluded.csv)" ]; then
+            git config user.name "atlas-harvest"
+            git config user.email "atlas-harvest@users.noreply.github.com"
+            git add data/ candidates/excluded.csv site/
+            git commit -m "Weekly harvest $(date +%F): auto-indexed and linked records"
+            git pull --rebase origin main && git push origin HEAD:main
+            gh workflow run pages.yml --ref main
+          fi
+      - run: python scripts/run_pipeline.py export --size 200 --no-snippets
+      - run: python scripts/run_pipeline.py status
+      - uses: actions/upload-artifact@v4
+        with:
+          name: triage-sheets-${{ github.run_id }}
+          path: |
+            candidates/sheets/
+            candidates/excluded.csv
+          if-no-files-found: ignore
+          retention-days: 30

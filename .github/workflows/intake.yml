@@ -1,0 +1,117 @@
+name: intake
+# Self-service deposits: every issue opened (or edited) from the "Deposit a study" form is checked,
+# minted, committed and answered automatically. One run at a time, so IDs can never collide.
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:   # used by the requeue workflow when a run was cancelled while queued
+    inputs:
+      issue:
+        description: "Issue number to process"
+        required: true
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: aoa-id-minting
+  cancel-in-progress: false
+jobs:
+  deposit:
+    if: github.event_name == 'workflow_dispatch' || (contains(github.event.issue.labels.*.name, 'deposit') && github.event.issue.state == 'open')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Load the issue
+        id: load
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_BODY: ${{ github.event.issue.body }}
+          EVENT_N: ${{ github.event.issue.number }}
+          EVENT_AUTHOR: ${{ github.event.issue.user.login }}
+          INPUT_N: ${{ github.event.inputs.issue }}
+        run: |
+          if [ -n "$INPUT_N" ]; then
+            N=$(printf '%s' "$INPUT_N" | tr -cd '0-9')
+            gh issue view "$N" --json body,author,state,labels > issue.json
+            python -c "import json,sys;d=json.load(open('issue.json'));sys.exit(0 if d['state']=='OPEN' and 'deposit' in [l['name'] for l in d['labels']] else 1)" || { echo "Issue $N is closed or not a deposit issue."; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            python -c "import json;d=json.load(open('issue.json'));open('issue.md','w').write(d['body'] or '')"
+            AUTHOR=$(python -c "import json;print(json.load(open('issue.json'))['author']['login'])")
+            rm -f issue.json
+          else
+            N="$EVENT_N"; AUTHOR="$EVENT_AUTHOR"; printf '%s' "$EVENT_BODY" > issue.md
+          fi
+          echo "n=$N" >> "$GITHUB_OUTPUT"; echo "author=$AUTHOR" >> "$GITHUB_OUTPUT"; echo "skip=false" >> "$GITHUB_OUTPUT"
+      # Embargoed deposits arrive sealed (encrypted in the depositor's browser). Their full record is
+      # stored in the private repository; only a stub with the ID and dates is committed here.
+      - name: Is this a sealed (embargoed) deposit?
+        if: steps.load.outputs.skip != 'true'
+        id: kind
+        run: |
+          if grep -q 'aoa-deposit-encrypted/1' issue.md; then echo "sealed=true" >> "$GITHUB_OUTPUT"; else echo "sealed=false" >> "$GITHUB_OUTPUT"; fi
+          echo "private_repo=$(python -c "import json;print(json.load(open('atlas.config.json')).get('private_repo',''))")" >> "$GITHUB_OUTPUT"
+      - name: Check out the private repository
+        if: steps.load.outputs.skip != 'true' && steps.kind.outputs.sealed == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ steps.kind.outputs.private_repo }}
+          token: ${{ secrets.AOA_PRIVATE_TOKEN }}
+          path: private
+      - name: Check answers and mint an ID
+        if: steps.load.outputs.skip != 'true'
+        env:
+          AOA_DEPOSIT_PRIVATE_KEY: ${{ secrets.AOA_DEPOSIT_PRIVATE_KEY }}
+        run: |
+          git pull --ff-only origin main
+          EXTRA=""
+          if [ "${{ steps.kind.outputs.sealed }}" = "true" ]; then EXTRA="--private-dir private/embargoed"; fi
+          python scripts/intake.py --body-file issue.md --issue ${{ steps.load.outputs.n }} \
+            --author "${{ steps.load.outputs.author }}" --out result.json $EXTRA
+          rm -f issue.md
+      - name: Store the full embargoed record privately
+        if: steps.load.outputs.skip != 'true' && steps.kind.outputs.sealed == 'true'
+        run: |
+          cd private
+          if [ -z "$(git status --porcelain)" ]; then exit 0; fi
+          git config user.name "atlas-intake"
+          git config user.email "atlas-intake@users.noreply.github.com"
+          git add embargoed/
+          git commit -m "Embargoed record from issue #${{ steps.load.outputs.n }}"
+          pushed=""; for _ in 1 2 3 4 5; do if git push; then pushed=1; break; fi; git pull --rebase; sleep 5; done; [ -n "$pushed" ] || { echo "Could not push after 5 attempts."; exit 1; }
+      - name: Commit the new record and rebuild
+        if: steps.load.outputs.skip != 'true'
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then echo "No new record."; exit 0; fi
+          python scripts/validate.py
+          python scripts/build.py
+          git config user.name "atlas-intake"
+          git config user.email "atlas-intake@users.noreply.github.com"
+          ID=$(python -c "import json;print(json.load(open('result.json'))['id'])")
+          git add data/ site/
+          git reset -q -- private 2>/dev/null || true
+          git commit -m "Deposit $ID (issue #${{ steps.load.outputs.n }})"
+          pushed=""; for _ in 1 2 3 4 5; do if git push origin HEAD:main; then pushed=1; break; fi; git pull --rebase origin main; sleep 5; done; [ -n "$pushed" ] || { echo "Could not push after 5 attempts."; exit 1; }
+          # Pushes made by the workflow token do not trigger other workflows, so start the site deploy explicitly.
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Reply, label and close
+        if: steps.load.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          N=${{ steps.load.outputs.n }}
+          python -c "import json;print(json.load(open('result.json'))['message'])" > reply.md
+          gh issue comment "$N" --body-file reply.md
+          if python -c "import json,sys;sys.exit(0 if json.load(open('result.json'))['ok'] else 1)"; then
+            gh issue edit "$N" --add-label "minted" --remove-label "needs-fix" || true
+            gh issue close "$N" --reason completed
+          else
+            gh issue edit "$N" --add-label "needs-fix" || true
+          fi

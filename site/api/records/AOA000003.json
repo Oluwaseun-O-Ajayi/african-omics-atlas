@@ -1,0 +1,247 @@
+{
+ "id": "AOA000003",
+ "schema_version": "1.2",
+ "status": "verified",
+ "title": "Plasma proteomic profiling reveals distinct protein signatures associated with hepatocellular carcinoma in chronic hepatitis B infection",
+ "year": 2026,
+ "journal": "Clinical Proteomics",
+ "identifiers": {
+  "doi": "10.1186/s12014-025-09580-2",
+  "pmid": "41547749"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "tags": [
+  "hepatocellular-carcinoma",
+  "hepatitis-b",
+  "biomarkers"
+ ],
+ "organism_group": "human",
+ "organisms": [
+  {
+   "name": "Homo sapiens",
+   "ncbi_taxid": 9606
+  }
+ ],
+ "topic": "Hepatitis B-related hepatocellular carcinoma",
+ "study_design": "cross_sectional",
+ "sample_types": [
+  "plasma"
+ ],
+ "sample_size": {
+  "total": 100,
+  "detail": "25 each of healthy controls, chronic HBV carriers, HBV cirrhosis and HBV-associated HCC"
+ },
+ "sample_origin": {
+  "countries": [
+   "BFA"
+  ],
+  "sites": [
+   "University Hospital Center Yalgado Ouedraogo, Ouagadougou",
+   "Saint Camille Hospital of Ouagadougou",
+   "Regional Blood Transfusion Center of Ouagadougou"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Sidnooma Véronique Zongo",
+   "institution": "Université Joseph KI-ZERBO",
+   "countries": [
+    "BFA"
+   ]
+  },
+  "senior_author": {
+   "name": "Jacques Simpore",
+   "institution": "Université Joseph KI-ZERBO",
+   "countries": [
+    "BFA"
+   ]
+  },
+  "corresponding_authors": [
+   {
+    "name": "Bolni Marius Nagalo",
+    "institution": "University of Arkansas for Medical Sciences",
+    "countries": [
+     "USA"
+    ]
+   },
+   {
+    "name": "Florencia Wendkuuni Djigma",
+    "institution": "Université Joseph KI-ZERBO",
+    "countries": [
+     "BFA"
+    ]
+   }
+  ],
+  "author_count": 20,
+  "authors_with_african_affiliation": 12,
+  "evidence": "stated"
+ },
+ "measurement": {
+  "countries": [
+   "USA"
+  ],
+  "facilities": [
+   "National Proteomics Core, University of Arkansas for Medical Sciences"
+  ],
+  "evidence": "stated",
+  "note": "Plasma was stored at -80 C and shipped on dry ice to UAMS; LC-MS/MS on an Orbitrap Exploris 480."
+ },
+ "data": {
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Statement says data are in the main text and supplementary materials, with additional materials on request. No repository accession is given."
+ },
+ "funding": {
+  "countries": [
+   "BFA"
+  ],
+  "funders": [
+   "National Fund for Research and Innovation for Development of Burkina Faso (FONRID)"
+  ],
+  "evidence": "stated",
+  "note": "The funding statement says the work was partially supported by FONRID; no other funder is named."
+ },
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "label": "Plasma label-free proteomics",
+   "n_samples": 100,
+   "instrument_vendor": "Thermo Fisher Scientific",
+   "instrument_model": {
+    "value": "Orbitrap Exploris 480",
+    "cv": "MS:1003028"
+   },
+   "separation": [
+    {
+     "value": "rplc",
+     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
+    }
+   ],
+   "column": "Waters XSelect CSH C18, 2.5 µm",
+   "flow_scale": [
+    {
+     "value": "nano",
+     "label": "Nano (below 1 µL/min)"
+    }
+   ],
+   "ionization": [
+    {
+     "value": "esi",
+     "label": "Electrospray (ESI)",
+     "cv": "MS:1000073"
+    }
+   ],
+   "mass_analyzer": [
+    {
+     "value": "orbitrap",
+     "label": "Orbitrap",
+     "cv": "MS:1000484"
+    }
+   ],
+   "fragmentation": [
+    {
+     "value": "hcd",
+     "label": "HCD / beam-type CID (including Q-TOF and triple quadrupole)",
+     "cv": "MS:1000422"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    }
+   ],
+   "database": "UniProtKB/Swiss-Prot, human",
+   "fdr_percent": 1,
+   "software": [
+    "MaxQuant",
+    "Scaffold",
+    "R",
+    "Cytoscape"
+   ],
+   "digestion_enzyme": [
+    {
+     "value": "trypsin",
+     "label": "Trypsin"
+    }
+   ],
+   "sample_prep": "Total plasma proteins reduced, alkylated and digested with sequencing-grade modified porcine trypsin.",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "source": "manual",
+  "created": "2026-11-25",
+  "last_reviewed": "2026-11-25",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Verified against the open-access full text on Springer Nature Link. Method details (assays) added from the full text on 2026-11-25.",
+  "last_modified": "2026-11-25"
+ },
+ "completeness": {
+  "percent": 86,
+  "filled": 19,
+  "total": 22,
+  "missing": [
+   "Assay 1: Ion polarity",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "separation": [
+   "rplc"
+  ],
+  "ionization": [
+   "esi"
+  ],
+  "mass_analyzer": [
+   "orbitrap"
+  ],
+  "quantification": [
+   "label_free"
+  ],
+  "instrument_vendor": [
+   "Thermo Fisher Scientific"
+  ],
+  "digestion_enzyme": [
+   "trypsin"
+  ],
+  "instrument_model": [
+   "Orbitrap Exploris 480"
+  ],
+  "software": [
+   "Cytoscape",
+   "MaxQuant",
+   "R",
+   "Scaffold"
+  ]
+ },
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
+  "funding": "african"
+ },
+ "atlas_countries": [
+  "BFA"
+ ]
+}

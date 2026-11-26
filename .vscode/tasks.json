@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Atlas: check setup", "type": "shell", "command": "python scripts/run_pipeline.py check", "problemMatcher": []},
+    {"label": "Atlas: full backfill (1996 to now)", "type": "shell", "command": "bash run/harvest_local.sh", "windows": {"command": "powershell -ExecutionPolicy Bypass -File run\\harvest_local.ps1"}, "problemMatcher": []},
+    {"label": "Atlas: weekly update", "type": "shell", "command": "bash run/harvest_local.sh weekly", "windows": {"command": "powershell -ExecutionPolicy Bypass -File run\\harvest_local.ps1 weekly"}, "problemMatcher": []},
+    {"label": "Atlas: pipeline status", "type": "shell", "command": "python scripts/run_pipeline.py status", "problemMatcher": []},
+    {"label": "Atlas: validate + build", "type": "shell", "command": "python scripts/validate.py && python scripts/build.py", "problemMatcher": []},
+    {"label": "Atlas: preview website", "type": "shell", "command": "python -m http.server 8000 --directory site", "isBackground": true, "problemMatcher": []},
+    {"label": "Atlas: run tests", "type": "shell", "command": "python -m pytest -q", "group": "test", "problemMatcher": []}
+  ]
+}

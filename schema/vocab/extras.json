@@ -1,0 +1,261 @@
+{
+ "$comment": "Hand-maintained additions for instruments and software that have no PSI-MS term (NMR spectrometers, affinity platforms, common tools). Each entry is marked atlas_defined in the generated files.",
+ "instruments": [
+  {
+   "vendor": "Bruker",
+   "model": "Avance III HD (NMR)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "Avance NEO (NMR)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "Avance III (NMR)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "Avance II (NMR)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "IVDr (NMR)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "Fourier 80 benchtop (NMR)"
+  },
+  {
+   "vendor": "JEOL",
+   "model": "ECZ series (NMR)"
+  },
+  {
+   "vendor": "JEOL",
+   "model": "ECZR series (NMR)"
+  },
+  {
+   "vendor": "Agilent",
+   "model": "DD2 (NMR)"
+  },
+  {
+   "vendor": "Varian",
+   "model": "VNMRS / Inova (NMR)"
+  },
+  {
+   "vendor": "Magritek",
+   "model": "Spinsolve benchtop (NMR)"
+  },
+  {
+   "vendor": "Nanalysis",
+   "model": "NMReady benchtop (NMR)"
+  },
+  {
+   "vendor": "Olink",
+   "model": "Olink Explore (PEA)"
+  },
+  {
+   "vendor": "Olink",
+   "model": "Olink Target 96 (PEA)"
+  },
+  {
+   "vendor": "SomaLogic",
+   "model": "SomaScan"
+  },
+  {
+   "vendor": "Alamar Biosciences",
+   "model": "NULISA"
+  },
+  {
+   "vendor": "Biocrates",
+   "model": "MxP Quant 500 kit (run on MS)"
+  },
+  {
+   "vendor": "Waters",
+   "model": "ACQUITY UPLC FLR Detector"
+  },
+  {
+   "vendor": "Agilent",
+   "model": "1260 Infinity II Fluorescence Detector"
+  },
+  {
+   "vendor": "Thermo Fisher Scientific",
+   "model": "Vanquish Fluorescence Detector"
+  },
+  {
+   "vendor": "Shimadzu",
+   "model": "RF-20A Fluorescence Detector"
+  },
+  {
+   "vendor": "SCIEX",
+   "model": "PA 800 Plus (CE)"
+  },
+  {
+   "vendor": "Applied Biosystems",
+   "model": "3500 Genetic Analyzer (xCGE-LIF)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "Tensor 27 (FTIR)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "Alpha II (FTIR)"
+  },
+  {
+   "vendor": "Bruker",
+   "model": "Invenio (FTIR)"
+  },
+  {
+   "vendor": "Thermo Fisher Scientific",
+   "model": "Nicolet iS50 (FTIR)"
+  },
+  {
+   "vendor": "PerkinElmer",
+   "model": "Spectrum Two (FTIR)"
+  },
+  {
+   "vendor": "Renishaw",
+   "model": "inVia (Raman)"
+  },
+  {
+   "vendor": "Horiba",
+   "model": "LabRAM HR Evolution (Raman)"
+  },
+  {
+   "vendor": "Standard BioTools",
+   "model": "Helios (CyTOF)"
+  },
+  {
+   "vendor": "Standard BioTools",
+   "model": "CyTOF XT"
+  },
+  {
+   "vendor": "Standard BioTools",
+   "model": "Hyperion (imaging mass cytometry)"
+  },
+  {
+   "vendor": "GlycoTechnica",
+   "model": "LecChip (lectin microarray)"
+  },
+  {
+   "vendor": "Agilent",
+   "model": "7900 ICP-MS"
+  },
+  {
+   "vendor": "Thermo Fisher Scientific",
+   "model": "iCAP RQ (ICP-MS)"
+  },
+  {
+   "vendor": "PerkinElmer",
+   "model": "NexION 2000 (ICP-MS)"
+  },
+  {
+   "vendor": "Illumina",
+   "model": "NovaSeq 6000"
+  },
+  {
+   "vendor": "Illumina",
+   "model": "NovaSeq X"
+  },
+  {
+   "vendor": "Illumina",
+   "model": "NextSeq 2000"
+  },
+  {
+   "vendor": "Illumina",
+   "model": "MiSeq"
+  },
+  {
+   "vendor": "Illumina",
+   "model": "HiSeq 2500"
+  },
+  {
+   "vendor": "Illumina",
+   "model": "iSeq 100"
+  },
+  {
+   "vendor": "Oxford Nanopore Technologies",
+   "model": "MinION"
+  },
+  {
+   "vendor": "Oxford Nanopore Technologies",
+   "model": "GridION"
+  },
+  {
+   "vendor": "Oxford Nanopore Technologies",
+   "model": "PromethION"
+  },
+  {
+   "vendor": "PacBio",
+   "model": "Revio"
+  },
+  {
+   "vendor": "PacBio",
+   "model": "Sequel IIe"
+  },
+  {
+   "vendor": "MGI",
+   "model": "DNBSEQ-G400"
+  },
+  {
+   "vendor": "Thermo Fisher Scientific",
+   "model": "Ion GeneStudio S5"
+  },
+  {
+   "vendor": "Illumina",
+   "model": "Infinium Global Screening Array"
+  }
+ ],
+ "software": [
+  "MetaboAnalyst",
+  "GNPS",
+  "SIRIUS",
+  "Chenomx NMR Suite",
+  "TopSpin",
+  "MestReNova",
+  "Bruker IVDr B.I.LISA",
+  "GlycoWorkbench",
+  "GlycReSoft",
+  "pGlyco",
+  "GlycoMod",
+  "Lipostar",
+  "LipidXplorer",
+  "Scaffold",
+  "Perseus",
+  "R",
+  "Python",
+  "SIMCA",
+  "XCMS Online",
+  "MS-FINDER",
+  "MassHunter Profinder",
+  "MassHunter Qualitative Analysis",
+  "DataAnalysis",
+  "MetaboScape",
+  "TargetLynx",
+  "UNIFI",
+  "Progenesis QI for proteomics",
+  "AMDIS",
+  "ChromaTOF",
+  "Olink NPX Manager",
+  "LipidSearch",
+  "Proteome Discoverer",
+  "OPUS (Bruker)",
+  "WiRE (Renishaw)",
+  "LabSpec",
+  "FlowJo",
+  "Cytobank",
+  "OMNIC",
+  "Empower",
+  "Chromeleon",
+  "BWA",
+  "GATK",
+  "STAR",
+  "DESeq2",
+  "Seurat",
+  "QIIME 2",
+  "Kraken2",
+  "MetaPhlAn",
+  "DADA2",
+  "Cell Ranger"
+ ]
+}

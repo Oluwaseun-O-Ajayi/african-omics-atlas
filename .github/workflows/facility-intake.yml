@@ -1,0 +1,83 @@
+name: facility-intake
+# Facility registrations from the website form: checked, given an AOAF identifier, committed, published and answered.
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:   # used by the requeue workflow when a run was cancelled while queued
+    inputs:
+      issue:
+        description: "Issue number to process"
+        required: true
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: aoa-id-minting
+  cancel-in-progress: false
+jobs:
+  register:
+    if: github.event_name == 'workflow_dispatch' || (contains(github.event.issue.labels.*.name, 'facility') && github.event.issue.state == 'open')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Load the issue
+        id: load
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_BODY: ${{ github.event.issue.body }}
+          EVENT_N: ${{ github.event.issue.number }}
+          EVENT_AUTHOR: ${{ github.event.issue.user.login }}
+          INPUT_N: ${{ github.event.inputs.issue }}
+        run: |
+          if [ -n "$INPUT_N" ]; then
+            N=$(printf '%s' "$INPUT_N" | tr -cd '0-9')
+            gh issue view "$N" --json body,author,state,labels > issue.json
+            python -c "import json,sys;d=json.load(open('issue.json'));sys.exit(0 if d['state']=='OPEN' and 'facility' in [l['name'] for l in d['labels']] else 1)" || { echo "Issue $N is closed or not a facility issue."; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0; }
+            python -c "import json;d=json.load(open('issue.json'));open('issue.md','w').write(d['body'] or '')"
+            AUTHOR=$(python -c "import json;print(json.load(open('issue.json'))['author']['login'])")
+            rm -f issue.json
+          else
+            N="$EVENT_N"; AUTHOR="$EVENT_AUTHOR"; printf '%s' "$EVENT_BODY" > issue.md
+          fi
+          echo "n=$N" >> "$GITHUB_OUTPUT"; echo "author=$AUTHOR" >> "$GITHUB_OUTPUT"; echo "skip=false" >> "$GITHUB_OUTPUT"
+      - name: Check and register
+        if: steps.load.outputs.skip != 'true'
+        run: |
+          git pull --ff-only origin main
+          python scripts/facilities.py --body-file issue.md --issue ${{ steps.load.outputs.n }} \
+            --author "${{ steps.load.outputs.author }}" --out result.json
+          rm -f issue.md
+      - name: Commit, rebuild and deploy
+        if: steps.load.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then exit 0; fi
+          python scripts/validate.py
+          python scripts/build.py
+          git config user.name "atlas-intake"
+          git config user.email "atlas-intake@users.noreply.github.com"
+          git add data/ site/
+          git commit -m "Facility $(python -c "import json;print(json.load(open('result.json'))['id'])") (issue #${{ steps.load.outputs.n }})"
+          pushed=""; for _ in 1 2 3 4 5; do if git push origin HEAD:main; then pushed=1; break; fi; git pull --rebase origin main; sleep 5; done; [ -n "$pushed" ] || { echo "Could not push after 5 attempts."; exit 1; }
+          gh workflow run pages.yml --ref main
+      - name: Reply
+        if: steps.load.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          N=${{ steps.load.outputs.n }}
+          python -c "import json;print(json.load(open('result.json'))['message'])" > reply.md
+          gh issue comment "$N" --body-file reply.md
+          if python -c "import json,sys;sys.exit(0 if json.load(open('result.json'))['ok'] else 1)"; then
+            gh issue close "$N" --reason completed
+          else
+            gh issue edit "$N" --add-label "needs-fix" || true
+          fi

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.cache/
+candidates/atlas_candidates.sqlite
+candidates/sheets/
+logs/
+private/
+*.pem
+aoa-keys/

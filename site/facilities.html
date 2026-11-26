@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facilities · African Omics Atlas</title>
+<meta name="description" content="Directory of omics laboratories and core facilities in Africa: instruments, services and access, registered by the facilities themselves.">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/favicon-180.png">
+<meta name="theme-color" content="#174a7c">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas <span>beta</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#overview">Overview</a></li>
+        <li><a href="index.html#explore">Explore</a></li>
+        <li><a href="index.html#catalog">Catalog</a></li>
+        <li><a href="facilities.html" aria-current="page">Facilities</a></li>
+        <li><a href="deposit.html">Deposit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="prose">
+      <h1>Facilities directory</h1>
+      <p class="lede">Laboratories and core facilities in Africa that run omics and related analytical instruments, with their services and terms of access. Researchers can locate local capacity; facilities gain visibility and are linked automatically to the Atlas studies measured on their instruments.</p>
+      <p><a class="btn" href="#register">Register a facility</a></p>
+    </section>
+
+    <section aria-labelledby="dir-h">
+      <h2 id="dir-h" class="visually-hidden">Directory</h2>
+      <div class="filters">
+        <input type="search" id="fq" placeholder="Search name, institution, city, instrument" aria-label="Search facilities">
+        <select id="fcountry" aria-label="Country"><option value="">All countries</option></select>
+        <select id="fplatform" aria-label="Platform"><option value="">All platforms</option></select>
+        <select id="fservice" aria-label="Service"><option value="">All services</option></select>
+        <select id="faccess" aria-label="Free access"><option value="">Any terms</option></select>
+        <span class="count" id="fcount"></span>
+      </div>
+      <div id="flist" class="grid-3"></div>
+    </section>
+
+    <section id="register" class="narrow" aria-labelledby="reg-h">
+      <h2 id="reg-h">Register a facility</h2>
+      <p class="help">For facilities located in Africa. Registration takes about five minutes and receives a permanent AOAF identifier. Entries are shown as declared by the facility until verified. Submit the form again with the same facility name to update an entry.</p>
+      <form id="fform" novalidate>
+        <fieldset id="fs-facility"><legend>1. The facility</legend></fieldset>
+        <fieldset id="fs-capability"><legend>2. Instruments and services</legend></fieldset>
+        <fieldset id="fs-you"><legend>3. Registrant</legend></fieldset>
+        <section class="card submit-box">
+          <div id="fproblems" aria-live="polite"></div>
+          <div class="btn-row">
+            <button type="button" class="btn" id="fsubmit">Submit on GitHub</button>
+            <button type="button" class="btn secondary" id="fdownload">Download registration file</button>
+          </div>
+          <p class="note" id="fnote">Submitting opens GitHub with the registration filled in (a free GitHub account is needed). Without an account, download the file and email it to the address on the home page.</p>
+        </section>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <a href="docs/privacy.html">Privacy</a>.</div>
+</footer>
+<div class="tooltip" id="tooltip" role="status"></div>
+<script src="facilities.js"></script>
+</body>
+</html>

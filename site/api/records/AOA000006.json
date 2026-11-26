@@ -1,0 +1,327 @@
+{
+ "id": "AOA000006",
+ "schema_version": "1.2",
+ "status": "verified",
+ "title": "Chemical composition and antioxidant properties of selected mangrove species from the Sine Saloum Delta (Senegal) using UHPLC-MS/MS and molecular networking",
+ "year": 2026,
+ "journal": "Scientific Reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-026-59275-3",
+  "pmid": "42337370"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "tags": [
+  "mangroves",
+  "natural-products",
+  "molecular-networking",
+  "antioxidants"
+ ],
+ "organism_group": "plant",
+ "organisms": [
+  {
+   "name": "Avicennia germinans"
+  },
+  {
+   "name": "Laguncularia racemosa"
+  },
+  {
+   "name": "Conocarpus erectus"
+  }
+ ],
+ "topic": "Phytochemistry of West African mangroves",
+ "study_design": "descriptive",
+ "sample_types": [
+  "plant_tissue"
+ ],
+ "sample_size": {
+  "total": null,
+  "detail": "Leaves of three mangrove species collected on 31 March 2022; aqueous and hydroethanolic extracts of each"
+ },
+ "sample_origin": {
+  "countries": [
+   "SEN"
+  ],
+  "sites": [
+   "Saloum Delta Biosphere Reserve"
+  ],
+  "evidence": "stated",
+  "note": "Voucher specimens deposited at IFAN, Cheikh Anta Diop University of Dakar."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Cheikhouna Gaye",
+   "institution": "Aix Marseille Université",
+   "countries": [
+    "FRA",
+    "SEN"
+   ]
+  },
+  "senior_author": {
+   "name": "Béatrice Baghdikian",
+   "institution": "Aix Marseille Université",
+   "countries": [
+    "FRA"
+   ]
+  },
+  "corresponding_authors": [
+   {
+    "name": "Béatrice Baghdikian",
+    "institution": "Aix Marseille Université",
+    "countries": [
+     "FRA"
+    ]
+   }
+  ],
+  "author_count": 10,
+  "authors_with_african_affiliation": 2,
+  "evidence": "stated",
+  "note": "The first author lists Aix Marseille Université first and Université Cheikh Anta Diop second, so the primary affiliation is French under the curation rules."
+ },
+ "measurement": {
+  "countries": [
+   "FRA"
+  ],
+  "facilities": [
+   "IMBE, Aix Marseille Université (UHPLC-Q-TOF)",
+   "MALLABAR platform, Marseille (acknowledged)"
+  ],
+  "evidence": "stated",
+  "note": "The Senegalese National Focal Point authorized shipment of freeze-dried samples to France."
+ },
+ "data": {
+  "status": "public_repository",
+  "deposits": [
+   {
+    "repository": "GNPS",
+    "accession": "task=b22963c380774c7bad578b229bfea01f"
+   },
+   {
+    "repository": "GNPS",
+    "accession": "task=a86e47ced6644879b98d016cd7557007"
+   }
+  ],
+  "evidence": "stated",
+  "note": "Feature tables, MS/MS spectra and molecular networks for negative and positive modes are on GNPS."
+ },
+ "funding": {
+  "countries": [
+   "FRA"
+  ],
+  "funders": [
+   "Mediterranean Institute of Marine and Terrestrial Biodiversity and Ecology (IMBE)"
+  ],
+  "evidence": "stated",
+  "note": "Funding is acknowledged in the acknowledgements; no separate funding statement."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "Leaf extract profiling, UHPLC-Q-TOF",
+   "instrument_vendor": "Bruker Daltonics",
+   "instrument_model": {
+    "value": "impact II",
+    "cv": "MS:1002666"
+   },
+   "separation": [
+    {
+     "value": "rplc",
+     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
+    }
+   ],
+   "column": "Agilent Zorbax Eclipse Plus C18, 1.8 µm, 2.1 × 100 mm",
+   "flow_scale": [
+    {
+     "value": "analytical",
+     "label": "Analytical (above 100 µL/min)"
+    }
+   ],
+   "ionization": [
+    {
+     "value": "esi",
+     "label": "Electrospray (ESI)",
+     "cv": "MS:1000073"
+    }
+   ],
+   "mass_analyzer": [
+    {
+     "value": "quadrupole",
+     "label": "Quadrupole",
+     "cv": "MS:1000081"
+    },
+    {
+     "value": "tof",
+     "label": "Time-of-flight (TOF)",
+     "cv": "MS:1000084"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "dda",
+     "label": "Data-dependent acquisition (DDA)",
+     "cv": "MS:1003221"
+    }
+   ],
+   "software": [
+    "DataAnalysis",
+    "MZmine",
+    "GNPS",
+    "Cytoscape"
+   ],
+   "sample_prep": "Air-dried, ground leaves; hydroethanolic maceration or aqueous decoction, freeze-dried; 10 mg/mL in methanol or water, 0.22 µm filtered.",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "On-line UHPLC-DPPH/ABTS-MS/MS antioxidant screening",
+   "instrument_vendor": "Waters",
+   "instrument_model": {
+    "value": "SYNAPT G2-Si",
+    "cv": "MS:1002726"
+   },
+   "separation": [
+    {
+     "value": "rplc",
+     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
+    }
+   ],
+   "column": "Agilent Zorbax Eclipse Plus C18, 1.8 µm, 2.1 × 100 mm",
+   "flow_scale": [
+    {
+     "value": "analytical",
+     "label": "Analytical (above 100 µL/min)"
+    }
+   ],
+   "ionization": [
+    {
+     "value": "esi",
+     "label": "Electrospray (ESI)",
+     "cv": "MS:1000073"
+    }
+   ],
+   "polarity": [
+    {
+     "value": "negative",
+     "label": "Negative",
+     "cv": "MS:1000129"
+    }
+   ],
+   "mass_analyzer": [
+    {
+     "value": "quadrupole",
+     "label": "Quadrupole",
+     "cv": "MS:1000081"
+    },
+    {
+     "value": "tof",
+     "label": "Time-of-flight (TOF)",
+     "cv": "MS:1000084"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "dda",
+     "label": "Data-dependent acquisition (DDA)",
+     "cv": "MS:1003221"
+    }
+   ],
+   "software": [
+    "MassLynx",
+    "ChemStation"
+   ],
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "source": "manual",
+  "created": "2026-11-25",
+  "last_reviewed": "2026-11-25",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Verified against the open-access full text on nature.com. Method details (assays) added from the full text on 2026-11-25.",
+  "last_modified": "2026-11-25"
+ },
+ "completeness": {
+  "percent": 65,
+  "filled": 22,
+  "total": 34,
+  "missing": [
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Ion polarity",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "separation": [
+   "rplc"
+  ],
+  "ionization": [
+   "esi"
+  ],
+  "mass_analyzer": [
+   "quadrupole",
+   "tof"
+  ],
+  "acquisition": [
+   "dda"
+  ],
+  "instrument_vendor": [
+   "Bruker Daltonics",
+   "Waters"
+  ],
+  "instrument_model": [
+   "SYNAPT G2-Si",
+   "impact II"
+  ],
+  "software": [
+   "ChemStation",
+   "Cytoscape",
+   "DataAnalysis",
+   "GNPS",
+   "MZmine",
+   "MassLynx"
+  ],
+  "polarity": [
+   "negative"
+  ]
+ },
+ "indicators": {
+  "leadership": "external",
+  "measurement": "abroad",
+  "data_custody": "abroad",
+  "funding": "external"
+ },
+ "atlas_countries": [
+  "SEN"
+ ]
+}

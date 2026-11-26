@@ -1,0 +1,105 @@
+id: AOA000002
+schema_version: '1.2'
+status: verified
+title: Untargeted serum and cerebrospinal fluid metabolomics of apparently healthy rabies virus-positive
+  dogs in Nigeria
+year: 2026
+journal: Metabolomics
+identifiers:
+  doi: 10.1007/s11306-026-02554-x
+  pmid: '43026460'
+  openalex: W7134266208
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+tags:
+- rabies
+- one-health
+- gcxgc-tofms
+organism_group: animal
+organisms:
+- name: Canis lupus familiaris
+  ncbi_taxid: 9615
+topic: Rabies (canine, preclinical)
+study_design: case_control
+sample_types:
+- serum
+- cerebrospinal_fluid
+sample_size:
+  total: 40
+  detail: 20 DFA-positive and 20 matched DFA-negative dogs selected from 231 sampled at slaughter
+sample_origin:
+  countries:
+  - NGA
+  sites:
+  - Dawaki Dog Market, Plateau State
+  - Orie-Orba Dog Market, Enugu State
+  evidence: stated
+authorship:
+  first_author:
+    name: Ukamaka U. Eze
+    orcid: 0000-0002-0584-6932
+    institution: University of Nigeria, Nsukka
+    countries:
+    - NGA
+  senior_author:
+    name: Claude Taurai Sabeta
+    orcid: 0000-0001-7842-7985
+    institution: University of Pretoria
+    countries:
+    - ZAF
+  corresponding_authors:
+  - name: Ukamaka U. Eze
+    institution: University of Nigeria, Nsukka
+    countries:
+    - NGA
+  author_count: 10
+  authors_with_african_affiliation: 10
+  evidence: stated
+measurement:
+  countries:
+  - ZAF
+  facilities:
+  - Centre for Human Metabolomics, North-West University, Potchefstroom
+  - Agricultural Research Council, Onderstepoort Veterinary Research (BSL-3 extraction)
+  evidence: stated
+  note: Samples were shipped from Nigeria to South Africa; extraction at ARC-OVR and GCxGC-TOFMS analysis
+    at North-West University.
+data:
+  status: supplement_only
+  evidence: stated
+  note: Data availability statement says the data are in the article and supplementary material, with
+    further inquiries to the corresponding authors.
+funding:
+  countries:
+  - GBR
+  funders:
+  - Africa Research Excellence Fund, Research Development Fellowship 2022/23 (AREF-312-EZE-F-C0953)
+  evidence: stated
+  note: AREF is a charity registered in England and Wales (no. 1193865); since 2024 it also has a company
+    registered in The Gambia. The 2022/23 fellowship predates the Gambian registration.
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: Serum and CSF untargeted GC×GC-TOFMS
+  n_samples: 80
+  separation: gcxgc
+  mass_analyzer:
+  - tof
+  qc:
+  - internal_standards
+  sample_prep: 'Serum: 100 µL with 3-phenylbutyric acid internal standard, acetonitrile precipitation,
+    supernatant dried under nitrogen. CSF: 50 µL, methanol precipitation.'
+  evidence: stated
+  note: 20 DFA-positive and 20 DFA-negative dogs, serum and CSF from each. Extraction at ARC-Onderstepoort;
+    analysis at the Centre for Human Metabolomics, North-West University.
+provenance:
+  source: manual
+  created: '2026-11-25'
+  last_reviewed: '2026-11-25'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Verified against the open-access full text on Springer Nature Link. Method details (assays) added
+    from the full text on 2026-11-25.

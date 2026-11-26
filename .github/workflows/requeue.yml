@@ -1,0 +1,23 @@
+name: requeue
+# Hourly: any deposit or facility issue that received no reply (its run was cancelled while queued
+# behind others) is processed again. Nothing is lost when many deposits arrive at once.
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+  actions: write
+jobs:
+  requeue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/requeue.py

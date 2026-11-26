@@ -1,0 +1,162 @@
+{
+ "$comment": "Data repositories and the country of the institution that operates them. operator_country records governance jurisdiction (who controls access, retention and policy), not server location. To record an African institutional repository, add it here with its operator country in the same pull request as the record that uses it.",
+ "version": "1.1.0",
+ "repositories": [
+  {
+   "key": "MetaboLights",
+   "operator": "EMBL-EBI",
+   "operator_country": "GBR",
+   "accession_url": "https://www.ebi.ac.uk/metabolights/{accession}"
+  },
+  {
+   "key": "PRIDE",
+   "operator": "EMBL-EBI",
+   "operator_country": "GBR",
+   "accession_url": "https://www.ebi.ac.uk/pride/archive/projects/{accession}"
+  },
+  {
+   "key": "MassIVE",
+   "operator": "University of California San Diego",
+   "operator_country": "USA",
+   "accession_url": "https://massive.ucsd.edu/ProteoSAFe/QueryMSV?id={accession}"
+  },
+  {
+   "key": "Metabolomics Workbench",
+   "operator": "University of California San Diego",
+   "operator_country": "USA",
+   "accession_url": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID={accession}"
+  },
+  {
+   "key": "GNPS",
+   "operator": "University of California San Diego",
+   "operator_country": "USA",
+   "accession_url": null
+  },
+  {
+   "key": "jPOST",
+   "operator": "jPOST consortium",
+   "operator_country": "JPN",
+   "accession_url": "https://repository.jpostdb.org/entry/{accession}"
+  },
+  {
+   "key": "GlycoPOST",
+   "operator": "jPOST consortium",
+   "operator_country": "JPN",
+   "accession_url": "https://glycopost.glycosmos.org/entry/{accession}"
+  },
+  {
+   "key": "MetaboBank",
+   "operator": "DNA Data Bank of Japan",
+   "operator_country": "JPN",
+   "accession_url": null
+  },
+  {
+   "key": "iProX",
+   "operator": "Beijing Proteome Research Center",
+   "operator_country": "CHN",
+   "accession_url": "https://www.iprox.cn/page/project.html?id={accession}"
+  },
+  {
+   "key": "OMIX",
+   "operator": "China National Center for Bioinformation",
+   "operator_country": "CHN",
+   "accession_url": null
+  },
+  {
+   "key": "PeptideAtlas",
+   "operator": "Institute for Systems Biology",
+   "operator_country": "USA",
+   "accession_url": null
+  },
+  {
+   "key": "Panorama Public",
+   "operator": "University of Washington",
+   "operator_country": "USA",
+   "accession_url": null
+  },
+  {
+   "key": "Zenodo",
+   "operator": "CERN",
+   "operator_country": "CHE",
+   "accession_url": "https://doi.org/{accession}"
+  },
+  {
+   "key": "Figshare",
+   "operator": "Digital Science",
+   "operator_country": "GBR",
+   "accession_url": "https://doi.org/{accession}"
+  },
+  {
+   "key": "Dryad",
+   "operator": "Dryad Digital Repository",
+   "operator_country": "USA",
+   "accession_url": "https://doi.org/{accession}"
+  },
+  {
+   "key": "Mendeley Data",
+   "operator": "Elsevier",
+   "operator_country": "NLD",
+   "accession_url": "https://doi.org/{accession}"
+  },
+  {
+   "key": "OSF",
+   "operator": "Center for Open Science",
+   "operator_country": "USA",
+   "accession_url": null
+  },
+  {
+   "key": "Harvard Dataverse",
+   "operator": "Harvard University",
+   "operator_country": "USA",
+   "accession_url": "https://doi.org/{accession}"
+  },
+  {
+   "key": "ENA",
+   "operator": "EMBL-EBI",
+   "operator_country": "GBR",
+   "accession_url": "https://www.ebi.ac.uk/ena/browser/view/{accession}"
+  },
+  {
+   "key": "SRA",
+   "operator": "NCBI",
+   "operator_country": "USA",
+   "accession_url": "https://www.ncbi.nlm.nih.gov/sra/{accession}"
+  },
+  {
+   "key": "GEO",
+   "operator": "NCBI",
+   "operator_country": "USA",
+   "accession_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={accession}"
+  },
+  {
+   "key": "ArrayExpress",
+   "operator": "EMBL-EBI",
+   "operator_country": "GBR",
+   "accession_url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/{accession}"
+  },
+  {
+   "key": "EGA",
+   "operator": "EMBL-EBI and Centre for Genomic Regulation",
+   "operator_country": "GBR",
+   "accession_url": "https://ega-archive.org/studies/{accession}"
+  },
+  {
+   "key": "dbGaP",
+   "operator": "NCBI",
+   "operator_country": "USA",
+   "accession_url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id={accession}"
+  },
+  {
+   "key": "DDBJ",
+   "operator": "National Institute of Genetics",
+   "operator_country": "JPN",
+   "accession_url": "https://ddbj.nig.ac.jp/resource/bioproject/{accession}"
+  },
+  {
+   "key": "GSA",
+   "operator": "China National Center for Bioinformation",
+   "operator_country": "CHN",
+   "accession_url": "https://ngdc.cncb.ac.cn/gsa/browse/{accession}"
+  }
+ ]
+}

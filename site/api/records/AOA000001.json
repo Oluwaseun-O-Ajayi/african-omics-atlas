@@ -1,0 +1,254 @@
+{
+ "id": "AOA000001",
+ "schema_version": "1.2",
+ "status": "verified",
+ "title": "1H NMR-Based Plasma Metabolomics and Machine Learning Reveal Distinct Metabolic Signatures of Breast Cancer in Nigerian Women",
+ "year": 2026,
+ "journal": "Journal of Proteome Research",
+ "identifiers": {
+  "doi": "10.1021/acs.jproteome.5c00965"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics",
+  "lipidomics"
+ ],
+ "platforms": [
+  "NMR"
+ ],
+ "tags": [
+  "breast-cancer",
+  "machine-learning",
+  "lipoprotein-subclasses"
+ ],
+ "organism_group": "human",
+ "organisms": [
+  {
+   "name": "Homo sapiens",
+   "ncbi_taxid": 9606
+  }
+ ],
+ "topic": "Breast cancer",
+ "study_design": "case_control",
+ "sample_types": [
+  "plasma"
+ ],
+ "sample_size": {
+  "total": 200,
+  "detail": "100 breast cancer patients and 100 healthy female controls, recruited January to May 2024"
+ },
+ "sample_origin": {
+  "countries": [
+   "NGA"
+  ],
+  "sites": [
+   "National Hospital Abuja",
+   "Lagos University Teaching Hospital",
+   "Lagos State University Teaching Hospital",
+   "Federal Medical Centre Abeokuta"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Abimbola F. Onyia",
+   "orcid": "0000-0002-6040-9671",
+   "institution": "Covenant University",
+   "countries": [
+    "NGA"
+   ]
+  },
+  "senior_author": {
+   "name": "Solomon O. Rotimi",
+   "institution": "Covenant University",
+   "countries": [
+    "NGA"
+   ]
+  },
+  "corresponding_authors": [
+   {
+    "name": "Solomon O. Rotimi",
+    "institution": "Covenant University",
+    "countries": [
+     "NGA"
+    ]
+   }
+  ],
+  "author_count": 24,
+  "authors_with_african_affiliation": 24,
+  "evidence": "stated",
+  "note": "Co-authors at the University of the Witwatersrand, ICGEB Cape Town and the University of Cape Town (South Africa)."
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_stated",
+  "note": "Methods name a Bruker Avance III HD 500 MHz spectrometer and the Biosfer Teslab Liposcale platform but do not say where spectra were acquired. Collaborators in Nigeria and South Africa make more than one location plausible, so no location is inferred."
+ },
+ "data": {
+  "status": "public_repository",
+  "deposits": [
+   {
+    "repository": "MetaboLights",
+    "accession": "MTBLS13829"
+   }
+  ],
+  "evidence": "stated"
+ },
+ "funding": {
+  "countries": [
+   "USA",
+   "NGA"
+  ],
+  "funders": [
+   "US Department of Defense CDMRP Prostate Cancer Research Program (W81XWH2210972)",
+   "US National Cancer Institute, NIH (P50CA116201 via Mayo Clinic Breast Cancer SPORE subaward)",
+   "US National Human Genome Research Institute, NIH (5U01HG013442)",
+   "Fogarty International Center and NCI, NIH (K43TW011942)",
+   "African Centre for Translational Genomics (doctoral scholarship)"
+  ],
+  "evidence": "stated",
+  "note": "The African Centre for Translational Genomics is a non-profit launched in Nigeria by 54gene; it funded the first author's PhD studentship."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "NMR",
+   "label": "Plasma ¹H NMR metabolomics",
+   "n_samples": 200,
+   "instrument_vendor": "Bruker",
+   "instrument_model": {
+    "value": "Avance III HD (NMR)"
+   },
+   "nmr_field_mhz": 500,
+   "nmr_nuclei": [
+    {
+     "value": "1H",
+     "label": "¹H"
+    }
+   ],
+   "nmr_experiments": [
+    {
+     "value": "noesy_presat",
+     "label": "1D NOESY with presaturation"
+    },
+    {
+     "value": "diffusion_edited",
+     "label": "Diffusion-edited"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "nmr_reference",
+     "label": "NMR, against an internal reference (e.g. TSP, DSS)"
+    }
+   ],
+   "database": "Human Metabolome Database (HMDB)",
+   "software": [
+    "MetaboAnalyst",
+    "R",
+    "Python",
+    "Cytoscape"
+   ],
+   "qc": [
+    {
+     "value": "pooled_qc",
+     "label": "Pooled QC samples"
+    }
+   ],
+   "sample_prep": "300 µL thawed plasma mixed 1:1 with 0.75 M potassium phosphate buffer (pH 7.4) in D2O containing TSP and sodium azide.",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "lipidomics",
+   "platform": "NMR",
+   "label": "Lipoprotein subclass profiling (Liposcale test)",
+   "n_samples": 200,
+   "instrument_vendor": "Bruker",
+   "instrument_model": {
+    "value": "Avance III HD (NMR)"
+   },
+   "nmr_field_mhz": 500,
+   "nmr_nuclei": [
+    {
+     "value": "1H",
+     "label": "¹H"
+    }
+   ],
+   "nmr_experiments": [
+    {
+     "value": "diffusion_edited",
+     "label": "Diffusion-edited"
+    }
+   ],
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "source": "manual",
+  "created": "2026-11-25",
+  "last_reviewed": "2026-11-25",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Verified against the published full text (J. Proteome Res. 2026, 25, 2709-2722). Method details (assays) added from the full text on 2026-11-25.",
+  "last_modified": "2026-11-25"
+ },
+ "completeness": {
+  "percent": 74,
+  "filled": 23,
+  "total": 31,
+  "missing": [
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 2: Quantification",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Lipid extraction",
+   "Assay 2: Lipid annotation level",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "NMR"
+  ],
+  "quantification": [
+   "nmr_reference"
+  ],
+  "instrument_vendor": [
+   "Bruker"
+  ],
+  "nmr_experiments": [
+   "diffusion_edited",
+   "noesy_presat"
+  ],
+  "instrument_model": [
+   "Avance III HD (NMR)"
+  ],
+  "software": [
+   "Cytoscape",
+   "MetaboAnalyst",
+   "Python",
+   "R"
+  ]
+ },
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "unknown",
+  "data_custody": "abroad",
+  "funding": "mixed"
+ },
+ "atlas_countries": [
+  "NGA"
+ ]
+}

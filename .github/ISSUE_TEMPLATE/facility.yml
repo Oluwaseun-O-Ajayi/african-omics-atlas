@@ -1,0 +1,16 @@
+name: Register a facility
+description: Add an omics laboratory or core facility in Africa to the Atlas facility directory. Use the form on the website, which fills this in for you.
+title: "Facility: "
+labels: ["facility"]
+body:
+  - type: markdown
+    attributes:
+      value: "Complete the registration form on the Atlas website (Facilities > Register a facility). It checks every answer and fills the box below. A permanent AOAF identifier is issued automatically."
+  - type: textarea
+    id: facility
+    attributes:
+      label: Registration file
+      description: Filled in by the website form. Do not edit by hand.
+      render: json
+    validations:
+      required: true

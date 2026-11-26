@@ -1,0 +1,295 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/oluwaseun-o-ajayi/african-omics-atlas/schema/facility.schema.json",
+  "title": "African Omics Atlas facility record",
+  "description": "A laboratory, core facility or service provider in Africa that runs omics or related analytical instruments. Self-registered; details are as declared by the registrant unless status is verified.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "schema_version",
+    "status",
+    "name",
+    "institution",
+    "country",
+    "city",
+    "platforms",
+    "services",
+    "access_terms",
+    "registration"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AOAF\\d{5}$"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "status": {
+      "enum": [
+        "registered",
+        "verified",
+        "withdrawn"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 200
+    },
+    "institution": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 200
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "city": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "website": {
+      "type": "string",
+      "pattern": "^https?://",
+      "maxLength": 300
+    },
+    "contact_email": {
+      "type": "string",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "maxLength": 200
+    },
+    "platforms": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "platform_other": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "instruments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "model"
+        ],
+        "properties": {
+          "vendor": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "model": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 150
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "year_installed": {
+            "type": "integer",
+            "minimum": 1950,
+            "maximum": 2100
+          }
+        }
+      }
+    },
+    "services": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "services_other": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "sample_types": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "access": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "own_institution",
+          "academic_national",
+          "academic_african",
+          "academic_international",
+          "students",
+          "government_ngo",
+          "industry"
+        ]
+      },
+      "description": "Derived from access_terms: user groups the facility serves."
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 1500
+    },
+    "studies": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^AOA\\d{6}$"
+      }
+    },
+    "registration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "registrant",
+        "registrant_orcid",
+        "submitted"
+      ],
+      "properties": {
+        "registrant": {
+          "type": "string"
+        },
+        "registrant_orcid": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "submitted": {
+          "type": "string",
+          "format": "date"
+        },
+        "issue": {
+          "type": "integer"
+        },
+        "github": {
+          "type": "string"
+        }
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "withdrawal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reason",
+        "date"
+      ],
+      "properties": {
+        "reason": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "access_terms": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "Terms of use for each group of users.",
+      "properties": {
+        "own_institution": {
+          "enum": [
+            "free",
+            "cost_recovery",
+            "commercial_rate",
+            "collaboration",
+            "on_request",
+            "not_offered"
+          ]
+        },
+        "academic_national": {
+          "enum": [
+            "free",
+            "cost_recovery",
+            "commercial_rate",
+            "collaboration",
+            "on_request",
+            "not_offered"
+          ]
+        },
+        "academic_african": {
+          "enum": [
+            "free",
+            "cost_recovery",
+            "commercial_rate",
+            "collaboration",
+            "on_request",
+            "not_offered"
+          ]
+        },
+        "academic_international": {
+          "enum": [
+            "free",
+            "cost_recovery",
+            "commercial_rate",
+            "collaboration",
+            "on_request",
+            "not_offered"
+          ]
+        },
+        "students": {
+          "enum": [
+            "free",
+            "cost_recovery",
+            "commercial_rate",
+            "collaboration",
+            "on_request",
+            "not_offered"
+          ]
+        },
+        "government_ngo": {
+          "enum": [
+            "free",
+            "cost_recovery",
+            "commercial_rate",
+            "collaboration",
+            "on_request",
+            "not_offered"
+          ]
+        },
+        "industry": {
+          "enum": [
+            "free",
+            "cost_recovery",
+            "commercial_rate",
+            "collaboration",
+            "on_request",
+            "not_offered"
+          ]
+        }
+      }
+    },
+    "pricing_url": {
+      "type": "string",
+      "pattern": "^https?://",
+      "maxLength": 300
+    },
+    "fee_notes": {
+      "type": "string",
+      "maxLength": 500
+    }
+  }
+}

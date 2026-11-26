@@ -1,0 +1,32 @@
+name: mirror
+# Pushes every change to a second forge and asks Software Heritage to archive the repository,
+# so the Atlas survives the loss of any single host. Needs the secret MIRROR_URL (see
+# docs/ownership-and-continuity.md); without it the mirror step is skipped.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "41 4 * * 0"   # Sundays 04:41 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Push to mirror
+        env:
+          MIRROR_URL: ${{ secrets.MIRROR_URL }}
+        run: |
+          if [ -z "$MIRROR_URL" ]; then echo "MIRROR_URL not set; skipping."; exit 0; fi
+          git push --force "$MIRROR_URL" HEAD:refs/heads/main
+          git push --force "$MIRROR_URL" --tags
+      - name: Request Software Heritage archive
+        if: github.event_name != 'push'
+        run: |
+          url="https://github.com/${{ github.repository }}"
+          curl -fsS -X POST "https://archive.softwareheritage.org/api/1/origin/save/git/url/${url}/" \
+            || echo "Software Heritage request not accepted this time; it will be retried next week."

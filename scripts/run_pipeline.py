@@ -1,0 +1,247 @@
+#!/usr/bin/env python3
+"""African Omics Atlas candidate pipeline: harvest -> enrich -> score -> triage sheets -> records.
+
+Run from the repository root, inside the project's Python environment.
+
+    python scripts/run_pipeline.py check                       # connectivity and settings
+    python scripts/run_pipeline.py harvest --from 1900 --to 2026
+    python scripts/run_pipeline.py enrich                      # open-access full-text suggestions
+    python scripts/run_pipeline.py score                       # rank, auto-exclude flagged reviews
+    python scripts/run_pipeline.py export --size 200 --region "Western Africa"
+    python scripts/run_pipeline.py import candidates/sheets/triage-....csv --curator your-handle
+    python scripts/run_pipeline.py status
+    python scripts/run_pipeline.py auto                        # link registrations, auto-index sure cases
+    python scripts/run_pipeline.py all --from 1900 --to 2026   # harvest + enrich + score + export
+
+Every step is resumable. A finished (source, query, year-slice) is recorded and skipped next
+time; HTTP responses are cached in .cache/. Use --refresh to re-query (for weekly updates the
+runner refreshes only the current and previous year).
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import atlas_lib as lib  # noqa: E402
+import harvest_openalex as oa  # noqa: E402
+from pipeline import enrich as E  # noqa: E402
+from pipeline import sources as S  # noqa: E402
+from pipeline import triage_sheets as TS  # noqa: E402
+from pipeline.http import Client, check_connectivity  # noqa: E402
+from pipeline.store import Store  # noqa: E402
+
+ALL_SOURCES = ("openalex", "europepmc", "pubmed", "datacite", "repositories", "metabolomics_workbench")
+
+
+def log(msg: str):
+    print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def open_store() -> Store:
+    st = Store()
+    st.seed_known(lib.load_records(), TS.EXCLUDED)
+    return st
+
+
+def cmd_check(a) -> int:
+    log(f"Python {sys.version.split()[0]}; repository {lib.ROOT}")
+    for k in ("OPENALEX_API_KEY", "OPENALEX_MAILTO", "NCBI_API_KEY", "AOA_CURATOR"):
+        log(f"  {k:18s} {'set' if os.environ.get(k) else 'NOT SET'}")
+    status = check_connectivity()
+    ok = True
+    for host, code in status.items():
+        log(f"  {host:32s} {code}")
+        ok &= code == 200
+    if not ok:
+        log("Some sources are unreachable from this machine. On a cluster, run on a node with internet "
+            "access (see docs/harvesting.md); otherwise check your network or VPN.")
+    return 0 if ok else 2
+
+
+def cmd_harvest(a) -> int:
+    ctx = oa.build_context()
+    countries = [c for c in ctx["countries"] if not a.countries or c["iso3"] in a.countries]
+    slices = S.year_slices(a.year_from, a.year_to)
+    client = Client(cache=not a.no_cache, max_age_days=a.cache_days)
+    st = open_store()
+    if a.refresh:
+        for s in a.sources:
+            st.forget_runs(s)
+    total_new = 0
+    t0 = time.time()
+    for source in a.sources:
+        if source == "openalex":
+            gens = [S.openalex(client, ctx, slices, countries, "affiliation"),
+                    S.openalex(client, ctx, slices, countries, "sample_origin")]
+        elif source == "europepmc":
+            gens = [S.europepmc(client, ctx, slices, countries)]
+        elif source == "pubmed":
+            gens = [S.pubmed(client, ctx, slices, countries)]
+        elif source == "repositories":
+            gens = [S.repositories(client, ctx, countries)]
+        elif source == "datacite":
+            gens = [S.datacite(client, ctx, countries)]
+        elif source == "metabolomics_workbench":
+            gens = [S.metabolomics_workbench(client, ctx, countries)]
+        else:
+            log(f"unknown source {source}")
+            return 1
+        for gen in gens:
+            while True:
+                try:
+                    qlabel, slabel, cands = next(gen)
+                except StopIteration:
+                    break
+                except Exception as exc:  # a failing query must not stop a multi-hour run
+                    log(f"  {source}: stopped ({exc}). Finished queries are saved; the next run continues from here.")
+                    break
+                if st.run_done(source, qlabel, slabel):
+                    continue
+                new = sum(1 for c in cands if st.upsert(c, source, qlabel)[1])
+                st.mark_run(source, qlabel, slabel, len(cands))
+                total_new += new
+                log(f"  {source:12s} {qlabel:22s} {slabel:9s} {len(cands):6d} hits {new:5d} new")
+    st.commit()
+    log(f"Harvest done in {(time.time() - t0) / 60:.1f} min: {total_new} new candidates. "
+        f"HTTP: {client.stats['network']} network, {client.stats['cache']} cached. Store: {st.counts()}")
+    st.close()
+    return 0
+
+
+def cmd_enrich(a) -> int:
+    ctx = oa.build_context()
+    st = open_store()
+    n = E.enrich(st, Client(), ctx, limit=a.limit, refresh=a.refresh)
+    log(f"Enriched {n} open-access candidates.")
+    st.close()
+    return 0
+
+
+def cmd_score(a) -> int:
+    st = open_store()
+    log(f"Scoring: {TS.rescore_and_autoexclude(st)}")
+    st.close()
+    return 0
+
+
+def cmd_export(a) -> int:
+    st = open_store()
+    paths = TS.export(st, size=a.size, min_score=a.min_score, curator=a.curator or "", region=a.region,
+                      snippets=not a.no_snippets)
+    for p in paths:
+        log(f"  wrote {p.relative_to(lib.ROOT)}")
+    log(f"{len(paths)} sheet(s). Fill 'decision' (include/exclude/skip) and the editable columns, then run import.")
+    st.close()
+    return 0
+
+
+def cmd_import(a) -> int:
+    curator = a.curator or os.environ.get("AOA_CURATOR")
+    if not curator:
+        log("Set --curator or AOA_CURATOR.")
+        return 1
+    st = open_store()
+    res = TS.import_sheet(st, Path(a.sheet), curator)
+    log(f"Included {len(res['included'])} ({', '.join(res['included'][:5])}{'…' if len(res['included']) > 5 else ''}), "
+        f"excluded {res['excluded']}, still pending {res['pending']}.")
+    for e in res["errors"]:
+        log(f"  ! {e}")
+    st.close()
+    log("Next: python scripts/validate.py && python scripts/build.py")
+    return 1 if res["errors"] else 0
+
+
+def cmd_auto(a) -> int:
+    st = open_store()
+    linked = TS.link_registrations(Client())
+    log(f"Linked {len(linked)} registered studies to their published articles: {', '.join(linked) or 'none'}")
+    made = TS.auto_include(st, min_score=a.min_score, limit=a.limit)
+    log(f"Auto-indexed {len(made)} high-confidence studies: {', '.join(made[:10]) or 'none'}{'…' if len(made) > 10 else ''}")
+    st.close()
+    return 0
+
+
+def cmd_status(a) -> int:
+    st = open_store()
+    counts = st.counts()
+    runs = st.db.execute("SELECT source, COUNT(*) n, MAX(completed) last FROM runs GROUP BY source").fetchall()
+    print(json.dumps({"candidates": counts, "runs": {r["source"]: {"queries": r["n"], "last": r["last"]} for r in runs},
+                      "records": len(lib.record_paths()), "ledger_ids": len(lib.read_ledger())}, indent=2))
+    st.close()
+    return 0
+
+
+def cmd_sources(a) -> int:
+    """List web hosts named in data availability statements that the Atlas does not search yet."""
+    from pipeline import source_watch
+    st = open_store()
+    rows = source_watch.report(st, lib.load_json(lib.VOCAB_DIR / "repositories.json")["repositories"],
+                               lib.ROOT / "candidates" / "new_sources.csv", a.min_count)
+    st.close()
+    if rows:
+        log("Data sources seen in articles but not yet searched (host, studies):")
+        for h, n in rows:
+            log(f"  {h:40s} {n}")
+    else:
+        log("No new data sources seen.")
+    return 0
+
+
+def cmd_all(a) -> int:
+    for fn in (cmd_harvest, cmd_enrich, cmd_score, cmd_export):
+        rc = fn(a)
+        if rc:
+            return rc
+    return 0
+
+
+def main(argv=None) -> int:
+    this_year = dt.date.today().year
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    def harvest_args(p):
+        p.add_argument("--from", dest="year_from", type=int, default=1900)
+        p.add_argument("--to", dest="year_to", type=int, default=this_year)
+        p.add_argument("--sources", type=lambda s: s.split(","), default=list(ALL_SOURCES))
+        p.add_argument("--countries", nargs="*", help="ISO3 codes (default: all 55)")
+        p.add_argument("--refresh", action="store_true", help="re-run queries already completed")
+        p.add_argument("--no-cache", action="store_true")
+        p.add_argument("--cache-days", type=float, default=None, help="treat cached pages older than this as stale")
+
+    def export_args(p):
+        p.add_argument("--size", type=int, default=200)
+        p.add_argument("--min-score", type=float, default=0)
+        p.add_argument("--curator")
+        p.add_argument("--no-snippets", action="store_true", help="leave article excerpts out of sheets")
+        p.add_argument("--region", choices=["Northern Africa", "Western Africa", "Middle Africa", "Eastern Africa", "Southern Africa"])
+
+    sub.add_parser("check").set_defaults(fn=cmd_check)
+    p = sub.add_parser("harvest"); harvest_args(p); p.set_defaults(fn=cmd_harvest)
+    p = sub.add_parser("sources", help="report data sources seen in articles but not yet searched")
+    p.add_argument("--min-count", type=int, default=2); p.set_defaults(fn=cmd_sources)
+    p = sub.add_parser("enrich"); p.add_argument("--limit", type=int); p.add_argument("--refresh", action="store_true"); p.set_defaults(fn=cmd_enrich)
+    sub.add_parser("score").set_defaults(fn=cmd_score)
+    p = sub.add_parser("export"); export_args(p); p.set_defaults(fn=cmd_export)
+    p = sub.add_parser("import"); p.add_argument("sheet"); p.add_argument("--curator"); p.set_defaults(fn=cmd_import)
+    sub.add_parser("status").set_defaults(fn=cmd_status)
+    p = sub.add_parser("auto", help="link registered studies to DOIs and auto-index high-confidence candidates")
+    p.add_argument("--min-score", type=float, default=70)
+    p.add_argument("--limit", type=int)
+    p.set_defaults(fn=cmd_auto)
+    p = sub.add_parser("all"); harvest_args(p); export_args(p); p.add_argument("--limit", type=int)
+    p.set_defaults(fn=cmd_all)
+    a = ap.parse_args(argv)
+    if a.cmd == "all":
+        a.refresh = getattr(a, "refresh", False)
+    return a.fn(a)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

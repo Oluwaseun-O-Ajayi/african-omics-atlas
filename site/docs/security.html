@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security: keeping the Atlas safe from theft, hacking and damage · African Omics Atlas</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><h1>Security: keeping the Atlas safe from theft, hacking and damage</h1>
+<h2>What is open on purpose</h2>
+<p>The records and code are openly licensed, so anyone may copy and reuse them with credit. That is how the Atlas earns trust and citations. What cannot be taken: the name, the <code>AOA</code> identifier prefix, the founder credit (<code>NOTICE</code>), the domain, and the history in git, which shows when and by whom everything was created. A copy is a copy; it cannot issue AOA identifiers or replace the original record pages.</p>
+<h2>What protects the Atlas</h2>
+<table>
+<thead>
+<tr>
+<th>Threat</th>
+<th>Protection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Someone breaks into the website</td>
+<td>There is no server, database or login to break into; the site is plain files on GitHub Pages.</td>
+</tr>
+<tr>
+<td>Someone takes over your GitHub account</td>
+<td>Two-factor authentication with a passkey or authenticator app, recovery codes stored offline (see checklist).</td>
+</tr>
+<tr>
+<td>A bad change is pushed</td>
+<td>Every change runs validation and tests; failing changes are not published. Branch protection blocks force-pushes and deletion of <code>main</code>.</td>
+</tr>
+<tr>
+<td>Records are deleted or corrupted</td>
+<td>Full history in git; mirror on a second forge; weekly local bundle; quarterly Zenodo releases; Software Heritage archive. Any version can be restored.</td>
+</tr>
+<tr>
+<td>A malicious deposit (script or spreadsheet formula in a field)</td>
+<td>All deposit text is escaped on every page; CSV exports neutralise formulas; JSON-LD is escaped.</td>
+</tr>
+<tr>
+<td>Spam or bulk fake deposits</td>
+<td>ORCID checksum and name check, DOI title match, 10 deposits a day per ORCID iD or GitHub account; withdrawals are public tombstones.</td>
+</tr>
+<tr>
+<td>Embargoed work leaks</td>
+<td>Deposits are encrypted in the browser; the key exists only as a GitHub secret; full records live in a private repository.</td>
+</tr>
+<tr>
+<td>A tool the workflows use is compromised</td>
+<td>Workflows request only the permissions they need; Dependabot proposes updates to actions and packages each week for you to approve.</td>
+</tr>
+<tr>
+<td>A token expires or leaks</td>
+<td>Tokens are limited to one repository; the weekly health check reports a broken token; replace it in Settings &gt; Secrets.</td>
+</tr>
+</tbody>
+</table>
+<h2>GitHub account: beyond two-factor sign-in</h2>
+<p>Two-factor sign-in is the most important step. These add to it (github.com &gt; Settings):</p>
+<ul>
+<li><strong>Passkeys</strong> (Password and authentication): add a passkey on your phone or laptop. It cannot be phished like a code.</li>
+<li><strong>Recovery codes</strong>: download them again if you have not, and keep them offline. They are the only way back in if you lose your phone.</li>
+<li><strong>A second two-factor method</strong> (for example an authenticator app and a passkey), so one lost device does not lock you out.</li>
+<li><strong>Sessions</strong> (Sessions): sign out of devices you do not recognise; review once a year.</li>
+<li><strong>Applications and tokens</strong> (Applications; Developer settings &gt; Personal access tokens): remove anything you no longer use; give every token an expiry and access to one repository only.</li>
+<li><strong>Repository security</strong> (repository Settings &gt; Code security): turn on Dependabot alerts now; turn on secret scanning and push protection on launch day, when they become free for the public repository, so a password or key pasted by mistake is blocked.</li>
+<li><strong>Email</strong>: use a personal address with its own two-factor sign-in; whoever controls that email can reset the GitHub password.</li>
+</ul>
+<h2>Checklist for the maintainer (once, then yearly)</h2>
+<p>Program: a web browser, on github.com.</p>
+<ol>
+<li><strong>Account security</strong> (Settings &gt; Password and authentication): turn on two-factor authentication; add a passkey; download the recovery codes and keep them offline (password manager or printed in a safe place).</li>
+<li><strong>Branch protection, on launch day</strong> (rulesets work on private repositories only with a paid plan; on a free account set this once the repository is public. Repository Settings &gt; Rules &gt; Rulesets &gt; New branch ruleset): target <code>main</code>; turn on "Restrict deletions" and "Block force pushes". Do not require pull requests, because the automatic workflows commit directly. Check: the ruleset shows as Active.</li>
+<li><strong>Actions permissions</strong> (Settings &gt; Actions &gt; General): "Workflow permissions: Read repository contents" as default (each workflow asks for what it needs); allow GitHub Actions to create pull requests: off.</li>
+<li><strong>Notifications</strong>: watch the repository (All activity) so health-check issues and deposits reach your personal email.</li>
+<li><strong>Secrets</strong>: note the expiry dates of <code>AOA_PRIVATE_TOKEN</code> and, if used, <code>AOA_METRICS_TOKEN</code> in your calendar; review the secrets list once a year.</li>
+<li><strong>Backups</strong>: run <code>bash run/backup.sh</code> monthly and copy the newest file to an external drive.</li>
+</ol></div></main>
+<footer class="site-footer"><div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <a href="privacy.html">Privacy</a>.</div></footer></body></html>

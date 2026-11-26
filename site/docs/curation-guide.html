@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curation guide · African Omics Atlas</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><h1>Curation guide</h1>
+<p>Version 1.2. This guide decides what goes into the African Omics Atlas and how every field is filled. Any change to a definition here changes the published indicators, so changes are versioned and listed in <code>CHANGELOG.md</code>.</p>
+<h2>1. Scope</h2>
+<p>A study is <strong>in scope</strong> when all three conditions hold.</p>
+<ol>
+<li><strong>New measurements.</strong> It reports omics measurements generated for that article: proteomics, metabolomics, lipidomics, glycomics, glycoproteomics, peptidomics, metallomics, genomics, transcriptomics, epigenomics or metagenomics (including microbiome), or another omics layer the authors name (definitions in <code>schema/vocab/terms.json</code>). Any analytical platform qualifies, including mass spectrometry, NMR, LC or CE with optical detection, infrared or Raman profiling, microarrays, mass cytometry, affinity panels, gel-based proteomics and DNA or RNA sequencing. In version 1 the automatic search covers the molecular omics (proteomics to metallomics); sequencing-based studies enter by deposit and curator addition.</li>
+<li><strong>Omics scale.</strong> The measurement is untargeted profiling, spectroscopic profiling, a targeted panel covering at least 20 analytes (proteins, metabolites, lipids, glycans or elements), or a complete profile of one molecular class whatever its size (for example all N-glycans released from a glycoprotein, or every detected species of one lipid class). No published standard sets a minimum panel size; 20 is the Atlas's working line, set low enough to admit focused panels and high enough to exclude single-assay chemistry. The class-profile clause exists because some complete profiles contain fewer than 20 species and are still omics in method and intent. The threshold keeps the Atlas a record of omics research: studies of one or a few analytes (for example a single biomarker, a vitamin or a drug level) are routine analytical chemistry, number in the hundreds of thousands, and would bury the omics work the indicators describe. The laboratories that perform them are listed in the facilities directory, where their capability is visible. A study that quantifies three metabolites by HPLC is out of scope.</li>
+<li><strong>African connection.</strong> At least one of these is true:</li>
+<li>samples were collected in an African country, or</li>
+<li>the material is of African origin but was studied outside Africa (a species native to Africa, or strains, isolates, cultivars, seeds, cell lines or biobank samples that came from Africa), recorded in <code>sample_origin.material_origin</code>, or</li>
+<li>the first, last or corresponding author lists an African institution as their primary (first-listed) affiliation.</li>
+</ol>
+<p><strong>Out of scope in version 1:</strong> reviews, meta-analyses, editorials, conference abstracts, preprints with no peer-reviewed version, and computational work that uses no omics data. Genomic studies listed in other African resources (for example through H3ABioNet) are welcome here too; the Atlas links to them rather than competing, and adds method details and the four ownership facts.</p>
+<p>When a preprint is later published, index the peer-reviewed version only.</p>
+<p><strong>Computational studies.</strong> Secondary analyses of existing omics data (reanalysis, pooled analysis, integration, modelling) are in scope when they meet condition 3. They use the platform <code>computational</code>, list the datasets reanalysed, and are left out of the measurement indicator because nothing new was measured.</p>
+<p><strong>No start date.</strong> Studies from any year are in scope. Work published before the "-omics" names existed (for example two-dimensional gel proteome maps or metabolic profiling of the 1970s to 1990s) is included when it meets conditions 1 to 3.</p>
+<h2>2. Identifiers and record status</h2>
+<h3>AOA identifiers</h3>
+<ul>
+<li>Format <code>AOA</code> followed by six digits (<code>AOA000123</code>). Minted only through <code>data/ids.csv</code>, an append-only ledger checked on every change: IDs are unique, increasing, never reused and never renumbered.</li>
+<li>Every minted ID has a record file for ever. A record that leaves the Atlas becomes a <strong>tombstone</strong> (<code>status: withdrawn</code>, with reason, date and, if relevant, <code>superseded_by</code>), and its page keeps resolving.</li>
+<li>Every harvested study that is included, every author deposit and every dataset deposit gets its own ID.</li>
+</ul>
+<h3>Status</h3>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>How a record gets here</th>
+<th>Counted in indicators</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>registered</code></td>
+<td>Authors deposit before publication through the deposit form. Details are as declared. An embargoed registration shows only its ID and dates until the embargo ends.</td>
+<td>No</td>
+</tr>
+<tr>
+<td><code>indexed</code></td>
+<td>In scope and published (or a public dataset). Arrives by author deposit (tag <code>author-submitted</code>), by the pipeline's automatic rules (tag <code>auto-indexed</code>), or by curator triage.</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code>verified</code></td>
+<td>A curator has checked every field against the full text; a second curator approved.</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code>withdrawn</code></td>
+<td>Duplicate, out of scope, retracted, merged or abandoned registration.</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Registered records move to <code>indexed</code> automatically when the pipeline finds the published article (near-identical title, a registered author among the article's authors, publication after registration), or when the depositor replies with the DOI.</p>
+<h3>What needs a person, and what does not</h3>
+<ul>
+<li><strong>No person needed:</strong> minting IDs for deposits; checking deposit answers; linking registrations to DOIs; indexing high-confidence harvested studies (rules in <code>scripts/pipeline/triage_sheets.py</code>, <code>auto_include</code>); building and publishing the site.</li>
+<li><strong>A person needed:</strong> borderline harvested candidates (spreadsheet triage); verification against full text; corrections and disputes; changes to these rules.</li>
+</ul>
+<p>Harvested items wait in the local candidate store until a rule or a curator decides. Excluded candidates are logged in <code>candidates/excluded.csv</code> with a reason code so they are never triaged twice; automatic exclusions use <code>R1-auto</code> and can be reversed.</p>
+<h2>3. Field rules</h2>
+<h3>Countries</h3>
+<p>All countries use ISO 3166-1 alpha-3 codes. African countries are those in <code>schema/vocab/countries.json</code> (54 African Union member states plus Western Sahara, grouped by UN M49 subregion).</p>
+<h3>Sample size</h3>
+<p><code>sample_size.total</code> is the number of individuals sampled (people, animals or plants) when the article states it. When only specimen counts are given, or the unit is not individuals (plant extracts, cell lines), leave <code>total</code> as null and describe the design in <code>sample_size.detail</code>.</p>
+<h3>Authorship</h3>
+<ul>
+<li><code>first_author</code> is the first-listed author. <code>senior_author</code> is the last-listed author. For a single-author paper both point to the same person.</li>
+<li><code>countries</code> lists the person's affiliation countries <strong>in the order the article prints them</strong>. The first entry is the primary affiliation and is the only one used for indicators. A researcher based in Lagos with an honorary appointment in London counts as African-affiliated; a London-based researcher with an honorary Lagos appointment does not.</li>
+<li><code>corresponding_authors</code> lists every author marked as corresponding.</li>
+<li>Evidence is <code>stated</code> when copied from the article, <code>structured_metadata</code> when taken from OpenAlex institution records by the harvester. A curator upgrading a record to <code>verified</code> must check the automated countries against the article.</li>
+</ul>
+<h3>Sample origin</h3>
+<p>Record every country where samples were collected. For non-human work, record where the organism or material was sampled, not where it was bought. Commercial cell lines have no sample origin: leave <code>countries</code> empty and set evidence to <code>not_stated</code>, with a note.</p>
+<p>Population or ethnic group labels are recorded only as the article states them, in <code>sample_origin.note</code>, never inferred.</p>
+<h3>Measurement location</h3>
+<p>This is the country where the omics instrument that produced the data is located. It is the most important field the Atlas records, and the one most often left unstated in articles.</p>
+<ul>
+<li><code>stated</code>: the methods name an instrument facility, core, company or institution with a known location, or say where analysis was performed.</li>
+<li><code>inferred</code>: the methods do not name a location, but an author from a core facility or MS/NMR laboratory is the only plausible source of the measurements. The reasoning goes in <code>measurement.note</code>. When two or more locations are plausible, do not infer; use <code>not_stated</code>.</li>
+<li>Samples shipped abroad for measurement are recorded under the receiving country.</li>
+<li>A commercial service provider is recorded under the country of the laboratory that ran the samples, with the company named in <code>facilities</code>.</li>
+</ul>
+<h3>Data</h3>
+<ul>
+<li><code>status</code> follows <code>schema/vocab/terms.json</code>. A study with both a repository deposit and supplementary tables is <code>public_repository</code>.</li>
+<li>Each deposit names the repository by its key in <code>schema/vocab/repositories.json</code>. For an unlisted repository, add <code>operator_country</code>.</li>
+<li>Repository location is the country of the <strong>operating institution</strong>, because that institution's law and policy govern access, retention and withdrawal. Server location is not recorded.</li>
+</ul>
+<h3>Funding</h3>
+<p>Record the countries of every funder named in the funding statement or acknowledgements. International organizations are recorded under the country of their headquarters, and the organization is named in <code>funders</code>. A study with no funding statement after full-text review is <code>not_stated</code>. A statement that the work received no funding is recorded as <code>countries: []</code>, evidence <code>stated</code>, note "no external funding"; it counts as African-funded only if the article says the work was supported by an African institution's own resources.</p>
+<h3>Methods (assays)</h3>
+<p>Record one assay per analytical run type, following <code>schema/vocab/methods.json</code> (questions, allowed values, which platforms and omics types each field applies to, and PSI-MS accessions). Rules:</p>
+<ul>
+<li>Use the listed value when one fits; otherwise <code>other</code> with the <code>&lt;field&gt;_other</code> text. Never put free text in a listed field.</li>
+<li>Instrument makers and models, and software, follow the PSI-MS names (<code>schema/vocab/instruments.json</code>, <code>software.json</code>); other names are allowed as typed.</li>
+<li><code>evidence: stated</code> for values from the article or declared by authors; <code>inferred</code> for values text-mined by the pipeline. A verified record has no <code>inferred</code> assay: confirm or correct each value against the Methods section and set <code>stated</code>.</li>
+<li>Completeness (shown on each record) is the share of applicable checklist items filled. It measures reporting, not quality, and is never used in the indicators.</li>
+</ul>
+<h2>4. Ownership indicators</h2>
+<p><code>scripts/build.py</code> derives four indicators for every record. They are never typed by hand.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Positive</th>
+<th>Partial</th>
+<th>Negative</th>
+<th>Not assessed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Leadership</strong></td>
+<td>First and senior authors both African-affiliated (<code>african_led</code>)</td>
+<td>Exactly one of them (<code>co_led</code>)</td>
+<td>Neither (<code>external</code>)</td>
+<td>Either country list empty (<code>unknown</code>)</td>
+</tr>
+<tr>
+<td><strong>Measurement</strong></td>
+<td>All measurement countries African (<code>in_africa</code>)</td>
+<td>Some African (<code>partly</code>)</td>
+<td>None African (<code>abroad</code>)</td>
+<td><code>not_stated</code> gives <code>unknown</code>; <code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><strong>Data custody</strong></td>
+<td>All deposits in African-operated repositories (<code>in_africa</code>)</td>
+<td>Some (<code>partly</code>)</td>
+<td>Deposited only outside Africa (<code>abroad</code>), or not deposited in any repository (<code>not_deposited</code>)</td>
+<td><code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><strong>Funding</strong></td>
+<td>All funder countries African (<code>african</code>)</td>
+<td>Some (<code>mixed</code>)</td>
+<td>None (<code>external</code>)</td>
+<td><code>not_stated</code> gives <code>unknown</code>; <code>not_reviewed</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Omics Sovereignty Index (OSI)</h3>
+<p>For any group of studies (a country, region, year, omics type):</p>
+<ul>
+<li><strong>Dimension score</strong> = (positives + 0.5 × partials) / assessed studies, where assessed studies exclude <code>unknown</code> and <code>not_reviewed</code>.</li>
+<li><strong>OSI</strong> = the mean of the four dimension scores, reported on a 0 to 100 scale.</li>
+<li>The OSI is published only when every dimension has at least 10 assessed studies. Every published score is shown with its assessed counts, so no number is quoted without its denominator.</li>
+</ul>
+<p>The OSI measures where control sits. It does not measure scientific quality, and collaboration with foreign partners is not a fault. A study can be excellent and score zero. The index exists to make visible how much of Africa's omics research Africa itself leads, measures, keeps and pays for, and to track whether that share is growing.</p>
+<h2>5. Corrections and disputes</h2>
+<p>Authors may ask for any field in a record about their work to be amended by opening an issue with evidence (for example, a methods statement or facility invoice). Corrections are applied within 30 days and noted in <code>provenance.note</code>. Removal of a record is possible only if the article itself is retracted; retracted articles are excluded from indicators and kept with a <code>retracted</code> tag for transparency.</p>
+<h2>6. Two-curator rule</h2>
+<p>Changing a record from <code>indexed</code> to <code>verified</code> needs one curator to edit it and a second to approve the pull request. A curator does not verify records for studies on which they are an author.</p>
+<h2>7. Author-declared and machine-suggested values</h2>
+<p>Values declared by depositors are recorded with evidence <code>stated</code> and a note saying they were declared through the deposit form. Values suggested by the pipeline are recorded as <code>inferred</code> (sample origin named in an abstract) or <code>structured_metadata</code> (author countries from OpenAlex), never as <code>stated</code>. Verification replaces both with values checked against the article.</p></div></main>
+<footer class="site-footer"><div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <a href="privacy.html">Privacy</a>.</div></footer></body></html>

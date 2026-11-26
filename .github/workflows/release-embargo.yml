@@ -1,0 +1,67 @@
+name: release-embargo
+# Publishes embargoed records when their date arrives (daily), or early when the depositor comments
+# "release now" on their own deposit issue. Full records live in the private repository named in
+# atlas.config.json (private_repo); this workflow reads them with the AOA_PRIVATE_TOKEN secret.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: aoa-id-minting
+  cancel-in-progress: false
+jobs:
+  release:
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (contains(github.event.comment.body, 'release now') &&
+       github.event.comment.user.login == github.event.issue.user.login &&
+       contains(github.event.issue.labels.*.name, 'deposit'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: cfg
+        run: echo "private_repo=$(python3 -c "import json;print(json.load(open('atlas.config.json')).get('private_repo',''))")" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ steps.cfg.outputs.private_repo }}
+          token: ${{ secrets.AOA_PRIVATE_TOKEN }}
+          path: private
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Release due records (and the one requested, if any)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          NOW=""
+          if [ "${{ github.event_name }}" = "issue_comment" ]; then
+            # The ID comes from the Atlas's own reply on this issue, so a depositor can release only their own record.
+            NOW=$(gh issue view ${{ github.event.issue.number }} --comments --json comments \
+                  -q '.comments[] | select(.author.login == "github-actions") | .body' | grep -o 'AOA[0-9]\{6\}' | head -1)
+          fi
+          python scripts/release_embargo.py --private-dir private/embargoed ${NOW:+--now $NOW}
+      - name: Commit, deploy and record
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config --global user.name atlas-intake
+          git config --global user.email atlas-intake@users.noreply.github.com
+          if [ -n "$(git status --porcelain data/)" ]; then
+            python scripts/validate.py && python scripts/build.py
+            git add data/ site/ && git commit -m "Release embargoed records"
+            pushed=""; for _ in 1 2 3 4 5; do if git push origin HEAD:main; then pushed=1; break; fi; git pull --rebase origin main; sleep 5; done; [ -n "$pushed" ] || { echo "Could not push after 5 attempts."; exit 1; }
+            gh workflow run pages.yml --ref main
+          fi
+          cd private
+          if [ -n "$(git status --porcelain embargoed/)" ]; then
+            git add -A embargoed/ && git commit -m "Mark released records" && git push
+          fi

@@ -1,0 +1,29 @@
+name: snapshot
+# Quarterly data release. With the Zenodo GitHub integration switched on, each release gets
+# a DOI and a permanent copy at CERN. Can also be run by hand.
+on:
+  schedule:
+    - cron: "23 6 1 1,4,7,10 *"   # 1 January, April, July, October
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/validate.py
+      - run: python scripts/build.py
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="data-$(date +%Y.%m)"
+          if gh release view "$tag" >/dev/null 2>&1; then echo "$tag exists"; exit 0; fi
+          gh release create "$tag" dist/atlas-studies.csv dist/atlas-studies.json dist/atlas-assays.csv data/ids.csv \
+            --title "African Omics Atlas data release $tag" \
+            --notes "Quarterly snapshot of all records, the identifier ledger and the assay table."

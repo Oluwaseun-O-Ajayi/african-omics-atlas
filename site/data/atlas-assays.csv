@@ -1,0 +1,11 @@
+record_id,assay,omics_type,platform,instrument_vendor,instrument_model,instrument_cv,separation,ionization,polarity,mass_analyzer,ion_mobility,acquisition,quantification,n_samples,software,evidence
+AOA000001,1,metabolomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,nmr_reference,200,MetaboAnalyst;R;Python;Cytoscape,stated
+AOA000001,2,lipidomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,,200,,stated
+AOA000002,1,metabolomics,GC-MS,,,,gcxgc,,,tof,,,,80,,stated
+AOA000003,1,proteomics,LC-MS,Thermo Fisher Scientific,Orbitrap Exploris 480,MS:1003028,rplc,esi,,orbitrap,,,label_free,100,MaxQuant;Scaffold;R;Cytoscape,stated
+AOA000004,1,metabolomics,LC-MS,Waters,SYNAPT G2-Si,MS:1002726,rplc,esi,,,,other,,,Progenesis QI;R,stated
+AOA000004,2,lipidomics,LC-MS,,,,,,,,,,,,,stated
+AOA000004,3,proteomics,LC-MS,,,,,,,,,,,,,not_reviewed
+AOA000005,1,lipidomics,DI-MS,SCIEX,QTRAP 5500,MS:1000931,none,esi,both_separate,,faims_dms,srm_mrm,,396,,stated
+AOA000006,1,metabolomics,LC-MS,Bruker Daltonics,impact II,MS:1002666,rplc,esi,,quadrupole;tof,,dda,,,DataAnalysis;MZmine;GNPS;Cytoscape,stated
+AOA000006,2,metabolomics,LC-MS,Waters,SYNAPT G2-Si,MS:1002726,rplc,esi,negative,quadrupole;tof,,dda,,,MassLynx;ChemStation,stated

@@ -1,0 +1,244 @@
+{
+ "id": "AOA000005",
+ "schema_version": "1.2",
+ "status": "verified",
+ "title": "Integrated lipidomic and transcriptomic profiling of the host response in human malaria",
+ "year": 2026,
+ "journal": "Genome Biology",
+ "identifiers": {
+  "doi": "10.1186/s13059-026-04180-1",
+  "pmid": "42381081"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "lipidomics"
+ ],
+ "platforms": [
+  "DI-MS"
+ ],
+ "tags": [
+  "malaria",
+  "plasmodium-falciparum",
+  "host-pathogen",
+  "child-health"
+ ],
+ "organism_group": "human",
+ "organisms": [
+  {
+   "name": "Homo sapiens",
+   "ncbi_taxid": 9606
+  },
+  {
+   "name": "Plasmodium falciparum",
+   "ncbi_taxid": 5833
+  }
+ ],
+ "topic": "Plasmodium falciparum malaria in children",
+ "study_design": "cohort",
+ "sample_types": [
+  "serum"
+ ],
+ "sample_size": {
+  "total": null,
+  "detail": "396 paired serum lipidomes collected before and during infection; discovery cohort of 100 children aged 2-12 years with two replication cohorts"
+ },
+ "sample_origin": {
+  "countries": [
+   "BFA"
+  ],
+  "evidence": "stated",
+  "note": "Children from the Gouin, Mossi and Fulani ethnic groups, as named in the article."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Wael Abdrabou",
+   "institution": "Abu Dhabi University",
+   "countries": [
+    "ARE"
+   ]
+  },
+  "senior_author": {
+   "name": "Youssef Idaghdour",
+   "institution": "New York University Abu Dhabi",
+   "countries": [
+    "ARE"
+   ]
+  },
+  "corresponding_authors": [
+   {
+    "name": "Youssef Idaghdour",
+    "institution": "New York University Abu Dhabi",
+    "countries": [
+     "ARE"
+    ]
+   }
+  ],
+  "author_count": 16,
+  "authors_with_african_affiliation": 6,
+  "evidence": "stated",
+  "note": "African-affiliated co-authors are at the Centre National de Recherche et de Formation sur le Paludisme, Burkina Faso."
+ },
+ "measurement": {
+  "countries": [
+   "USA"
+  ],
+  "facilities": [
+   "Metabolon Inc., Durham, North Carolina (commercial complex lipid platform, Sciex 5500 QTRAP with differential mobility)"
+  ],
+  "evidence": "stated",
+  "note": "Serum was frozen on site, transported on dry ice to NYU Abu Dhabi and then shipped to Metabolon for lipidomic profiling."
+ },
+ "data": {
+  "status": "public_repository",
+  "deposits": [
+   {
+    "repository": "Mendeley Data",
+    "accession": "10.17632/627k8vj246.3"
+   }
+  ],
+  "evidence": "stated",
+  "note": "Parasite transcriptome data are in GEO (GSE180757); only the lipidomics deposit is recorded here."
+ },
+ "funding": {
+  "countries": [
+   "ARE"
+  ],
+  "funders": [
+   "New York University Abu Dhabi (ADHPG AD105, ADHPG-RE105)"
+  ],
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "lipidomics",
+   "platform": "DI-MS",
+   "label": "Serum complex lipid panel (flow injection, DMS-MRM)",
+   "n_samples": 396,
+   "instrument_vendor": "SCIEX",
+   "instrument_model": {
+    "value": "QTRAP 5500",
+    "cv": "MS:1000931"
+   },
+   "separation": [
+    {
+     "value": "none",
+     "label": "None (direct infusion, flow injection or imaging)"
+    }
+   ],
+   "ionization": [
+    {
+     "value": "esi",
+     "label": "Electrospray (ESI)",
+     "cv": "MS:1000073"
+    }
+   ],
+   "polarity": [
+    {
+     "value": "both_separate",
+     "label": "Both, in separate runs"
+    }
+   ],
+   "ion_mobility": [
+    {
+     "value": "faims_dms",
+     "label": "FAIMS or differential mobility (DMS/SelexION)"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "srm_mrm",
+     "label": "SRM / MRM",
+     "cv": "MS:1000206"
+    }
+   ],
+   "lipid_extraction": [
+    {
+     "value": "bume",
+     "label": "BUME (butanol/methanol)"
+    }
+   ],
+   "lipid_annotation_level": [
+    {
+     "value": "molecular_species",
+     "label": "Molecular species (e.g. PC 16:0_18:1)"
+    }
+   ],
+   "qc": [
+    {
+     "value": "internal_standards",
+     "label": "Internal standards"
+    },
+    {
+     "value": "randomized",
+     "label": "Randomised run order"
+    }
+   ],
+   "sample_prep": "Automated BUME extraction with deuterated internal standards; extracts reconstituted in dichloromethane:methanol (50:50) with 10 mM ammonium acetate.",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "source": "manual",
+  "created": "2026-11-25",
+  "last_reviewed": "2026-11-25",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Verified against the open-access full text on Springer Nature Link. Method details (assays) added from the full text on 2026-11-25.",
+  "last_modified": "2026-11-25"
+ },
+ "completeness": {
+  "percent": 82,
+  "filled": 18,
+  "total": 22,
+  "missing": [
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Quantification",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "DI-MS"
+  ],
+  "separation": [
+   "none"
+  ],
+  "ionization": [
+   "esi"
+  ],
+  "polarity": [
+   "both_separate"
+  ],
+  "ion_mobility": [
+   "faims_dms"
+  ],
+  "acquisition": [
+   "srm_mrm"
+  ],
+  "instrument_vendor": [
+   "SCIEX"
+  ],
+  "lipid_extraction": [
+   "bume"
+  ],
+  "instrument_model": [
+   "QTRAP 5500"
+  ]
+ },
+ "indicators": {
+  "leadership": "external",
+  "measurement": "abroad",
+  "data_custody": "abroad",
+  "funding": "external"
+ },
+ "atlas_countries": [
+  "BFA"
+ ]
+}

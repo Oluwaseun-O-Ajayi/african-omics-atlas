@@ -1,0 +1,24 @@
+name: Correct a record
+description: Report an error in an Atlas record
+labels: [correction]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Record ID
+      placeholder: AOA000001
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Quote the article, or explain how you know (for example, you ran the instrument).
+    validations:
+      required: true

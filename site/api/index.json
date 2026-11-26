@@ -1,0 +1,55 @@
+{
+ "generated": "2026-11-25",
+ "schema": "urn:african-omics-atlas:schema:study:1.2",
+ "count": 6,
+ "records": [
+  {
+   "id": "AOA000001",
+   "status": "verified",
+   "title": "1H NMR-Based Plasma Metabolomics and Machine Learning Reveal Distinct Metabolic Signatures of Breast Cancer in Nigerian Women",
+   "year": 2026,
+   "doi": "10.1021/acs.jproteome.5c00965",
+   "url": "records/AOA000001.json"
+  },
+  {
+   "id": "AOA000002",
+   "status": "verified",
+   "title": "Untargeted serum and cerebrospinal fluid metabolomics of apparently healthy rabies virus-positive dogs in Nigeria",
+   "year": 2026,
+   "doi": "10.1007/s11306-026-02554-x",
+   "url": "records/AOA000002.json"
+  },
+  {
+   "id": "AOA000003",
+   "status": "verified",
+   "title": "Plasma proteomic profiling reveals distinct protein signatures associated with hepatocellular carcinoma in chronic hepatitis B infection",
+   "year": 2026,
+   "doi": "10.1186/s12014-025-09580-2",
+   "url": "records/AOA000003.json"
+  },
+  {
+   "id": "AOA000004",
+   "status": "verified",
+   "title": "Multi-omics, multi-tissue analysis reveal role of extracellular matrix remodeling and sphingolipid homeostasis in edematous malnutrition (kwashiorkor)",
+   "year": 2026,
+   "doi": "10.1186/s40364-026-01016-9",
+   "url": "records/AOA000004.json"
+  },
+  {
+   "id": "AOA000005",
+   "status": "verified",
+   "title": "Integrated lipidomic and transcriptomic profiling of the host response in human malaria",
+   "year": 2026,
+   "doi": "10.1186/s13059-026-04180-1",
+   "url": "records/AOA000005.json"
+  },
+  {
+   "id": "AOA000006",
+   "status": "verified",
+   "title": "Chemical composition and antioxidant properties of selected mangrove species from the Sine Saloum Delta (Senegal) using UHPLC-MS/MS and molecular networking",
+   "year": 2026,
+   "doi": "10.1038/s41598-026-59275-3",
+   "url": "records/AOA000006.json"
+  }
+ ]
+}

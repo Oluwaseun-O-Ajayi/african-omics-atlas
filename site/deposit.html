@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deposit a study · African Omics Atlas</title>
+<meta name="description" content="Deposit an omics study involving Africa and receive a permanent AOA identifier, before or after publication.">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="brand/favicon-180.png">
+<meta property="og:site_name" content="African Omics Atlas">
+<meta property="og:image" content="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/brand/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#174a7c">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas <span>beta</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#overview">Overview</a></li>
+        <li><a href="index.html#catalog">Catalog</a></li>
+        <li><a href="index.html#method">Method</a></li>
+        <li><a href="facilities.html">Facilities</a></li>
+        <li><a href="deposit.html" aria-current="page">Deposit</a></li>
+        <li><a href="index.html#data">Data</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap narrow">
+    <section class="prose">
+      <h1>Deposit a study and get an AOA ID</h1>
+      <p>For omics studies on samples from Africa, or led by a first, last or corresponding author whose main affiliation is in Africa. You can deposit before submission, after acceptance, after publication, or for a dataset with no article.</p>
+      <p>Questions marked <span class="req">*</span> are required. Every list has an <strong>Other</strong> choice with a box to name what you used, and each assay ends with a free-text box for any method detail the lists do not cover. Answers are validated as you type and retained in this browser until you clear them.</p>
+      <p class="note">Your answers stay in this browser until you submit. What becomes public is explained in the <a href="docs/privacy.html">privacy notice</a>.</p>
+      <p class="note">Already have a deposit file? <label class="linklike">Load it to edit<input type="file" id="load-file" accept=".json,application/json" hidden></label>.</p>
+    </section>
+
+    <form id="deposit-form" novalidate autocomplete="on">
+      <fieldset id="sec-study"><legend>1. The study</legend></fieldset>
+      <fieldset id="sec-you"><legend>2. You</legend></fieldset>
+      <fieldset id="sec-design"><legend>3. Samples and design</legend></fieldset>
+      <fieldset id="sec-people"><legend>4. Authors and facilities</legend></fieldset>
+      <fieldset id="sec-assays"><legend>5. Methods, one block per assay</legend>
+        <p class="help">An assay is one analytical run type. LC-MS positive and negative mode run separately can be one assay (polarity: both, separate runs) or two. Add one block for each platform or omics type.</p>
+        <div id="assays"></div>
+        <button type="button" class="btn secondary" id="add-assay">Add another assay</button>
+      </fieldset>
+      <fieldset id="sec-data"><legend>6. Data availability</legend></fieldset>
+      <fieldset id="sec-funding"><legend>7. Funding</legend></fieldset>
+      <fieldset id="sec-more"><legend>8. Anything else about the study</legend></fieldset>
+      <fieldset id="sec-visibility"><legend>9. Visibility</legend></fieldset>
+      <fieldset id="sec-decl"><legend>10. Declarations</legend></fieldset>
+
+      <section class="card submit-box" aria-labelledby="submit-h">
+        <h2 id="submit-h">Check and submit</h2>
+        <div id="problems" aria-live="polite"></div>
+        <div class="btn-row">
+          <button type="button" class="btn" id="submit-public">Submit on GitHub</button>
+          <button type="button" class="btn" id="submit-private" hidden>Submit privately (embargo)</button>
+          <button type="button" class="btn secondary" id="copy-json">Copy deposit file</button>
+          <button type="button" class="btn secondary" id="download-json">Download deposit file</button>
+          <button type="button" class="btn secondary" id="clear-form">Clear form</button>
+        </div>
+        <p class="note" id="submit-note"></p>
+        <details><summary>Show the deposit file</summary><pre id="json-preview"></pre></details>
+      </section>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>African Omics Atlas. Founded by Oluwaseun O. Ajayi. <a href="docs/privacy.html">Privacy</a>. Records are CC BY 4.0; code is Apache 2.0.</p>
+  </div>
+</footer>
+<script src="deposit.js"></script>
+</body>
+</html>

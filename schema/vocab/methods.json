@@ -1,0 +1,1622 @@
+{
+ "$comment": "Assay (method) questions and controlled terms. Single source for the deposit form, validation, automatic extraction and reporting completeness. 'cv' accessions are filled from PSI-MS by scripts/vocab/build_methods_vocab.py from 'cv_name'; terms without cv_name have no PSI-MS term and are Atlas-defined.",
+ "version": "1.3.0",
+ "psi_ms_version": "4.2.18",
+ "references": [
+  "Metabolomics Standards Initiative minimum reporting standards for chemical analysis (Sumner et al. 2007, Metabolomics 3:211-221, doi:10.1007/s11306-007-0082-2)",
+  "HUPO Proteomics Standards Initiative: PSI-MS controlled vocabulary and MIAPE guidelines",
+  "MIRAGE (Minimum Information Required for A Glycomics Experiment)",
+  "Lipidomics Standards Initiative reporting checklist and shorthand nomenclature",
+  "MIAPE-Gel and MIAPE-CE modules (HUPO-PSI) for gel and capillary electrophoresis workflows"
+ ],
+ "platform_families": {
+  "ms": [
+   "LC-MS",
+   "GC-MS",
+   "CE-MS",
+   "MALDI-MS",
+   "DI-MS",
+   "IM-MS",
+   "ICP-MS",
+   "ambient-MS"
+  ],
+  "nmr": [
+   "NMR"
+  ],
+  "optical_separation": [
+   "LC-optical",
+   "CE-LIF"
+  ],
+  "vibrational": [
+   "vibrational_spectroscopy"
+  ],
+  "array": [
+   "microarray"
+  ],
+  "cytometry": [
+   "mass_cytometry"
+  ],
+  "affinity": [
+   "affinity_proteomics"
+  ],
+  "gel": [
+   "gel_based"
+  ],
+  "other": [
+   "other"
+  ],
+  "sequencing": [
+   "sequencing"
+  ],
+  "computational": [
+   "computational"
+  ]
+ },
+ "fields": {
+  "omics_type": {
+   "question": "Which omics type does this assay measure?",
+   "type": "choice",
+   "applies": "all",
+   "source": "terms.omics_types",
+   "required": true,
+   "other": true
+  },
+  "platform": {
+   "question": "Which analytical platform produced the data?",
+   "type": "choice",
+   "applies": "all",
+   "source": "terms.platforms",
+   "required": true,
+   "other": true,
+   "help": "If your technique is not in the list, choose Other and name it. Every field below also has an Other box, and the last box takes any method detail the list does not cover."
+  },
+  "label": {
+   "question": "Short name for this assay",
+   "help": "For example: Plasma metabolomics, HILIC negative mode.",
+   "type": "text",
+   "applies": "all"
+  },
+  "n_samples": {
+   "question": "How many samples were run in this assay?",
+   "help": "Biological samples including replicates; do not count QC or blank injections.",
+   "type": "integer",
+   "applies": "all",
+   "check": true
+  },
+  "instrument_vendor": {
+   "question": "Instrument manufacturer",
+   "type": "choice",
+   "applies": "all",
+   "source": "instruments.vendors",
+   "other": true,
+   "check": true,
+   "check_label": "instrument"
+  },
+  "instrument_model": {
+   "question": "Instrument model",
+   "help": "Start typing to pick from the PSI-MS list (for example Orbitrap Exploris 480, Synapt G2-Si, Avance III HD 600). Any model can be typed.",
+   "type": "text",
+   "applies": "all",
+   "autocomplete": "instruments",
+   "check": true,
+   "check_label": "instrument"
+  },
+  "separation": {
+   "question": "Separation before detection",
+   "type": "choice",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS",
+    "LC-optical",
+    "CE-LIF"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "rplc",
+     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
+    },
+    {
+     "value": "hilic",
+     "label": "HILIC"
+    },
+    {
+     "value": "pgc",
+     "label": "Porous graphitic carbon LC"
+    },
+    {
+     "value": "ion_exchange",
+     "label": "Ion-exchange LC"
+    },
+    {
+     "value": "normal_phase",
+     "label": "Normal-phase LC"
+    },
+    {
+     "value": "mixed_mode",
+     "label": "Mixed-mode LC"
+    },
+    {
+     "value": "size_exclusion",
+     "label": "Size-exclusion LC"
+    },
+    {
+     "value": "gc",
+     "label": "Gas chromatography"
+    },
+    {
+     "value": "gcxgc",
+     "label": "Comprehensive two-dimensional GC (GC×GC)"
+    },
+    {
+     "value": "ce",
+     "label": "Capillary electrophoresis"
+    },
+    {
+     "value": "none",
+     "label": "None (direct infusion, flow injection or imaging)"
+    },
+    {
+     "value": "cge",
+     "label": "Capillary gel electrophoresis (CGE, xCGE)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "column": {
+   "question": "Column or capillary",
+   "help": "Make, chemistry and dimensions, for example Waters ACQUITY HSS T3, 1.8 µm, 2.1 × 100 mm.",
+   "type": "text",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS",
+    "LC-optical",
+    "CE-LIF"
+   ]
+  },
+  "flow_scale": {
+   "question": "LC flow scale",
+   "type": "choice",
+   "applies": [
+    "LC-MS",
+    "IM-MS",
+    "ICP-MS",
+    "LC-optical"
+   ],
+   "terms": [
+    {
+     "value": "analytical",
+     "label": "Analytical (above 100 µL/min)"
+    },
+    {
+     "value": "micro",
+     "label": "Micro (1 to 100 µL/min)"
+    },
+    {
+     "value": "nano",
+     "label": "Nano (below 1 µL/min)"
+    }
+   ]
+  },
+  "optical_detection": {
+   "question": "Detector after separation",
+   "help": "Choose every detector used for the data.",
+   "type": "multi",
+   "applies": [
+    "LC-optical",
+    "CE-LIF"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "uv_dad",
+     "label": "UV or diode-array (DAD/PDA)"
+    },
+    {
+     "value": "fluorescence",
+     "label": "Fluorescence (FLD/FLR)"
+    },
+    {
+     "value": "lif",
+     "label": "Laser-induced fluorescence (LIF)"
+    },
+    {
+     "value": "elsd",
+     "label": "Evaporative light scattering (ELSD)"
+    },
+    {
+     "value": "cad",
+     "label": "Charged aerosol (CAD)"
+    },
+    {
+     "value": "refractive_index",
+     "label": "Refractive index (RI)"
+    },
+    {
+     "value": "electrochemical",
+     "label": "Electrochemical / pulsed amperometric (PAD)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "fluorescent_label": {
+   "question": "Fluorescent or UV label",
+   "help": "The tag attached before detection, if any.",
+   "type": "choice",
+   "applies": [
+    "LC-optical",
+    "CE-LIF",
+    "LC-MS"
+   ],
+   "omics": [
+    "glycomics",
+    "glycoproteomics",
+    "metabolomics"
+   ],
+   "other": true,
+   "check": false,
+   "terms": [
+    {
+     "value": "2ab",
+     "label": "2-aminobenzamide (2-AB)"
+    },
+    {
+     "value": "2aa",
+     "label": "2-aminobenzoic acid (2-AA)"
+    },
+    {
+     "value": "procainamide",
+     "label": "Procainamide"
+    },
+    {
+     "value": "rapifluor",
+     "label": "RapiFluor-MS"
+    },
+    {
+     "value": "instantpc",
+     "label": "InstantPC"
+    },
+    {
+     "value": "apts",
+     "label": "APTS"
+    },
+    {
+     "value": "none",
+     "label": "No label"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "spectroscopy_mode": {
+   "question": "Spectroscopic technique",
+   "type": "multi",
+   "applies": [
+    "vibrational_spectroscopy"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "ftir_transmission",
+     "label": "FTIR, transmission"
+    },
+    {
+     "value": "atr_ftir",
+     "label": "ATR-FTIR"
+    },
+    {
+     "value": "nir",
+     "label": "Near-infrared (NIR)"
+    },
+    {
+     "value": "raman",
+     "label": "Raman"
+    },
+    {
+     "value": "sers",
+     "label": "Surface-enhanced Raman (SERS)"
+    },
+    {
+     "value": "ir_imaging",
+     "label": "IR or Raman imaging / microspectroscopy"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "spectral_range": {
+   "question": "Spectral range recorded",
+   "help": "For example 4000-600 cm-1.",
+   "type": "text",
+   "applies": [
+    "vibrational_spectroscopy"
+   ],
+   "check": true
+  },
+  "laser_wavelength_nm": {
+   "question": "Excitation laser wavelength (nm)",
+   "help": "Raman and SERS only, for example 785.",
+   "type": "number",
+   "applies": [
+    "vibrational_spectroscopy"
+   ],
+   "check": false
+  },
+  "array_type": {
+   "question": "Array type",
+   "type": "choice",
+   "applies": [
+    "microarray"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "lectin",
+     "label": "Lectin microarray"
+    },
+    {
+     "value": "glycan",
+     "label": "Glycan microarray"
+    },
+    {
+     "value": "antibody",
+     "label": "Antibody / protein capture array"
+    },
+    {
+     "value": "rppa",
+     "label": "Reverse-phase protein array (RPPA)"
+    },
+    {
+     "value": "peptide",
+     "label": "Peptide array"
+    },
+    {
+     "value": "expression",
+     "label": "Expression array"
+    },
+    {
+     "value": "genotyping",
+     "label": "Genotyping (SNP) array"
+    },
+    {
+     "value": "methylation",
+     "label": "Methylation array"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "array_detection": {
+   "question": "Array read-out",
+   "type": "choice",
+   "applies": [
+    "microarray"
+   ],
+   "other": true,
+   "check": false,
+   "terms": [
+    {
+     "value": "fluorescence",
+     "label": "Fluorescence"
+    },
+    {
+     "value": "evanescent_fluorescence",
+     "label": "Evanescent-field fluorescence"
+    },
+    {
+     "value": "chemiluminescence",
+     "label": "Chemiluminescence"
+    },
+    {
+     "value": "colorimetric",
+     "label": "Colorimetric"
+    },
+    {
+     "value": "label_free",
+     "label": "Label-free (SPR imaging and similar)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "n_targets": {
+   "question": "Number of targets measured",
+   "help": "Proteins in a panel, probes or lectins on an array, or antibodies in a cytometry panel.",
+   "type": "integer",
+   "applies": [
+    "microarray",
+    "affinity_proteomics",
+    "mass_cytometry"
+   ],
+   "check": true
+  },
+  "elements": {
+   "question": "Elements or species measured",
+   "help": "One per line, for example Se, Zn, Cu, arsenobetaine.",
+   "type": "list",
+   "applies": [
+    "ICP-MS",
+    "mass_cytometry"
+   ],
+   "check": true
+  },
+  "sequencing_technology": {
+   "question": "Sequencing technology",
+   "type": "choice",
+   "applies": [
+    "sequencing"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "short_read",
+     "label": "Short-read (Illumina, MGI/DNBSEQ, Element)"
+    },
+    {
+     "value": "ion_semiconductor",
+     "label": "Ion semiconductor (Ion Torrent)"
+    },
+    {
+     "value": "nanopore",
+     "label": "Long-read, Oxford Nanopore"
+    },
+    {
+     "value": "pacbio",
+     "label": "Long-read, PacBio"
+    },
+    {
+     "value": "sanger",
+     "label": "Sanger"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "library_strategy": {
+   "question": "Library or assay type",
+   "type": "multi",
+   "applies": [
+    "sequencing"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "wgs",
+     "label": "Whole-genome sequencing"
+    },
+    {
+     "value": "wes",
+     "label": "Exome sequencing"
+    },
+    {
+     "value": "targeted",
+     "label": "Targeted panel"
+    },
+    {
+     "value": "rna_seq",
+     "label": "RNA-seq (bulk)"
+    },
+    {
+     "value": "sc_rna_seq",
+     "label": "Single-cell or single-nucleus RNA-seq"
+    },
+    {
+     "value": "spatial",
+     "label": "Spatial transcriptomics"
+    },
+    {
+     "value": "amplicon",
+     "label": "Amplicon (16S, 18S, ITS)"
+    },
+    {
+     "value": "shotgun_metagenomics",
+     "label": "Shotgun metagenomics or metatranscriptomics"
+    },
+    {
+     "value": "bisulfite",
+     "label": "Bisulfite or methylation sequencing"
+    },
+    {
+     "value": "chip_seq",
+     "label": "ChIP-seq or CUT&RUN"
+    },
+    {
+     "value": "atac_seq",
+     "label": "ATAC-seq"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "read_layout": {
+   "question": "Read layout",
+   "type": "choice",
+   "applies": [
+    "sequencing"
+   ],
+   "check": false,
+   "terms": [
+    {
+     "value": "single",
+     "label": "Single-end"
+    },
+    {
+     "value": "paired",
+     "label": "Paired-end"
+    },
+    {
+     "value": "long",
+     "label": "Long reads"
+    }
+   ]
+  },
+  "sequencing_depth": {
+   "question": "Sequencing depth or coverage",
+   "help": "For example 30x, or 20 million read pairs per sample.",
+   "type": "text",
+   "applies": [
+    "sequencing"
+   ],
+   "check": false
+  },
+  "reference": {
+   "question": "Reference genome, database or annotation",
+   "help": "For example GRCh38, SILVA 138, GENCODE 44.",
+   "type": "text",
+   "applies": [
+    "computational",
+    "microarray",
+    "sequencing"
+   ],
+   "check": true
+  },
+  "source_data": {
+   "question": "Datasets reanalysed",
+   "help": "One per line: repository accessions or DOIs of the data you used, for example MTBLS1234, PXD012345, GSE12345.",
+   "type": "list",
+   "applies": [
+    "computational"
+   ],
+   "check": true
+  },
+  "analysis_type": {
+   "question": "Kind of analysis",
+   "type": "multi",
+   "applies": [
+    "computational"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "reanalysis",
+     "label": "Reanalysis of one dataset"
+    },
+    {
+     "value": "pooled",
+     "label": "Pooled or meta-analysis of several datasets"
+    },
+    {
+     "value": "integration",
+     "label": "Multi-omics integration"
+    },
+    {
+     "value": "machine_learning",
+     "label": "Machine learning or prediction"
+    },
+    {
+     "value": "network",
+     "label": "Network or pathway analysis"
+    },
+    {
+     "value": "modelling",
+     "label": "Metabolic, kinetic or structural modelling"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "ionization": {
+   "question": "Ion source",
+   "type": "multi",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "esi",
+     "label": "Electrospray (ESI)",
+     "cv_name": "electrospray ionization",
+     "cv": "MS:1000073"
+    },
+    {
+     "value": "nano_esi",
+     "label": "Nano-electrospray",
+     "cv_name": "nanoelectrospray",
+     "cv": "MS:1000398"
+    },
+    {
+     "value": "apci",
+     "label": "APCI",
+     "cv_name": "atmospheric pressure chemical ionization",
+     "cv": "MS:1000070"
+    },
+    {
+     "value": "appi",
+     "label": "APPI",
+     "cv_name": "atmospheric pressure photoionization",
+     "cv": "MS:1000382"
+    },
+    {
+     "value": "maldi",
+     "label": "MALDI",
+     "cv_name": "matrix-assisted laser desorption ionization",
+     "cv": "MS:1000075"
+    },
+    {
+     "value": "ei",
+     "label": "Electron ionization (EI)",
+     "cv_name": "electron ionization",
+     "cv": "MS:1000389"
+    },
+    {
+     "value": "ci",
+     "label": "Chemical ionization (CI)",
+     "cv_name": "chemical ionization",
+     "cv": "MS:1000071"
+    },
+    {
+     "value": "desi",
+     "label": "DESI",
+     "cv_name": "desorption electrospray ionization",
+     "cv": "MS:1002011"
+    },
+    {
+     "value": "icp",
+     "label": "Inductively coupled plasma (ICP)"
+    },
+    {
+     "value": "dart",
+     "label": "Direct analysis in real time (DART)"
+    },
+    {
+     "value": "reims",
+     "label": "Rapid evaporative ionization (REIMS)"
+    },
+    {
+     "value": "paper_spray",
+     "label": "Paper spray"
+    },
+    {
+     "value": "laser_ablation",
+     "label": "Laser ablation (LA-ICP, imaging mass cytometry)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "polarity": {
+   "question": "Ion polarity",
+   "type": "choice",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS"
+   ],
+   "check": true,
+   "terms": [
+    {
+     "value": "positive",
+     "label": "Positive",
+     "cv_name": "positive scan",
+     "cv": "MS:1000130"
+    },
+    {
+     "value": "negative",
+     "label": "Negative",
+     "cv_name": "negative scan",
+     "cv": "MS:1000129"
+    },
+    {
+     "value": "both_separate",
+     "label": "Both, in separate runs"
+    },
+    {
+     "value": "switching",
+     "label": "Both, polarity switching within a run",
+     "cv_name": "alternating polarity acquisition",
+     "cv": "MS:1002833"
+    }
+   ]
+  },
+  "mass_analyzer": {
+   "question": "Mass analyzer(s)",
+   "type": "multi",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "quadrupole",
+     "label": "Quadrupole",
+     "cv_name": "quadrupole",
+     "cv": "MS:1000081"
+    },
+    {
+     "value": "ion_trap",
+     "label": "Ion trap",
+     "cv_name": "ion trap",
+     "cv": "MS:1000264"
+    },
+    {
+     "value": "orbitrap",
+     "label": "Orbitrap",
+     "cv_name": "orbitrap",
+     "cv": "MS:1000484"
+    },
+    {
+     "value": "tof",
+     "label": "Time-of-flight (TOF)",
+     "cv_name": "time-of-flight",
+     "cv": "MS:1000084"
+    },
+    {
+     "value": "fticr",
+     "label": "FT-ICR",
+     "cv_name": "fourier transform ion cyclotron resonance",
+     "cv": "MS:1000079"
+    },
+    {
+     "value": "magnetic_sector",
+     "label": "Magnetic sector",
+     "cv_name": "magnetic sector",
+     "cv": "MS:1000080"
+    },
+    {
+     "value": "astral",
+     "label": "Astral analyzer"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "ion_mobility": {
+   "question": "Ion mobility separation",
+   "type": "choice",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS"
+   ],
+   "other": true,
+   "terms": [
+    {
+     "value": "none",
+     "label": "None"
+    },
+    {
+     "value": "tims",
+     "label": "Trapped ion mobility (TIMS)"
+    },
+    {
+     "value": "twims",
+     "label": "Travelling-wave ion mobility (TWIMS)"
+    },
+    {
+     "value": "cyclic",
+     "label": "Cyclic ion mobility"
+    },
+    {
+     "value": "dtims",
+     "label": "Drift-tube ion mobility (DTIMS)"
+    },
+    {
+     "value": "faims_dms",
+     "label": "FAIMS or differential mobility (DMS/SelexION)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "acquisition": {
+   "question": "Acquisition mode",
+   "type": "multi",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "full_scan",
+     "label": "Full scan MS1 only",
+     "cv_name": "MS1 spectrum",
+     "cv": "MS:1000579"
+    },
+    {
+     "value": "dda",
+     "label": "Data-dependent acquisition (DDA)",
+     "cv_name": "data-dependent acquisition",
+     "cv": "MS:1003221"
+    },
+    {
+     "value": "dia",
+     "label": "Data-independent acquisition (DIA, SWATH, MSE)",
+     "cv_name": "data-independent acquisition",
+     "cv": "MS:1003215"
+    },
+    {
+     "value": "srm_mrm",
+     "label": "SRM / MRM",
+     "cv_name": "selected reaction monitoring",
+     "cv": "MS:1000206"
+    },
+    {
+     "value": "prm",
+     "label": "PRM",
+     "cv_name": "parallel reaction monitoring",
+     "cv": "MS:1003907"
+    },
+    {
+     "value": "sim",
+     "label": "Selected ion monitoring (SIM)",
+     "cv_name": "selected ion monitoring",
+     "cv": "MS:1000205"
+    },
+    {
+     "value": "imaging",
+     "label": "MS imaging",
+     "cv_name": "mass spectrometry imaging",
+     "cv": "MS:1002521"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "fragmentation": {
+   "question": "Fragmentation",
+   "type": "multi",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "ICP-MS",
+    "ambient-MS"
+   ],
+   "other": true,
+   "terms": [
+    {
+     "value": "none",
+     "label": "None (MS1 only)"
+    },
+    {
+     "value": "cid",
+     "label": "CID (resonant / ion trap)",
+     "cv_name": "collision-induced dissociation",
+     "cv": "MS:1000133"
+    },
+    {
+     "value": "hcd",
+     "label": "HCD / beam-type CID (including Q-TOF and triple quadrupole)",
+     "cv_name": "beam-type collision-induced dissociation",
+     "cv": "MS:1000422"
+    },
+    {
+     "value": "etd",
+     "label": "ETD",
+     "cv_name": "electron transfer dissociation",
+     "cv": "MS:1000598"
+    },
+    {
+     "value": "ethcd",
+     "label": "EThcD",
+     "cv_name": "electron-transfer/higher-energy collision dissociation",
+     "cv": "MS:1002631"
+    },
+    {
+     "value": "ecd",
+     "label": "ECD",
+     "cv_name": "electron capture dissociation",
+     "cv": "MS:1000250"
+    },
+    {
+     "value": "photo",
+     "label": "Photodissociation (UVPD, IRMPD)",
+     "cv_name": "photodissociation",
+     "cv": "MS:1000435"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "quantification": {
+   "question": "Quantification",
+   "type": "multi",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "NMR",
+    "affinity_proteomics",
+    "gel_based",
+    "ICP-MS",
+    "ambient-MS",
+    "LC-optical",
+    "CE-LIF",
+    "vibrational_spectroscopy",
+    "microarray",
+    "mass_cytometry",
+    "other"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "relative",
+     "label": "Relative, from signal intensities without labels (metabolomics, lipidomics, glycomics)"
+    },
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv_name": "LC-MS label-free quantitation analysis",
+     "cv": "MS:1001834"
+    },
+    {
+     "value": "spectral_counting",
+     "label": "Spectral counting",
+     "cv_name": "spectral counting quantitation analysis",
+     "cv": "MS:1001836"
+    },
+    {
+     "value": "tmt",
+     "label": "TMT",
+     "cv_name": "TMT quantitation analysis",
+     "cv": "MS:1002010"
+    },
+    {
+     "value": "itraq",
+     "label": "iTRAQ",
+     "cv_name": "iTRAQ quantitation analysis",
+     "cv": "MS:1001837"
+    },
+    {
+     "value": "silac",
+     "label": "SILAC",
+     "cv_name": "SILAC quantitation analysis",
+     "cv": "MS:1001835"
+    },
+    {
+     "value": "srm_quant",
+     "label": "Targeted SRM/MRM quantification",
+     "cv_name": "SRM quantitation analysis",
+     "cv": "MS:1001838"
+    },
+    {
+     "value": "absolute",
+     "label": "Absolute (calibration curves)",
+     "cv_name": "absolute quantitation analysis",
+     "cv": "MS:1002514"
+    },
+    {
+     "value": "isotope_standards",
+     "label": "Stable-isotope-labelled internal standards"
+    },
+    {
+     "value": "nmr_reference",
+     "label": "NMR, against an internal reference (e.g. TSP, DSS)"
+    },
+    {
+     "value": "none",
+     "label": "Not quantified (identification only)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "identification_level": {
+   "question": "Highest metabolite identification level reported",
+   "help": "Metabolomics Standards Initiative levels (Sumner et al. 2007, doi:10.1007/s11306-007-0082-2).",
+   "type": "choice",
+   "applies": "all",
+   "omics": [
+    "metabolomics",
+    "glycomics"
+   ],
+   "check": true,
+   "terms": [
+    {
+     "value": "msi_1",
+     "label": "Level 1: identified against an authentic standard"
+    },
+    {
+     "value": "msi_2",
+     "label": "Level 2: putatively annotated (spectral or library match)"
+    },
+    {
+     "value": "msi_3",
+     "label": "Level 3: putatively characterised compound class"
+    },
+    {
+     "value": "msi_4",
+     "label": "Level 4: unknown"
+    }
+   ]
+  },
+  "fdr_percent": {
+   "question": "False discovery rate threshold (%)",
+   "help": "For example 1 for a 1% FDR at peptide or protein level.",
+   "type": "number",
+   "applies": "all",
+   "omics": [
+    "proteomics",
+    "glycoproteomics",
+    "peptidomics"
+   ],
+   "check": true
+  },
+  "database": {
+   "question": "Database or library searched",
+   "help": "For example UniProtKB/Swiss-Prot Homo sapiens (2024_01), HMDB, LIPID MAPS, GlyTouCan, an in-house library.",
+   "type": "text",
+   "applies": [
+    "LC-MS",
+    "GC-MS",
+    "CE-MS",
+    "MALDI-MS",
+    "DI-MS",
+    "IM-MS",
+    "NMR",
+    "affinity_proteomics",
+    "gel_based",
+    "ICP-MS",
+    "ambient-MS",
+    "LC-optical",
+    "CE-LIF",
+    "vibrational_spectroscopy",
+    "microarray",
+    "mass_cytometry",
+    "other",
+    "computational"
+   ],
+   "check": true
+  },
+  "software": {
+   "question": "Software used for processing and identification",
+   "help": "One per line, with version if known, for example MaxQuant 2.4, Skyline, MS-DIAL 5.",
+   "type": "list",
+   "applies": "all",
+   "autocomplete": "software",
+   "check": true
+  },
+  "nmr_field_mhz": {
+   "question": "Spectrometer frequency (1H, MHz)",
+   "type": "number",
+   "applies": [
+    "NMR"
+   ],
+   "check": true
+  },
+  "nmr_nuclei": {
+   "question": "Nuclei observed",
+   "type": "multi",
+   "applies": [
+    "NMR"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "1H",
+     "label": "¹H"
+    },
+    {
+     "value": "13C",
+     "label": "¹³C"
+    },
+    {
+     "value": "31P",
+     "label": "³¹P"
+    },
+    {
+     "value": "15N",
+     "label": "¹⁵N"
+    },
+    {
+     "value": "19F",
+     "label": "¹⁹F"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "nmr_experiments": {
+   "question": "NMR experiments",
+   "type": "multi",
+   "applies": [
+    "NMR"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "1d_1h",
+     "label": "1D ¹H"
+    },
+    {
+     "value": "noesy_presat",
+     "label": "1D NOESY with presaturation"
+    },
+    {
+     "value": "cpmg",
+     "label": "CPMG (T2-filtered)"
+    },
+    {
+     "value": "diffusion_edited",
+     "label": "Diffusion-edited"
+    },
+    {
+     "value": "jres",
+     "label": "J-resolved"
+    },
+    {
+     "value": "cosy",
+     "label": "COSY"
+    },
+    {
+     "value": "tocsy",
+     "label": "TOCSY"
+    },
+    {
+     "value": "hsqc",
+     "label": "HSQC"
+    },
+    {
+     "value": "hmbc",
+     "label": "HMBC"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "nmr_probe": {
+   "question": "NMR probe",
+   "type": "choice",
+   "applies": [
+    "NMR"
+   ],
+   "other": true,
+   "terms": [
+    {
+     "value": "cryoprobe",
+     "label": "Cryoprobe"
+    },
+    {
+     "value": "room_temperature",
+     "label": "Room-temperature probe"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "sample_prep": {
+   "question": "Sample preparation in one or two lines",
+   "help": "Extraction, digestion or derivatisation, for example: 50 µL plasma, methanol precipitation (3:1), dried and reconstituted in 10% acetonitrile.",
+   "type": "text",
+   "applies": "all",
+   "check": true
+  },
+  "digestion_enzyme": {
+   "question": "Digestion enzyme",
+   "type": "multi",
+   "applies": "all",
+   "omics": [
+    "proteomics",
+    "glycoproteomics",
+    "peptidomics"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "trypsin",
+     "label": "Trypsin"
+    },
+    {
+     "value": "lys_c",
+     "label": "Lys-C"
+    },
+    {
+     "value": "glu_c",
+     "label": "Glu-C"
+    },
+    {
+     "value": "asp_n",
+     "label": "Asp-N"
+    },
+    {
+     "value": "chymotrypsin",
+     "label": "Chymotrypsin"
+    },
+    {
+     "value": "pepsin",
+     "label": "Pepsin"
+    },
+    {
+     "value": "none",
+     "label": "None (top-down or endogenous peptides)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "enrichment": {
+   "question": "Enrichment or depletion",
+   "type": "multi",
+   "applies": "all",
+   "omics": [
+    "proteomics",
+    "glycoproteomics",
+    "peptidomics"
+   ],
+   "other": true,
+   "terms": [
+    {
+     "value": "none",
+     "label": "None"
+    },
+    {
+     "value": "immunodepletion",
+     "label": "High-abundance protein depletion"
+    },
+    {
+     "value": "phospho_imac",
+     "label": "Phosphopeptide IMAC"
+    },
+    {
+     "value": "phospho_tio2",
+     "label": "Phosphopeptide TiO₂"
+    },
+    {
+     "value": "glyco_hilic",
+     "label": "Glycopeptide HILIC/ZIC"
+    },
+    {
+     "value": "lectin",
+     "label": "Lectin affinity"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "glycan_release": {
+   "question": "Glycan release",
+   "type": "multi",
+   "applies": "all",
+   "omics": [
+    "glycomics"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "pngase_f",
+     "label": "PNGase F"
+    },
+    {
+     "value": "pngase_a",
+     "label": "PNGase A"
+    },
+    {
+     "value": "endo_h",
+     "label": "Endo H or other endoglycosidase"
+    },
+    {
+     "value": "beta_elimination",
+     "label": "Reductive β-elimination (O-glycans)"
+    },
+    {
+     "value": "hydrazinolysis",
+     "label": "Hydrazinolysis"
+    },
+    {
+     "value": "free",
+     "label": "Free glycans (no release)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "glycan_derivatization": {
+   "question": "Glycan derivatisation",
+   "type": "multi",
+   "applies": "all",
+   "omics": [
+    "glycomics"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "none",
+     "label": "None (native)"
+    },
+    {
+     "value": "reduction",
+     "label": "Reduction (alditols)"
+    },
+    {
+     "value": "permethylation",
+     "label": "Permethylation"
+    },
+    {
+     "value": "2_ab",
+     "label": "2-AB label"
+    },
+    {
+     "value": "procainamide",
+     "label": "Procainamide label"
+    },
+    {
+     "value": "rapifluor",
+     "label": "RapiFluor-MS label"
+    },
+    {
+     "value": "sialic_stabilization",
+     "label": "Sialic acid stabilisation (esterification or amidation)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "lipid_extraction": {
+   "question": "Lipid extraction",
+   "type": "choice",
+   "applies": "all",
+   "omics": [
+    "lipidomics"
+   ],
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "folch",
+     "label": "Folch (chloroform/methanol)"
+    },
+    {
+     "value": "bligh_dyer",
+     "label": "Bligh and Dyer"
+    },
+    {
+     "value": "mtbe",
+     "label": "MTBE (Matyash)"
+    },
+    {
+     "value": "bume",
+     "label": "BUME (butanol/methanol)"
+    },
+    {
+     "value": "single_phase",
+     "label": "Single-phase alcohol (e.g. isopropanol, butanol/methanol)"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "lipid_annotation_level": {
+   "question": "Lipid annotation level",
+   "help": "Lipidomics Standards Initiative shorthand.",
+   "type": "choice",
+   "applies": "all",
+   "omics": [
+    "lipidomics"
+   ],
+   "check": true,
+   "terms": [
+    {
+     "value": "species",
+     "label": "Species level (e.g. PC 34:1)"
+    },
+    {
+     "value": "molecular_species",
+     "label": "Molecular species (e.g. PC 16:0_18:1)"
+    },
+    {
+     "value": "sn_position",
+     "label": "sn-position resolved (e.g. PC 16:0/18:1)"
+    },
+    {
+     "value": "full_structure",
+     "label": "Double-bond position and geometry resolved"
+    }
+   ]
+  },
+  "qc": {
+   "question": "Quality control",
+   "type": "multi",
+   "applies": "all",
+   "other": true,
+   "check": true,
+   "terms": [
+    {
+     "value": "pooled_qc",
+     "label": "Pooled QC samples"
+    },
+    {
+     "value": "process_blank",
+     "label": "Process / extraction blanks"
+    },
+    {
+     "value": "solvent_blank",
+     "label": "Solvent blanks"
+    },
+    {
+     "value": "internal_standards",
+     "label": "Internal standards"
+    },
+    {
+     "value": "reference_material",
+     "label": "Reference material (e.g. NIST SRM 1950)"
+    },
+    {
+     "value": "randomized",
+     "label": "Randomised run order"
+    },
+    {
+     "value": "batch_correction",
+     "label": "Batch or drift correction"
+    },
+    {
+     "value": "system_suitability",
+     "label": "System suitability test"
+    },
+    {
+     "value": "none",
+     "label": "None reported"
+    },
+    {
+     "value": "other",
+     "label": "Other (please specify)"
+    }
+   ]
+  },
+  "additional_methods": {
+   "question": "Any other method detail not covered above",
+   "help": "Free text. Use it for techniques, steps, instruments or settings the lists do not offer. It is shown on the record page and is searchable.",
+   "type": "text",
+   "applies": "all"
+  },
+  "protocol_doi": {
+   "question": "Protocol DOI",
+   "help": "protocols.io, Current Protocols, Bio-protocol or similar. Optional.",
+   "type": "text",
+   "applies": "all"
+  },
+  "evidence": {
+   "question": "Where these method details come from",
+   "type": "choice",
+   "applies": "all",
+   "internal": true,
+   "terms": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    },
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    },
+    {
+     "value": "not_reviewed",
+     "label": "Not yet reviewed"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ownership and continuity · African Omics Atlas</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><h1>Ownership and continuity</h1>
+<p>This page records who owns the African Omics Atlas, what each hosting service may and may not do with it, and how the Atlas survives the loss of any single service. It is a practical record, not legal advice.</p>
+<h2>Founder and ownership</h2>
+<p>The African Omics Atlas was conceived, designed and founded by <strong>Oluwaseun O. Ajayi</strong> (ORCID <a href="https://orcid.org/0000-0003-0040-7217">0000-0003-0040-7217</a>). The founder statement is in <a href="https://github.com/oluwaseun-o-ajayi/african-omics-atlas/blob/main/NOTICE"><code>NOTICE</code></a> and must be kept in every copy, fork and mirror.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Owner</th>
+<th>Licence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Code (scripts, site, workflows)</td>
+<td>Oluwaseun O. Ajayi</td>
+<td>Apache 2.0 (<a href="https://github.com/oluwaseun-o-ajayi/african-omics-atlas/blob/main/LICENSE"><code>LICENSE</code></a>); redistributions must keep <code>NOTICE</code></td>
+</tr>
+<tr>
+<td>Schema, vocabularies, curated records</td>
+<td>Oluwaseun O. Ajayi as compiler of the database</td>
+<td>CC BY 4.0 (<a href="https://github.com/oluwaseun-o-ajayi/african-omics-atlas/blob/main/LICENSE-DATA.md"><code>LICENSE-DATA.md</code></a>)</td>
+</tr>
+<tr>
+<td>Name "African Omics Atlas" and the <code>AOA</code> identifier prefix</td>
+<td>Oluwaseun O. Ajayi</td>
+<td>Not licensed; see below</td>
+</tr>
+<tr>
+<td>Studies described in records</td>
+<td>Their authors and publishers</td>
+<td>Unchanged; the Atlas stores metadata only</td>
+</tr>
+</tbody>
+</table>
+<p>Open licences let others reuse the code and data with attribution. They do not transfer ownership, and they do not allow anyone to issue identifiers under the <code>AOA</code> prefix or present a copy as the Atlas. A fork is a copy, not the Atlas.</p>
+<h3>Keep the project independent</h3>
+<ul>
+<li>Create the GitHub account, the domain, the Zenodo account and the contact mailbox with a <strong>personal</strong> email address, and pay for them personally.</li>
+<li>Develop on a personal computer and personal accounts. Do not use institutional computers, clusters, storage, email or paid staff time for this project. If a question about an employer's or university's intellectual-property policy ever arises, read that policy directly or ask a lawyer; this page cannot answer it.</li>
+<li>Set the git identity on your own machine before the first commit (program: Terminal on macOS/Linux, PowerShell on Windows):</li>
+</ul>
+<p><code>git config --global user.name "Oluwaseun O. Ajayi"
+  git config --global user.email "your-personal-address@example.com"
+  git config --global user.name        # check: prints your name
+  git config --global user.email       # check: prints the personal address</code></p>
+<ul>
+<li>Keep commits under your own name. Outside contributors sign off their work under the terms in <a href="https://github.com/oluwaseun-o-ajayi/african-omics-atlas/blob/main/CONTRIBUTING.md"><code>CONTRIBUTING.md</code></a>, which licenses their contributions to the project under the same licences.</li>
+</ul>
+<h2>What GitHub can and cannot do</h2>
+<p>GitHub's Terms of Service state that users own the content they post and that GitHub does not claim ownership of it. Users grant GitHub only the permissions it needs to host and display that content (for example storing, copying for backup and showing it to visitors of a public repository). The Atlas's licences, founder statement and copyright stay with the founder.</p>
+<p>GitHub could still change its terms, suspend an account, or stop a service. The Atlas is therefore built so that GitHub is a convenience, not a dependency.</p>
+<h2>Why the Atlas does not depend on any one service</h2>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>What protects the Atlas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub account suspended or GitHub shuts down</td>
+<td>Every clone is a complete copy with full history. Automatic mirror to a second forge (Codeberg or GitLab) and weekly local bundles.</td>
+</tr>
+<tr>
+<td>Hosting of the website ends</td>
+<td>The site is plain static files built by <code>python scripts/build.py</code>. It runs on any web host, object store or a USB stick (<code>python -m http.server</code> in <code>site/</code>).</td>
+</tr>
+<tr>
+<td>Identifiers stop resolving</td>
+<td>The domain is owned personally and points wherever the site lives. The ledger <code>data/ids.csv</code> is append-only and travels with every copy, so <code>AOA</code> IDs keep their meaning.</td>
+</tr>
+<tr>
+<td>Long-term loss</td>
+<td>Quarterly releases archived by Zenodo (CERN) with a DOI each; source archived by Software Heritage.</td>
+</tr>
+<tr>
+<td>Workflows unavailable</td>
+<td>Every workflow is a script that runs on a laptop: harvest (<code>run/harvest_local.sh</code>), validation, build, intake and embargo release.</td>
+</tr>
+</tbody>
+</table>
+<h2>Set up the safeguards (once)</h2>
+<ol>
+<li><strong>Domain.</strong> Register a domain in your own name (for example <code>africanomicsatlas.org</code>). Point it at GitHub Pages now; it can be pointed elsewhere later without changing any identifier. Put the address in <code>atlas.config.json</code> as <code>site_url</code>.</li>
+<li><strong>Zenodo.</strong> Sign in to zenodo.org with your personal GitHub account, open <em>GitHub</em> in the Zenodo menu and switch the repository on. Each GitHub release then gets a DOI and a permanent copy at CERN. The <code>snapshot</code> workflow makes a release every quarter.</li>
+<li><strong>Mirror.</strong> Create an empty repository on Codeberg (codeberg.org) or GitLab. Create an access token there with write access, and save the push URL as the GitHub secret <code>MIRROR_URL</code> (Settings &gt; Secrets and variables &gt; Actions), in the form <code>https://USERNAME:TOKEN@codeberg.org/USERNAME/african-omics-atlas.git</code>. The <code>mirror</code> workflow pushes every change to it.</li>
+<li><strong>Software Heritage.</strong> The <code>mirror</code> workflow also asks Software Heritage to archive the public repository. You can do the same by hand at archive.softwareheritage.org (Save Code Now).</li>
+<li><strong>Local copy.</strong> Run <code>bash run/backup.sh</code> (Terminal) once a week, or schedule it. It writes a single-file git bundle with the whole history to <code>~/aoa-backups/</code>. Keep one copy on an external drive or personal cloud storage.</li>
+</ol>
+<h2>Succession</h2>
+<p>So that no one else has to decide what happens to the Atlas if the founder cannot act for a long period:</p>
+<ul>
+<li>Keep a short written instruction with your personal papers naming a trusted person (and a second choice) who may receive access to the domain, the GitHub account recovery codes, the Zenodo account and the deposit key, and what they may do: keep the Atlas running unchanged and credited to the founder, or hand it to a named institution on the same terms.</li>
+<li>Store the recovery codes and the private deposit key in a password manager that supports emergency access, rather than in any shared or institutional drive.</li>
+<li>Until such an instruction is used, no one else holds administrative rights.</li>
+</ul>
+<h2>Restore from a backup</h2>
+<pre><code>git clone ~/aoa-backups/aoa-2027-01-01.bundle african-omics-atlas   # or clone the mirror URL
+cd african-omics-atlas
+python -m pip install -r requirements.txt
+python scripts/validate.py         # check: &quot;All records valid&quot;
+python scripts/build.py            # check: site/ rebuilt
+</code></pre>
+<p>Then push to any new host and point the domain at it.</p></div></main>
+<footer class="site-footer"><div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <a href="privacy.html">Privacy</a>.</div></footer></body></html>

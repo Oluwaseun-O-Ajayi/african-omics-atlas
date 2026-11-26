@@ -1,0 +1,446 @@
+{
+  "$comment": "African countries and territories with ISO 3166-1 codes and UN M49 subregions. Western Sahara (ESH) is included for mapping; it is not a UN member state.",
+  "source": "ISO 3166-1 (via i18n-iso-countries) and UN M49 standard country or area codes",
+  "countries": [
+    {
+      "iso3": "DZA",
+      "iso2": "DZ",
+      "iso_numeric": "012",
+      "name": "Algeria",
+      "m49_subregion": "Northern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "AGO",
+      "iso2": "AO",
+      "iso_numeric": "024",
+      "name": "Angola",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "BEN",
+      "iso2": "BJ",
+      "iso_numeric": "204",
+      "name": "Benin",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "BWA",
+      "iso2": "BW",
+      "iso_numeric": "072",
+      "name": "Botswana",
+      "m49_subregion": "Southern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "BFA",
+      "iso2": "BF",
+      "iso_numeric": "854",
+      "name": "Burkina Faso",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "BDI",
+      "iso2": "BI",
+      "iso_numeric": "108",
+      "name": "Burundi",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "CPV",
+      "iso2": "CV",
+      "iso_numeric": "132",
+      "name": "Cabo Verde",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "CMR",
+      "iso2": "CM",
+      "iso_numeric": "120",
+      "name": "Cameroon",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "CAF",
+      "iso2": "CF",
+      "iso_numeric": "140",
+      "name": "Central African Republic",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "TCD",
+      "iso2": "TD",
+      "iso_numeric": "148",
+      "name": "Chad",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "COM",
+      "iso2": "KM",
+      "iso_numeric": "174",
+      "name": "Comoros",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "CIV",
+      "iso2": "CI",
+      "iso_numeric": "384",
+      "name": "Côte d'Ivoire",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "COD",
+      "iso2": "CD",
+      "iso_numeric": "180",
+      "name": "Democratic Republic of the Congo",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "DJI",
+      "iso2": "DJ",
+      "iso_numeric": "262",
+      "name": "Djibouti",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "EGY",
+      "iso2": "EG",
+      "iso_numeric": "818",
+      "name": "Egypt",
+      "m49_subregion": "Northern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "GNQ",
+      "iso2": "GQ",
+      "iso_numeric": "226",
+      "name": "Equatorial Guinea",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "ERI",
+      "iso2": "ER",
+      "iso_numeric": "232",
+      "name": "Eritrea",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "SWZ",
+      "iso2": "SZ",
+      "iso_numeric": "748",
+      "name": "Eswatini",
+      "m49_subregion": "Southern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "ETH",
+      "iso2": "ET",
+      "iso_numeric": "231",
+      "name": "Ethiopia",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "GAB",
+      "iso2": "GA",
+      "iso_numeric": "266",
+      "name": "Gabon",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "GHA",
+      "iso2": "GH",
+      "iso_numeric": "288",
+      "name": "Ghana",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "GIN",
+      "iso2": "GN",
+      "iso_numeric": "324",
+      "name": "Guinea",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "GNB",
+      "iso2": "GW",
+      "iso_numeric": "624",
+      "name": "Guinea-Bissau",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "KEN",
+      "iso2": "KE",
+      "iso_numeric": "404",
+      "name": "Kenya",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "LSO",
+      "iso2": "LS",
+      "iso_numeric": "426",
+      "name": "Lesotho",
+      "m49_subregion": "Southern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "LBR",
+      "iso2": "LR",
+      "iso_numeric": "430",
+      "name": "Liberia",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "LBY",
+      "iso2": "LY",
+      "iso_numeric": "434",
+      "name": "Libya",
+      "m49_subregion": "Northern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "MDG",
+      "iso2": "MG",
+      "iso_numeric": "450",
+      "name": "Madagascar",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "MWI",
+      "iso2": "MW",
+      "iso_numeric": "454",
+      "name": "Malawi",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "MLI",
+      "iso2": "ML",
+      "iso_numeric": "466",
+      "name": "Mali",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "MRT",
+      "iso2": "MR",
+      "iso_numeric": "478",
+      "name": "Mauritania",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "MUS",
+      "iso2": "MU",
+      "iso_numeric": "480",
+      "name": "Mauritius",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "MAR",
+      "iso2": "MA",
+      "iso_numeric": "504",
+      "name": "Morocco",
+      "m49_subregion": "Northern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "MOZ",
+      "iso2": "MZ",
+      "iso_numeric": "508",
+      "name": "Mozambique",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "NAM",
+      "iso2": "NA",
+      "iso_numeric": "516",
+      "name": "Namibia",
+      "m49_subregion": "Southern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "NER",
+      "iso2": "NE",
+      "iso_numeric": "562",
+      "name": "Niger",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "NGA",
+      "iso2": "NG",
+      "iso_numeric": "566",
+      "name": "Nigeria",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "COG",
+      "iso2": "CG",
+      "iso_numeric": "178",
+      "name": "Republic of the Congo",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "RWA",
+      "iso2": "RW",
+      "iso_numeric": "646",
+      "name": "Rwanda",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "SEN",
+      "iso2": "SN",
+      "iso_numeric": "686",
+      "name": "Senegal",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "SYC",
+      "iso2": "SC",
+      "iso_numeric": "690",
+      "name": "Seychelles",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "SLE",
+      "iso2": "SL",
+      "iso_numeric": "694",
+      "name": "Sierra Leone",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "SOM",
+      "iso2": "SO",
+      "iso_numeric": "706",
+      "name": "Somalia",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "ZAF",
+      "iso2": "ZA",
+      "iso_numeric": "710",
+      "name": "South Africa",
+      "m49_subregion": "Southern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "SSD",
+      "iso2": "SS",
+      "iso_numeric": "728",
+      "name": "South Sudan",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "SDN",
+      "iso2": "SD",
+      "iso_numeric": "729",
+      "name": "Sudan",
+      "m49_subregion": "Northern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "STP",
+      "iso2": "ST",
+      "iso_numeric": "678",
+      "name": "São Tomé and Príncipe",
+      "m49_subregion": "Middle Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "TZA",
+      "iso2": "TZ",
+      "iso_numeric": "834",
+      "name": "Tanzania",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "GMB",
+      "iso2": "GM",
+      "iso_numeric": "270",
+      "name": "The Gambia",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "TGO",
+      "iso2": "TG",
+      "iso_numeric": "768",
+      "name": "Togo",
+      "m49_subregion": "Western Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "TUN",
+      "iso2": "TN",
+      "iso_numeric": "788",
+      "name": "Tunisia",
+      "m49_subregion": "Northern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "UGA",
+      "iso2": "UG",
+      "iso_numeric": "800",
+      "name": "Uganda",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "ESH",
+      "iso2": "EH",
+      "iso_numeric": "732",
+      "name": "Western Sahara",
+      "m49_subregion": "Northern Africa",
+      "un_member": false
+    },
+    {
+      "iso3": "ZMB",
+      "iso2": "ZM",
+      "iso_numeric": "894",
+      "name": "Zambia",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    },
+    {
+      "iso3": "ZWE",
+      "iso2": "ZW",
+      "iso_numeric": "716",
+      "name": "Zimbabwe",
+      "m49_subregion": "Eastern Africa",
+      "un_member": true
+    }
+  ]
+}

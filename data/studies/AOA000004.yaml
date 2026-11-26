@@ -1,0 +1,135 @@
+id: AOA000004
+schema_version: '1.2'
+status: verified
+title: Multi-omics, multi-tissue analysis reveal role of extracellular matrix remodeling and sphingolipid
+  homeostasis in edematous malnutrition (kwashiorkor)
+year: 2026
+journal: Biomarker Research
+identifiers:
+  doi: 10.1186/s40364-026-01016-9
+  pmid: '42958441'
+publication_type: research_article
+omics_types:
+- proteomics
+- metabolomics
+- lipidomics
+platforms:
+- LC-MS
+tags:
+- malnutrition
+- kwashiorkor
+- child-health
+- multi-omics
+organism_group: human
+organisms:
+- name: Homo sapiens
+  ncbi_taxid: 9606
+topic: Severe acute malnutrition (kwashiorkor) in children
+study_design: case_control
+sample_types:
+- plasma
+- urine
+- stool
+sample_size:
+  total: 180
+  detail: 60 children with kwashiorkor, 60 with marasmus and 60 non-acutely malnourished, aged 6-59 months
+sample_origin:
+  countries:
+  - NER
+  sites:
+  - Madarounfa Health District, Maradi region
+  evidence: stated
+authorship:
+  first_author:
+    name: Fabienne Nackers
+    institution: Epicentre
+    countries:
+    - FRA
+  senior_author:
+    name: Gerard Bryan Gonzales
+    institution: Ghent University
+    countries:
+    - BEL
+  corresponding_authors:
+  - name: Gerard Bryan Gonzales
+    institution: Ghent University
+    countries:
+    - BEL
+  author_count: 27
+  authors_with_african_affiliation: 5
+  evidence: stated
+  note: African-affiliated co-authors are at Epicentre Maradi, the Madarounfa health district and Niamey
+    National Hospital (Niger).
+measurement:
+  countries:
+  - BEL
+  - GBR
+  facilities:
+  - Ghent University (proteomics and metabolomics, inferred from author affiliations)
+  - University of Cambridge MRC laboratories (lipidomics, inferred from author affiliations)
+  evidence: inferred
+  note: Methods state that samples were stored at Epicentre Maradi and shipped to Belgium, then distributed
+    among collaborating laboratories. Assignment of each omics layer to Ghent or Cambridge follows the
+    author affiliations; both candidate locations are outside Africa.
+data:
+  status: on_request
+  evidence: stated
+  note: The minimal data set is available on request under the MSF data sharing policy.
+funding:
+  countries:
+  - CHE
+  - BEL
+  funders:
+  - Médecins Sans Frontières International Innovation Fund
+  - Research Foundation Flanders (FWO) (3E020617, 31501220)
+  - Ghent University Global Minds Fund
+  evidence: stated
+  note: MSF International is headquartered in Geneva, Switzerland.
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: Plasma and urine untargeted metabolomics
+  instrument_vendor: Waters
+  instrument_model: SYNAPT G2-Si
+  separation: rplc
+  column: Waters ACQUITY UPLC HSS T3, 1.8 µm, 1 × 100 mm
+  ionization:
+  - esi
+  acquisition:
+  - other
+  acquisition_other: MSE (alternating low and high collision energy)
+  software:
+  - Progenesis QI
+  - R
+  qc:
+  - pooled_qc
+  - solvent_blank
+  - randomized
+  - batch_correction
+  sample_prep: 'Plasma: ice-cold methanol (2:1), −20 °C for 1 h, centrifuged, supernatant dried under
+    nitrogen and reconstituted in 10% acetonitrile with 0.1% formic acid.'
+  evidence: stated
+  note: Positive and negative ESI; whether in separate runs is not stated.
+- omics_type: lipidomics
+  platform: LC-MS
+  label: Plasma lipidomics
+  lipid_extraction: other
+  lipid_extraction_other: Single-phase chloroform/methanol/acetone protein precipitation liquid extraction
+    (Jenkins, Ronis and Koulman 2020)
+  qc:
+  - internal_standards
+  sample_prep: 50 µL plasma with lipid internal standards.
+  evidence: stated
+- omics_type: proteomics
+  platform: LC-MS
+  label: Plasma proteomics
+  evidence: not_reviewed
+  note: Method details for this assay not yet reviewed.
+provenance:
+  source: manual
+  created: '2026-11-25'
+  last_reviewed: '2026-11-25'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Verified against the open-access full text on Springer Nature Link. Method details (assays) added
+    from the full text on 2026-11-25.

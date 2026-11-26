@@ -1,0 +1,60 @@
+name: health
+# Weekly check that the live site, the records, the tests and the embargo access all work.
+# If anything fails it opens (or updates) one issue labelled "health", which emails the maintainer.
+# When everything passes again it closes that issue. The live site is never changed by this workflow.
+on:
+  schedule:
+    - cron: "29 7 * * 1"   # Mondays 07:29 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run checks
+        id: run
+        env:
+          AOA_PRIVATE_TOKEN: ${{ secrets.AOA_PRIVATE_TOKEN }}
+          HAS_KEY: ${{ secrets.AOA_DEPOSIT_PRIVATE_KEY != '' }}
+        run: |
+          set +e
+          : > report.md
+          fail=0
+          check() { if eval "$2" >/tmp/out 2>&1; then echo "- [x] $1" >> report.md; else echo "- [ ] **$1**" >> report.md; echo '```' >> report.md; tail -n 15 /tmp/out >> report.md; echo '```' >> report.md; fail=1; fi; }
+          check "Records and identifier ledger valid" "python scripts/validate.py"
+          check "Automated tests pass" "python -m pytest -q"
+          SITE=$(python -c "import json;print(json.load(open('atlas.config.json')).get('site_url','').rstrip('/'))")
+          FIRST=$(ls data/studies | head -1 | sed 's/.yaml//')
+          if [ -n "$SITE" ]; then
+            for path in "" "/deposit.html" "/data/atlas.json" "/s/$FIRST.html"; do
+              check "Live page responds: $SITE$path" "curl -fsS -o /dev/null --max-time 30 '$SITE$path'"
+            done
+          fi
+          REPO=$(python -c "import json;print(json.load(open('atlas.config.json')).get('private_repo',''))")
+          if [ -n "$AOA_PRIVATE_TOKEN" ] && [ -n "$REPO" ]; then
+            check "Embargo storage reachable (token valid)" "git ls-remote https://x-access-token:$AOA_PRIVATE_TOKEN@github.com/$REPO.git"
+          fi
+          if [ "$HAS_KEY" != "true" ]; then echo "- [ ] Embargo key not set (secret AOA_DEPOSIT_PRIVATE_KEY); embargoed deposits cannot be opened." >> report.md; fi
+          echo "fail=$fail" >> "$GITHUB_OUTPUT"
+          cat report.md
+      - name: Report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create health --color B60205 --description "Automatic health check" 2>/dev/null || true
+          OPEN=$(gh issue list --label health --state open --json number -q '.[0].number')
+          if [ "${{ steps.run.outputs.fail }}" = "1" ]; then
+            BODY="Weekly health check found a problem ($(date -u +%Y-%m-%d)). The live site is unchanged.
+
+          $(cat report.md)"
+            if [ -n "$OPEN" ]; then gh issue comment "$OPEN" --body "$BODY"; else gh issue create --title "Health check: action needed" --label health --body "$BODY"; fi
+          elif [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --comment "All checks pass again ($(date -u +%Y-%m-%d))."
+          fi

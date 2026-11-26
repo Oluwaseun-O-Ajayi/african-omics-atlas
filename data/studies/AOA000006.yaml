@@ -1,0 +1,140 @@
+id: AOA000006
+schema_version: '1.2'
+status: verified
+title: Chemical composition and antioxidant properties of selected mangrove species from the Sine Saloum
+  Delta (Senegal) using UHPLC-MS/MS and molecular networking
+year: 2026
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-026-59275-3
+  pmid: '42337370'
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+tags:
+- mangroves
+- natural-products
+- molecular-networking
+- antioxidants
+organism_group: plant
+organisms:
+- name: Avicennia germinans
+- name: Laguncularia racemosa
+- name: Conocarpus erectus
+topic: Phytochemistry of West African mangroves
+study_design: descriptive
+sample_types:
+- plant_tissue
+sample_size:
+  total: null
+  detail: Leaves of three mangrove species collected on 31 March 2022; aqueous and hydroethanolic extracts
+    of each
+sample_origin:
+  countries:
+  - SEN
+  sites:
+  - Saloum Delta Biosphere Reserve
+  evidence: stated
+  note: Voucher specimens deposited at IFAN, Cheikh Anta Diop University of Dakar.
+authorship:
+  first_author:
+    name: Cheikhouna Gaye
+    institution: Aix Marseille Université
+    countries:
+    - FRA
+    - SEN
+  senior_author:
+    name: Béatrice Baghdikian
+    institution: Aix Marseille Université
+    countries:
+    - FRA
+  corresponding_authors:
+  - name: Béatrice Baghdikian
+    institution: Aix Marseille Université
+    countries:
+    - FRA
+  author_count: 10
+  authors_with_african_affiliation: 2
+  evidence: stated
+  note: The first author lists Aix Marseille Université first and Université Cheikh Anta Diop second,
+    so the primary affiliation is French under the curation rules.
+measurement:
+  countries:
+  - FRA
+  facilities:
+  - IMBE, Aix Marseille Université (UHPLC-Q-TOF)
+  - MALLABAR platform, Marseille (acknowledged)
+  evidence: stated
+  note: The Senegalese National Focal Point authorized shipment of freeze-dried samples to France.
+data:
+  status: public_repository
+  deposits:
+  - repository: GNPS
+    accession: task=b22963c380774c7bad578b229bfea01f
+  - repository: GNPS
+    accession: task=a86e47ced6644879b98d016cd7557007
+  evidence: stated
+  note: Feature tables, MS/MS spectra and molecular networks for negative and positive modes are on GNPS.
+funding:
+  countries:
+  - FRA
+  funders:
+  - Mediterranean Institute of Marine and Terrestrial Biodiversity and Ecology (IMBE)
+  evidence: stated
+  note: Funding is acknowledged in the acknowledgements; no separate funding statement.
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: Leaf extract profiling, UHPLC-Q-TOF
+  instrument_vendor: Bruker Daltonics
+  instrument_model: impact II
+  separation: rplc
+  column: Agilent Zorbax Eclipse Plus C18, 1.8 µm, 2.1 × 100 mm
+  flow_scale: analytical
+  ionization:
+  - esi
+  mass_analyzer:
+  - quadrupole
+  - tof
+  acquisition:
+  - dda
+  software:
+  - DataAnalysis
+  - MZmine
+  - GNPS
+  - Cytoscape
+  sample_prep: Air-dried, ground leaves; hydroethanolic maceration or aqueous decoction, freeze-dried;
+    10 mg/mL in methanol or water, 0.22 µm filtered.
+  evidence: stated
+  note: Positive and negative ESI; whether in separate runs is not stated. Thermo Dionex 3000 UHPLC.
+- omics_type: metabolomics
+  platform: LC-MS
+  label: On-line UHPLC-DPPH/ABTS-MS/MS antioxidant screening
+  instrument_vendor: Waters
+  instrument_model: SYNAPT G2-Si
+  separation: rplc
+  column: Agilent Zorbax Eclipse Plus C18, 1.8 µm, 2.1 × 100 mm
+  flow_scale: analytical
+  ionization:
+  - esi
+  polarity: negative
+  mass_analyzer:
+  - quadrupole
+  - tof
+  acquisition:
+  - dda
+  software:
+  - MassLynx
+  - ChemStation
+  evidence: stated
+  note: Agilent 1290 Infinity UHPLC with post-column DPPH or ABTS reaction.
+provenance:
+  source: manual
+  created: '2026-11-25'
+  last_reviewed: '2026-11-25'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Verified against the open-access full text on nature.com. Method details (assays) added from the
+    full text on 2026-11-25.
