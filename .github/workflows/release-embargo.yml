@@ -24,12 +24,12 @@ jobs:
        contains(github.event.issue.labels.*.name, 'deposit'))
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - id: cfg
         run: echo "private_repo=$(python3 -c "import json;print(json.load(open('atlas.config.json')).get('private_repo',''))")" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: ${{ steps.cfg.outputs.private_repo }}
           token: ${{ secrets.AOA_PRIVATE_TOKEN }}
