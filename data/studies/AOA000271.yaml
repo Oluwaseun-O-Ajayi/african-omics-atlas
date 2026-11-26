@@ -1,0 +1,67 @@
+id: AOA000271
+schema_version: '1.3'
+status: indexed
+title: Soybean‐associated endophytic fungi as potential source for anti‐COVID‐19 metabolites supported
+  by docking analysis
+year: 2021
+journal: Journal of Applied Microbiology
+identifiers:
+  doi: 10.1111/jam.15031
+  pmid: '33559270'
+  pmcid: PMC8013715
+  openalex: W3127371502
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Seham S. El‐Hawary
+    countries:
+    - EGY
+    orcid: 0000-0002-6823-1142
+    institution: Cairo University
+  senior_author:
+    name: Usama Ramadan Abdelmohsen
+    countries:
+    - EGY
+    orcid: 0000-0002-1014-6922
+    institution: Deraya University
+  corresponding_authors:
+  - name: Usama Ramadan Abdelmohsen
+    countries:
+    - EGY
+    orcid: 0000-0002-1014-6922
+    institution: Deraya University
+  author_count: 9
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst

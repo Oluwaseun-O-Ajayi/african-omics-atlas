@@ -1,0 +1,199 @@
+{
+ "id": "AOA000217",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "An Altered Mycobacterium tuberculosis Metabolome Induced by katG Mutations Resulting in Isoniazid Resistance",
+ "year": 2014,
+ "journal": "Antimicrobial Agents and Chemotherapy",
+ "identifiers": {
+  "doi": "10.1128/aac.02344-13",
+  "pmid": "24468786",
+  "pmcid": "PMC4023710",
+  "openalex": "W2054695402"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics",
+  "proteomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Du Toit Loots",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0002-0339-6237",
+   "institution": "North-West University"
+  },
+  "senior_author": {
+   "name": "Du Toit Loots",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0002-0339-6237",
+   "institution": "North-West University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Du Toit Loots",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-0339-6237",
+    "institution": "North-West University"
+   }
+  ],
+  "author_count": 1,
+  "authors_with_african_affiliation": 1,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "separation": [
+    {
+     "value": "gcxgc",
+     "label": "Comprehensive two-dimensional GC (GC×GC)"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "separation": [
+    {
+     "value": "gcxgc",
+     "label": "Comprehensive two-dimensional GC (GC×GC)"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 9,
+  "filled": 3,
+  "total": 35,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ],
+  "separation": [
+   "gcxgc"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ]
+}

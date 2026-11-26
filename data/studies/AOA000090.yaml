@@ -1,0 +1,66 @@
+id: AOA000090
+schema_version: '1.3'
+status: indexed
+title: Metabolite profiling driven analysis of Salsola species and their anti-acetylcholinesterase potential
+year: 2013
+journal: Natural Product Research
+identifiers:
+  doi: 10.1080/14786419.2013.832676
+  pmid: '24028607'
+  openalex: W2013423510
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Dalia M. Rasheed
+    countries:
+    - EGY
+    orcid: 0000-0002-1462-3394
+    institution: October 6 University
+  senior_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

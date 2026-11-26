@@ -1,0 +1,61 @@
+id: AOA000351
+schema_version: '1.3'
+status: indexed
+title: 'Volatiles extracted from Melaleuca Rugulosa (Link) Craven leaves: comparative profiling, bioactivity
+  screening, and metabolomic analysis'
+year: 2024
+journal: BMC Complementary Medicine and Therapies
+identifiers:
+  doi: 10.1186/s12906-024-04683-z
+  pmid: '39538246'
+  pmcid: PMC11562704
+  openalex: W4404301856
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mohamed S. Mady
+    countries:
+    - EGY
+    orcid: 0000-0002-8754-0442
+    institution: Capital University
+  senior_author:
+    name: Fatma Abd-elkader Moharram
+    countries:
+    - EGY
+    orcid: 0000-0003-3680-7271
+    institution: Capital University
+  corresponding_authors:
+  - name: Mohamed S. Mady
+    countries:
+    - EGY
+    orcid: 0000-0002-8754-0442
+    institution: Capital University
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

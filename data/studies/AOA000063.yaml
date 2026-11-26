@@ -1,0 +1,68 @@
+id: AOA000063
+schema_version: '1.3'
+status: indexed
+title: Metabolomic and antioxidant characterization of seven Egyptian and Saudi date syrups via GC-MS
+  and UHPLC/MS with sensory bioactive insights
+year: 2025
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-025-19541-2
+  pmid: '40968168'
+  pmcid: PMC12446427
+  openalex: W4414308252
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: food
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Rabab Mahrous Abdou
+    countries:
+    - EGY
+    institution: Cairo University
+  senior_author:
+    name: Mohamed A. Farag
+    countries:
+    - EGY
+    institution: Cairo University
+  corresponding_authors:
+  - name: Mohamed A. Farag
+    countries:
+    - EGY
+    institution: Cairo University
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

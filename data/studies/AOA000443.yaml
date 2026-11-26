@@ -1,0 +1,63 @@
+id: AOA000443
+schema_version: '1.3'
+status: indexed
+title: Metabolic profiling and microbiological evaluation of Staphylococcus aureus in a poly-microbial
+  system in soft white cheese
+year: 2026
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-026-59959-w
+  pmid: '42401644'
+  pmcid: PMC13332869
+  openalex: W7167350175
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: food
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mohamed F. El-ssayad
+    countries:
+    - EGY
+    orcid: 0000-0003-4666-5377
+    institution: National Research Centre
+  senior_author:
+    name: Salah H. Salem
+    countries:
+    - EGY
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Salah H. Salem
+    countries:
+    - EGY
+    institution: National Research Centre
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

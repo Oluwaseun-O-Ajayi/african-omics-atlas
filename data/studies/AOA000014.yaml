@@ -1,0 +1,76 @@
+id: AOA000014
+schema_version: '1.3'
+status: indexed
+title: Isolation, Characterization and Chemical Synthesis of Large Spectrum Antimicrobial Cyclic Dipeptide
+  (l-leu-l-pro) from Streptomyces misionensis V16R3Y1 Bacteria Extracts. A Novel 1H NMR Metabolomic Approach
+year: 2020
+journal: Antibiotics
+identifiers:
+  doi: 10.3390/antibiotics9050270
+  pmid: '32455784'
+  pmcid: PMC7277807
+  openalex: W3026456860
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- NMR
+organism_group: microbe
+sample_origin:
+  countries:
+  - TUN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Ilhem Saadouli
+    countries:
+    - TUN
+    orcid: 0000-0002-5055-1754
+    institution: Tunis University
+  senior_author:
+    name: Hadda‐Imene Ouzari
+    countries:
+    - TUN
+    orcid: 0000-0002-3237-554X
+    institution: Tunis University
+  corresponding_authors:
+  - name: Jean‐Marc Sabatier
+    countries:
+    - FRA
+    orcid: 0000-0002-9040-5647
+    institution: Aix-Marseille Université
+  - name: Hadda‐Imene Ouzari
+    countries:
+    - TUN
+    orcid: 0000-0002-3237-554X
+    institution: Tunis University
+  author_count: 11
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

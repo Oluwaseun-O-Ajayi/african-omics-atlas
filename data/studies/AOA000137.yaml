@@ -1,0 +1,71 @@
+id: AOA000137
+schema_version: '1.3'
+status: indexed
+title: 'Metabolite Profiling and Bioactivity of Eastern Algerian Posidonia oceanica: Cholinesterase and
+  Urease Inhibition with Low Cytotoxicity'
+year: 2025
+journal: ACS Omega
+identifiers:
+  doi: 10.1021/acsomega.5c08586
+  pmid: '41114183'
+  pmcid: PMC12529384
+  openalex: W4414649112
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - DZA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Karima Malaoui
+    countries:
+    - DZA
+    institution: Larbi Ben M'hidi University of Oum El Bouaghi
+  senior_author:
+    name: Stefanıa Garzoli
+    countries:
+    - ITA
+    orcid: 0000-0001-8535-0533
+    institution: Sapienza University of Rome
+  corresponding_authors:
+  - name: Hamdi Bendif
+    countries:
+    - SAU
+    orcid: 0009-0009-5980-391X
+    institution: Imam Mohammad ibn Saud Islamic University
+  - name: Stefanıa Garzoli
+    countries:
+    - ITA
+    orcid: 0000-0001-8535-0533
+    institution: Sapienza University of Rome
+  author_count: 12
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

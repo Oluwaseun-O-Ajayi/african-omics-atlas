@@ -1,0 +1,69 @@
+id: AOA000268
+schema_version: '1.3'
+status: indexed
+title: Metabolome-based profiling of African baobab fruit (Adansonia digitata L.) using a multiplex approach
+  of MS and NMR techniques in relation to its biological activity
+year: 2021
+journal: RSC Advances
+identifiers:
+  doi: 10.1039/d1ra08277a
+  pmid: '35494142'
+  pmcid: PMC9044842
+  openalex: W4205310164
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- NMR
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mostafa H. Baky
+    countries:
+    - EGY
+    orcid: 0000-0002-8597-7974
+    institution: Egyptian Russian University
+  senior_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

@@ -1,0 +1,72 @@
+id: AOA000214
+schema_version: '1.3'
+status: indexed
+title: Proteomic Approach for Characterization of Immunodominant Membrane-Associated 30- to 36-Kilodalton
+  Fraction Antigens ofLeishmania infantumPromastigotes, Reacting with Sera from Mediterranean Visceral
+  Leishmaniasis Patients
+year: 2005
+journal: Clinical and Vaccine Immunology
+identifiers:
+  doi: 10.1128/cdli.12.2.310-320.2005
+  pmid: '15699427'
+  pmcid: PMC549297
+  openalex: W2144975073
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+- gel_based
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Sayda Kamoun-Essghaier
+    countries:
+    - TUN
+    - FRA
+    institution: Centre National de la Recherche Scientifique
+  senior_author:
+    name: Koussay Dellagi
+    countries:
+    - TUN
+    - FRA
+    orcid: 0000-0001-7920-7490
+    institution: Centre National de la Recherche Scientifique
+  corresponding_authors:
+  - name: Koussay Dellagi
+    countries:
+    - TUN
+    - FRA
+    orcid: 0000-0001-7920-7490
+    institution: Centre National de la Recherche Scientifique
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: proteomics
+  platform: gel_based
+  evidence: inferred

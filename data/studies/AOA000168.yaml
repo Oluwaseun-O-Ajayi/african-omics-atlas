@@ -1,0 +1,55 @@
+id: AOA000168
+schema_version: '1.3'
+status: indexed
+title: ISOLATION OF TALAROMYCES FLAVUS FROM ROODEPLAAT DAM AND SCREENING OF ITS SECONDARY METABOLITES
+  IN ARTIFICIAL MEDIA
+year: 2021
+journal: Applied Ecology and Environmental Research
+identifiers:
+  doi: 10.15666/aeer/1905_35053518
+  openalex: W3213385125
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: N.M. MAGWAZA
+    countries:
+    - ZAF
+    institution: University of South Africa
+  senior_author:
+    name: Titus A.M. Msagati
+    countries:
+    - ZAF
+    orcid: 0000-0002-9621-5051
+    institution: University of South Africa
+  corresponding_authors: []
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

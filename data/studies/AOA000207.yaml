@@ -1,0 +1,65 @@
+id: AOA000207
+schema_version: '1.3'
+status: indexed
+title: Secondary Metabolites Profile Diversity of Lobostemon fruticosus Leaves Across Geographical Locations
+  in the Western Cape
+year: 2026
+journal: Horticulturae
+identifiers:
+  doi: 10.3390/horticulturae12080957
+  openalex: W7172343299
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Luvolwethu Dukashe
+    countries:
+    - ZAF
+    orcid: 0009-0009-8788-0939
+    institution: Tshwane University of Technology
+  senior_author:
+    name: Ngwatshipane Madonna Mashabela
+    countries:
+    - ZAF
+    orcid: 0000-0002-3348-7092
+    institution: Institute for Deciduous Fruit, Vines and Wine
+  corresponding_authors:
+  - name: Ngwatshipane Madonna Mashabela
+    countries:
+    - ZAF
+    orcid: 0000-0002-3348-7092
+    institution: Institute for Deciduous Fruit, Vines and Wine
+  author_count: 10
+  authors_with_african_affiliation: 10
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

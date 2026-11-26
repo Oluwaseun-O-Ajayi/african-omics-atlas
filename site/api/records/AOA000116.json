@@ -1,0 +1,183 @@
+{
+ "id": "AOA000116",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Paleoproteomic profiling for identification of animal skin species in ancient Egyptian archaeological leather using liquid chromatography coupled with tandem mass spectrometry (LC-MS/MS)",
+ "year": 2022,
+ "journal": "Heritage Science",
+ "identifiers": {
+  "doi": "10.1186/s40494-022-00816-0",
+  "openalex": "W4308555823"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Abdelrazek Elnaggar",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0003-2870-9575",
+   "institution": "Ain Shams University"
+  },
+  "senior_author": {
+   "name": "Sameh Magdeldin",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-7507-9935",
+   "institution": "Suez Canal University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Abdelrazek Elnaggar",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0003-2870-9575",
+    "institution": "Ain Shams University"
+   },
+   {
+    "name": "Sameh Magdeldin",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-7507-9935",
+    "institution": "Suez Canal University"
+   }
+  ],
+  "author_count": 8,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "software": [
+    "Proteome Discoverer"
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 14,
+  "filled": 3,
+  "total": 22,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "software": [
+   "Proteome Discoverer"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Suez Canal University",
+   "ror": "https://ror.org/02m82p074",
+   "ror_name": "Suez Canal University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Suez Canal University",
+   "ror": "https://ror.org/02m82p074",
+   "ror_name": "Suez Canal University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

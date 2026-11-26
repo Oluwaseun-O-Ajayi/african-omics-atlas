@@ -93,8 +93,11 @@ COUNTRY_EXTRA = {
 # Names that are substrings of other names or common words. Searched only with guards.
 AMBIGUOUS = {
     "NER": {"pattern": r"\bNiger(?!ia)(?:ien|iens)?\b(?![- ]Delta)"},
-    "GIN": {"pattern": r"(?<!Equatorial )(?<!New )(?<!Papua New )\bGuinea(?!-Bissau)(?:n|ns)?\b"},
-    "SDN": {"pattern": r"(?<!South )\bSudan(?:ese)?\b"},
+    # Not "guinea pig", "guinea fowl", "Guinea worm" or "guinea grass", which name animals, plants and parasites.
+    "GIN": {"pattern": r"(?<!Equatorial )(?<!New )(?<!Papua New )\b[Gg]uinea(?!-Bissau)(?:n|ns)?\b"
+                       r"(?![- ](?i:pigs?|fowls?|hens?|worms?|grass|corn|squash|pepper|plum|baboons?)\b)"},
+    # Not the lipid stains Sudan III, Sudan IV, Sudan Black B and Sudan Red.
+    "SDN": {"pattern": r"(?<!South )\bSudan(?:ese)?\b(?![- ](?i:I{1,3}|IV|black|red|orange|yellow|dyes?|stain)\b)"},
     "COG": {"pattern": r"\b(?:Republic of (?:the )?Congo|Congo-Brazzaville|Brazzaville)\b"},
     "COD": {"pattern": r"\b(?:Democratic Republic of (?:the )?Congo|DR ?Congo|DRC|Kinshasa)\b"},
 }

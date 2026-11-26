@@ -1,0 +1,65 @@
+id: AOA000441
+schema_version: '1.3'
+status: indexed
+title: Machine learning-based identification of targeted metabolomic biomarkers for early diagnosis and
+  fibrosis-stage discrimination in metabolic dysfunction-associated steatotic liver disease
+year: 2026
+journal: Frontiers in Nutrition
+identifiers:
+  doi: 10.3389/fnut.2026.1849329
+  pmid: '42707340'
+  pmcid: PMC13547064
+  openalex: W7204074304
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Shimaa Abdelsattar
+    countries:
+    - EGY
+    orcid: 0000-0002-3993-5378
+    institution: National Liver Institute
+  senior_author:
+    name: Shimaa K. Zween
+    countries:
+    - EGY
+    institution: Menoufia University
+  corresponding_authors:
+  - name: Shimaa Abdelsattar
+    countries:
+    - EGY
+    orcid: 0000-0002-3993-5378
+    institution: National Liver Institute
+  author_count: 17
+  authors_with_african_affiliation: 14
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  separation: gc

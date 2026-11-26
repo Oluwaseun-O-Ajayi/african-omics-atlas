@@ -1,0 +1,65 @@
+id: AOA000326
+schema_version: '1.3'
+status: indexed
+title: Comparative antisickling and antioxidant activities of Pseudobombax ellipticum cultivars in relation
+  to their metabolite profiling using LC/MS
+year: 2023
+journal: RSC Advances
+identifiers:
+  doi: 10.1039/d3ra03312k
+  pmid: '37456543'
+  pmcid: PMC10348089
+  openalex: W4384347171
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Ahmed S. Mohamed
+    countries:
+    - EGY
+    orcid: 0009-0009-5728-9187
+    institution: Cairo University
+  senior_author:
+    name: Rania A. El Gedaily
+    countries:
+    - EGY
+    orcid: 0000-0002-2876-5393
+    institution: Cairo University
+  corresponding_authors:
+  - name: Ahmed S. Mohamed
+    countries:
+    - EGY
+    orcid: 0009-0009-5728-9187
+    institution: Cairo University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

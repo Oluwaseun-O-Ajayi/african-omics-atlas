@@ -1,0 +1,65 @@
+id: AOA000350
+schema_version: '1.3'
+status: indexed
+title: Metabolite profiling and in-silico studies show multiple effects of insecticidal actinobacterium
+  on Spodoptera littoralis
+year: 2024
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-024-53096-y
+  pmid: '38321075'
+  pmcid: PMC10847143
+  openalex: W4391577608
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mohamed Khaled Diab
+    countries:
+    - EGY
+    orcid: 0000-0001-7879-1357
+    institution: Agricultural Research Center
+  senior_author:
+    name: Sahar Ahmed El-Shatoury
+    countries:
+    - EGY
+    orcid: 0000-0002-6093-5145
+    institution: Suez Canal University
+  corresponding_authors:
+  - name: Mohamed Khaled Diab
+    countries:
+    - EGY
+    orcid: 0000-0001-7879-1357
+    institution: Agricultural Research Center
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

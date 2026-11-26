@@ -1,0 +1,163 @@
+{
+ "id": "AOA000025",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "The diagnostic significance of circulating miRNAs and metabolite profiling in early prediction of breast cancer in Egyptian women",
+ "year": 2022,
+ "journal": "Journal of Cancer Research and Clinical Oncology",
+ "identifiers": {
+  "doi": "10.1007/s00432-022-04492-2",
+  "pmid": "36459290",
+  "pmcid": "PMC10349790",
+  "openalex": "W4310594219"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Safinaz Ebrahim El-Toukhy",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0001-7617-9965",
+   "institution": "National Research Centre"
+  },
+  "senior_author": {
+   "name": "Heba K. Nabih",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-4660-8404",
+   "institution": "National Research Centre"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Heba K. Nabih",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-4660-8404",
+    "institution": "National Research Centre"
+   }
+  ],
+  "author_count": 4,
+  "authors_with_african_affiliation": 4,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 10,
+  "filled": 2,
+  "total": 21,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

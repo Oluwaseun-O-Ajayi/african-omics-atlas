@@ -1,0 +1,70 @@
+id: AOA000265
+schema_version: '1.3'
+status: indexed
+title: Nuclear Magnetic Resonance Metabolomics Approach for the Analysis of Major Legume Sprouts Coupled
+  to Chemometrics
+year: 2021
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules26030761
+  pmid: '33540661'
+  pmcid: PMC7867271
+  openalex: W3126401500
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  senior_author:
+    name: Asmaa M. Otify
+    countries:
+    - EGY
+    orcid: 0000-0003-4692-8165
+    institution: Cairo University
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  - name: Ludger A. Wessjohann
+    countries:
+    - DEU
+    orcid: 0000-0003-2060-8235
+    institution: Leibniz Institute of Plant Biochemistry
+  author_count: 8
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

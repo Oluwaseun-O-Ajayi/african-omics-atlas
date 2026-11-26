@@ -1,0 +1,73 @@
+id: AOA000107
+schema_version: '1.3'
+status: indexed
+title: Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko,
+  a Ghanaian Fermented Cereal Porridge
+year: 2021
+journal: Frontiers in Microbiology
+identifiers:
+  doi: 10.3389/fmicb.2021.681983
+  pmid: '34421842'
+  pmcid: PMC8371397
+  openalex: W3190326781
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+organism_group: microbe
+sample_origin:
+  countries:
+  - GHA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Amy Atter
+    countries:
+    - GHA
+    - GBR
+    orcid: 0000-0002-6716-6748
+    institution: University of Ghana
+  senior_author:
+    name: Wisdom Kofi Amoa‐Awua
+    countries:
+    - GHA
+    orcid: 0000-0003-2947-5264
+    institution: Council for Scientific and Industrial Research
+  corresponding_authors:
+  - name: María Díaz
+    countries:
+    - GBR
+    orcid: 0000-0003-3423-9872
+    institution: Norwich Research Park
+  - name: Wisdom Kofi Amoa‐Awua
+    countries:
+    - GHA
+    orcid: 0000-0003-2947-5264
+    institution: Council for Scientific and Industrial Research
+  author_count: 10
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

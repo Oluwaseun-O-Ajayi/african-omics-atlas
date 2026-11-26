@@ -1,0 +1,70 @@
+id: AOA000129
+schema_version: '1.3'
+status: indexed
+title: Comparative LC–MS-based metabolite profiling, antioxidant, and antibacterial properties of Bunium
+  bulbocastanum tubers from two regions in Algeria
+year: 2024
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-024-72758-5
+  pmid: '39289514'
+  pmcid: PMC11408488
+  openalex: W4402620007
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - DZA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Asma-Warda Bouhalla
+    countries:
+    - DZA
+    institution: Université de Mostaganem
+  senior_author:
+    name: Ahmed Mediani
+    countries:
+    - MYS
+    orcid: 0000-0002-8964-3664
+    institution: National University of Malaysia
+  corresponding_authors:
+  - name: Habsah Aziz
+    countries:
+    - MYS
+    institution: National University of Malaysia
+  - name: Ahmed Mediani
+    countries:
+    - MYS
+    orcid: 0000-0002-8964-3664
+    institution: National University of Malaysia
+  author_count: 12
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

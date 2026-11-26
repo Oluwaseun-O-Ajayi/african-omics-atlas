@@ -1,0 +1,67 @@
+id: AOA000151
+schema_version: '1.3'
+status: indexed
+title: Functional metabolite signatures reveal biochemical recovery trajectories in oil-polluted soils
+  undergoing bioremediation
+year: 2026
+journal: Biodegradation
+identifiers:
+  doi: 10.1007/s10532-026-10355-1
+  pmid: '42671633'
+  openalex: W7204841639
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: environmental
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Laura N. Nwogu-Chigozie
+    countries:
+    - NGA
+    - USA
+    orcid: 0009-0000-6658-0026
+    institution: University of Port Harcourt
+  senior_author:
+    name: Musiwalo Samuel Mulaudzi
+    countries:
+    - ZAF
+    institution: University of Johannesburg
+  corresponding_authors:
+  - name: Laura N. Nwogu-Chigozie
+    countries:
+    - NGA
+    - USA
+    orcid: 0009-0000-6658-0026
+    institution: University of Port Harcourt
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

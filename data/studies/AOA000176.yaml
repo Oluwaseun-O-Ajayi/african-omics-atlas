@@ -1,0 +1,65 @@
+id: AOA000176
+schema_version: '1.3'
+status: indexed
+title: Metabolite profiling, antioxidant and antibacterial properties of four medicinal plants from Eswatini
+  and their relevance in food preservation
+year: 2023
+journal: South African Journal of Botany
+identifiers:
+  doi: 10.1016/j.sajb.2023.10.008
+  openalex: W4387693794
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - SWZ
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Kwanele Andy Nxumalo
+    countries:
+    - ZAF
+    orcid: 0000-0003-2878-7725
+    institution: University of Johannesburg
+  senior_author:
+    name: Olaniyi Amos Fawole
+    countries:
+    - ZAF
+    orcid: 0000-0001-5591-4633
+    institution: University of Johannesburg
+  corresponding_authors:
+  - name: Olaniyi Amos Fawole
+    countries:
+    - ZAF
+    orcid: 0000-0001-5591-4633
+    institution: University of Johannesburg
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

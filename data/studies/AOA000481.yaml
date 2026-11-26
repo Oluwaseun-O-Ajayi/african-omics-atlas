@@ -1,0 +1,71 @@
+id: AOA000481
+schema_version: '1.3'
+status: indexed
+title: Species- and Caste-Specific Gut Metabolomes in Fungus-Farming Termites
+year: 2021
+journal: Metabolites
+identifiers:
+  doi: 10.3390/metabo11120839
+  pmid: '34940597'
+  pmcid: PMC8707012
+  openalex: W4200506582
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Nanna Hjort Vidkjær
+    countries:
+    - DNK
+    orcid: 0000-0001-6383-7674
+    institution: University of Copenhagen
+  senior_author:
+    name: Michael Poulsen
+    countries:
+    - DNK
+    orcid: 0000-0002-2839-1715
+    institution: University of Copenhagen
+  corresponding_authors:
+  - name: Nanna Hjort Vidkjær
+    countries:
+    - DNK
+    orcid: 0000-0001-6383-7674
+    institution: University of Copenhagen
+  - name: Michael Poulsen
+    countries:
+    - DNK
+    orcid: 0000-0002-2839-1715
+    institution: University of Copenhagen
+  author_count: 6
+  authors_with_african_affiliation: 0
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

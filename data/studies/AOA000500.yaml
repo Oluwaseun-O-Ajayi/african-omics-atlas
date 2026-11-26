@@ -1,0 +1,59 @@
+id: AOA000500
+schema_version: '1.3'
+status: indexed
+title: Assessment of Proteomic and Molecular Techniques in Isolation of Listeria Monocytogenes in Minced
+  Meat
+year: 2022
+journal: Alexandria Journal of Veterinary Sciences
+identifiers:
+  doi: 10.5455/ajvs.19829
+  openalex: W4294408553
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Marwa Radwan
+    countries:
+    - TWN
+    institution: Animal Health Research Institute
+  senior_author:
+    name: Mohamed Mousa
+    countries:
+    - EGY
+  corresponding_authors: []
+  author_count: 3
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi

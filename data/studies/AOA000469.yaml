@@ -1,0 +1,65 @@
+id: AOA000469
+schema_version: '1.3'
+status: indexed
+title: 'Soursop-Derived Gut Metabolites Restore Adipose Metabolic Homeostasis and Attenuate Fructose-Induced
+  Adipotoxicity: Mechanistic Insights into the Soursop–Gut–Adipose Axis'
+year: 2026
+journal: Antioxidants
+identifiers:
+  doi: 10.3390/antiox15091106
+  pmid: '42792145'
+  pmcid: PMC13603091
+  openalex: W7204989767
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: food
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Ochuko Lucky Erukainure
+    countries:
+    - ZAF
+    orcid: 0000-0003-0489-338X
+    institution: University of KwaZulu-Natal
+  senior_author:
+    name: Chika Ifeanyi Chukwuma
+    countries:
+    - ZAF
+    orcid: 0000-0003-3739-2258
+    institution: Central University of Technology
+  corresponding_authors:
+  - name: Ochuko Lucky Erukainure
+    countries:
+    - ZAF
+    orcid: 0000-0003-0489-338X
+    institution: University of KwaZulu-Natal
+  author_count: 2
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

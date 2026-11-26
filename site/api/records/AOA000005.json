@@ -235,7 +235,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Abu Dhabi University"
+   "name": "Abu Dhabi University",
+   "ror": "https://ror.org/01r3kjq03",
+   "ror_name": "Abu Dhabi University",
+   "ror_country": "AE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",

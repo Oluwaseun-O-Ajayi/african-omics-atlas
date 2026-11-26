@@ -1,0 +1,61 @@
+id: AOA000211
+schema_version: '1.3'
+status: indexed
+title: 'Unravelling the differences in metabolite accumulation in Cassia abbreviata Oliv. subsp. beareana
+  (Holmes) Brenan leaves through computational tools: A comparative study'
+year: 2026
+journal: South African Journal of Botany
+identifiers:
+  doi: 10.1016/j.sajb.2026.04.048
+  openalex: W7160942136
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Muvhulawa Masutha
+    countries:
+    - ZAF
+    orcid: 0009-0003-3081-0899
+    institution: University of Venda
+  senior_author:
+    name: Lutendo Michael Mathomu
+    countries:
+    - ZAF
+    orcid: 0000-0002-8137-6258
+    institution: University of Venda
+  corresponding_authors:
+  - name: Dakalo Lorraine Ndou
+    countries:
+    - ZAF
+    orcid: 0000-0002-2976-5491
+    institution: University of Venda
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

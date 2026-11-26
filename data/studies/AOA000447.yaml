@@ -1,0 +1,62 @@
+id: AOA000447
+schema_version: '1.3'
+status: indexed
+title: Untargeted GC–MS metabolic profiling of Eurotium chevalieri AUMC 16390 (PX498623) reveals a putative
+  steroidal metabolite with antibacterial and anti-inflammatory potential
+year: 2026
+journal: BMC Biotechnology
+identifiers:
+  doi: 10.1186/s12896-026-01104-6
+  pmid: '41723428'
+  pmcid: PMC12934079
+  openalex: W7130851218
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: O.M.O. El-Maghraby
+    countries:
+    - EGY
+    institution: Sohag University
+  senior_author:
+    name: A. Randa Fathy
+    countries:
+    - EGY
+    institution: Sohag University
+  corresponding_authors:
+  - name: A. Randa Fathy
+    countries:
+    - EGY
+    institution: Sohag University
+  author_count: 5
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

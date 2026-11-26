@@ -1,0 +1,64 @@
+id: AOA000226
+schema_version: '1.3'
+status: indexed
+title: Lipidomic Modulation in Stressed Albino Rats Is Altered by Yolk and Albumen of Quail (Coturnix
+  japonica) Egg and Poultry Feed
+year: 2016
+journal: Biochemistry Research International
+identifiers:
+  doi: 10.1155/2016/2565178
+  pmid: '26942009'
+  pmcid: PMC4749792
+  openalex: W2263498447
+publication_type: research_article
+omics_types:
+- lipidomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Emmanuel Oluwafemi Ibukun
+    countries:
+    - NGA
+    institution: Federal University of Technology
+  senior_author:
+    name: Gideon Oludare Oladipo
+    countries:
+    - NGA
+    orcid: 0000-0001-6910-9803
+    institution: Federal University of Technology
+  corresponding_authors:
+  - name: Gideon Oludare Oladipo
+    countries:
+    - NGA
+    orcid: 0000-0001-6910-9803
+    institution: Federal University of Technology
+  author_count: 2
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: lipidomics
+  platform: GC-MS
+  evidence: inferred

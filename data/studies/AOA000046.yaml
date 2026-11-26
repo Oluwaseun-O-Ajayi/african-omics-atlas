@@ -1,0 +1,67 @@
+id: AOA000046
+schema_version: '1.3'
+status: indexed
+title: Comparative metabolomics analysis of Citrus medica var. sarcodactylis Swingle and Limonia acidissima
+  Linn. Fruits and leaves cultivated in Egypt in context to their antiviral effects
+year: 2024
+journal: Heliyon
+identifiers:
+  doi: 10.1016/j.heliyon.2024.e32335
+  pmid: '38933965'
+  pmcid: PMC11200356
+  openalex: W4399325809
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Abeer Mohamed El Sayed
+    countries:
+    - EGY
+    orcid: 0000-0002-1553-5919
+    institution: Cairo University
+  senior_author:
+    name: Seham S. El‐Hawary
+    countries:
+    - EGY
+    orcid: 0000-0002-6823-1142
+    institution: Cairo University
+  corresponding_authors:
+  - name: Abeer Mohamed El Sayed
+    countries:
+    - EGY
+    orcid: 0000-0002-1553-5919
+    institution: Cairo University
+  author_count: 8
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

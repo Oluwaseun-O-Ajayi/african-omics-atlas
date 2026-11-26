@@ -1,0 +1,57 @@
+id: AOA000213
+schema_version: '1.3'
+status: indexed
+title: 'Volatile Metabolome of Camel Urine Concentrate (Camelus dromedarius): A Comprehensive GC-MS Analysis
+  Revealing a Reservoir of Bioactive Compounds with Ethnopharmacological Relevance'
+year: 2026
+journal: IRASS Publisher
+identifiers:
+  doi: 10.5281/zenodo.18962986
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: A. Abdulaziz
+    countries:
+    - NGA
+    institution: Department of Histopathology
+  senior_author:
+    name: M. B. Shagari
+    countries:
+    - NGA
+    institution: Department of Histopathology
+  corresponding_authors: []
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

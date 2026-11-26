@@ -1,0 +1,67 @@
+id: AOA000044
+schema_version: '1.3'
+status: indexed
+title: Metabolite profiling of four Tunisian Eucalyptus essential oils and assessment of their insecticidal
+  and antifungal activities
+year: 2023
+journal: Heliyon
+identifiers:
+  doi: 10.1016/j.heliyon.2023.e22713
+  pmid: '38125419'
+  pmcid: PMC10731069
+  openalex: W4388914982
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - TUN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Sana Khedhri
+    countries:
+    - TUN
+    orcid: 0000-0002-1986-8155
+    institution: National Research Institute of Rural Engineering, Water and Forests
+  senior_author:
+    name: Lamia Hamrounı
+    countries:
+    - TUN
+    orcid: 0000-0002-5577-7306
+    institution: National Research Institute of Rural Engineering, Water and Forests
+  corresponding_authors:
+  - name: Sana Khedhri
+    countries:
+    - TUN
+    orcid: 0000-0002-1986-8155
+    institution: National Research Institute of Rural Engineering, Water and Forests
+  author_count: 9
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

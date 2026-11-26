@@ -1,0 +1,206 @@
+{
+ "id": "AOA000110",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Lipidomic and metabolomic profiles of Coffea canephora L. beans cultivated in Southwestern Nigeria",
+ "year": 2021,
+ "journal": "PLoS ONE",
+ "identifiers": {
+  "doi": "10.1371/journal.pone.0234758",
+  "pmid": "33596203",
+  "pmcid": "PMC7888636",
+  "openalex": "W3131075183"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "lipidomics",
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "food",
+ "sample_origin": {
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Chinyere F. Anagbogu",
+   "countries": [
+    "NGA",
+    "USA"
+   ],
+   "orcid": "0000-0002-0901-4367",
+   "institution": "University of Ibadan"
+  },
+  "senior_author": {
+   "name": "Diane M. Beckles",
+   "countries": [
+    "USA"
+   ],
+   "orcid": "0000-0001-6336-1186",
+   "institution": "University of California, Davis"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Chinyere F. Anagbogu",
+    "countries": [
+     "NGA",
+     "USA"
+    ],
+    "orcid": "0000-0002-0901-4367",
+    "institution": "University of Ibadan"
+   },
+   {
+    "name": "Diane M. Beckles",
+    "countries": [
+     "USA"
+    ],
+    "orcid": "0000-0001-6336-1186",
+    "institution": "University of California, Davis"
+   }
+  ],
+  "author_count": 5,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  },
+  {
+   "omics_type": "lipidomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 6,
+  "filled": 2,
+  "total": 35,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Lipid extraction",
+   "Assay 2: Lipid annotation level",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Ibadan",
+   "ror": "https://ror.org/03wx2rr30",
+   "ror_name": "University of Ibadan",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of California, Davis",
+   "ror": "https://ror.org/05rrcem69",
+   "ror_name": "University of California, Davis",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Ibadan",
+   "ror": "https://ror.org/03wx2rr30",
+   "ror_name": "University of Ibadan",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of California, Davis",
+   "ror": "https://ror.org/05rrcem69",
+   "ror_name": "University of California, Davis",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "NGA"
+ ]
+}

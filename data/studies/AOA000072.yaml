@@ -1,0 +1,74 @@
+id: AOA000072
+schema_version: '1.3'
+status: indexed
+title: Metabolomic profiling and biological evaluation demonstrate the antioxidant, PPAR-γ, TAAR1, and
+  FABP4 modulatory potential of Strelitzia species
+year: 2026
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-026-37621-9
+  pmid: '41708706'
+  pmcid: PMC12920919
+  openalex: W7130379002
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Yasmine M. Rashad
+    countries:
+    - EGY
+    institution: Misr International University
+  senior_author:
+    name: Abdel Nasser B. Singab
+    countries:
+    - EGY
+    orcid: 0000-0001-7445-963X
+    institution: Ain Shams University
+  corresponding_authors:
+  - name: Abdel Nasser B. Singab
+    countries:
+    - EGY
+    orcid: 0000-0001-7445-963X
+    institution: Ain Shams University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  ionization:
+  - esi

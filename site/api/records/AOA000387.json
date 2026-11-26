@@ -1,0 +1,160 @@
+{
+ "id": "AOA000387",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Clinicobiochemical and gas chromatography-mass spectrometry-based serum metabolomics for determining the therapeutic efficacy of silymarin in pneumonic Barki sheep",
+ "year": 2025,
+ "journal": "Open Veterinary Journal",
+ "identifiers": {
+  "doi": "10.5455/ovj.2025.v15.i12.11",
+  "pmid": "42376532",
+  "pmcid": "PMC13314366",
+  "openalex": "W7117885366"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Hany Hassan",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "University of Sadat City"
+  },
+  "senior_author": {
+   "name": "Ali Arbaga",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0001-5634-6041",
+   "institution": "University of Sadat City"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Abd El‐Nasser G. El Gendy",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-2435-7448",
+    "institution": "National Research Centre"
+   }
+  ],
+  "author_count": 10,
+  "authors_with_african_affiliation": 9,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 5,
+  "filled": 1,
+  "total": 21,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Sadat City",
+   "ror": "https://ror.org/05p2q6194",
+   "ror_name": "University of Sadat City",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Sadat City",
+   "ror": "https://ror.org/05p2q6194",
+   "ror_name": "University of Sadat City",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

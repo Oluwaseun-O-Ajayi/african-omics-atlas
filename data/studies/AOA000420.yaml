@@ -1,0 +1,71 @@
+id: AOA000420
+schema_version: '1.3'
+status: indexed
+title: Metabolic reprogramming in PGPR reveals cross-feeding-driven physiological shifts and metabolic
+  adaptations
+year: 2025
+journal: Frontiers in Microbiology
+identifiers:
+  doi: 10.3389/fmicb.2025.1668025
+  pmid: '41367419'
+  pmcid: PMC12683585
+  openalex: W4417231308
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Kamogelo Mmotla
+    countries:
+    - ZAF
+    institution: University of Johannesburg
+  senior_author:
+    name: Msizi Innocent Mhlongo
+    countries:
+    - ZAF
+    orcid: 0000-0002-6418-6620
+    institution: University of Johannesburg
+  corresponding_authors:
+  - name: Manamele Dannies Mashabela
+    countries:
+    - ZAF
+    orcid: 0000-0002-4029-8054
+    institution: University of Johannesburg
+  - name: Msizi Innocent Mhlongo
+    countries:
+    - ZAF
+    orcid: 0000-0002-6418-6620
+    institution: University of Johannesburg
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst

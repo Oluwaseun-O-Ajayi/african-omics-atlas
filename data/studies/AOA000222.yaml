@@ -1,0 +1,69 @@
+id: AOA000222
+schema_version: '1.3'
+status: indexed
+title: A Comparative Metabolomics Approach Reveals Early Biomarkers for Metabolic Response to Acute Myocardial
+  Infarction
+year: 2016
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/srep36359
+  pmid: '27821850'
+  pmcid: PMC5099572
+  openalex: W2555687332
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- NMR
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Sara E. Ali
+    countries:
+    - EGY
+    orcid: 0000-0003-2671-0521
+    institution: German University in Cairo
+  senior_author:
+    name: Mohamed Zakaria Gad
+    countries:
+    - EGY
+    orcid: 0000-0003-1173-8628
+    institution: German University in Cairo
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 5
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

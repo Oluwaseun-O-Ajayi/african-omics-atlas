@@ -1,0 +1,73 @@
+id: AOA000125
+schema_version: '1.3'
+status: indexed
+title: Gas chromatography/mass spectrometry‐based metabolite profiling of chia and quinoa seeds in comparison
+  with wheat and oat
+year: 2024
+journal: Phytochemical Analysis
+identifiers:
+  doi: 10.1002/pca.3398
+  pmid: '38802070'
+  openalex: W4399038208
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  senior_author:
+    name: Heba A. Fahmy
+    countries:
+    - EGY
+    orcid: 0000-0001-7359-2447
+    institution: Modern University for Technology and Information
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  - name: Amira R. Khattab
+    countries:
+    - EGY
+    orcid: 0000-0002-8768-7874
+    institution: Arab Academy for Science, Technology, and Maritime Transport
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  instrument_vendor: Varian
+  instrument_model: OMEGA

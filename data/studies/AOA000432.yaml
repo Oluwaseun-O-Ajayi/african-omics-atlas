@@ -1,0 +1,72 @@
+id: AOA000432
+schema_version: '1.3'
+status: indexed
+title: Integrated metabolomic, nanoformulation, and network pharmacology approach reveals multifunctional
+  bioactivities of an Ocimum sanctum nanoemulsion
+year: 2026
+journal: Frontiers in Bioengineering and Biotechnology
+identifiers:
+  doi: 10.3389/fbioe.2026.1731720
+  pmid: '41938055'
+  pmcid: PMC13047145
+  openalex: W7138916944
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mervat Sayed Mohamed
+    countries:
+    - EGY
+    orcid: 0000-0002-0542-422X
+    institution: Cairo University
+  senior_author:
+    name: Ayat G. Ali
+    countries:
+    - EGY
+  corresponding_authors:
+  - name: Mervat Sayed Mohamed
+    countries:
+    - EGY
+    orcid: 0000-0002-0542-422X
+    institution: Cairo University
+  - name: Rehab F. Al-Massabi
+    countries:
+    - SAU
+    orcid: 0000-0003-2639-6384
+    institution: University of Tabuk
+  author_count: 9
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

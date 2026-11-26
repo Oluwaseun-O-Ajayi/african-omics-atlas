@@ -1,0 +1,169 @@
+{
+ "id": "AOA000278",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Evaluation of microalgae polysaccharides as biostimulants of tomato plant defense using metabolomics and biochemical approaches",
+ "year": 2021,
+ "journal": "Scientific Reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-020-78820-2",
+  "pmid": "33441599",
+  "pmcid": "PMC7806925",
+  "openalex": "W3120814014"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Farid Rachidi",
+   "countries": [
+    "MAR"
+   ],
+   "orcid": "0000-0002-7047-6691",
+   "institution": "Mohammed V University"
+  },
+  "senior_author": {
+   "name": "Hicham El Arroussi",
+   "countries": [
+    "MAR"
+   ],
+   "orcid": "0000-0002-9020-3586",
+   "institution": "Moroccan Foundation for Advanced Science, Innovation and Research"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Hicham El Arroussi",
+    "countries": [
+     "MAR"
+    ],
+    "orcid": "0000-0002-9020-3586",
+    "institution": "Moroccan Foundation for Advanced Science, Innovation and Research"
+   }
+  ],
+  "author_count": 5,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "separation": [
+    {
+     "value": "gc",
+     "label": "Gas chromatography"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 10,
+  "filled": 2,
+  "total": 21,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ],
+  "separation": [
+   "gc"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Mohammed V University",
+   "ror": "https://ror.org/00r8w8f84",
+   "ror_name": "Mohammed V University",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Moroccan Foundation for Advanced Science, Innovation and Research",
+   "ror": "https://ror.org/02gjqpv16",
+   "ror_name": "Moroccan Foundation for Advanced Science, Innovation and Research",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Moroccan Foundation for Advanced Science, Innovation and Research",
+   "ror": "https://ror.org/02gjqpv16",
+   "ror_name": "Moroccan Foundation for Advanced Science, Innovation and Research",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "MAR"
+ ]
+}

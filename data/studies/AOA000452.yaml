@@ -1,0 +1,65 @@
+id: AOA000452
+schema_version: '1.3'
+status: indexed
+title: 1H-NMR-Based Metabolomic Study of Tomato Cultivars, Heinz and Roma, Grown on Selected Growth Medium
+  and Deep-Water Hydroponic Culture System
+year: 2026
+journal: Metabolites
+identifiers:
+  doi: 10.3390/metabo16090624
+  pmid: '42783749'
+  pmcid: PMC13608903
+  openalex: W7204795960
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Sinenhlanhla Nonhle Nsele
+    countries:
+    - ZAF
+    institution: University of South Africa
+  senior_author:
+    name: Pierre Adriaanse
+    countries:
+    - ZAF
+    orcid: 0000-0003-0084-0846
+    institution: University of South Africa
+  corresponding_authors:
+  - name: Udoka Vitus Ogugua
+    countries:
+    - ZAF
+    orcid: 0000-0003-4901-000X
+    institution: University of South Africa
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred
+  nmr_field_mhz: 600

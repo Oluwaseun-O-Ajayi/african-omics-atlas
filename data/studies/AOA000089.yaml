@@ -1,0 +1,73 @@
+id: AOA000089
+schema_version: '1.3'
+status: indexed
+title: Evaluation of Protein Extraction Methods for Vitis vinifera Leaf and Root Proteome Analysis by
+  Two‐Dimensional Electrophoresis
+year: 2010
+journal: Journal of Integrative Plant Biology
+identifiers:
+  doi: 10.1111/j.1744-7909.2010.00973.x
+  pmid: '20883445'
+  openalex: W1980200169
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- gel_based
+organism_group: plant
+sample_origin:
+  countries:
+  - TUN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Neila Jellouli
+    countries:
+    - TUN
+    institution: Center of Biotechnogy of Borj Cédria
+  senior_author:
+    name: Hatem Ben Jouira
+    countries:
+    - TUN
+    orcid: 0000-0002-4257-1210
+    institution: Center of Biotechnogy of Borj Cédria
+  corresponding_authors:
+  - name: Neila Jellouli
+    countries:
+    - TUN
+    institution: Center of Biotechnogy of Borj Cédria
+  - name: Asma Ben Salem
+    countries:
+    - TUN
+    orcid: 0000-0001-6940-3869
+    institution: Center of Biotechnogy of Borj Cédria
+  - name: Abdelwahed Ghorbel
+    countries:
+    - TUN
+    institution: Center of Biotechnogy of Borj Cédria
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: gel_based
+  evidence: inferred

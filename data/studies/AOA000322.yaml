@@ -1,0 +1,72 @@
+id: AOA000322
+schema_version: '1.3'
+status: indexed
+title: Targeting antimalarial metabolites from the actinomycetes associated with the Red Sea sponge Callyspongia
+  siphonella using a metabolomic method
+year: 2023
+journal: BMC Microbiology
+identifiers:
+  doi: 10.1186/s12866-023-03094-3
+  pmid: '38087203'
+  pmcid: PMC10714608
+  openalex: W4389619244
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Noha M. Gamaleldin
+    countries:
+    - EGY
+    orcid: 0000-0002-0611-651X
+    institution: British University in Egypt
+  senior_author:
+    name: Usama Ramadan Abdelmohsen
+    countries:
+    - EGY
+    orcid: 0000-0002-1014-6922
+    institution: Deraya University
+  corresponding_authors:
+  - name: Hossam M. Hassan
+    countries:
+    - EGY
+    orcid: 0000-0003-0174-4434
+    institution: Beni-Suef University
+  - name: Usama Ramadan Abdelmohsen
+    countries:
+    - EGY
+    orcid: 0000-0002-1014-6922
+    institution: Deraya University
+  author_count: 8
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst

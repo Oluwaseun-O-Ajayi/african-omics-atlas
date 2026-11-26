@@ -1,0 +1,196 @@
+{
+ "id": "AOA000362",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "A Proteomic Analysis of Nasopharyngeal Carcinoma in a Moroccan Subpopulation",
+ "year": 2024,
+ "journal": "Cancers",
+ "identifiers": {
+  "doi": "10.3390/cancers16193282",
+  "pmid": "39409902",
+  "pmcid": "PMC11476039",
+  "openalex": "W4402862083"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "MAR"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Ayman Reffai",
+   "countries": [
+    "USA",
+    "MAR"
+   ],
+   "orcid": "0000-0001-5002-4586",
+   "institution": "Abdelmalek Essaâdi University"
+  },
+  "senior_author": {
+   "name": "Parag Mallick",
+   "countries": [
+    "USA"
+   ],
+   "orcid": "0000-0002-0505-2032",
+   "institution": "Stanford Medicine"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Ayman Reffai",
+    "countries": [
+     "USA",
+     "MAR"
+    ],
+    "orcid": "0000-0001-5002-4586",
+    "institution": "Abdelmalek Essaâdi University"
+   },
+   {
+    "name": "Parag Mallick",
+    "countries": [
+     "USA"
+    ],
+    "orcid": "0000-0002-0505-2032",
+    "institution": "Stanford Medicine"
+   }
+  ],
+  "author_count": 8,
+  "authors_with_african_affiliation": 2,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    }
+   ],
+   "software": [
+    "MaxQuant"
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 18,
+  "filled": 4,
+  "total": 22,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "quantification": [
+   "label_free"
+  ],
+  "software": [
+   "MaxQuant"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Abdelmalek Essaâdi University",
+   "ror": "https://ror.org/03c4shz64",
+   "ror_name": "Abdelmalek Essaâdi University",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Stanford Medicine",
+   "ror": "https://ror.org/03mtd9a03",
+   "ror_name": "Stanford Medicine",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Abdelmalek Essaâdi University",
+   "ror": "https://ror.org/03c4shz64",
+   "ror_name": "Abdelmalek Essaâdi University",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Stanford Medicine",
+   "ror": "https://ror.org/03mtd9a03",
+   "ror_name": "Stanford Medicine",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "external",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "MAR"
+ ]
+}

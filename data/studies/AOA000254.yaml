@@ -1,0 +1,66 @@
+id: AOA000254
+schema_version: '1.3'
+status: indexed
+title: Metabolite Fingerprinting of Kersting's Groundnut [Macrotyloma geocarpum (Harms) Maréchal & Baudet]
+  Seeds Using UPLC-qTOF-MS Reveals the Nutraceutical and Antioxidant Potentials of the Orphan Legume
+year: 2020
+journal: Frontiers in Nutrition
+identifiers:
+  doi: 10.3389/fnut.2020.593436
+  pmid: '33385005'
+  pmcid: PMC7770220
+  openalex: W3112346535
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Armelle Tontsa Tsamo
+    countries:
+    - ZAF
+    - CMR
+    orcid: 0000-0001-5672-046X
+    institution: Université de Yaoundé I
+  senior_author:
+    name: Felix Dapare Dakora
+    countries:
+    - ZAF
+    orcid: 0000-0002-9070-6896
+    institution: Tshwane University of Technology
+  corresponding_authors:
+  - name: Felix Dapare Dakora
+    countries:
+    - ZAF
+    orcid: 0000-0002-9070-6896
+    institution: Tshwane University of Technology
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

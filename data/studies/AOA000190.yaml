@@ -1,0 +1,72 @@
+id: AOA000190
+schema_version: '1.3'
+status: indexed
+title: In-depth analysis of Strychnos innocua Delile using UHPLC-MS/MS metabolomics tools consolidated
+  with advanced separative techniques
+year: 2025
+journal: Next research.
+identifiers:
+  doi: 10.1016/j.nexres.2025.101217
+  openalex: W4417212860
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: plant
+sample_origin:
+  countries:
+  - TGO
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mawaté Florance Brukum
+    countries:
+    - TGO
+    - FRA
+    orcid: 0009-0001-3191-8637
+    institution: Centre National de la Recherche Scientifique
+  senior_author:
+    name: Oudjaniyobi Simalou
+    countries:
+    - TGO
+    orcid: 0000-0003-0541-1274
+    institution: University of Lomé
+  corresponding_authors:
+  - name: Abdelhakim Elomri
+    countries:
+    - FRA
+    orcid: 0000-0001-5026-5558
+    institution: Centre National de la Recherche Scientifique
+  author_count: 8
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

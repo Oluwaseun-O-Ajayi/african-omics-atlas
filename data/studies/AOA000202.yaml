@@ -1,0 +1,72 @@
+id: AOA000202
+schema_version: '1.3'
+status: indexed
+title: UPLC-MS chemical profiling and isolation of bioactive secondary metabolites from Ammi visnaga-derived
+  endophyte Alternaria destruens assessed by in silico studies
+year: 2026
+journal: Beni-Suef University Journal of Basic and Applied Sciences
+identifiers:
+  doi: 10.1186/s43088-026-00793-4
+  openalex: W7169847632
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: microbe
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Abdel Nasser B. Singab
+    countries:
+    - EGY
+    orcid: 0000-0001-7445-963X
+    institution: Ain Shams University
+  senior_author:
+    name: Ahmed M. Elissawy
+    countries:
+    - EGY
+    orcid: 0000-0003-1584-7653
+    institution: Ain Shams University
+  corresponding_authors:
+  - name: Abdel Nasser B. Singab
+    countries:
+    - EGY
+    orcid: 0000-0001-7445-963X
+    institution: Ain Shams University
+  author_count: 12
+  authors_with_african_affiliation: 12
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+  polarity: negative
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

@@ -1,0 +1,66 @@
+id: AOA000017
+schema_version: '1.3'
+status: indexed
+title: Green-synthesized zinc oxide nanoparticles, anti-Alzheimer potential and the metabolic profiling
+  of Sabal blackburniana grown in Egypt supported by molecular modelling
+year: 2021
+journal: RSC Advances
+identifiers:
+  doi: 10.1039/d1ra01725j
+  pmid: '35480186'
+  pmcid: PMC9033216
+  openalex: W3163431772
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Seham S. El-Hawwary
+    countries:
+    - EGY
+    institution: Cairo University
+  senior_author:
+    name: Usama Ramadan Abdelmohsen
+    countries:
+    - EGY
+    orcid: 0000-0002-1014-6922
+    institution: Deraya University
+  corresponding_authors:
+  - name: Usama Ramadan Abdelmohsen
+    countries:
+    - EGY
+    orcid: 0000-0002-1014-6922
+    institution: Deraya University
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

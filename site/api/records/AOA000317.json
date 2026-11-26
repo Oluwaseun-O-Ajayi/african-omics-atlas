@@ -1,0 +1,138 @@
+{
+ "id": "AOA000317",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Gastrointestinal, vaginal, nasopharyngeal, and breast milk microbiota profiles and breast milk metabolomic changes in Gambian infants over the first two months of lactation: A prospective cohort study",
+ "year": 2022,
+ "journal": "Medicine",
+ "identifiers": {
+  "doi": "10.1097/md.0000000000031419",
+  "pmid": "36401392",
+  "pmcid": "PMC9678627",
+  "openalex": "W4309664765"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS",
+  "NMR"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "GMB"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Konstantinos Karampatsas",
+   "countries": [
+    "GBR"
+   ],
+   "orcid": "0000-0002-5313-9482",
+   "institution": "St George's, University of London"
+  },
+  "senior_author": {
+   "name": "Kirsty Le Doaré",
+   "countries": [
+    "GBR",
+    "UGA"
+   ],
+   "orcid": "0000-0002-5104-085X",
+   "institution": "St George's, University of London"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Konstantinos Karampatsas",
+    "countries": [
+     "GBR"
+    ],
+    "orcid": "0000-0002-5313-9482",
+    "institution": "St George's, University of London"
+   }
+  ],
+  "author_count": 9,
+  "authors_with_african_affiliation": 0,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "St George's, University of London",
+   "ror": "https://ror.org/04cw6st05",
+   "ror_name": "University of London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "St George's, University of London",
+   "ror": "https://ror.org/04cw6st05",
+   "ror_name": "University of London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "St George's, University of London",
+   "ror": "https://ror.org/04cw6st05",
+   "ror_name": "University of London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "external",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "GMB"
+ ],
+ "assays": []
+}

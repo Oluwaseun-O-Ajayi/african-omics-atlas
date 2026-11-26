@@ -1,0 +1,65 @@
+id: AOA000249
+schema_version: '1.3'
+status: indexed
+title: Cytotoxic activity of crude extracts from Datura stramonium’s fungal endophytes against A549 lung
+  carcinoma and UMG87 glioblastoma cell lines and LC-QTOF-MS/MS based metabolite profiling
+year: 2019
+journal: BMC Complementary and Alternative Medicine
+identifiers:
+  doi: 10.1186/s12906-019-2752-9
+  pmid: '31752824'
+  pmcid: PMC6873518
+  openalex: W2990270528
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Kudzanai Ian Tapfuma
+    countries:
+    - ZAF
+    orcid: 0000-0002-5161-6695
+    institution: University of Johannesburg
+  senior_author:
+    name: Vuyo Mavumengwana
+    countries:
+    - ZAF
+    orcid: 0000-0003-4672-6176
+    institution: South African Medical Research Council
+  corresponding_authors:
+  - name: Vuyo Mavumengwana
+    countries:
+    - ZAF
+    orcid: 0000-0003-4672-6176
+    institution: South African Medical Research Council
+  author_count: 8
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

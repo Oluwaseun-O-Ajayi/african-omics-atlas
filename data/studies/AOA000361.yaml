@@ -1,0 +1,64 @@
+id: AOA000361
+schema_version: '1.3'
+status: indexed
+title: Characterising the urinary metabolome in HIV/TB coinfection and the impact of antiretroviral treatment
+year: 2024
+journal: BMC Infectious Diseases
+identifiers:
+  doi: 10.1186/s12879-025-12389-x
+  pmid: '41992151'
+  pmcid: PMC13214072
+  openalex: W4404609057
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Bianca Allen
+    countries:
+    - ZAF
+    orcid: 0000-0002-5484-129X
+    institution: North-West University
+  senior_author:
+    name: Laneke Luies
+    countries:
+    - ZAF
+    orcid: 0000-0003-4920-4090
+    institution: University of Cape Town
+  corresponding_authors:
+  - name: Laneke Luies
+    countries:
+    - ZAF
+    orcid: 0000-0003-4920-4090
+    institution: University of Cape Town
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

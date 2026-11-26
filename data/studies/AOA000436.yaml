@@ -1,0 +1,69 @@
+id: AOA000436
+schema_version: '1.3'
+status: indexed
+title: Gut microbiota-driven remodeling of fresh and oxidized edible oils revealed by integrated GC-MS
+  and UPLC-HRMS/MS metabolomics
+year: 2026
+journal: npj Science of Food
+identifiers:
+  doi: 10.1038/s41538-026-00861-0
+  pmid: '42086601'
+  pmcid: PMC13144732
+  openalex: W7160293173
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Sherine El‐Shamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3364-1253
+    institution: Modern University for Technology and Information
+  senior_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

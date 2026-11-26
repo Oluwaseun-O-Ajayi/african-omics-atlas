@@ -1,0 +1,65 @@
+id: AOA000187
+schema_version: '1.3'
+status: indexed
+title: Comprehensive Metabolomic Profiling of Common Bean (Phaseolus vulgaris L.) Reveals Biomarkers Involved
+  in Viral Disease Detection and Monitoring
+year: 2025
+journal: International Journal of Plant Biology
+identifiers:
+  doi: 10.3390/ijpb16020043
+  openalex: W4409266321
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - KEN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Aggrey Keya Osogo
+    countries:
+    - KEN
+    orcid: 0000-0003-3892-8675
+    institution: Kibabii University
+  senior_author:
+    name: Patrick Kirsteen OKOTH
+    countries:
+    - KEN
+    orcid: 0000-0002-0241-8799
+    institution: Masinde Muliro University of Science and Technology
+  corresponding_authors:
+  - name: Aggrey Keya Osogo
+    countries:
+    - KEN
+    orcid: 0000-0003-3892-8675
+    institution: Kibabii University
+  author_count: 5
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

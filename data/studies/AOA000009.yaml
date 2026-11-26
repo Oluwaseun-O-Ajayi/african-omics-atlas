@@ -1,0 +1,62 @@
+id: AOA000009
+schema_version: '1.3'
+status: indexed
+title: 'Free Radical Scavenging Activity: Antiproliferative and Proteomics Analyses of the Differential
+  Expression of Apoptotic Proteins in MCF-7 Cells Treated with Acetone Leaf Extract ofDiospyros lycioides(Ebenaceae)'
+year: 2015
+journal: Evidence-based Complementary and Alternative Medicine
+identifiers:
+  doi: 10.1155/2015/534808
+  pmid: '26457109'
+  pmcid: PMC4589632
+  openalex: W1832971264
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- gel_based
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: M. C. Pilane
+    countries:
+    - ZAF
+    institution: University of Limpopo
+  senior_author:
+    name: Leseilane J. Mampuru
+    countries:
+    - ZAF
+    orcid: 0000-0001-5544-8863
+    institution: University of Limpopo
+  corresponding_authors:
+  - name: Matlou Phineas Mokgotho
+    countries:
+    - ZAF
+    orcid: 0000-0003-0779-562X
+    institution: University of Limpopo
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

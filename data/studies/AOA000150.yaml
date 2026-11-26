@@ -1,0 +1,65 @@
+id: AOA000150
+schema_version: '1.3'
+status: indexed
+title: Metabolite profiling and a molecular networking approach for the quality control of elephant's
+  root, Entada elephantina Burch. S.A. O'Donnell & G.P. Lewis
+year: 2026
+journal: Phytochemistry
+identifiers:
+  doi: 10.1016/j.phytochem.2026.114960
+  pmid: '42140568'
+  openalex: W7161136585
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Silent Manyere
+    countries:
+    - ZAF
+    institution: Tshwane University of Technology
+  senior_author:
+    name: Alvaro  M. Viljoen
+    countries:
+    - ZAF
+    orcid: 0000-0002-6810-2981
+    institution: Tshwane University of Technology
+  corresponding_authors:
+  - name: Alvaro  M. Viljoen
+    countries:
+    - ZAF
+    orcid: 0000-0002-6810-2981
+    institution: Tshwane University of Technology
+  author_count: 8
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

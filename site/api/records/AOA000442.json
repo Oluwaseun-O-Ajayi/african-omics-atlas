@@ -1,0 +1,140 @@
+{
+ "id": "AOA000442",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Phytochemical profiling, metabolomics, and molecular docking studies of Atriplex halimus aerial parts revealing potential insecticidal activity against the malaria vector Anopheles pharoensis",
+ "year": 2026,
+ "journal": "Scientific Reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-026-52695-1",
+  "pmid": "42168402",
+  "pmcid": "PMC13194954",
+  "openalex": "W7162022095"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Esraa A. Elhawary",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0003-3162-9541",
+   "institution": "Ain Shams University"
+  },
+  "senior_author": {
+   "name": "Ahmed Z. I. Shehata",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "Al-Azhar University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Esraa A. Elhawary",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0003-3162-9541",
+    "institution": "Ain Shams University"
+   },
+   {
+    "name": "Ahmed Z. I. Shehata",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Al-Azhar University"
+   }
+  ],
+  "author_count": 5,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Al-Azhar University"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Al-Azhar University"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

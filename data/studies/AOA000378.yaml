@@ -1,0 +1,64 @@
+id: AOA000378
+schema_version: '1.3'
+status: indexed
+title: Targeting Acinetobacter baumannii lipase by coniferous species through metabolomics supported approach
+year: 2025
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-025-16654-6
+  pmid: '40987785'
+  pmcid: PMC12457599
+  openalex: W4414431306
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Rania M. Kamal
+    countries:
+    - EGY
+    orcid: 0009-0001-1161-6762
+    institution: Cairo University
+  senior_author:
+    name: Manal M. Sabry
+    countries:
+    - EGY
+    orcid: 0000-0001-5309-9698
+    institution: Cairo University
+  corresponding_authors:
+  - name: Rania M. Kamal
+    countries:
+    - EGY
+    orcid: 0009-0001-1161-6762
+    institution: Cairo University
+  author_count: 12
+  authors_with_african_affiliation: 10
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

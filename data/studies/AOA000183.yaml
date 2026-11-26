@@ -1,0 +1,81 @@
+id: AOA000183
+schema_version: '1.3'
+status: indexed
+title: Exploring the chemogeographical variation of a commercially important medicinal tree (Prunus africana
+  (Hook.f.) Kalkman) using a metabolomics approach
+year: 2024
+journal: Journal of Applied Research on Medicinal and Aromatic Plants
+identifiers:
+  doi: 10.1016/j.jarmap.2024.100568
+  openalex: W4400941731
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+- NMR
+organism_group: plant
+sample_origin:
+  countries:
+  - CMR
+  - COD
+  - COG
+  - ZWE
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Emmanuel Rubegeta
+    countries:
+    - ZAF
+    institution: Tshwane University of Technology
+  senior_author:
+    name: Alvaro  M. Viljoen
+    countries:
+    - ZAF
+    orcid: 0000-0002-6810-2981
+    institution: South African Medical Research Council
+  corresponding_authors:
+  - name: Alvaro  M. Viljoen
+    countries:
+    - ZAF
+    orcid: 0000-0002-6810-2981
+    institution: South African Medical Research Council
+  author_count: 12
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  software:
+  - MetaboAnalyst
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred
+  software:
+  - MetaboAnalyst

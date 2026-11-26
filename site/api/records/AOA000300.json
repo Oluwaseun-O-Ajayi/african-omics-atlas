@@ -1,0 +1,134 @@
+{
+ "id": "AOA000300",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Alleviation of liver cirrhosis and associated portal-hypertension by Astragalus species in relation to their UPLC-MS/MS metabolic profiles: a mechanistic study",
+ "year": 2022,
+ "journal": "Scientific Reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-022-15958-1",
+  "pmid": "35831335",
+  "pmcid": "PMC9279505",
+  "openalex": "W4285086654"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Reham S. Ibrahim",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-8208-5014",
+   "institution": "Alexandria University"
+  },
+  "senior_author": {
+   "name": "Alaa A. El‐Banna",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-8324-8145",
+   "institution": "Alexandria University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Nesrine S. El-Mezayen",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0003-2418-453X",
+    "institution": "Pharos University in Alexandria"
+   }
+  ],
+  "author_count": 3,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Alexandria University",
+   "ror": "https://ror.org/00mzz1w90",
+   "ror_name": "Alexandria University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Alexandria University",
+   "ror": "https://ror.org/00mzz1w90",
+   "ror_name": "Alexandria University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Pharos University in Alexandria",
+   "ror": "https://ror.org/04cgmbd24",
+   "ror_name": "Pharos University in Alexandria",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

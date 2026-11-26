@@ -245,15 +245,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Covenant University"
+   "name": "Covenant University",
+   "ror": "https://ror.org/00frr1n84",
+   "ror_name": "Covenant University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Covenant University"
+   "name": "Covenant University",
+   "ror": "https://ror.org/00frr1n84",
+   "ror_name": "Covenant University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Covenant University"
+   "name": "Covenant University",
+   "ror": "https://ror.org/00frr1n84",
+   "ror_name": "Covenant University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -265,11 +277,19 @@
   },
   {
    "role": "funder",
-   "name": "US National Human Genome Research Institute, NIH (5U01HG013442)"
+   "name": "US National Human Genome Research Institute, NIH (5U01HG013442)",
+   "ror": "https://ror.org/00baak391",
+   "ror_name": "National Human Genome Research Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center and NCI, NIH (K43TW011942)"
+   "name": "Fogarty International Center and NCI, NIH (K43TW011942)",
+   "ror": "https://ror.org/02xey9a22",
+   "ror_name": "Fogarty International Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

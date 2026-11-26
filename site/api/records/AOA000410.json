@@ -1,0 +1,187 @@
+{
+ "id": "AOA000410",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Ethnic Differences in Protein Biomarkers of Peripartum Cardiomyopathy: A Proteomic Study on the EORP Cohort",
+ "year": 2025,
+ "journal": "ESC Heart Failure",
+ "identifiers": {
+  "doi": "10.1002/ehf2.15419",
+  "pmid": "40908499",
+  "pmcid": "PMC12719858",
+  "openalex": "W4414028525"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Vitaris Kodogo",
+   "countries": [
+    "ZAF",
+    "ZWE"
+   ],
+   "orcid": "0000-0001-9167-9925",
+   "institution": "University of Zimbabwe"
+  },
+  "senior_author": {
+   "name": "Charle Andre Viljoen",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-7246-4136",
+   "institution": "University of Cape Town"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Julian Hoevelmann",
+    "countries": [
+     "ZAF",
+     "DEU"
+    ],
+    "orcid": "0000-0002-2023-3026",
+    "institution": "University of Cape Town"
+   }
+  ],
+  "author_count": 13,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "dia",
+     "label": "Data-independent acquisition (DIA, SWATH, MSE)",
+     "cv": "MS:1003215"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    }
+   ],
+   "software": [
+    "Spectronaut"
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 18,
+  "filled": 4,
+  "total": 22,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "acquisition": [
+   "dia"
+  ],
+  "quantification": [
+   "label_free"
+  ],
+  "software": [
+   "Spectronaut"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Zimbabwe",
+   "ror": "https://ror.org/04ze6rb18",
+   "ror_name": "University of Zimbabwe",
+   "ror_country": "ZW",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ]
+}

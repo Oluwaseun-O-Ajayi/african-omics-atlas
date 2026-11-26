@@ -1,0 +1,65 @@
+id: AOA000320
+schema_version: '1.3'
+status: indexed
+title: 'Metabolomic Profiling, Antibacterial, and Molluscicidal Properties of the Medicinal Plants Calotropis
+  procera and Atriplex halimus: In Silico Molecular Docking Study'
+year: 2023
+journal: Plants
+identifiers:
+  doi: 10.3390/plants12030477
+  pmid: '36771561'
+  pmcid: PMC9920412
+  openalex: W4317434916
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mostafa Y. Morad
+    countries:
+    - EGY
+    orcid: 0000-0001-9005-7032
+    institution: Capital University
+  senior_author:
+    name: Amina Mohamed Ibrahim
+    countries:
+    - EGY
+    orcid: 0000-0002-9149-6894
+    institution: Theodor Bilharz Research Institute
+  corresponding_authors:
+  - name: Heba El-Sayed
+    countries:
+    - EGY
+    orcid: 0000-0003-2962-6755
+    institution: Capital University
+  author_count: 6
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

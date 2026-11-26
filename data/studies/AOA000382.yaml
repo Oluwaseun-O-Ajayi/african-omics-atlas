@@ -1,0 +1,74 @@
+id: AOA000382
+schema_version: '1.3'
+status: indexed
+title: Comparison of the composition and antiplasmodial activity of Artemisia annua teas using an untargeted
+  metabolomic approach
+year: 2025
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0330682
+  pmid: '40844983'
+  pmcid: PMC12373170
+  openalex: W4413445948
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - BEN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Agnès Aubouy
+    countries:
+    - FRA
+    orcid: 0000-0003-2265-4972
+    institution: Université Toulouse III - Paul Sabatier
+  senior_author:
+    name: Valérie Jullian
+    countries:
+    - FRA
+    orcid: 0000-0002-1675-9105
+    institution: Université Toulouse III - Paul Sabatier
+  corresponding_authors:
+  - name: Agnès Aubouy
+    countries:
+    - FRA
+    orcid: 0000-0003-2265-4972
+    institution: Université Toulouse III - Paul Sabatier
+  - name: Valérie Jullian
+    countries:
+    - FRA
+    orcid: 0000-0002-1675-9105
+    institution: Université Toulouse III - Paul Sabatier
+  author_count: 14
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  acquisition:
+  - srm_mrm

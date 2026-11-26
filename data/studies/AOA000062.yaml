@@ -1,0 +1,68 @@
+id: AOA000062
+schema_version: '1.3'
+status: indexed
+title: Unravelling Egyptian blue Lily (Nymphaea nouchali) organs’ metabolome via UHPLC/PDA/ESI-QTOF-MS
+  and in relation to their antioxidant and anti-cholinesterase effects
+year: 2025
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-025-30937-y
+  pmid: '41413148'
+  pmcid: PMC12717157
+  openalex: W4417524916
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Inas Youssef Younis
+    countries:
+    - EGY
+    orcid: 0000-0002-3084-0161
+    institution: Cairo University
+  senior_author:
+    name: Engy Mohsen
+    countries:
+    - EGY
+    orcid: 0009-0007-5723-9476
+    institution: Cairo University
+  corresponding_authors:
+  - name: Inas Youssef Younis
+    countries:
+    - EGY
+    orcid: 0000-0002-3084-0161
+    institution: Cairo University
+  - name: Engy Mohsen
+    countries:
+    - EGY
+    orcid: 0009-0007-5723-9476
+    institution: Cairo University
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

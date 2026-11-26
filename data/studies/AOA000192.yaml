@@ -1,0 +1,70 @@
+id: AOA000192
+schema_version: '1.3'
+status: indexed
+title: 'Targeted 1H qNMR Metabolomic Analysis of Betulinic Acid Variability in the Stem-Bark of Curtisia
+  dentata (Burm.f.) C.A. Sm. Trees: Implications for Traditional Medicines'
+year: 2025
+journal: Applied Magnetic Resonance
+identifiers:
+  doi: 10.1007/s00723-025-01821-9
+  openalex: W4416777274
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+organism_group: microbe
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Olusesan Ojo
+    countries:
+    - ZAF
+    orcid: 0000-0002-5898-8459
+    institution: University of South Africa
+  senior_author:
+    name: Gerhard Prinsloo
+    countries:
+    - ZAF
+    orcid: 0000-0003-4615-6492
+    institution: University of South Africa
+  corresponding_authors:
+  - name: Olusesan Ojo
+    countries:
+    - ZAF
+    orcid: 0000-0002-5898-8459
+    institution: University of South Africa
+  - name: Gerhard Prinsloo
+    countries:
+    - ZAF
+    orcid: 0000-0003-4615-6492
+    institution: University of South Africa
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

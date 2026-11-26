@@ -1,0 +1,64 @@
+id: AOA000439
+schema_version: '1.3'
+status: indexed
+title: L-Serine Attenuates Metabolic and Behavioural Features of Diabetic Neuropathy with Dose-Dependent
+  Central Proteomic Correlates in a Rat Model
+year: 2026
+journal: Biomolecules
+identifiers:
+  doi: 10.3390/biom16060881
+  pmid: '42352347'
+  pmcid: PMC13297546
+  openalex: W7165034443
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: M H Hamdy
+    countries:
+    - EGY
+    institution: Suez Canal University
+  senior_author:
+    name: Mohamed Mahmoud Tawfik
+    countries:
+    - EGY
+    orcid: 0000-0003-3582-0562
+    institution: Port Said University
+  corresponding_authors:
+  - name: Dina M. Khodeer
+    countries:
+    - SAU
+    orcid: 0000-0002-3412-4138
+    institution: Imam Mohammad ibn Saud Islamic University
+  author_count: 8
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred

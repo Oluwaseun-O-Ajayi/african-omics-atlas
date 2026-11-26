@@ -1,0 +1,194 @@
+{
+ "id": "AOA000377",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Metabolomics, antioxidant, and enzyme inhibitory effects of Citrus aurantium fruits",
+ "year": 2025,
+ "journal": "Frontiers in Chemistry",
+ "identifiers": {
+  "doi": "10.3389/fchem.2025.1613827",
+  "pmid": "40661854",
+  "pmcid": "PMC12257952",
+  "openalex": "W4411805079"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Omayma A. Eldahshan",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-0972-0560",
+   "institution": "Ain Shams University"
+  },
+  "senior_author": {
+   "name": "Nada M. Mostafa",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0003-1602-2725",
+   "institution": "Ain Shams University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Mahmoud A. El Hassab",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-6795-4816",
+    "institution": "King Salman International University"
+   },
+   {
+    "name": "Ahmed T. Negmeldin",
+    "countries": [
+     "EGY",
+     "ARE"
+    ],
+    "orcid": "0000-0003-3399-3435",
+    "institution": "Cairo University"
+   },
+   {
+    "name": "Nada M. Mostafa",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0003-1602-2725",
+    "institution": "Ain Shams University"
+   }
+  ],
+  "author_count": 9,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 5,
+  "filled": 1,
+  "total": 21,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "King Salman International University",
+   "ror": "https://ror.org/04gj69425",
+   "ror_name": "King Salman International University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

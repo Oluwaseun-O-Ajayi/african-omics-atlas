@@ -1,0 +1,132 @@
+{
+ "id": "AOA000392",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Screening of Red Sea- and Mediterranean Sea-derived Actinomycetes for Antimicrobial and Antitumor activities: LC-ESI-HRMS-based Metabolomics Study",
+ "year": 2025,
+ "journal": "Microbial Cell Factories",
+ "identifiers": {
+  "doi": "10.1186/s12934-025-02759-0",
+  "pmid": "40533732",
+  "pmcid": "PMC12175458",
+  "openalex": "W4411394530"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "NMR"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Mahmoud A. Abdel-Razik",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "Beni-Suef University"
+  },
+  "senior_author": {
+   "name": "Mohamed Sebak",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-9229-2965",
+   "institution": "Beni-Suef University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Mahmoud A. Abdel-Razik",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Beni-Suef University"
+   }
+  ],
+  "author_count": 8,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Beni-Suef University",
+   "ror": "https://ror.org/05pn4yv70",
+   "ror_name": "Beni-Suef University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Beni-Suef University",
+   "ror": "https://ror.org/05pn4yv70",
+   "ror_name": "Beni-Suef University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Beni-Suef University",
+   "ror": "https://ror.org/05pn4yv70",
+   "ror_name": "Beni-Suef University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

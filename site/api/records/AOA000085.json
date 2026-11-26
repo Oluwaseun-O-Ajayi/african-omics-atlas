@@ -1,0 +1,116 @@
+{
+ "id": "AOA000085",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "GC-HRTOF-MS dataset of metabolites extracted from sorghum and <i>ting</i> (a fermented product) produced using two strains of <i>Lactobacillus fermentum</i> (singly and in combination)",
+ "year": 2021,
+ "journal": "Data in brief",
+ "identifiers": {
+  "doi": "10.1016/j.dib.2021.107102",
+  "pmid": "34026987",
+  "pmcid": "PMC8131565"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Adebiyi JA",
+   "countries": [
+    "ZAF"
+   ],
+   "institution": "Department of Biotechnology and Food Technology"
+  },
+  "senior_author": {
+   "name": "Adebo OA",
+   "countries": [
+    "ZAF"
+   ],
+   "institution": "Department of Biotechnology and Food Technology"
+  },
+  "corresponding_authors": [],
+  "author_count": 4,
+  "authors_with_african_affiliation": 4,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Department of Biotechnology and Food Technology",
+   "ror": "https://ror.org/03tjsyq23",
+   "ror_name": "Department of Biotechnology",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Department of Biotechnology and Food Technology",
+   "ror": "https://ror.org/03tjsyq23",
+   "ror_name": "Department of Biotechnology",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ],
+ "assays": []
+}

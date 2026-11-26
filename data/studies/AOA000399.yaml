@@ -1,0 +1,71 @@
+id: AOA000399
+schema_version: '1.3'
+status: indexed
+title: Anticryptosporidial action mechanisms of Launaea spinosa extracts in Cryptosporidium parvum experimentally
+  infected mice in relation to its UHPLC-MS metabolite profile and biochemometric tools
+year: 2025
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0317497
+  pmid: '40029925'
+  pmcid: PMC11875388
+  openalex: W4408114988
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mai M. Elghonemy
+    countries:
+    - EGY
+    institution: National Research Centre
+  senior_author:
+    name: Abdelbaset M. Elgamal
+    countries:
+    - EGY
+    orcid: 0000-0001-7060-0077
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  - name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  author_count: 9
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi

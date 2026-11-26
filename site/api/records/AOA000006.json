@@ -318,15 +318,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Aix Marseille Université"
+   "name": "Aix Marseille Université",
+   "ror": "https://ror.org/035xkbk20",
+   "ror_name": "Aix-Marseille Université",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Aix Marseille Université"
+   "name": "Aix Marseille Université",
+   "ror": "https://ror.org/035xkbk20",
+   "ror_name": "Aix-Marseille Université",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Aix Marseille Université"
+   "name": "Aix Marseille Université",
+   "ror": "https://ror.org/035xkbk20",
+   "ror_name": "Aix-Marseille Université",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",

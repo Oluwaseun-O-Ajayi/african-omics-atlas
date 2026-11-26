@@ -1,0 +1,78 @@
+id: AOA000253
+schema_version: '1.3'
+status: indexed
+title: Protective Mechanism of Acacia saligna Butanol Extract and Its Nano-Formulations against Ulcerative
+  Colitis in Rats as Revealed via Biochemical and Metabolomic Assays
+year: 2020
+journal: Biology
+identifiers:
+  doi: 10.3390/biology9080195
+  pmid: '32751448'
+  pmcid: PMC7463518
+  openalex: W3046151320
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Heba M. I. Abdallah
+    countries:
+    - EGY
+    orcid: 0000-0002-2001-9572
+    institution: National Research Centre
+  senior_author:
+    name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    - JPN
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Heba M. I. Abdallah
+    countries:
+    - EGY
+    orcid: 0000-0002-2001-9572
+    institution: National Research Centre
+  - name: Ahmed M. Abd‐ElGawad
+    countries:
+    - EGY
+    - SAU
+    orcid: 0000-0002-5903-6329
+    institution: Mansoura University
+  - name: Abdelsamed I. Elshamy
+    countries:
+    - EGY
+    - JPN
+    orcid: 0000-0003-3302-3623
+    institution: National Research Centre
+  author_count: 9
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

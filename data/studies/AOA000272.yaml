@@ -1,0 +1,76 @@
+id: AOA000272
+schema_version: '1.3'
+status: indexed
+title: Urine metabolites for the identification of Onchocerca volvulus infections in patients from Cameroon
+year: 2021
+journal: Parasites & Vectors
+identifiers:
+  doi: 10.1186/s13071-021-04893-1
+  pmid: '34380554'
+  pmcid: PMC8359580
+  openalex: W3191465345
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - CMR
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Vera Wewer
+    countries:
+    - DEU
+    orcid: 0000-0002-0199-5228
+    institution: University of Cologne
+  senior_author:
+    name: Peter Dörmann
+    countries:
+    - DEU
+    orcid: 0000-0002-5845-9370
+    institution: University of Bonn
+  corresponding_authors:
+  - name: Kenneth M. Pfarr
+    countries:
+    - DEU
+    orcid: 0000-0003-3096-2465
+    institution: University Hospital Bonn
+  - name: Achim M. Hoerauf
+    countries:
+    - DEU
+    orcid: 0000-0002-8671-3831
+    institution: University Hospital Bonn
+  - name: Peter Dörmann
+    countries:
+    - DEU
+    orcid: 0000-0002-5845-9370
+    institution: University of Bonn
+  author_count: 12
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

@@ -1,0 +1,149 @@
+{
+ "id": "AOA000212",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Palaeoproteomics confirm earliest domesticated sheep in southern Africa ca. 2000 BP",
+ "year": 2021,
+ "journal": "Scientific reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-021-85756-8",
+  "pmid": "33758223",
+  "pmcid": "PMC7988125",
+  "openalex": "W3136236457"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Ashley N. Coutu",
+   "countries": [
+    "GBR",
+    "ZAF"
+   ],
+   "orcid": "0000-0002-5007-6914",
+   "institution": "University of Cape Town"
+  },
+  "senior_author": {
+   "name": "Judith C. Sealy",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-5071-8211",
+   "institution": "University of Cape Town"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Alberto J. Taurozzi",
+    "countries": [
+     "DNK"
+    ],
+    "orcid": "0000-0003-0378-1626",
+    "institution": "University of Copenhagen"
+   },
+   {
+    "name": "Judith C. Sealy",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-5071-8211",
+    "institution": "University of Cape Town"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 1,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Copenhagen"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ],
+ "assays": []
+}

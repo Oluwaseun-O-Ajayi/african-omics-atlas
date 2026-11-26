@@ -1,0 +1,68 @@
+id: AOA000428
+schema_version: '1.3'
+status: indexed
+title: GC–MS-based metabolome classification of sturgeon caviar and fish roe samples reveals unique caviar
+  signatures, interspecies and gender variabilities
+year: 2026
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-026-36474-6
+  pmid: '41702960'
+  pmcid: PMC12920915
+  openalex: W7129920098
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Nehal Ibrahim
+    countries:
+    - EGY
+    institution: Ain Shams University
+  senior_author:
+    name: Mohamed A. Farag
+    countries:
+    - EGY
+    institution: Cairo University
+  corresponding_authors:
+  - name: Nehal Ibrahim
+    countries:
+    - EGY
+    institution: Ain Shams University
+  - name: Mohamed A. Farag
+    countries:
+    - EGY
+    institution: Cairo University
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  instrument_vendor: Varian
+  instrument_model: OMEGA

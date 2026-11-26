@@ -1,0 +1,81 @@
+id: AOA000152
+schema_version: '1.3'
+status: indexed
+title: Integrative LC-HR-QTOF-MS and Computational Metabolomics Approaches for Compound Annotation, Chemometric
+  Profiling and In Silico Antibacterial Evaluation of Ugandan Propolis
+year: 2026
+journal: Metabolites
+identifiers:
+  doi: 10.3390/metabo16020109
+  pmid: '41745592'
+  pmcid: PMC12942557
+  openalex: W7127433964
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - UGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Ivan Kahwa
+    countries:
+    - UGA
+    - DEU
+    orcid: 0000-0002-6440-3437
+    institution: Mbarara University of Science and Technology
+  senior_author:
+    name: Leonard Kaysser
+    countries:
+    - DEU
+    orcid: 0000-0002-3943-993X
+    institution: Leipzig University
+  corresponding_authors:
+  - name: Ivan Kahwa
+    countries:
+    - UGA
+    - DEU
+    orcid: 0000-0002-6440-3437
+    institution: Mbarara University of Science and Technology
+  author_count: 10
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  software:
+  - MZmine
+  - GNPS
+  - SIRIUS
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  software:
+  - MZmine
+  - GNPS
+  - SIRIUS

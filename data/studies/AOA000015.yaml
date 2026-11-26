@@ -1,0 +1,70 @@
+id: AOA000015
+schema_version: '1.3'
+status: indexed
+title: Application of a comprehensive metabolomics approach for the selection of flaxseed varieties with
+  the highest nutritional and medicinal attributes
+year: 2021
+journal: Journal of Food and Drug Analysis
+identifiers:
+  doi: 10.38212/2224-6614.3347
+  pmid: '35696216'
+  pmcid: PMC9261819
+  openalex: W3171354170
+publication_type: research_article
+omics_types:
+- lipidomics
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mohamed A. Salem
+    countries:
+    - EGY
+    orcid: 0000-0001-6967-6306
+    institution: Menoufia University
+  senior_author:
+    name: Nebal D. El-Tanbouly
+    countries:
+    - EGY
+    institution: Cairo University
+  corresponding_authors:
+  - name: Shahira M. Ezzat
+    countries:
+    - EGY
+    orcid: 0000-0003-2232-7357
+    institution: Cairo University
+  author_count: 5
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+- omics_type: lipidomics
+  platform: GC-MS
+  evidence: inferred

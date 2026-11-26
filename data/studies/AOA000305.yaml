@@ -1,0 +1,60 @@
+id: AOA000305
+schema_version: '1.3'
+status: indexed
+title: Anti-prostate cancer metabolites from the soil-derived Aspergillus neoniveus
+year: 2022
+journal: Frontiers in Pharmacology
+identifiers:
+  doi: 10.3389/fphar.2022.1006062
+  pmid: '36313355'
+  pmcid: PMC9614250
+  openalex: W4306160035
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Menna Fayek
+    countries:
+    - EGY
+    institution: Capital University
+  senior_author:
+    name: Fatma Abd-elkader Moharram
+    countries:
+    - EGY
+    orcid: 0000-0003-3680-7271
+    institution: Capital University
+  corresponding_authors:
+  - name: Fatma Abd-elkader Moharram
+    countries:
+    - EGY
+    orcid: 0000-0003-3680-7271
+    institution: Capital University
+  author_count: 6
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

@@ -1,0 +1,67 @@
+id: AOA000028
+schema_version: '1.3'
+status: indexed
+title: Profiling of Primary Metabolites and Volatiles in Apricot (Prunus armeniaca L.) Seed Kernels and
+  Fruits in the Context of Its Different Cultivars and Soil Type as Analyzed Using Chemometric Tools
+year: 2022
+journal: Foods
+identifiers:
+  doi: 10.3390/foods11091339
+  pmid: '35564062'
+  pmcid: PMC9104916
+  openalex: W4225405302
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  senior_author:
+    name: Haidy A. Gad
+    countries:
+    - EGY
+    orcid: 0000-0002-2951-983X
+    institution: Ain Shams University
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

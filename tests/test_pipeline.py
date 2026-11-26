@@ -7,7 +7,6 @@ networked machine to confirm the live formats before a full backfill.
 """
 import csv
 import json
-import shutil
 import sys
 from pathlib import Path
 
@@ -23,6 +22,7 @@ from pipeline import sources as S  # noqa: E402
 from pipeline import store as ST  # noqa: E402
 from pipeline import terms as T  # noqa: E402
 from pipeline import triage_sheets as TS  # noqa: E402
+from conftest import copy_seed_repo  # noqa: E402
 
 OA = json.loads((ROOT / "tests/fixtures/openalex_works.json").read_text(encoding="utf-8"))
 
@@ -82,8 +82,7 @@ class FakeClient:
 @pytest.fixture()
 def sandbox(tmp_path, monkeypatch):
     """A throwaway copy of the repository data so tests never touch real records or the ledger."""
-    for d in ("data", "candidates", "schema"):
-        shutil.copytree(ROOT / d, tmp_path / d)
+    copy_seed_repo(tmp_path, ("data", "candidates", "schema"))
     monkeypatch.setattr(lib, "STUDIES_DIR", tmp_path / "data" / "studies")
     monkeypatch.setattr(lib, "LEDGER", tmp_path / "data" / "ids.csv")
     monkeypatch.setattr(lib, "CANDIDATES_DIR", tmp_path / "candidates")
@@ -309,3 +308,54 @@ def test_source_watch_reports_unknown_hosts(tmp_path):
     repos = json.loads((ROOT / "schema/vocab/repositories.json").read_text(encoding="utf-8"))["repositories"]
     rows = source_watch.report(Store(), repos, tmp_path / "new.csv", min_count=2)
     assert rows == [("data.uct.ac.za", 2)]
+
+
+def test_country_names_that_are_common_words():
+    cs = lib.load_countries()
+    from pipeline import terms as T
+    assert T.mentioned_countries("Guinea pig liver metabolomics", cs) == []
+    assert T.mentioned_countries("guinea-pig serum proteome and Guinea fowl eggs", cs) == []
+    assert T.mentioned_countries("Plasma metabolomics of malaria in Guinea", cs) == ["GIN"]
+    assert T.mentioned_countries("Lipid droplets stained with Sudan III and Sudan Black B", cs) == []
+    assert T.mentioned_countries("Serum lipidomics of Sudanese patients", cs) == ["SDN"]
+
+
+def test_auto_index_rechecks_stored_ambiguous_countries(sandbox):
+    tmp, st = sandbox
+    ctx = oa.build_context()
+    w = json.loads(json.dumps(OA["results"][0]))
+    w["doi"] = "https://doi.org/10.9999/pig.1"
+    w["ids"] = {"openalex": "https://openalex.org/W77", "doi": w["doi"]}
+    w["id"] = "https://openalex.org/W77"
+    w["display_name"] = "Serum metabolomics of guinea pigs by GC-MS"
+    for a in w["authorships"]:  # authors outside Africa: the only African link is the stored country guess
+        for inst in a.get("institutions") or []:
+            inst["country_code"] = "US"
+        a["countries"] = ["US"]
+    c = oa.work_to_candidate(w, ctx, "q")
+    c["guesses"]["sample_countries_mentioned"] = ["GIN"]  # as stored by an older harvest
+    st.upsert(c, "openalex", "q")
+    TS.rescore_and_autoexclude(st)
+    assert TS.auto_include(st, min_score=0) == []
+
+
+def test_reexport_undecided_by_score(sandbox):
+    tmp, st = sandbox
+    ctx = oa.build_context()
+    for i, sc in enumerate((80, 55, 20)):
+        w = json.loads(json.dumps(OA["results"][0]))
+        w["id"] = f"https://openalex.org/W9{i}"
+        w["doi"] = f"https://doi.org/10.9999/x.{i}"
+        w["ids"] = {"openalex": w["id"], "doi": w["doi"]}
+        w["display_name"] = f"Distinct study number {i} on plasma metabolomics"
+        c = oa.work_to_candidate(w, ctx, "q")
+        st.upsert(c, "openalex", "q")
+        st.set(st.find(c), state="sheet", score=sc)
+    st.commit()
+    (TS.SHEETS_DIR).mkdir(parents=True, exist_ok=True)
+    (TS.SHEETS_DIR / "triage-old-001.csv").write_text("x", encoding="utf-8")
+    paths = TS.export(st, size=10, min_score=50, max_score=70, undecided=True, snippets=False)
+    assert len(paths) == 1 and (TS.SHEETS_DIR / "old" / "triage-old-001.csv").exists()
+    with paths[0].open(encoding="utf-8-sig") as fh:
+        rows = list(csv.DictReader(fh))
+    assert len(rows) == 1 and float(rows[0]["score"]) == 55

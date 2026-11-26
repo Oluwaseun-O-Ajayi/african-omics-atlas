@@ -1,0 +1,63 @@
+id: AOA000185
+schema_version: '1.3'
+status: indexed
+title: Molecular and Proteomic Identification of some Abortificient pathogens in cattle
+year: 2025
+journal: Alexandria Journal of Veterinary Sciences
+identifiers:
+  doi: 10.5455/ajvs.237324
+  openalex: W4408750881
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Dina Hussein
+    countries:
+    - EGY
+    institution: Agricultural Research Center
+  senior_author:
+    name: Jehan Gafer
+    countries:
+    - EGY
+    institution: Agricultural Research Center
+  corresponding_authors:
+  - name: Dina Hussein
+    countries:
+    - EGY
+    institution: Agricultural Research Center
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi

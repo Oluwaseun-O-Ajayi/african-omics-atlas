@@ -1,0 +1,71 @@
+id: AOA000427
+schema_version: '1.3'
+status: indexed
+title: Metabolomic and biochemometric profiling of Tecoma stans with mechanistic insights of its in vitro
+  cytotoxic activity
+year: 2026
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-026-67317-z
+  pmid: '42660965'
+  pmcid: PMC13522503
+  openalex: W7204479333
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Ahmed Sekkien
+    countries:
+    - EGY
+    orcid: 0009-0004-6467-4124
+    institution: British University in Egypt
+  senior_author:
+    name: Muhammad A. Alsherbiny
+    countries:
+    - EGY
+    - AUS
+    orcid: 0000-0001-9337-2441
+    institution: Cairo University
+  corresponding_authors:
+  - name: Noha Swilam
+    countries:
+    - EGY
+    orcid: 0000-0003-1846-2265
+    institution: British University in Egypt
+  - name: Meselhy R. Meselhy
+    countries:
+    - EGY
+    orcid: 0000-0002-3488-7522
+    institution: Cairo University
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

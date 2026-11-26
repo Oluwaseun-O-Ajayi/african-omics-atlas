@@ -1,0 +1,71 @@
+id: AOA000055
+schema_version: '1.3'
+status: indexed
+title: Targeted metabolomics investigation of metabolic markers of Mycobacterium tuberculosis in the cerebrospinal
+  fluid of paediatric patients with tuberculous meningitis
+year: 2024
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0314854
+  pmid: '39689104'
+  pmcid: PMC11651539
+  openalex: W4405464371
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- NMR
+organism_group: human
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Victory Samuel
+    countries:
+    - ZAF
+    institution: North-West University
+  senior_author:
+    name: Shayne Mason
+    countries:
+    - ZAF
+    orcid: 0000-0002-2945-5768
+    institution: North-West University
+  corresponding_authors:
+  - name: Shayne Mason
+    countries:
+    - ZAF
+    orcid: 0000-0002-2945-5768
+    institution: North-West University
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  separation: gcxgc
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred

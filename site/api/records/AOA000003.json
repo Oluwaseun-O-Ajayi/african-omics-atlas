@@ -238,23 +238,43 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Université Joseph KI-ZERBO"
+   "name": "Université Joseph KI-ZERBO",
+   "ror": "https://ror.org/00t5e2y66",
+   "ror_name": "Université Joseph Ki-Zerbo",
+   "ror_country": "BF",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Université Joseph KI-ZERBO"
+   "name": "Université Joseph KI-ZERBO",
+   "ror": "https://ror.org/00t5e2y66",
+   "ror_name": "Université Joseph Ki-Zerbo",
+   "ror_country": "BF",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of Arkansas for Medical Sciences"
+   "name": "University of Arkansas for Medical Sciences",
+   "ror": "https://ror.org/00xcryt71",
+   "ror_name": "University of Arkansas for Medical Sciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Université Joseph KI-ZERBO"
+   "name": "Université Joseph KI-ZERBO",
+   "ror": "https://ror.org/00t5e2y66",
+   "ror_name": "Université Joseph Ki-Zerbo",
+   "ror_country": "BF",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",
-   "name": "National Proteomics Core, University of Arkansas for Medical Sciences"
+   "name": "National Proteomics Core, University of Arkansas for Medical Sciences",
+   "ror": "https://ror.org/00xcryt71",
+   "ror_name": "University of Arkansas for Medical Sciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

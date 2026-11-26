@@ -1,0 +1,60 @@
+id: AOA000491
+schema_version: '1.3'
+status: indexed
+title: Pulmonary Nocardiosis; Similarity to Tuberculosis (A Bacteriological and Proteomics Study)
+year: 2010
+journal: Egyptian Academic Journal of Biological Sciences. G, Microbiology
+identifiers:
+  doi: 10.21608/eajbsg.2010.16704
+  openalex: W2189419659
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mogahid M. El Hassan
+    countries:
+    - SDN
+    institution: Sudan University of Science and Technology
+  senior_author:
+    name: Michael Goodfellow
+    countries:
+    - GBR
+    orcid: 0000-0002-4588-4124
+    institution: Newcastle University
+  corresponding_authors: []
+  author_count: 4
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi
+  digestion_enzyme:
+  - trypsin

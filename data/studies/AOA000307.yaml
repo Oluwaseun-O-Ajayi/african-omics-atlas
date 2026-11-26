@@ -1,0 +1,63 @@
+id: AOA000307
+schema_version: '1.3'
+status: indexed
+title: A pilot study to show that asymptomatic sexually transmitted infections alter the foreskin epithelial
+  proteome
+year: 2022
+journal: Frontiers in Microbiology
+identifiers:
+  doi: 10.3389/fmicb.2022.928317
+  pmid: '36325020'
+  pmcid: PMC9618803
+  openalex: W4306385524
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Nyaradzo T. L. Chigorimbo‐Murefu
+    countries:
+    - ZAF
+    institution: University of Cape Town
+  senior_author:
+    name: Clive M. Gray
+    countries:
+    - ZAF
+    orcid: 0000-0002-9293-901X
+    institution: University of Cape Town
+  corresponding_authors:
+  - name: Nyaradzo T. L. Chigorimbo‐Murefu
+    countries:
+    - ZAF
+    institution: University of Cape Town
+  author_count: 20
+  authors_with_african_affiliation: 18
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred

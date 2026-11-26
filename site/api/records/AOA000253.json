@@ -1,0 +1,196 @@
+{
+ "id": "AOA000253",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Protective Mechanism of Acacia saligna Butanol Extract and Its Nano-Formulations against Ulcerative Colitis in Rats as Revealed via Biochemical and Metabolomic Assays",
+ "year": 2020,
+ "journal": "Biology",
+ "identifiers": {
+  "doi": "10.3390/biology9080195",
+  "pmid": "32751448",
+  "pmcid": "PMC7463518",
+  "openalex": "W3046151320"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Heba M. I. Abdallah",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-2001-9572",
+   "institution": "National Research Centre"
+  },
+  "senior_author": {
+   "name": "Abdelsamed I. Elshamy",
+   "countries": [
+    "EGY",
+    "JPN"
+   ],
+   "orcid": "0000-0003-3302-3623",
+   "institution": "National Research Centre"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Heba M. I. Abdallah",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-2001-9572",
+    "institution": "National Research Centre"
+   },
+   {
+    "name": "Ahmed M. Abd‐ElGawad",
+    "countries": [
+     "EGY",
+     "SAU"
+    ],
+    "orcid": "0000-0002-5903-6329",
+    "institution": "Mansoura University"
+   },
+   {
+    "name": "Abdelsamed I. Elshamy",
+    "countries": [
+     "EGY",
+     "JPN"
+    ],
+    "orcid": "0000-0003-3302-3623",
+    "institution": "National Research Centre"
+   }
+  ],
+  "author_count": 9,
+  "authors_with_african_affiliation": 8,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-26",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 5,
+  "filled": 1,
+  "total": 21,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Mansoura University",
+   "ror": "https://ror.org/01k8vtd75",
+   "ror_name": "Mansoura University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ]
+}

@@ -1,0 +1,65 @@
+id: AOA000339
+schema_version: '1.3'
+status: indexed
+title: 'Elucidating the Mechanisms of Cell-to-Cell Crosstalk in Probiotics Co-culture: A Proteomics Study
+  of Limosilactobacillus reuteri ZJ625 and Ligilactobacillus salivarius ZJ614'
+year: 2023
+journal: Probiotics and Antimicrobial Proteins
+identifiers:
+  doi: 10.1007/s12602-023-10133-y
+  pmid: '37581751'
+  pmcid: PMC11445297
+  openalex: W4385827531
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Iliya Dauda Kwoji
+    countries:
+    - ZAF
+    orcid: 0000-0003-3454-1190
+    institution: University of KwaZulu-Natal
+  senior_author:
+    name: Matthew Adekunle Adeleke
+    countries:
+    - ZAF
+    orcid: 0000-0002-3271-8442
+    institution: University of KwaZulu-Natal
+  corresponding_authors:
+  - name: Matthew Adekunle Adeleke
+    countries:
+    - ZAF
+    orcid: 0000-0002-3271-8442
+    institution: University of KwaZulu-Natal
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred

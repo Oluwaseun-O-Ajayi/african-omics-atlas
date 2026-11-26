@@ -133,7 +133,7 @@ def cmd_score(a) -> int:
 def cmd_export(a) -> int:
     st = open_store()
     paths = TS.export(st, size=a.size, min_score=a.min_score, curator=a.curator or "", region=a.region,
-                      snippets=not a.no_snippets)
+                      snippets=not a.no_snippets, undecided=getattr(a, "undecided", False), max_score=getattr(a, "max_score", None))
     for p in paths:
         log(f"  wrote {p.relative_to(lib.ROOT)}")
     log(f"{len(paths)} sheet(s). Fill 'decision' (include/exclude/skip) and the editable columns, then run import.")
@@ -236,6 +236,8 @@ def main(argv=None) -> int:
         p.add_argument("--curator")
         p.add_argument("--no-snippets", action="store_true", help="leave article excerpts out of sheets")
         p.add_argument("--region", choices=["Northern Africa", "Western Africa", "Middle Africa", "Eastern Africa", "Southern Africa"])
+        p.add_argument("--undecided", action="store_true", help="re-sheet every undecided candidate, highest score first, across all harvests")
+        p.add_argument("--max-score", type=float, help="only candidates scoring below this")
 
     sub.add_parser("check").set_defaults(fn=cmd_check)
     p = sub.add_parser("harvest"); harvest_args(p); p.set_defaults(fn=cmd_harvest)

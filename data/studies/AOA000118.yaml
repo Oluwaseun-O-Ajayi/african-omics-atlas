@@ -1,0 +1,68 @@
+id: AOA000118
+schema_version: '1.3'
+status: indexed
+title: Changes in leaf ecophysiological traits and proteome profile provide new insights into variability
+  of salt response in the succulent halophyte Cakile maritima
+year: 2022
+journal: Functional Plant Biology
+identifiers:
+  doi: 10.1071/fp21151
+  pmid: '35190022'
+  openalex: W4212941705
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- gel_based
+organism_group: plant
+sample_origin:
+  countries:
+  - TUN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Ikram Belghith
+    countries:
+    - TUN
+    - DEU
+    institution: Leibniz University Hannover
+  senior_author:
+    name: Ahmed Debez
+    countries:
+    - TUN
+    - DEU
+    orcid: 0000-0002-6786-7544
+    institution: Leibniz University Hannover
+  corresponding_authors:
+  - name: Ahmed Debez
+    countries:
+    - TUN
+    - DEU
+    orcid: 0000-0002-6786-7544
+    institution: Leibniz University Hannover
+  author_count: 5
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-26'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: gel_based
+  evidence: inferred

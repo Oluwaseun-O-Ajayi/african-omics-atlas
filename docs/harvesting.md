@@ -66,6 +66,8 @@ python scripts/run_pipeline.py import candidates/sheets/<sheet>.csv --curator ol
 python scripts/validate.py && python scripts/build.py
 ```
 
+After several harvests, `python scripts/run_pipeline.py export --undecided --min-score 50` writes one fresh set of sheets for every undecided candidate, highest score first, and moves older sheets to `candidates/sheets/old/`. Add `--max-score 70` to sheet one score band at a time, or `--region "Western Africa"` to give a curator their region.
+
 Exclusion reason codes for the `reason` column: R1 review, editorial or commentary; R2 no new omics measurements; R3 below omics scale; R4 no African connection; R5 preprint or duplicate; R6 other (explain in the note); R7 laboratory strain, colony or cell line kept outside Africa with no other African connection (curation guide, section 1).
 
 Sheets made on your own computer include short evidence excerpts from open-access articles (data availability, funding, instrument location) to speed up checking. They are local working files: `candidates/sheets/` is never committed, and sheets made by GitHub Actions leave the excerpts out.
