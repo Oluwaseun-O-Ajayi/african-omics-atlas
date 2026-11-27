@@ -1,0 +1,220 @@
+{
+ "id": "AOA000573",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Durum Wheat Stress Tolerance Induced by Endophyte Pantoea agglomerans with Genes Contributing to Plant Functions and Secondary Metabolite Arsenal",
+ "year": 2019,
+ "journal": "International Journal of Molecular Sciences",
+ "identifiers": {
+  "doi": "10.3390/ijms20163989",
+  "pmid": "31426312",
+  "pmcid": "PMC6720286",
+  "openalex": "W2968804746"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS",
+  "GC-MS"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [
+   "DZA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Hafsa Cherif‐Silini",
+   "countries": [
+    "DZA"
+   ],
+   "orcid": "0000-0001-8609-5028",
+   "institution": "University Ferhat Abbas of Setif"
+  },
+  "senior_author": {
+   "name": "Lassaâd Belbahri",
+   "countries": [
+    "CHE"
+   ],
+   "orcid": "0000-0001-7040-4500",
+   "institution": "University of Neuchâtel"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Lassaâd Belbahri",
+    "countries": [
+     "CHE"
+    ],
+    "orcid": "0000-0001-7040-4500",
+    "institution": "University of Neuchâtel"
+   }
+  ],
+  "author_count": 14,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "instrument_vendor": "Thermo Fisher Scientific",
+   "instrument_model": {
+    "value": "LTQ Orbitrap",
+    "cv": "MS:1000449"
+   },
+   "polarity": [
+    {
+     "value": "both_separate",
+     "label": "Both, in separate runs"
+    }
+   ],
+   "software": [
+    "MZmine",
+    "SIMCA",
+    "Xcalibur"
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "instrument_vendor": "Thermo Fisher Scientific",
+   "instrument_model": {
+    "value": "LTQ Orbitrap",
+    "cv": "MS:1000449"
+   },
+   "polarity": [
+    {
+     "value": "both_separate",
+     "label": "Both, in separate runs"
+    }
+   ],
+   "software": [
+    "MZmine",
+    "SIMCA",
+    "Xcalibur"
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 24,
+  "filled": 8,
+  "total": 34,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "GC-MS",
+   "LC-MS"
+  ],
+  "polarity": [
+   "both_separate"
+  ],
+  "instrument_vendor": [
+   "Thermo Fisher Scientific"
+  ],
+  "instrument_model": [
+   "LTQ Orbitrap"
+  ],
+  "software": [
+   "MZmine",
+   "SIMCA",
+   "Xcalibur"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University Ferhat Abbas of Setif",
+   "ror": "https://ror.org/02rzqza52",
+   "ror_name": "University Ferhat Abbas of Setif",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Neuchâtel"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Neuchâtel"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "DZA"
+ ]
+}

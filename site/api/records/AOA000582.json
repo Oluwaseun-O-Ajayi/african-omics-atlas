@@ -1,0 +1,120 @@
+{
+ "id": "AOA000582",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Metabolites from chia seed (Salvia Hispanica L.) exert antioxidant effects through activation of the DAF-16 pathway and neuroprotective activity in the Caenorhabditis elegans model of Huntington’s disease",
+ "year": 2026,
+ "journal": "BMC Complementary Medicine and Therapies",
+ "identifiers": {
+  "doi": "10.1186/s12906-026-05277-7",
+  "pmid": "41721364",
+  "pmcid": "PMC12930708",
+  "openalex": "W7130751147"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Sara Thabit",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "German University in Cairo"
+  },
+  "senior_author": {
+   "name": "Heba Handoussa",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0001-5552-1725",
+   "institution": "German University in Cairo"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Sara Thabit",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "German University in Cairo"
+   }
+  ],
+  "author_count": 7,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "German University in Cairo"
+  },
+  {
+   "role": "senior_author",
+   "name": "German University in Cairo"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "German University in Cairo"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

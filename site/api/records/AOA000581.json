@@ -1,0 +1,193 @@
+{
+ "id": "AOA000581",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Systems analysis unravels a common rural-urban gradient in immunological profile, function, and metabolic dependencies",
+ "year": 2025,
+ "journal": "Science Advances",
+ "identifiers": {
+  "doi": "10.1126/sciadv.adu0419",
+  "pmid": "40305616",
+  "pmcid": "PMC12042899",
+  "openalex": "W4409983147"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS",
+  "mass_cytometry"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "SEN"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Mikhael D. Manurung",
+   "countries": [
+    "NLD"
+   ],
+   "orcid": "0000-0003-2728-1829",
+   "institution": "Leiden University"
+  },
+  "senior_author": {
+   "name": "Moustapha Mbow",
+   "countries": [
+    "SEN"
+   ],
+   "orcid": "0000-0002-5745-2628",
+   "institution": "Cheikh Anta Diop University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Mikhael D. Manurung",
+    "countries": [
+     "NLD"
+    ],
+    "orcid": "0000-0003-2728-1829",
+    "institution": "Leiden University"
+   },
+   {
+    "name": "Ahmed Essam Mahfouz",
+    "countries": [
+     "NLD"
+    ],
+    "orcid": "0000-0001-8601-2149",
+    "institution": "Leiden University Medical Center"
+   },
+   {
+    "name": "Simon P. Jochems",
+    "countries": [
+     "NLD"
+    ],
+    "orcid": "0000-0002-4835-1032",
+    "institution": "Leiden University"
+   },
+   {
+    "name": "Maria Yazdanbakhsh",
+    "countries": [
+     "NLD"
+    ],
+    "orcid": "0000-0002-7666-1441",
+    "institution": "Leiden University"
+   },
+   {
+    "name": "Moustapha Mbow",
+    "countries": [
+     "SEN"
+    ],
+    "orcid": "0000-0002-5745-2628",
+    "institution": "Cheikh Anta Diop University"
+   }
+  ],
+  "author_count": 24,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Leiden University",
+   "ror": "https://ror.org/027bh9e22",
+   "ror_name": "Leiden University",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Cheikh Anta Diop University"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Leiden University",
+   "ror": "https://ror.org/027bh9e22",
+   "ror_name": "Leiden University",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Leiden University Medical Center",
+   "ror": "https://ror.org/05xvt9f17",
+   "ror_name": "Leiden University Medical Center",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Leiden University",
+   "ror": "https://ror.org/027bh9e22",
+   "ror_name": "Leiden University",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Leiden University",
+   "ror": "https://ror.org/027bh9e22",
+   "ror_name": "Leiden University",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Cheikh Anta Diop University"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "SEN"
+ ],
+ "assays": []
+}

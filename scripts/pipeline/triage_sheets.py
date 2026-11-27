@@ -288,6 +288,7 @@ def inferred_assays(c: dict, omics: list[str], platforms: list[str]) -> list[dic
     return [a for a in src if a.get("omics_type") in omics and a.get("platform") in platforms]
 
 
+PROTOCOL_TITLE = re.compile(r"\b(?:study|trial|review|research) protocol\b|[:\u2013-]\s*(?:a |the )?protocol\s*$|^protocol for\b", re.I)
 MOLECULAR_OMICS = {"proteomics", "metabolomics", "lipidomics", "glycomics", "glycoproteomics", "peptidomics", "metallomics"}
 
 
@@ -320,6 +321,8 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         if not any(t in title for t in ("proteom", "metabol", "lipidom", "glycom", "peptidom", "metallom", "ionom")):
             continue
         if not (c.get("doi") and c.get("year") and c.get("first_author") and c.get("senior_author")):
+            continue
+        if PROTOCOL_TITLE.search(c.get("title") or ""):  # a protocol reports no data yet
             continue
         omics = [o for o in g.get("omics_types") or [] if o in terms["omics_types"]]
         # Sequencing-based omics are indexed automatically only when the article is confirmed to cite a deposited

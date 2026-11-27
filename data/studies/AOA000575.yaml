@@ -1,0 +1,91 @@
+id: AOA000575
+schema_version: '1.3'
+status: indexed
+title: Urinary Metabolic Profiling in Volunteers Undergoing Malaria Challenge in Gabon
+year: 2022
+journal: Metabolites
+identifiers:
+  doi: 10.3390/metabo12121224
+  pmid: '36557262'
+  pmcid: PMC9783708
+  openalex: W4311719741
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - GAB
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Madeleine Eunice Betouke Ongwe
+    countries:
+    - GAB
+    - NLD
+    orcid: 0000-0002-4206-1333
+    institution: Leiden University Medical Center
+  senior_author:
+    name: Maria Yazdanbakhsh
+    countries:
+    - NLD
+    orcid: 0000-0002-7666-1441
+    institution: Leiden University Medical Center
+  corresponding_authors:
+  - name: Madeleine Eunice Betouke Ongwe
+    countries:
+    - GAB
+    - NLD
+    orcid: 0000-0002-4206-1333
+    institution: Leiden University Medical Center
+  author_count: 13
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+  separation: hilic
+  qc:
+  - internal_standards
+  instrument_vendor: Bruker
+  instrument_model: Avance II
+  polarity: negative
+  software:
+  - XCMS
+  - Chenomx
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred
+  qc:
+  - internal_standards
+  instrument_vendor: Bruker
+  instrument_model: Avance II
+  nmr_field_mhz: 600
+  software:
+  - XCMS
+  - Chenomx

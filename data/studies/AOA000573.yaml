@@ -1,0 +1,85 @@
+id: AOA000573
+schema_version: '1.3'
+status: indexed
+title: Durum Wheat Stress Tolerance Induced by Endophyte Pantoea agglomerans with Genes Contributing to
+  Plant Functions and Secondary Metabolite Arsenal
+year: 2019
+journal: International Journal of Molecular Sciences
+identifiers:
+  doi: 10.3390/ijms20163989
+  pmid: '31426312'
+  pmcid: PMC6720286
+  openalex: W2968804746
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - DZA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Hafsa Cherif‐Silini
+    countries:
+    - DZA
+    orcid: 0000-0001-8609-5028
+    institution: University Ferhat Abbas of Setif
+  senior_author:
+    name: Lassaâd Belbahri
+    countries:
+    - CHE
+    orcid: 0000-0001-7040-4500
+    institution: University of Neuchâtel
+  corresponding_authors:
+  - name: Lassaâd Belbahri
+    countries:
+    - CHE
+    orcid: 0000-0001-7040-4500
+    institution: University of Neuchâtel
+  author_count: 14
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  instrument_vendor: Thermo Fisher Scientific
+  instrument_model: LTQ Orbitrap
+  polarity: both_separate
+  software:
+  - MZmine
+  - SIMCA
+  - Xcalibur
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  instrument_vendor: Thermo Fisher Scientific
+  instrument_model: LTQ Orbitrap
+  polarity: both_separate
+  software:
+  - MZmine
+  - SIMCA
+  - Xcalibur

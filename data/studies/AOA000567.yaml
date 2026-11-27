@@ -1,0 +1,64 @@
+id: AOA000567
+schema_version: '1.3'
+status: indexed
+title: Diversity in Secondary Metabolites Including Mycotoxins from Strains of Aspergillus Section Nigri
+  Isolated from Raw Cashew Nuts from Benin, West Africa
+year: 2016
+journal: PloS one
+identifiers:
+  doi: 10.1371/journal.pone.0164310
+  pmid: '27768708'
+  pmcid: PMC5074577
+  openalex: W2535743147
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - BEN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Yéndouban Lamboni
+    countries:
+    - DNK
+    - NLD
+    - BEN
+    institution: International Institute of Tropical Agriculture
+  senior_author:
+    name: Jens C. Frisvad
+    countries:
+    - DNK
+    orcid: 0000-0002-0573-4340
+    institution: Technical University of Denmark
+  corresponding_authors:
+  - name: Kristian Fog Nielsen
+    countries:
+    - DNK
+    orcid: 0000-0002-5848-0911
+    institution: Technical University of Denmark
+  author_count: 11
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

@@ -39,3 +39,10 @@ def test_monkey_orange_is_a_plant():
 def test_sequencing_only_with_linked_dataset():
     assert "transcriptomics" not in TS.MOLECULAR_OMICS and "proteomics" in TS.MOLECULAR_OMICS
 
+
+
+def test_protocol_titles_not_auto_indexed():
+    rx = TS.PROTOCOL_TITLE
+    assert rx.search("An observational cohort study of dolutegravir in pregnancy: Study protocol")
+    assert rx.search("Plasma metabolomics in Ghanaian children: a protocol")
+    assert not rx.search("A standardised protocol-driven LC-MS metabolomics study of Ghanaian children")

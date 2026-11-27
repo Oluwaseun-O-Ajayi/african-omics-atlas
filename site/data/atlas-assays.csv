@@ -2,6 +2,7 @@ record_id,assay,omics_type,platform,instrument_vendor,instrument_model,instrumen
 AOA000563,1,transcriptomics,sequencing,,,,,,,,,,,,,inferred
 AOA000564,1,transcriptomics,sequencing,,,,,,,,,,,,,inferred
 AOA000566,1,metagenomics,sequencing,,,,,,,,,,,,,inferred
+AOA000577,1,metabolomics,LC-MS,SCIEX,Q TRAP,MS:1000187,,,,,,,,,,inferred
 AOA000001,1,metabolomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,nmr_reference,200,MetaboAnalyst;R;Python;Cytoscape,stated
 AOA000001,2,lipidomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,,200,,stated
 AOA000002,1,metabolomics,GC-MS,,,,gcxgc,,,tof,,,,80,,stated
@@ -551,3 +552,14 @@ AOA000559,1,proteomics,LC-MS,,,,,nano_esi,,,,,,,,inferred
 AOA000560,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000561,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000562,1,proteomics,LC-MS,,,,rplc,,,,,,label_free,,,inferred
+AOA000568,1,metabolomics,GC-MS,Thermo Fisher Scientific,TRITON,MS:1000198,,ei,,,,,,,SIMCA,inferred
+AOA000571,1,proteomics,LC-MS,Thermo Fisher Scientific,LTQ Orbitrap Velos,MS:1001742,rplc,,,,,,,,MaxQuant,inferred
+AOA000572,1,proteomics,LC-MS,Thermo Fisher Scientific,LTQ Orbitrap Velos,MS:1001742,rplc,nano_esi,positive,,,dda,label_free;spectral_counting,,Xcalibur,inferred
+AOA000573,1,metabolomics,LC-MS,Thermo Fisher Scientific,LTQ Orbitrap,MS:1000449,,,both_separate,,,,,,MZmine;SIMCA;Xcalibur,inferred
+AOA000573,2,metabolomics,GC-MS,Thermo Fisher Scientific,LTQ Orbitrap,MS:1000449,,,both_separate,,,,,,MZmine;SIMCA;Xcalibur,inferred
+AOA000574,1,proteomics,LC-MS,,,,,,,,,,,,Perseus,inferred
+AOA000575,1,metabolomics,LC-MS,Bruker,Avance II,,hilic,esi,negative,,,,,,XCMS;Chenomx,inferred
+AOA000575,2,metabolomics,NMR,Bruker,Avance II,,,,,,,,,,XCMS;Chenomx,inferred
+AOA000578,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000579,1,proteomics,LC-MS,Thermo Fisher Scientific,Q Exactive HF,MS:1002523,rplc,nano_esi,,,,dda,itraq,,Mascot,inferred
+AOA000583,1,proteomics,LC-MS,,,,,,positive,,,,,,Proteome Discoverer;Scaffold,inferred

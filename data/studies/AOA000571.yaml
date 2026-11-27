@@ -1,0 +1,85 @@
+id: AOA000571
+schema_version: '1.3'
+status: indexed
+title: Proteomic analysis of extracellular vesicles from a Plasmodium falciparum Kenyan clinical isolate
+  defines a core parasite secretome
+year: 2017
+journal: Wellcome Open Research
+identifiers:
+  doi: 10.12688/wellcomeopenres.11910.2
+  pmid: '28944300'
+  pmcid: PMC5583745
+  openalex: W2734627750
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - KEN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Abdirahman I. Abdi
+    countries:
+    - KEN
+    - IND
+    - ITA
+    - GBR
+    orcid: 0000-0001-7989-2125
+    institution: Pwani University
+  senior_author:
+    name: Julian C. Rayner
+    countries:
+    - GBR
+    orcid: 0000-0002-9835-1014
+    institution: Wellcome Sanger Institute
+  corresponding_authors:
+  - name: Abdirahman I. Abdi
+    countries:
+    - KEN
+    - IND
+    - ITA
+    - GBR
+    orcid: 0000-0001-7989-2125
+    institution: Pwani University
+  author_count: 7
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: public_repository
+  deposits:
+  - repository: PRIDE
+    accession: PXD006925
+  evidence: inferred
+  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  separation: rplc
+  digestion_enzyme:
+  - trypsin
+  instrument_vendor: Thermo Fisher Scientific
+  instrument_model: LTQ Orbitrap Velos
+  fdr_percent: 1
+  software:
+  - MaxQuant
