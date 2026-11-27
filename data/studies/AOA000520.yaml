@@ -1,0 +1,70 @@
+id: AOA000520
+schema_version: '1.3'
+status: indexed
+title: Profiling of secondary metabolites and DNA typing of three different Annona cultivars grown in
+  Egypt
+year: 2022
+journal: Metabolomics
+identifiers:
+  doi: 10.1007/s11306-022-01911-w
+  pmid: '35781851'
+  pmcid: PMC9252975
+  openalex: W4283798137
+publication_type: research_article
+omics_types:
+- lipidomics
+- metabolomics
+platforms:
+- LC-MS
+- IM-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mona A. Mohammed
+    countries:
+    - EGY
+    orcid: 0000-0002-9835-213X
+    institution: National Research Centre
+  senior_author:
+    name: Emad Mohamed Hassan
+    countries:
+    - EGY
+    orcid: 0000-0001-5442-1722
+    institution: National Research Centre
+  corresponding_authors:
+  - name: Mona A. Mohammed
+    countries:
+    - EGY
+    orcid: 0000-0002-9835-213X
+    institution: National Research Centre
+  - name: Manal Abdel Aziz Hamed
+    countries:
+    - EGY
+    orcid: 0000-0003-3643-5842
+    institution: National Research Centre
+  author_count: 6
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

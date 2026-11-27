@@ -1,0 +1,267 @@
+{
+ "id": "AOA000532",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Proteome Profiling of Rabies-Infected and Uninfected Dog Brain Tissues, Cerebrospinal Fluids and Serum Samples",
+ "year": 2025,
+ "journal": "Proteomes",
+ "identifiers": {
+  "doi": "10.3390/proteomes13040066",
+  "pmid": "41441337",
+  "pmcid": "PMC12736986",
+  "openalex": "W4417332246"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS",
+  "IM-MS"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Ukamaka U. Eze",
+   "countries": [
+    "NGA"
+   ],
+   "orcid": "0000-0002-0584-6932",
+   "institution": "University of Nigeria"
+  },
+  "senior_author": {
+   "name": "Claude Taurai Sabeta",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-7842-7985",
+   "institution": "University of Pretoria"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Ukamaka U. Eze",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0002-0584-6932",
+    "institution": "University of Nigeria"
+   }
+  ],
+  "author_count": 10,
+  "authors_with_african_affiliation": 10,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "public_repository",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD070262"
+   }
+  ],
+  "evidence": "inferred",
+  "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "dia",
+     "label": "Data-independent acquisition (DIA, SWATH, MSE)",
+     "cv": "MS:1003215"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    }
+   ],
+   "digestion_enzyme": [
+    {
+     "value": "trypsin",
+     "label": "Trypsin"
+    }
+   ],
+   "instrument_vendor": "Bruker Daltonics",
+   "instrument_model": {
+    "value": "timsTOF HT",
+    "cv": "MS:1003404"
+   },
+   "polarity": [
+    {
+     "value": "positive",
+     "label": "Positive",
+     "cv": "MS:1000130"
+    }
+   ],
+   "fdr_percent": 1,
+   "software": [
+    "Spectronaut"
+   ]
+  },
+  {
+   "omics_type": "proteomics",
+   "platform": "IM-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "dia",
+     "label": "Data-independent acquisition (DIA, SWATH, MSE)",
+     "cv": "MS:1003215"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    }
+   ],
+   "digestion_enzyme": [
+    {
+     "value": "trypsin",
+     "label": "Trypsin"
+    }
+   ],
+   "instrument_vendor": "Bruker Daltonics",
+   "instrument_model": {
+    "value": "timsTOF HT",
+    "cv": "MS:1003404"
+   },
+   "polarity": [
+    {
+     "value": "positive",
+     "label": "Positive",
+     "cv": "MS:1000130"
+    }
+   ],
+   "fdr_percent": 1,
+   "software": [
+    "Spectronaut"
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 47,
+  "filled": 17,
+  "total": 36,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Database or library searched",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "IM-MS",
+   "LC-MS"
+  ],
+  "polarity": [
+   "positive"
+  ],
+  "acquisition": [
+   "dia"
+  ],
+  "quantification": [
+   "label_free"
+  ],
+  "instrument_vendor": [
+   "Bruker Daltonics"
+  ],
+  "digestion_enzyme": [
+   "trypsin"
+  ],
+  "instrument_model": [
+   "timsTOF HT"
+  ],
+  "software": [
+   "Spectronaut"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Nigeria"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Nigeria"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "abroad",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "NGA"
+ ]
+}

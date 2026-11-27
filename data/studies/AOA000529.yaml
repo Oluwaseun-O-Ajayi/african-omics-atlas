@@ -1,0 +1,99 @@
+id: AOA000529
+schema_version: '1.3'
+status: indexed
+title: Malaria exposure remodels the plasma proteome of Ghanaian children
+year: 2025
+journal: BMC Infectious Diseases
+identifiers:
+  doi: 10.1186/s12879-025-10495-4
+  pmid: '39901099'
+  pmcid: PMC11789395
+  openalex: W4407113020
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - GHA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Aisha M. Mohammed
+    countries:
+    - GHA
+    institution: University of Ghana
+  senior_author:
+    name: Yaw Bediako
+    countries:
+    - GHA
+    orcid: 0000-0001-9786-7564
+    institution: University of Ghana
+  corresponding_authors:
+  - name: Danielle L. Swaney
+    countries:
+    - USA
+    orcid: 0000-0001-6119-6084
+    institution: Gladstone Institutes
+  - name: Gordon A. Awandare
+    countries:
+    - GHA
+    orcid: 0000-0002-8793-3641
+    institution: University of Ghana
+  - name: Nevan J. Krogan
+    countries:
+    - USA
+    orcid: 0000-0003-4902-337X
+    institution: Gladstone Institutes
+  - name: Mehdi Bouhaddou
+    countries:
+    - USA
+    orcid: 0000-0002-9526-1427
+    institution: University of California, Los Angeles
+  - name: Yaw Bediako
+    countries:
+    - GHA
+    orcid: 0000-0001-9786-7564
+    institution: University of Ghana
+  author_count: 12
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: public_repository
+  deposits:
+  - repository: PRIDE
+    accession: PXD060218
+  evidence: inferred
+  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  acquisition:
+  - dda
+  - dia
+  separation: rplc
+  digestion_enzyme:
+  - trypsin
+  - lys_c
+  instrument_vendor: Bruker Daltonics
+  instrument_model: timsTOF Pro
+  polarity: positive

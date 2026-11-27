@@ -127,7 +127,7 @@ def cmd_harvest(a) -> int:
 def cmd_enrich(a) -> int:
     ctx = oa.build_context()
     st = open_store()
-    n = E.enrich(st, Client(), ctx, limit=a.limit, refresh=a.refresh)
+    n = E.enrich(st, Client(timeout=30, attempts=3), ctx, limit=a.limit, refresh=a.refresh)
     log(f"Enriched {n} open-access candidates.")
     st.close()
     return 0

@@ -1,0 +1,79 @@
+id: AOA000523
+schema_version: '1.3'
+status: indexed
+title: Comparative metabolic profiling of olive leaf extracts from twelve different cultivars collected
+  in both fruiting and flowering seasons
+year: 2023
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-022-27119-5
+  pmid: '36635360'
+  pmcid: PMC9837098
+  openalex: W4315781043
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Eman M. Kabbash
+    countries:
+    - EGY
+    institution: National Organization for Drug Control and Research
+  senior_author:
+    name: Iriny M. Ayoub
+    countries:
+    - EGY
+    orcid: 0000-0003-2382-8241
+    institution: Ain Shams University
+  corresponding_authors:
+  - name: Sherweit Hamed El-Ahmady
+    countries:
+    - EGY
+    orcid: 0000-0001-5350-9239
+    institution: Ain Shams University
+  - name: Michaël Wink
+    countries:
+    - DEU
+    orcid: 0000-0002-7875-4510
+    institution: Heidelberg University
+  - name: Iriny M. Ayoub
+    countries:
+    - EGY
+    orcid: 0000-0003-2382-8241
+    institution: Ain Shams University
+  author_count: 5
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+  polarity: both_separate

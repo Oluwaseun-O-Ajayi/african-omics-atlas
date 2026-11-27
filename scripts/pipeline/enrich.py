@@ -127,6 +127,12 @@ def suggest_from_xml(xml: str, name_to_iso3: dict[str, str], funders: list[dict]
     if fund_text:
         out["funding_snippet"] = fund_text[:300]
     out["assays"] = MM.mine(" ".join(sec["methods"]) or alltext)
+    # Omics types and platforms named in Methods (or the whole text when there is no Methods section).
+    # Abstracts often say "metabolomic profiling" without the instrument; Methods name it.
+    method_text = " ".join(sec["methods"]) or alltext
+    import harvest_openalex as oa
+    out["omics_types"] = [k for k, pat in oa.OMICS_PATTERNS.items() if re.search(pat, method_text, re.I)]
+    out["platforms"] = [k for k, pat in oa.PLATFORM_PATTERNS.items() if re.search(pat, method_text, re.I)]
     for s in sentences(" ".join(sec["methods"])):
         if INSTRUMENT.search(s) and PLACE_CUE.search(s):
             hits = []
@@ -142,13 +148,23 @@ def suggest_from_xml(xml: str, name_to_iso3: dict[str, str], funders: list[dict]
     return out
 
 
-def enrich(store, client, ctx: dict, limit: int | None = None, refresh: bool = False) -> int:
+def enrich(store, client, ctx: dict, limit: int | None = None, refresh: bool = False, max_fails: int = 10) -> int:
+    from pipeline.http import HttpError
     funders = lib.load_json(lib.VOCAB_DIR / "funders.json")["funders"]
     where = "pmcid IS NOT NULL AND state IN ('new','sheet')" + ("" if refresh else " AND enriched_at IS NULL")
     rows = store.rows(where, order="score DESC")
-    n = 0
+    n = fails = 0
     for row in rows[:limit] if limit else rows:
-        xml = client.get(FULLTEXT.format(pmcid=row["pmcid"]), kind="text")
+        try:
+            xml = client.get(FULLTEXT.format(pmcid=row["pmcid"]), kind="text")
+        except HttpError as exc:  # not marked, so the next run tries it again
+            fails += 1
+            print(f"  {row['pmcid']}: {exc}", flush=True)
+            if fails >= max_fails:
+                print(f"  Europe PMC failed {fails} times in a row; stopping. Run enrich again later.", flush=True)
+                break
+            continue
+        fails = 0
         if not xml:
             store.set(row["key"], enriched_at="no-fulltext")
             continue
@@ -158,10 +174,17 @@ def enrich(store, client, ctx: dict, limit: int | None = None, refresh: bool = F
             store.set(row["key"], enriched_at="parse-error")
             continue
         import datetime as dt
-        store.set(row["key"], enrichment=json.dumps(sug, ensure_ascii=False),
+        g = row.get("guesses") or {}
+        # Fill only what the title and abstract left empty, and say where it came from.
+        for field in ("platforms", "omics_types"):
+            if not g.get(field) and sug.get(field):
+                g[field] = sug[field]
+                g.setdefault("from_fulltext", []).append(field)
+        store.set(row["key"], enrichment=json.dumps(sug, ensure_ascii=False), guesses=g,
                   enriched_at=dt.date.today().isoformat())
         n += 1
         if n % 50 == 0:
             store.commit()
+            print(f"  {n} full texts read", flush=True)
     store.commit()
     return n

@@ -45,6 +45,7 @@ OMICS_PATTERNS = {
     "peptidomics": r"peptidom",
     "proteomics": r"proteom",
     "metabolomics": r"metabolom|metabolite profil|metabolic profil|metabonom",
+    "metallomics": r"metallom|ionom",
 }
 PLATFORM_PATTERNS = {
     "NMR": r"\bNMR\b|nuclear magnetic resonance",
@@ -55,6 +56,14 @@ PLATFORM_PATTERNS = {
     "IM-MS": r"ion mobility|\bTIMS\b|TWIMS|\bIMS\b",
     "affinity_proteomics": r"Olink|SomaScan|proximity extension",
     "gel_based": r"\b2-?DE\b|two-dimensional gel|2D[\s-]gel|\bDIGE\b",
+    "ICP-MS": r"\bICP[\s-]*(?:Q[\s-]*|SF[\s-]*|TQ[\s-]*)?MS\b|inductively coupled plasma[\s-]+(?:\w+[\s-]+){0,2}mass spectrometry",
+    "DI-MS": r"direct[\s-]infusion|flow[\s-]injection (?:analysis|mass|high)|\bFIA[\s-]*MS\b|\bDI[\s-]*MS\b",
+    "ambient-MS": r"\bDESI\b|\bREIMS\b|\bDART[\s-]*(?:MS|mass)|direct analysis in real time|paper[\s-]spray",
+    "LC-optical": r"\bHPLC[\s/-]*(?:UV|DAD|PDA|FLD)\b|diode[\s-]array detect|HILIC[\s-]*FLD|evaporative light[\s-]scattering|charged aerosol detect",
+    "CE-LIF": r"\bCE[\s-]*LIF\b|laser[\s-]induced fluorescence|\bxCGE\b",
+    "vibrational_spectroscopy": r"\bFTIR\b|\bATR[\s-]*IR\b|infrared spectroscop|\bRaman (?:spectr|microscop|imag)|\bSERS\b",
+    "microarray": r"lectin (?:micro)?array|glycan (?:micro)?array|protein microarray|antibody (?:micro)?array|reverse[\s-]phase protein (?:micro)?array|\bRPPA\b",
+    "mass_cytometry": r"\bCyTOF\b|mass cytometry",
 }
 ORGANISM_PATTERNS = {
     "human": r"\bpatients?\b|participants?|\bwomen\b|\bmen\b|children|infants?|volunteers|\bhuman\b|cohort|pregnan",
