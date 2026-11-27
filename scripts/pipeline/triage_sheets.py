@@ -299,6 +299,7 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
     africa = lib.african_iso3()
     terms = lib.load_terms()
     ctx_countries = lib.load_countries()
+    known_repos = {r["key"] for r in lib.load_json(lib.ROOT / "schema" / "vocab" / "repositories.json")["repositories"]}
     made = []
     # 'sheet' candidates are still undecided: a sheet exported earlier must not keep a sure case from being indexed.
     # Importing that sheet later skips the row, because the candidate is then already included.
@@ -338,6 +339,15 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         rec["sample_origin"]["evidence"] = "inferred" if rec["sample_origin"]["countries"] else "not_reviewed"
         if rec["sample_origin"]["countries"]:
             rec["sample_origin"]["note"] = "Countries named in the title or abstract; not yet confirmed by a curator."
+        linked = [x for x in (c.get("guesses") or {}).get("linked_datasets") or [] if x.get("repository") in known_repos]
+        if linked:
+            rec["data"] = {"status": "public_repository", "deposits": [{"repository": x["repository"], "accession": x["accession"]} for x in linked],
+                           "evidence": "inferred",
+                           "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."}
+        seq = [x for x in (c.get("guesses") or {}).get("sequencing_countries") or [] if len(x) == 3]
+        if seq:
+            rec["measurement"] = {"countries": seq, "evidence": "inferred",
+                                  "note": "Sequencing location recorded by the submitter in ENA/SRA; not yet confirmed by a curator."}
         rec["provenance"]["source"] = {"openalex": "openalex_harvest", "europepmc": "europepmc_harvest",
                                        "pubmed": "pubmed_harvest"}.get(next((s for s in c.get("sources") or [] if s != "atlas"), ""), "openalex_harvest")
         rec["provenance"]["note"] = ("Indexed automatically from structured metadata (score "
