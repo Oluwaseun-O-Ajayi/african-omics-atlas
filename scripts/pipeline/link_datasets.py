@@ -109,9 +109,11 @@ def link(store, client, ctx: dict, max_lookups: int = 2000, today: dt.date | Non
             art = S.epmc_to_candidate(full, ctx, f"link:{acc}")
             ag = art.setdefault("guesses", {})
             ag["linked_datasets"] = [{"repository": repo, "accession": acc}] if repo else []
-            for k in ("omics_types", "platforms", "sequencing_countries", "sample_countries_mentioned"):
-                if g.get(k):
-                    ag[k] = sorted(set(ag.get(k) or []) | set(g[k]))
+            # The dataset's own facts are kept apart: an article may cite a dataset it reused rather than produced,
+            # so the dataset's countries and methods are never copied into the article's sample countries or methods.
+            facts = {k: g[k] for k in ("omics_types", "platforms", "sequencing_countries", "sample_countries_mentioned") if g.get(k)}
+            if facts:
+                ag.setdefault("dataset_facts", {})[acc] = facts
             key, _ = store.upsert(art, "europepmc", f"link:{acc}")
             g["linked_to"] = key
             store.set(d["key"], state="linked", guesses=g)

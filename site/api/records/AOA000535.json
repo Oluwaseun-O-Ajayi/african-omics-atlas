@@ -170,11 +170,19 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Bamenda"
+   "name": "University of Bamenda",
+   "ror": "https://ror.org/031ahrf94",
+   "ror_name": "University of Bamenda",
+   "ror_country": "CM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "University of Liverpool"
+   "name": "University of Liverpool",
+   "ror": "https://ror.org/04xs57h96",
+   "ror_name": "University of Liverpool",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -186,7 +194,11 @@
   },
   {
    "role": "corresponding_author",
-   "name": "University of Liverpool"
+   "name": "University of Liverpool",
+   "ror": "https://ror.org/04xs57h96",
+   "ror_name": "University of Liverpool",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

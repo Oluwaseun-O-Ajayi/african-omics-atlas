@@ -236,7 +236,11 @@
   },
   {
    "role": "corresponding_author",
-   "name": "Gladstone Institutes"
+   "name": "Gladstone Institutes",
+   "ror": "https://ror.org/038321296",
+   "ror_name": "Gladstone Institutes",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -248,11 +252,19 @@
   },
   {
    "role": "corresponding_author",
-   "name": "Gladstone Institutes"
+   "name": "Gladstone Institutes",
+   "ror": "https://ror.org/038321296",
+   "ror_name": "Gladstone Institutes",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of California, Los Angeles"
+   "name": "University of California, Los Angeles",
+   "ror": "https://ror.org/046rm7j60",
+   "ror_name": "University of California, Los Angeles",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",

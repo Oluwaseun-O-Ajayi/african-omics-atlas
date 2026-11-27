@@ -69,7 +69,9 @@ def test_link_one_article_ambiguous_and_none(tmp_path):
     assert rows[k1]["state"] == "linked"
     art = rows[rows[k1]["guesses"]["linked_to"]]
     assert art["doi"] == "10.1000/gut.2022" and art["guesses"]["linked_datasets"] == [{"repository": "SRA", "accession": "PRJNA111"}]
-    assert art["guesses"]["sequencing_countries"] == ["NGA"] and "metagenomics" in art["guesses"]["omics_types"]
+    facts = art["guesses"]["dataset_facts"]["PRJNA111"]  # kept apart, never merged into the article's own fields
+    assert facts["sequencing_countries"] == ["NGA"] and "metagenomics" in facts["omics_types"]
+    assert not art["guesses"].get("sequencing_countries")  # the article itself names Nigeria; the dataset adds nothing
     assert rows[k2]["state"] == "new" and rows[k2]["guesses"]["possible_articles"] == ["10.1000/gut.2022", "10.1000/other"]
     assert rows[k3]["state"] == "new" and rows[k3]["guesses"]["link_checked"] == "2026-12-01"
     again = Fake({})

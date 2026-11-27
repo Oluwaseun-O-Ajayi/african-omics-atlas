@@ -111,11 +111,19 @@
   },
   {
    "role": "senior_author",
-   "name": "University of Pittsburgh"
+   "name": "University of Pittsburgh",
+   "ror": "https://ror.org/01an3r305",
+   "ror_name": "University of Pittsburgh",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of Pittsburgh"
+   "name": "University of Pittsburgh",
+   "ror": "https://ror.org/01an3r305",
+   "ror_name": "University of Pittsburgh",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

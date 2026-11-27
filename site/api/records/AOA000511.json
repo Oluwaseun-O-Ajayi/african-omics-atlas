@@ -105,15 +105,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Université de Dschang"
+   "name": "Université de Dschang",
+   "ror": "https://ror.org/0566t4z20",
+   "ror_name": "Université de Dschang",
+   "ror_country": "CM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Indian Council of Medical Research"
+   "name": "Indian Council of Medical Research",
+   "ror": "https://ror.org/0492wrx28",
+   "ror_name": "Indian Council of Medical Research",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Indian Council of Medical Research"
+   "name": "Indian Council of Medical Research",
+   "ror": "https://ror.org/0492wrx28",
+   "ror_name": "Indian Council of Medical Research",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

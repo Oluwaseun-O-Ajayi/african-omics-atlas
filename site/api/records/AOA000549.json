@@ -62,7 +62,8 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+  "last_modified": "2026-11-27"
  },
  "tags": [
   "auto-indexed"
@@ -85,7 +86,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Egyptian Drug Authority"
+   "name": "Egyptian Drug Authority",
+   "ror": "https://ror.org/02ff43k45",
+   "ror_name": "Egyptian Drug Authority",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",

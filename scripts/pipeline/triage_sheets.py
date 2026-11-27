@@ -64,6 +64,8 @@ def score(row: dict, africa: set[str]) -> float:
         s -= 15
     if "dataset" in flags:
         s += 5
+    if g.get("linked_datasets"):  # the article cites a deposited dataset: confirmed omics data
+        s += 10
     return round(max(0.0, min(100.0, s)), 1)
 
 
@@ -286,6 +288,9 @@ def inferred_assays(c: dict, omics: list[str], platforms: list[str]) -> list[dic
     return [a for a in src if a.get("omics_type") in omics and a.get("platform") in platforms]
 
 
+MOLECULAR_OMICS = {"proteomics", "metabolomics", "lipidomics", "glycomics", "glycoproteomics", "peptidomics", "metallomics"}
+
+
 def auto_include(store, min_score: float = 70, limit: int | None = None) -> list[str]:
     """Index high-confidence candidates without a person, so the Atlas grows on its own.
 
@@ -317,10 +322,17 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         if not (c.get("doi") and c.get("year") and c.get("first_author") and c.get("senior_author")):
             continue
         omics = [o for o in g.get("omics_types") or [] if o in terms["omics_types"]]
+        # Sequencing-based omics are indexed automatically only when the article is confirmed to cite a deposited
+        # dataset; otherwise they enter by deposit or curator addition (README, curation guide section 1).
+        if not (g.get("linked_datasets")):
+            omics = [o for o in omics if o in MOLECULAR_OMICS]
         if not omics:  # guesses are stored at harvest time; re-read the title with the current patterns
-            omics = [k for k, pat in oa.OMICS_PATTERNS.items() if k in terms["omics_types"] and re.search(pat, c.get("title") or "", re.I)]
+            omics = [k for k, pat in oa.OMICS_PATTERNS.items() if k in MOLECULAR_OMICS and re.search(pat, c.get("title") or "", re.I)]
         platforms = [p for p in g.get("platforms") or [] if p in terms["platforms"]]
         organism = g.get("organism_group")
+        if organism not in terms["organism_groups"]:  # re-read the title with the current patterns
+            hits = {k: len(re.findall(pat, c.get("title") or "", re.I)) for k, pat in oa.ORGANISM_PATTERNS.items()}
+            organism = max(hits, key=hits.get) if any(hits.values()) else None
         if not omics or not platforms or organism not in terms["organism_groups"]:
             continue
         cand = {**c, "corresponding_authors": c.get("corresponding") or [],
@@ -329,6 +341,15 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         # Country names stored at harvest time are re-read from the title with the current patterns, so a study of
         # guinea pigs, or one using Sudan stains, is never indexed as Guinean or Sudanese without a person checking.
         mentioned = [x for x in g.get("sample_countries_mentioned") or [] if x in africa]
+        queries = [str(q) for q in c.get("queries") or []]
+        link_only = bool(queries) and all(q.startswith("link:") for q in queries)
+        if link_only:  # found only through a cited dataset: countries come from the article's title, not the dataset
+            mentioned = [x for x in T.mentioned_countries(c.get("title") or "", ctx_countries) if x in africa]
+        # A country adjective that is part of a species name (Egyptian rousette) is not a sample location.
+        sp = T.species_name_countries(c.get("title") or "")
+        if sp:
+            named = set(T.mentioned_countries(c.get("title") or "", [k for k in ctx_countries if k["iso3"] in sp]))
+            mentioned = [x for x in mentioned if x not in sp or x in named]
         if any(x in AMBIGUOUS_CHECK for x in mentioned):
             in_title = set(T.mentioned_countries(c.get("title") or "", [k for k in ctx_countries if k["iso3"] in AMBIGUOUS_CHECK]))
             mentioned = [x for x in mentioned if x not in AMBIGUOUS_CHECK or x in in_title]
@@ -348,7 +369,7 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
             rec["data"] = {"status": "public_repository", "deposits": [{"repository": x["repository"], "accession": x["accession"]} for x in linked],
                            "evidence": "inferred",
                            "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."}
-        seq = [x for x in (c.get("guesses") or {}).get("sequencing_countries") or [] if len(x) == 3]
+        seq = [] if link_only else [x for x in (c.get("guesses") or {}).get("sequencing_countries") or [] if len(x) == 3]
         if seq:
             rec["measurement"] = {"countries": seq, "evidence": "inferred",
                                   "note": "Sequencing location recorded by the submitter in ENA/SRA; not yet confirmed by a curator."}

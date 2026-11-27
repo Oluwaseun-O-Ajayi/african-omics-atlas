@@ -1,0 +1,69 @@
+id: AOA000561
+schema_version: '1.3'
+status: indexed
+title: 'Snake venomics: Comparative analysis of the venom proteomes of the Tunisian snakes Cerastes cerastes,
+  Cerastes vipera and Macrovipera lebetina'
+year: 2005
+journal: PROTEOMICS
+identifiers:
+  doi: 10.1002/pmic.200402024
+  pmid: '16206329'
+  openalex: W2030639650
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - TUN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Amine Bazaa
+    countries:
+    - TUN
+    institution: Institut Pasteur de Tunis
+  senior_author:
+    name: Juan J. Calvete
+    countries:
+    - ESP
+    orcid: 0000-0001-5026-3122
+    institution: Consejo Superior de Investigaciones Científicas
+  corresponding_authors:
+  - name: Juan J. Calvete
+    countries:
+    - ESP
+    orcid: 0000-0001-5026-3122
+    institution: Consejo Superior de Investigaciones Científicas
+  author_count: 5
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  evidence: inferred
+  ionization:
+  - maldi
+  digestion_enzyme:
+  - trypsin

@@ -73,7 +73,8 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+  "last_modified": "2026-11-27"
  },
  "tags": [
   "auto-indexed"
@@ -96,15 +97,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Lagos"
+   "name": "University of Lagos",
+   "ror": "https://ror.org/05rk03822",
+   "ror_name": "University of Lagos",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "University of Lagos"
+   "name": "University of Lagos",
+   "ror": "https://ror.org/05rk03822",
+   "ror_name": "University of Lagos",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of Lagos"
+   "name": "University of Lagos",
+   "ror": "https://ror.org/05rk03822",
+   "ror_name": "University of Lagos",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

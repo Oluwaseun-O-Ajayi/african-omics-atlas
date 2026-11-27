@@ -1,0 +1,80 @@
+id: AOA000556
+schema_version: '1.3'
+status: indexed
+title: Venom proteomic analysis of medically important Nigerian viper Echis ocellatus and Bitis arietans
+  snake species
+year: 2021
+journal: Biochemistry and Biophysics Reports
+identifiers:
+  doi: 10.1016/j.bbrep.2021.101164
+  pmid: '34765747'
+  pmcid: PMC8571701
+  openalex: W3154934824
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Emeka John Dingwoke
+    countries:
+    - NGA
+    orcid: 0000-0002-7872-9825
+    institution: Ahmadu Bello University
+  senior_author:
+    name: Abdullahi Balarabe Sallau
+    countries:
+    - NGA
+    orcid: 0000-0003-3715-8656
+    institution: Ahmadu Bello University
+  corresponding_authors:
+  - name: Abdullahi Balarabe Sallau
+    countries:
+    - NGA
+    orcid: 0000-0003-3715-8656
+    institution: Ahmadu Bello University
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: public_repository
+  deposits:
+  - repository: PRIDE
+    accession: PXD024638
+  evidence: inferred
+  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  quantification:
+  - label_free
+  - spectral_counting
+  digestion_enzyme:
+  - trypsin
+  polarity: positive
+  software:
+  - Proteome Discoverer
+  - Scaffold

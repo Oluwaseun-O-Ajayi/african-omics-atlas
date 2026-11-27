@@ -126,15 +126,27 @@
   },
   {
    "role": "senior_author",
-   "name": "Institut de Recherche Clinique du Bénin"
+   "name": "Institut de Recherche Clinique du Bénin",
+   "ror": "https://ror.org/03s917w10",
+   "ror_name": "Institut de Recherche Clinique du Bénin",
+   "ror_country": "BJ",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Université Paris Cité"
+   "name": "Université Paris Cité",
+   "ror": "https://ror.org/05f82e368",
+   "ror_name": "Université Paris Cité",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of Calgary"
+   "name": "University of Calgary",
+   "ror": "https://ror.org/03yjb2x39",
+   "ror_name": "University of Calgary",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

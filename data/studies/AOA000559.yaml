@@ -1,0 +1,61 @@
+id: AOA000559
+schema_version: '1.3'
+status: indexed
+title: Abundance of Proteases in Nigerian Echis ocellatus Venom Revealed through Qualitative Proteomic
+  Analysis
+year: 2025
+journal: International Journal of Research and Innovation in Applied Science
+identifiers:
+  doi: 10.51584/ijrias.2025.101100127
+  openalex: W7117353285
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Yahaya Tijani
+    countries:
+    - NGA
+    orcid: 0000-0002-3770-5165
+    institution: University of Maiduguri
+  senior_author:
+    name: Hassan Zanna
+    countries:
+    - NGA
+    institution: University of Maiduguri
+  corresponding_authors: []
+  author_count: 12
+  authors_with_african_affiliation: 12
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - nano_esi

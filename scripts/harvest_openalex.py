@@ -68,7 +68,9 @@ PLATFORM_PATTERNS = {
 }
 ORGANISM_PATTERNS = {
     "human": r"\bpatients?\b|participants?|\bwomen\b|\bmen\b|children|infants?|volunteers|\bhuman\b|cohort|pregnan",
-    "animal": r"\bmice\b|\bmouse\b|\brats?\b|cattle|\bcows?\b|goats?|sheep|\bdogs?\b|chickens?|poultry|\bfish\b|mosquito|tsetse|\bticks?\b|camels?|\bpigs?\b|wildlife|hyena",
+    "animal": r"\bmice\b|\bmouse\b|\brats?\b|cattle|\bcows?\b|goats?|sheep|\bdogs?\b|chickens?|poultry|\bfish\b|mosquito|tsetse|\bticks?\b|camels?|\bpigs?\b|wildlife|hyena"
+              r"|\bsnakes?\b|venoms?\b|\bvipers?\b|\bcobras?\b|\bNaja\b|\bEchis\b|\bBitis\b|scorpions?|\bAnopheles\b|\bAedes\b|\bCulex\b"
+              r"|\bsnails?\b|\bbats?\b|primates?|monkeys?(?! (?:oranges?|bread|puzzle|nuts?|apples?|pods?))\b|baboons?|chimpanzees?|\binsects?\b|\bbees?\b|\blocusts?\b|\bcrocodiles?\b",
     "plant": r"\bplants?\b|leaf|leaves|\bseeds?\b|cultivars?|\broots?\b|cassava|maize|sorghum|cowpea|\byam\b|cocoa|\bkola\b|medicinal plant",
     "microbe": r"bacteri|\bstrains?\b|plasmodium|mycobacteri|fung(i|al)|yeast|trypanosom|leishmania|\bvirus\b|isolates?",
     "food": r"\bfermented\b|beverage|\bfood\b|\bmilk products?\b|\bhoney\b",
@@ -107,7 +109,9 @@ def guess_fields(text: str, african_names: dict[str, list[str]]) -> dict:
     platforms = [k for k, pat in PLATFORM_PATTERNS.items() if re.search(pat, text, re.I)]
     scores = {k: len(re.findall(pat, text, re.I)) for k, pat in ORGANISM_PATTERNS.items()}
     organism = max(scores, key=scores.get) if any(scores.values()) else None
-    countries = [iso3 for iso3, names in african_names.items() if country_regex(iso3, names).search(text)]
+    from pipeline import terms as _T
+    plain = _T.strip_species_names(text)
+    countries = [iso3 for iso3, names in african_names.items() if country_regex(iso3, names).search(plain)]
     return {"omics_types": omics, "platforms": platforms, "organism_group": organism,
             "sample_countries_mentioned": countries}
 

@@ -99,15 +99,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Kenya Medical Research Institute"
+   "name": "Kenya Medical Research Institute",
+   "ror": "https://ror.org/04r1cxt79",
+   "ror_name": "Kenya Medical Research Institute",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Kenya Medical Research Institute"
+   "name": "Kenya Medical Research Institute",
+   "ror": "https://ror.org/04r1cxt79",
+   "ror_name": "Kenya Medical Research Institute",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Kenya Medical Research Institute"
+   "name": "Kenya Medical Research Institute",
+   "ror": "https://ror.org/04r1cxt79",
+   "ror_name": "Kenya Medical Research Institute",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
