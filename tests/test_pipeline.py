@@ -359,3 +359,25 @@ def test_reexport_undecided_by_score(sandbox):
     with paths[0].open(encoding="utf-8-sig") as fh:
         rows = list(csv.DictReader(fh))
     assert len(rows) == 1 and float(rows[0]["score"]) == 55
+
+
+def test_auto_index_carries_linked_dataset_into_record(sandbox):
+    tmp, st = sandbox
+    import validate
+    ctx = oa.build_context()
+    w = json.loads(json.dumps(OA["results"][0]))
+    w["doi"] = "https://doi.org/10.9999/linked.1"
+    w["ids"] = {"openalex": "https://openalex.org/W55", "doi": w["doi"]}
+    w["id"] = "https://openalex.org/W55"
+    w["display_name"] = "Serum metabolomics of dogs in Nigeria by GC-MS"
+    c = oa.work_to_candidate(w, ctx, "q")
+    c["guesses"]["linked_datasets"] = [{"repository": "SRA", "accession": "PRJNA555"}, {"repository": "Unknown repo", "accession": "X1"}]
+    c["guesses"]["sequencing_countries"] = ["GBR"]
+    st.upsert(c, "openalex", "q")
+    TS.rescore_and_autoexclude(st)
+    made = TS.auto_include(st, min_score=0)
+    rec = lib.load_record(lib.STUDIES_DIR / f"{made[-1]}.yaml")
+    assert rec["data"]["deposits"] == [{"repository": "SRA", "accession": "PRJNA555"}] and rec["data"]["evidence"] == "inferred"
+    assert rec["measurement"] == {"countries": ["GBR"], "evidence": "inferred",
+                                  "note": "Sequencing location recorded by the submitter in ENA/SRA; not yet confirmed by a curator."}
+    assert validate.main([]) == 0

@@ -30,7 +30,7 @@ class BudgetExhausted(HttpError):
 
 
 class Client:
-    def __init__(self, cache: bool = True, max_age_days: float | None = None):
+    def __init__(self, cache: bool = True, max_age_days: float | None = None, timeout: float = 90, attempts: int = 7):
         import requests
         self.s = requests.Session()
         mailto = os.environ.get("OPENALEX_MAILTO") or os.environ.get("AOA_CONTACT_EMAIL") or ""
@@ -39,6 +39,7 @@ class Client:
         self.max_age = None if max_age_days is None else max_age_days * 86400
         self._last: dict[str, float] = {}
         self.stats = {"network": 0, "cache": 0}
+        self.timeout, self.attempts = timeout, attempts
 
     def _key(self, url: str, params: dict | None) -> Path:
         clean = {k: v for k, v in (params or {}).items() if k not in ("api_key", "mailto", "email", "tool")}
@@ -58,9 +59,9 @@ class Client:
         if wait > 0:
             time.sleep(wait)
         last_err = None
-        for attempt in range(7):
+        for attempt in range(self.attempts):
             try:
-                resp = self.s.get(url, params=params, timeout=90)
+                resp = self.s.get(url, params=params, timeout=self.timeout)
             except Exception as exc:  # network hiccup
                 last_err = exc
                 time.sleep(min(60, 2 ** attempt))

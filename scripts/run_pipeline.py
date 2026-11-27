@@ -97,6 +97,10 @@ def cmd_harvest(a) -> int:
         else:
             log(f"unknown source {source}")
             return 1
+        S.skip_finished(lambda q, sl, _src=source: st.run_done(_src, q, sl))
+        skipped = st.db.execute("SELECT COUNT(*) FROM runs WHERE source=?", (source,)).fetchone()[0]
+        if skipped:
+            log(f"  {source}: {skipped} searches already finished; continuing with the rest.")
         for gen in gens:
             while True:
                 try:
@@ -112,6 +116,7 @@ def cmd_harvest(a) -> int:
                 st.mark_run(source, qlabel, slabel, len(cands))
                 total_new += new
                 log(f"  {source:12s} {qlabel:22s} {slabel:9s} {len(cands):6d} hits {new:5d} new")
+    S.skip_finished(None)
     st.commit()
     log(f"Harvest done in {(time.time() - t0) / 60:.1f} min: {total_new} new candidates. "
         f"HTTP: {client.stats['network']} network, {client.stats['cache']} cached. Store: {st.counts()}")
@@ -184,6 +189,22 @@ def cmd_ror(a) -> int:
     return 0
 
 
+def cmd_link(a) -> int:
+    from pipeline import link_datasets as LD
+    from pipeline.http import BudgetExhausted
+    st = open_store()
+    try:
+        # Short timeout and few retries: a slow answer is skipped and tried again on the next run.
+        res = LD.link(st, Client(max_age_days=30, timeout=30, attempts=3), oa.build_context(), max_lookups=a.max)
+    except BudgetExhausted as exc:
+        log(str(exc))
+        return 0
+    log(f"Datasets: checked {res['checked']}, linked to their article {res['linked']}, "
+        f"several possible articles {res['ambiguous']}, no citing article yet {res['no_article']}, "
+        f"no answer from Europe PMC {res['failed']} (tried again next run).")
+    return 0
+
+
 def cmd_status(a) -> int:
     st = open_store()
     counts = st.counts()
@@ -253,6 +274,9 @@ def main(argv=None) -> int:
     p = sub.add_parser("export"); export_args(p); p.set_defaults(fn=cmd_export)
     p = sub.add_parser("import"); p.add_argument("sheet"); p.add_argument("--curator"); p.set_defaults(fn=cmd_import)
     sub.add_parser("status").set_defaults(fn=cmd_status)
+    p = sub.add_parser("link", help="tie harvested datasets to the articles that cite them")
+    p.add_argument("--max", type=int, default=2000, help="most datasets to check in this run")
+    p.set_defaults(fn=cmd_link)
     p = sub.add_parser("ror", help="link institution, facility and funder names to ROR identifiers")
     p.add_argument("--max", type=int, default=500, help="most lookups in this run")
     p.set_defaults(fn=cmd_ror)

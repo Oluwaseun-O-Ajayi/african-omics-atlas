@@ -6,6 +6,7 @@ and Portuguese, the main publication languages of African research.
 """
 from __future__ import annotations
 
+import functools
 import re
 
 # Omics terms (title/abstract level). Each is specific enough to search alone.
@@ -103,21 +104,31 @@ AMBIGUOUS = {
 }
 
 
-def country_names(iso3: str, iso_name: str) -> list[str]:
+@functools.lru_cache(maxsize=None)
+def _country_names(iso3: str, iso_name: str) -> tuple[str, ...]:
     names = [iso_name, *COUNTRY_EXTRA.get(iso3, [])]
     seen, out = set(), []
     for n in names:
         if n.lower() not in seen:
             seen.add(n.lower())
             out.append(n)
-    return out
+    return tuple(out)
 
 
-def country_regex(iso3: str, names: list[str]) -> re.Pattern:
+def country_names(iso3: str, iso_name: str) -> list[str]:
+    return list(_country_names(iso3, iso_name))
+
+
+@functools.lru_cache(maxsize=None)
+def _country_regex(iso3: str, names: tuple[str, ...]) -> re.Pattern:
     if iso3 in AMBIGUOUS:
         return re.compile(AMBIGUOUS[iso3]["pattern"])
     alts = "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True))
     return re.compile(r"\b(?:" + alts + r")(?:n|ns|an|ans|ian|ians|ese)?\b")
+
+
+def country_regex(iso3: str, names) -> re.Pattern:
+    return _country_regex(iso3, tuple(names))
 
 
 def mentioned_countries(text: str, countries: list[dict]) -> list[str]:

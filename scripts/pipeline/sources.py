@@ -104,6 +104,8 @@ def openalex(client, ctx: dict, slices, countries, mode: str):
                          "search": f"{omics} AND ({' OR '.join(chr(34) + n + chr(34) for n in T.country_names(c['iso3'], c['name']))})"})
                        for c in countries]
         for qlabel, params in queries:
+            if _done(qlabel, slabel):
+                continue
             cands, cursor = [], "*"
             while cursor:
                 q = {**params, "select": oa.SELECT, "per-page": 200, "cursor": cursor}
@@ -150,6 +152,8 @@ def europepmc(client, ctx: dict, slices, countries):
                 f"methods:{c['iso3']}": f"({meth}) AND {omics} AND ({platforms}) AND PUB_YEAR:[{lo} TO {hi}] AND NOT PUB_TYPE:review",
             }
             for qlabel, query in queries.items():
+                if _done(qlabel, slabel):
+                    continue
                 cands, cursor = [], "*"
                 while True:
                     page = client.get(EPMC, {"query": query, "format": "json", "resultType": "core",
@@ -207,6 +211,8 @@ def pubmed(client, ctx: dict, slices, countries):
         for c in countries:
             names = T.country_names(c["iso3"], c["name"])
             place = " OR ".join(f'"{n}"[ad] OR "{n}"[tiab]' for n in names)
+            if _done(f"pubmed:{c['iso3']}", slabel):
+                continue
             term = f"({omics}) AND ({place}) NOT review[pt]"
             ids = _pubmed_ids(client, term, lo, hi, key)
             cands = []
@@ -297,6 +303,8 @@ def repositories(client, ctx: dict, countries, domains=("metabolights", "pride",
     """Datasets whose metadata name an African country. Yields (query, 'all', candidates)."""
     for domain in domains:
         for c in countries:
+            if _done(f"{domain}:{c['iso3']}", "all"):
+                continue
             names = T.country_names(c["iso3"], c["name"])
             query = " OR ".join(f'"{n}"' for n in names)
             cands, start = [], 0
@@ -343,6 +351,8 @@ def datacite(client, ctx: dict, countries):
     places or descriptions name an African country. Yields (query, 'all', candidates)."""
     om = " OR ".join(DATACITE_OMICS)
     for c in countries:
+        if _done(f"datacite:{c['iso3']}", "all"):
+            continue
         names = T.country_names(c["iso3"], c["name"])
         place = " OR ".join(f'"{n}"' for n in names)
         query = (f"(titles.title:({om}) OR descriptions.description:({om})) AND "
@@ -378,6 +388,8 @@ METABOLOMICS_WORKBENCH = "https://www.metabolomicsworkbench.org/rest/study"
 def metabolomics_workbench(client, ctx: dict, countries):
     """Metabolomics Workbench studies whose title or depositing institute names an African country."""
     for c in countries:
+        if _done(f"mwb:{c['iso3']}", "all"):
+            continue
         names = T.country_names(c["iso3"], c["name"])
         seen, cands = set(), []
         for field in ("study_title", "institute"):
@@ -419,6 +431,8 @@ def article_dois(text: str) -> list[str]:
 def proteomexchange(client, ctx: dict, countries, page_size: int = 500):
     """ProteomeXchange datasets whose title, keywords or species name an African country."""
     for c in countries:
+        if _done(f"pxc:{c['iso3']}", "all"):
+            continue
         seen, cands, failed = set(), [], False
         for n in T.country_names(c["iso3"], c["name"]):
             page_no = 1
@@ -444,6 +458,8 @@ def proteomexchange(client, ctx: dict, countries, page_size: int = 500):
                     year = str(rec.get("announce date") or "")[:4]
                     title = str(rec.get("title") or "")
                     g = _guesses(f"{title} proteomics {rec.get('instrument') or ''} {rec.get('species') or ''}", ctx)
+                    repo = str(rec.get("repository") or "").strip()
+                    g["repository"] = {"Panorama": "Panorama Public"}.get(repo, repo) or "PRIDE"
                     cand = {"accession": pid, "title": title, "year": int(year) if year.isdigit() else None,
                             "journal": f"{rec.get('repository') or 'ProteomeXchange'} ({pid})", "pub_type": "dataset",
                             "corresponding_authors": [], "first_author": None, "senior_author": None, "author_count": 0,
@@ -503,6 +519,7 @@ def ena_rows_to_candidates(rows: list[dict], c: dict, ctx: dict) -> list[dict]:
         g["sequencing_location"] = sorted(s["seq_loc"])
         g["sequencing_countries"] = sorted({x for x in (oa.country_from_text(loc, ctx["name_to_iso3"]) for loc in s["seq_loc"]) if x})
         g["instruments"] = sorted(s["models"])[:10]
+        g["repository"] = "SRA" if acc.startswith("PRJNA") else ("DDBJ" if acc.startswith("PRJDB") else "ENA")
         year = s["first_public"][:4]
         out.append({"accession": acc, "title": s["title"], "year": int(year) if year.isdigit() else None,
                     "journal": f"ENA/SRA ({acc})", "pub_type": "dataset", "corresponding_authors": [], "first_author": None,
@@ -517,6 +534,8 @@ def ena(client, ctx: dict, slices, countries):
         if hi < 2005:  # the archives hold almost no public read data before then
             continue
         for c in countries:
+            if _done(f"ena:{c['iso3']}", f"{lo}-{hi}"):
+                continue
             q = f"{ena_country_query(c)} AND first_public>={lo}-01-01 AND first_public<={hi}-12-31"
             try:
                 rows = client.get(ENA, {"result": "read_study", "query": q, "fields": ENA_FIELDS, "format": "json", "limit": 0})
@@ -524,6 +543,20 @@ def ena(client, ctx: dict, slices, countries):
                 print(f"  ena {c['iso3']} {lo}-{hi}: {exc}", flush=True)
                 continue
             yield f"ena:{c['iso3']}", f"{lo}-{hi}", ena_rows_to_candidates(rows if isinstance(rows, list) else [], c, ctx)
+
+
+def _never_done(qlabel: str, slabel: str) -> bool:
+    return False
+
+
+_done = _never_done
+
+
+def skip_finished(fn=None) -> None:
+    """Set the test that tells sources a (query, slice) is already finished, so they skip it before
+    fetching anything. Without it, a resumed run would re-read and re-process every finished query."""
+    global _done
+    _done = fn or _never_done
 
 
 def current_year() -> int:
