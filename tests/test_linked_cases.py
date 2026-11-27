@@ -1,0 +1,41 @@
+"""Cases taken from the first dataset-linking run (27 Nov 2026)."""
+import re
+
+import harvest_openalex as oa
+from pipeline import terms as T
+from pipeline import triage_sheets as TS
+
+ANIMAL = oa.ORGANISM_PATTERNS["animal"]
+
+
+def test_organisms_from_titles():
+    for t in ("Venom proteomic analysis of medically important Nigerian viper Echis ocellatus and Bitis arietans",
+              "Proteomic analysis of three medically important Nigerian Naja (Naja haje, Naja katiensis and Naja nigricollis)",
+              "Proteomic Investigation on Anopheles gambiae", "Serum proteome of the Egyptian rousette bat"):
+        assert re.search(ANIMAL, t, re.I), t
+    assert not re.search(ANIMAL, "Battery of tests in bathing water", re.I)
+
+
+def test_species_names_are_not_countries():
+    countries = [{"iso3": "EGY", "name": "Egypt"}, {"iso3": "GMB", "name": "Gambia"}]
+    assert T.mentioned_countries("Serum proteome of the Egyptian rousette bat (Rousettus aegyptiacus)", countries) == []
+    assert T.mentioned_countries("Gambian pouched rats detect tuberculosis", countries) == []
+    assert T.mentioned_countries("Plasma proteomics of Egyptian rousette bats sampled in Egypt", countries) == ["EGY"]
+    assert T.mentioned_countries("Metabolomics of Egyptian patients", countries) == ["EGY"]
+
+
+def test_linked_dataset_raises_score():
+    row = {"title": "Birth season shapes the infant metabolome in Tanzania", "guesses": {"sample_countries_mentioned": ["TZA"]}}
+    base = TS.score(row, {"TZA"})
+    row["guesses"]["linked_datasets"] = [{"repository": "PRIDE", "accession": "PXD000001"}]
+    assert TS.score(row, {"TZA"}) == base + 10
+
+
+def test_monkey_orange_is_a_plant():
+    assert not re.search(ANIMAL, "metabolomic diversity among indigenous Southern African monkey orange (Strychnos spp.)", re.I)
+    assert re.search(ANIMAL, "Plasma proteome of vervet monkeys", re.I)
+
+
+def test_sequencing_only_with_linked_dataset():
+    assert "transcriptomics" not in TS.MOLECULAR_OMICS and "proteomics" in TS.MOLECULAR_OMICS
+

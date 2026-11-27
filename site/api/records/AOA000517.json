@@ -106,19 +106,35 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Egerton University"
+   "name": "Egerton University",
+   "ror": "https://ror.org/01jk2zc89",
+   "ror_name": "Egerton University",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Kenya Medical Research Institute"
+   "name": "Kenya Medical Research Institute",
+   "ror": "https://ror.org/04r1cxt79",
+   "ror_name": "Kenya Medical Research Institute",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Kenya Agricultural and Livestock Research Organization"
+   "name": "Kenya Agricultural and Livestock Research Organization",
+   "ror": "https://ror.org/00wawdr98",
+   "ror_name": "Kenya Agricultural and Livestock Research Organization",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Kenya Medical Research Institute"
+   "name": "Kenya Medical Research Institute",
+   "ror": "https://ror.org/04r1cxt79",
+   "ror_name": "Kenya Medical Research Institute",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -131,11 +131,36 @@ def country_regex(iso3: str, names) -> re.Pattern:
     return _country_regex(iso3, tuple(names))
 
 
+# Common names of species that contain a country adjective but say nothing about where samples came from.
+SPECIES_NAMES = {
+    "EGY": r"Egyptian (?:rousette|fruit[- ]bats?|cotton leafworm|mongoose|goose|geese|vultures?|cobras?|clover|broomrape)",
+    "GMB": r"Gambian (?:giant )?pouched rats?",
+    "SEN": r"Senegal (?:galagos?|bush ?babies|bushbab(?:y|ies)|parrots?|date palms?)",
+    "ETH": r"Ethiopian wol(?:f|ves)",
+    "SOM": r"Somali (?:sengis?|ostrich(?:es)?)",
+    "MAR": r"Moroccan (?:locusts?|argan)",
+    "ZAF": r"South African (?:clawed frogs?)",
+}
+_SPECIES_RE = {k: re.compile(r"\b" + v + r"\b", re.I) for k, v in SPECIES_NAMES.items()}
+
+
+def strip_species_names(text: str) -> str:
+    for rx in _SPECIES_RE.values():
+        text = rx.sub(" ", text or "")
+    return text
+
+
+def species_name_countries(text: str) -> set[str]:
+    """Countries whose adjective appears in text only as part of a species name."""
+    return {k for k, rx in _SPECIES_RE.items() if rx.search(text or "")}
+
+
 def mentioned_countries(text: str, countries: list[dict]) -> list[str]:
-    """ISO3 codes of African countries mentioned in free text."""
+    """ISO3 codes of African countries mentioned in free text (species names such as Egyptian rousette excluded)."""
     out = []
+    text = strip_species_names(text or "")
     for c in countries:
-        if country_regex(c["iso3"], country_names(c["iso3"], c["name"])).search(text or ""):
+        if country_regex(c["iso3"], country_names(c["iso3"], c["name"])).search(text):
             out.append(c["iso3"])
     return out
 

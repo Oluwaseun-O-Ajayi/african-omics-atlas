@@ -399,6 +399,14 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "department of microbiology": {
+  "ror": "",
+  "checked": "2026-11-27"
+ },
+ "department of microbiology and immunology": {
+  "ror": "",
+  "checked": "2026-11-27"
+ },
  "department of pediatrics": {
   "ror": "",
   "checked": "2026-11-26"
@@ -449,6 +457,18 @@
   "country": "MZ",
   "checked": "2026-11-26"
  },
+ "egerton university": {
+  "ror": "https://ror.org/01jk2zc89",
+  "name": "Egerton University",
+  "country": "KE",
+  "checked": "2026-11-27"
+ },
+ "egyptian drug authority": {
+  "ror": "https://ror.org/02ff43k45",
+  "name": "Egyptian Drug Authority",
+  "country": "EG",
+  "checked": "2026-11-27"
+ },
  "egyptian government": {
   "ror": "https://ror.org/05csgyk98",
   "name": "Egyptian Government",
@@ -476,6 +496,12 @@
   "name": "Federal Medical Centre Keffi",
   "country": "NG",
   "checked": "2026-11-26"
+ },
+ "federal university dutsin ma": {
+  "ror": "https://ror.org/01dj05x81",
+  "name": "Federal University Dutsin-Ma",
+  "country": "NG",
+  "checked": "2026-11-27"
  },
  "federal university of technology": {
   "ror": "",
@@ -537,6 +563,12 @@
   "country": "BE",
   "checked": "2026-11-26"
  },
+ "gladstone institutes": {
+  "ror": "https://ror.org/038321296",
+  "name": "Gladstone Institutes",
+  "country": "US",
+  "checked": "2026-11-27"
+ },
  "goethe university frankfurt": {
   "ror": "https://ror.org/04cvxnb49",
   "name": "Goethe University Frankfurt",
@@ -560,6 +592,10 @@
   "name": "Haukeland University Hospital",
   "country": "NO",
   "checked": "2026-11-26"
+ },
+ "heidelberg university": {
+  "ror": "",
+  "checked": "2026-11-27"
  },
  "heliopolis university": {
   "ror": "https://ror.org/02tme6r37",
@@ -601,17 +637,35 @@
   "country": "GB",
   "checked": "2026-11-26"
  },
+ "indian council of medical research": {
+  "ror": "https://ror.org/0492wrx28",
+  "name": "Indian Council of Medical Research",
+  "country": "IN",
+  "checked": "2026-11-27"
+ },
  "institut de neurophysiopathologie": {
   "ror": "https://ror.org/00w2q5j98",
   "name": "Institut de Neurophysiopathologie",
   "country": "FR",
   "checked": "2026-11-26"
  },
+ "institut de recherche clinique du benin": {
+  "ror": "https://ror.org/03s917w10",
+  "name": "Institut de Recherche Clinique du Bénin",
+  "country": "BJ",
+  "checked": "2026-11-27"
+ },
  "institut des regions arides": {
   "ror": "https://ror.org/01hwc7828",
   "name": "Institut des Régions Arides",
   "country": "TN",
   "checked": "2026-11-26"
+ },
+ "institut national de la recherche agronomique": {
+  "ror": "https://ror.org/05y503v71",
+  "name": "Institut National de la Recherche Agronomique",
+  "country": "MA",
+  "checked": "2026-11-27"
  },
  "institut national de nutrition et de technologie alimentaire": {
   "ror": "https://ror.org/02t4zgr18",
@@ -705,6 +759,18 @@
   "country": "LT",
   "checked": "2026-11-26"
  },
+ "kenya agricultural and livestock research organization": {
+  "ror": "https://ror.org/00wawdr98",
+  "name": "Kenya Agricultural and Livestock Research Organization",
+  "country": "KE",
+  "checked": "2026-11-27"
+ },
+ "kenya medical research institute": {
+  "ror": "https://ror.org/04r1cxt79",
+  "name": "Kenya Medical Research Institute",
+  "country": "KE",
+  "checked": "2026-11-27"
+ },
  "kibabii university": {
   "ror": "https://ror.org/0111z3553",
   "name": "Kibabii University",
@@ -734,6 +800,12 @@
   "name": "Ladoke Akintola University of Technology",
   "country": "NG",
   "checked": "2026-11-26"
+ },
+ "lagos state university": {
+  "ror": "https://ror.org/01za8fg18",
+  "name": "Lagos State University",
+  "country": "NG",
+  "checked": "2026-11-27"
  },
  "laqv requimte": {
   "ror": "https://ror.org/047td8p12",
@@ -854,6 +926,12 @@
   "name": "Modern University for Technology and Information",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "modibbo adama university of technology": {
+  "ror": "https://ror.org/015dhe595",
+  "name": "Modibbo Adama University of Technology",
+  "country": "NG",
+  "checked": "2026-11-27"
  },
  "mohamed i university": {
   "ror": "https://ror.org/01ejxf797",
@@ -1000,6 +1078,10 @@
   "name": "October University of Modern Sciences and Arts",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "pharmacognosy department": {
+  "ror": "",
+  "checked": "2026-11-27"
  },
  "pharos university in alexandria": {
   "ror": "https://ror.org/04cgmbd24",
@@ -1149,6 +1231,12 @@
   "country": "KR",
   "checked": "2026-11-26"
  },
+ "tanta university": {
+  "ror": "https://ror.org/016jp5b92",
+  "name": "Tanta University",
+  "country": "EG",
+  "checked": "2026-11-27"
+ },
  "technological university dublin": {
   "ror": "https://ror.org/04t0qbt32",
   "name": "Technological University Dublin",
@@ -1253,6 +1341,12 @@
   "country": "ES",
   "checked": "2026-11-26"
  },
+ "universite de dschang": {
+  "ror": "https://ror.org/0566t4z20",
+  "name": "Université de Dschang",
+  "country": "CM",
+  "checked": "2026-11-27"
+ },
  "universite de moncton": {
   "ror": "https://ror.org/029tnqt29",
   "name": "Université de Moncton",
@@ -1297,6 +1391,12 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "universite paris cite": {
+  "ror": "https://ror.org/05f82e368",
+  "name": "Université Paris Cité",
+  "country": "FR",
+  "checked": "2026-11-27"
+ },
  "universite sultan moulay slimane": {
   "ror": "https://ror.org/02m8tb249",
   "name": "Université Sultan Moulay Slimane",
@@ -1306,6 +1406,10 @@
  "universite toulouse iii paul sabatier": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "university clinical research center ucrc": {
+  "ror": "",
+  "checked": "2026-11-27"
  },
  "university ferhat abbas of setif": {
   "ror": "https://ror.org/02rzqza52",
@@ -1349,6 +1453,12 @@
   "country": "US",
   "checked": "2026-11-26"
  },
+ "university of bamenda": {
+  "ror": "https://ror.org/031ahrf94",
+  "name": "University of Bamenda",
+  "country": "CM",
+  "checked": "2026-11-27"
+ },
  "university of benin": {
   "ror": "",
   "checked": "2026-11-26"
@@ -1381,11 +1491,23 @@
   "country": "IT",
   "checked": "2026-11-26"
  },
+ "university of calgary": {
+  "ror": "https://ror.org/03yjb2x39",
+  "name": "University of Calgary",
+  "country": "CA",
+  "checked": "2026-11-27"
+ },
  "university of california davis": {
   "ror": "https://ror.org/05rrcem69",
   "name": "University of California, Davis",
   "country": "US",
   "checked": "2026-11-26"
+ },
+ "university of california los angeles": {
+  "ror": "https://ror.org/046rm7j60",
+  "name": "University of California, Los Angeles",
+  "country": "US",
+  "checked": "2026-11-27"
  },
  "university of cambridge mrc laboratories lipidomics inferred from author affiliations": {
   "ror": "https://ror.org/013meh722",
@@ -1485,11 +1607,23 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "university of lagos": {
+  "ror": "https://ror.org/05rk03822",
+  "name": "University of Lagos",
+  "country": "NG",
+  "checked": "2026-11-27"
+ },
  "university of limpopo": {
   "ror": "https://ror.org/017p87168",
   "name": "University of Limpopo",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "university of liverpool": {
+  "ror": "https://ror.org/04xs57h96",
+  "name": "University of Liverpool",
+  "country": "GB",
+  "checked": "2026-11-27"
  },
  "university of lome": {
   "ror": "https://ror.org/00wc07928",
@@ -1502,6 +1636,12 @@
   "name": "University of Malawi",
   "country": "MW",
   "checked": "2026-11-26"
+ },
+ "university of mashreq": {
+  "ror": "https://ror.org/01h66rj90",
+  "name": "University of Mashreq",
+  "country": "IQ",
+  "checked": "2026-11-27"
  },
  "university of mauritius": {
   "ror": "https://ror.org/05cyprz33",
@@ -1527,6 +1667,12 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "university of nigeria": {
+  "ror": "https://ror.org/01sn1yx84",
+  "name": "University of Nigeria",
+  "country": "NG",
+  "checked": "2026-11-27"
+ },
  "university of nigeria nsukka": {
   "ror": "https://ror.org/01sn1yx84",
   "name": "University of Nigeria",
@@ -1544,6 +1690,12 @@
   "name": "University of Perugia",
   "country": "IT",
   "checked": "2026-11-26"
+ },
+ "university of pittsburgh": {
+  "ror": "https://ror.org/01an3r305",
+  "name": "University of Pittsburgh",
+  "country": "US",
+  "checked": "2026-11-27"
  },
  "university of port harcourt": {
   "ror": "https://ror.org/005bw2d06",
@@ -1660,6 +1812,12 @@
   "name": "National Human Genome Research Institute",
   "country": "US",
   "checked": "2026-11-26"
+ },
+ "vaal university of technology": {
+  "ror": "https://ror.org/05ey7mm31",
+  "name": "Vaal University of Technology",
+  "country": "ZA",
+  "checked": "2026-11-27"
  },
  "wachemo university": {
   "ror": "https://ror.org/0058xky36",

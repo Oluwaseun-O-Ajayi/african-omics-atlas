@@ -1,0 +1,73 @@
+id: AOA000557
+schema_version: '1.3'
+status: indexed
+title: Mass spectrometry‐based top‐down and bottom‐up approaches for proteomic analysis of the Moroccan
+  Buthus occitanus scorpion venom
+year: 2021
+journal: FEBS Open Bio
+identifiers:
+  doi: 10.1002/2211-5463.13143
+  pmid: '33715301'
+  pmcid: PMC8255848
+  openalex: W3138999655
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - MAR
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Khadija Daoudi
+    countries:
+    - MAR
+    orcid: 0000-0002-3079-1697
+    institution: Institut Pasteur du Maroc
+  senior_author:
+    name: Naoual Oukkache
+    countries:
+    - MAR
+    orcid: 0000-0002-7058-0763
+    institution: Institut Pasteur du Maroc
+  corresponding_authors:
+  - name: Khadija Daoudi
+    countries:
+    - MAR
+    orcid: 0000-0002-3079-1697
+    institution: Institut Pasteur du Maroc
+  author_count: 9
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+  separation: rplc
+  digestion_enzyme:
+  - trypsin
+  polarity: positive

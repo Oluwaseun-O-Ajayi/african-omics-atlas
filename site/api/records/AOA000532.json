@@ -239,7 +239,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Nigeria"
+   "name": "University of Nigeria",
+   "ror": "https://ror.org/01sn1yx84",
+   "ror_name": "University of Nigeria",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
@@ -251,7 +255,11 @@
   },
   {
    "role": "corresponding_author",
-   "name": "University of Nigeria"
+   "name": "University of Nigeria",
+   "ror": "https://ror.org/01sn1yx84",
+   "ror_name": "University of Nigeria",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

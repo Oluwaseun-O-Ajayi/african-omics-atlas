@@ -381,3 +381,30 @@ def test_auto_index_carries_linked_dataset_into_record(sandbox):
     assert rec["measurement"] == {"countries": ["GBR"], "evidence": "inferred",
                                   "note": "Sequencing location recorded by the submitter in ENA/SRA; not yet confirmed by a curator."}
     assert validate.main([]) == 0
+
+
+def test_link_only_article_needs_its_own_african_connection(sandbox):
+    """An article found only because it cites an African dataset (it may have reused it) is not indexed
+    unless the article itself names an African country in its title or has African first or last authors."""
+    tmp, st = sandbox
+    ctx = oa.build_context()
+    for n, title in ((1, "Long-read metagenomic and metabolomic profiling of mangrove sediments by GC-MS"),
+                     (2, "Serum metabolomics of dogs in Nigeria by GC-MS")):
+        w = json.loads(json.dumps(OA["results"][0]))
+        w["id"] = f"https://openalex.org/W8{n}"
+        w["doi"] = f"https://doi.org/10.9999/reuse.{n}"
+        w["ids"] = {"openalex": w["id"], "doi": w["doi"]}
+        w["display_name"] = title
+        for a in w["authorships"]:
+            for inst in a.get("institutions") or []:
+                inst["country_code"] = "CN"
+            a["countries"] = ["CN"]
+        c = oa.work_to_candidate(w, ctx, f"link:PRJ{n}")
+        c["guesses"]["sample_countries_mentioned"] = ["NAM", "MWI"]  # as merged from the dataset by an older link run
+        c["guesses"]["linked_datasets"] = [{"repository": "ENA", "accession": f"PRJEB{n}"}]
+        st.upsert(c, "europepmc", f"link:PRJ{n}")
+    TS.rescore_and_autoexclude(st)
+    made = TS.auto_include(st, min_score=0)
+    titles = [lib.load_record(lib.STUDIES_DIR / f"{m}.yaml")["title"] for m in made]
+    assert not any("mangrove" in t for t in titles)
+    assert any("Nigeria" in t for t in titles)

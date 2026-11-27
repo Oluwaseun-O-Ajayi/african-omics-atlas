@@ -1,0 +1,70 @@
+id: AOA000566
+schema_version: '1.3'
+status: withdrawn
+title: Long-read assembled metagenomic approaches improve our understanding on metabolic potentials of
+  microbial community in mangrove sediments
+year: 2023
+journal: Microbiome
+identifiers:
+  doi: 10.1186/s40168-023-01630-x
+  pmid: '37612768'
+  pmcid: PMC10464287
+publication_type: research_article
+omics_types:
+- metabolomics
+- metagenomics
+platforms:
+- sequencing
+organism_group: environmental
+sample_origin:
+  countries:
+  - MWI
+  - NAM
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Zhang ZF
+    countries:
+    - CHN
+    institution: Archaeal Biology Center
+  senior_author:
+    name: Li M
+    countries:
+    - CHN
+    institution: Archaeal Biology Center
+  corresponding_authors: []
+  author_count: 5
+  authors_with_african_affiliation: 0
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: public_repository
+  deposits:
+  - repository: ENA
+    accession: PRJEB5714
+  evidence: inferred
+  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metagenomics
+  platform: sequencing
+  evidence: inferred
+withdrawal:
+  date: '2026-11-27'
+  reason: other
+  note: 'Indexed automatically in error: the African link came from a dataset the article cites. Awaiting
+    curator review.'

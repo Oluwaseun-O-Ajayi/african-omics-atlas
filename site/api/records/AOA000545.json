@@ -64,7 +64,8 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+  "last_modified": "2026-11-27"
  },
  "tags": [
   "auto-indexed"
@@ -87,7 +88,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Modibbo Adama University of Technology"
+   "name": "Modibbo Adama University of Technology",
+   "ror": "https://ror.org/015dhe595",
+   "ror_name": "Modibbo Adama University of Technology",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",

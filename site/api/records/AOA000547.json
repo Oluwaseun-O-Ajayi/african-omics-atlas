@@ -73,7 +73,8 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+  "last_modified": "2026-11-27"
  },
  "tags": [
   "auto-indexed"
@@ -96,15 +97,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Lagos State University"
+   "name": "Lagos State University",
+   "ror": "https://ror.org/01za8fg18",
+   "ror_name": "Lagos State University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Vaal University of Technology"
+   "name": "Vaal University of Technology",
+   "ror": "https://ror.org/05ey7mm31",
+   "ror_name": "Vaal University of Technology",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Lagos State University"
+   "name": "Lagos State University",
+   "ror": "https://ror.org/01za8fg18",
+   "ror_name": "Lagos State University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

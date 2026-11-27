@@ -1,0 +1,65 @@
+id: AOA000560
+schema_version: '1.3'
+status: indexed
+title: Phenotypic, bioactive and metabolomic diversity among indigenous Southern African underutilised
+  monkey orange (Strychnos spinosa Lam.) fruit accessions
+year: 2026
+journal: South African Journal of Botany
+identifiers:
+  doi: 10.1016/j.sajb.2026.10.018
+  openalex: W7222397065
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Tyson T. Mokgalabone
+    countries:
+    - ZAF
+    orcid: 0000-0002-2514-2123
+    institution: University of Limpopo
+  senior_author:
+    name: Ashwell  Rungano Ndhlala
+    countries:
+    - ZAF
+    orcid: 0000-0002-7290-3175
+    institution: University of Limpopo
+  corresponding_authors:
+  - name: Ashwell  Rungano Ndhlala
+    countries:
+    - ZAF
+    orcid: 0000-0002-7290-3175
+    institution: University of Limpopo
+  author_count: 10
+  authors_with_african_affiliation: 10
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
