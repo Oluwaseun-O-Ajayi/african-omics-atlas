@@ -99,6 +99,14 @@ def mint_id(kind: str, note: str = "", ledger_path: Path | None = None) -> str:
     return new
 
 
+def clean_title(title: str) -> str:
+    """Drop inline markup that publishers put in titles (<i>Species</i>, CO<sub>2</sub>) and decode entities."""
+    import html
+    import re as _re
+    t = _re.sub(r"</?(?:i|em|b|strong|sup|sub|scp|span|u|sc|mml:[a-z]+)\b[^>]*>", "", title or "", flags=_re.I)
+    return _re.sub(r"\s+", " ", html.unescape(t)).strip()
+
+
 def dump_record(record: dict, path: Path) -> None:
     with open(path, "w", encoding="utf-8") as fh:
         yaml.safe_dump(record, fh, sort_keys=False, allow_unicode=True, width=100)

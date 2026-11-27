@@ -1,0 +1,54 @@
+id: AOA000549
+schema_version: '1.3'
+status: indexed
+title: Botanical, genetic and secondary metabolites profiling of Citrus reshni hort. ex Tanaka (Cleopatra
+  mandarin) family Rutaceae cultivated in Egypt
+year: 2023
+journal: Bulletin of Faculty of Pharmacy Cairo University 
+identifiers:
+  doi: 10.54634/2090-9101.1037
+  openalex: W4408357228
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Maii M. Nagy
+    countries:
+    - EGY
+    institution: Egyptian Drug Authority
+  senior_author:
+    name: Taha S. El‐Alfy
+    countries:
+    - EGY
+    institution: Cairo University
+  corresponding_authors: []
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

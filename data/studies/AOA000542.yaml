@@ -1,0 +1,64 @@
+id: AOA000542
+schema_version: '1.3'
+status: indexed
+title: Headspace aroma and secondary metabolites profiling in 3 Pelargonium taxa using a multiplex approach
+  of SPME ‐ GC / MS and high resolution ‐ UPLC / MS / MS coupled to chemometrics
+year: 2024
+journal: Journal of the Science of Food and Agriculture
+identifiers:
+  doi: 10.1002/jsfa.13892
+  pmid: '39297404'
+  openalex: W4402646050
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Khaled Ahmed Mansour
+    countries:
+    - EGY
+    - IRQ
+    orcid: 0000-0002-0636-9533
+    institution: University of Mashreq
+  senior_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

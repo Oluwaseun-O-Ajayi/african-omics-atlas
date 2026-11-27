@@ -1,0 +1,54 @@
+id: AOA000552
+schema_version: '1.3'
+status: indexed
+title: METABOLITES PROFILING AND THE ANTIBACTERIAL ACTIVITY OF ETHANOL LEAF EXTRACT OF JATROPHA CURCA
+year: 2025
+journal: FUDMA Journal of Sciences
+identifiers:
+  doi: 10.33003/fjs-2025-09(ahbsi)-3497
+  openalex: W4410472111
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Aminu Ado
+    countries:
+    - NGA
+    orcid: 0000-0002-8446-1765
+    institution: Federal University Dutsin-Ma
+  senior_author:
+    name: A. Mukhtar
+    countries:
+    - NGA
+    institution: Federal University Dutsin-Ma
+  corresponding_authors: []
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

@@ -1,0 +1,122 @@
+{
+ "id": "AOA000547",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Secondary metabolites profiling of Vernonia amygdalina Del. in response to copper-induced abiotic stress",
+ "year": 2021,
+ "journal": "Journal of Medicinal Plants for Economic Development",
+ "identifiers": {
+  "doi": "10.4102/jomped.v5i1.91",
+  "openalex": "W3130046073"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "A. A. Adu",
+   "countries": [
+    "NGA"
+   ],
+   "orcid": "0000-0002-1321-8637",
+   "institution": "Lagos State University"
+  },
+  "senior_author": {
+   "name": "Opeyemi N. Avoseh",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0002-9296-766X",
+   "institution": "Vaal University of Technology"
+  },
+  "corresponding_authors": [
+   {
+    "name": "A. A. Adu",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0002-1321-8637",
+    "institution": "Lagos State University"
+   }
+  ],
+  "author_count": 4,
+  "authors_with_african_affiliation": 4,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Lagos State University"
+  },
+  {
+   "role": "senior_author",
+   "name": "Vaal University of Technology"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Lagos State University"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "NGA"
+ ],
+ "assays": []
+}

@@ -53,7 +53,7 @@ def candidate_to_record(c: dict, record_id: str, curator: str, *, omics_types, p
         "id": record_id,
         "schema_version": lib.STUDY_SCHEMA_VERSION,
         "status": "indexed",
-        "title": c["title"],
+        "title": lib.clean_title(c["title"]),
         "year": c["year"],
         "journal": c.get("journal") or "",
         "identifiers": ids,

@@ -1,0 +1,56 @@
+id: AOA000545
+schema_version: '1.3'
+status: indexed
+title: Antimicrobial Metabolites Profile and Inhibitory Activity of Streptomyces xinghaiensis-OY62 Isolated
+  from Soil against Indicator Strains
+year: 2018
+journal: South Asian Journal of Research in Microbiology
+identifiers:
+  doi: 10.9734/sajrm/2018/v1i3785
+  openalex: W2980345389
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Olumuyiwa Moses Adeyemo
+    countries:
+    - NGA
+    orcid: 0000-0003-1804-1153
+    institution: Modibbo Adama University of Technology
+  senior_author:
+    name: A. A. Onilude
+    countries:
+    - NGA
+    orcid: 0000-0001-7687-9945
+    institution: University of Ibadan
+  corresponding_authors: []
+  author_count: 2
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

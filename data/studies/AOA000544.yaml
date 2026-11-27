@@ -1,0 +1,61 @@
+id: AOA000544
+schema_version: '1.3'
+status: indexed
+title: Genotype × Environment Shapes Fig Seed Oil Metabolic Fingerprinting
+year: 2026
+journal: Metabolites
+identifiers:
+  doi: 10.3390/metabo16020127
+  pmid: '41745609'
+  pmcid: PMC12942505
+  openalex: W7128680100
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- vibrational_spectroscopy
+organism_group: plant
+sample_origin:
+  countries:
+  - MAR
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Charaf Ed-dine Kassimi
+    countries:
+    - MAR
+    institution: Institut National de la Recherche Agronomique
+  senior_author:
+    name: Lahcen Hssaini
+    countries:
+    - MAR
+    orcid: 0000-0002-6739-3895
+    institution: Institut National de la Recherche Agronomique
+  corresponding_authors:
+  - name: Lahcen Hssaini
+    countries:
+    - MAR
+    orcid: 0000-0002-6739-3895
+    institution: Institut National de la Recherche Agronomique
+  author_count: 9
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
