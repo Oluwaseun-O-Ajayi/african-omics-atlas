@@ -1,0 +1,81 @@
+id: AOA000579
+schema_version: '1.3'
+status: indexed
+title: Comparative Label-Based Proteomics of Venoms from Echis ocellatus, Naja nigricollis, and Bitis
+  arietans
+year: 2025
+journal: Proteomes
+identifiers:
+  doi: 10.3390/proteomes13030031
+  pmid: '40700275'
+  pmcid: PMC12286013
+  openalex: W4411975400
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Abdulbaki Alfa‐Ibrahim Adio
+    countries:
+    - NGA
+    orcid: 0000-0002-0755-4343
+    institution: Usmanu Danfodiyo University
+  senior_author:
+    name: Mustapha Umar Imam
+    countries:
+    - NGA
+    orcid: 0000-0001-9888-4809
+    institution: Usmanu Danfodiyo University
+  corresponding_authors:
+  - name: Mustapha Umar Imam
+    countries:
+    - NGA
+    orcid: 0000-0001-9888-4809
+    institution: Usmanu Danfodiyo University
+  author_count: 13
+  authors_with_african_affiliation: 11
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - nano_esi
+  acquisition:
+  - dda
+  quantification:
+  - itraq
+  separation: rplc
+  digestion_enzyme:
+  - trypsin
+  instrument_vendor: Thermo Fisher Scientific
+  instrument_model: Q Exactive HF
+  fdr_percent: 1.0
+  software:
+  - Mascot

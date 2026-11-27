@@ -1,0 +1,237 @@
+{
+ "id": "AOA000572",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "TB-IRIS: Proteomic analysis of in vitro PBMC responses to Mycobacterium tuberculosis and response modulation by dexamethasone",
+ "year": 2017,
+ "journal": "Experimental and Molecular Pathology",
+ "identifiers": {
+  "doi": "10.1016/j.yexmp.2017.02.008",
+  "pmid": "28209523",
+  "pmcid": "PMC5446321",
+  "openalex": "W2588107898"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Liam Bell",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-7791-7472",
+   "institution": "University of Cape Town"
+  },
+  "senior_author": {
+   "name": "Jonathan Michael Blackburn",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-8988-9595",
+   "institution": "University of Cape Town"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Jonathan Michael Blackburn",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-8988-9595",
+    "institution": "University of Cape Town"
+   }
+  ],
+  "author_count": 7,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "ionization": [
+    {
+     "value": "nano_esi",
+     "label": "Nano-electrospray",
+     "cv": "MS:1000398"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "dda",
+     "label": "Data-dependent acquisition (DDA)",
+     "cv": "MS:1003221"
+    }
+   ],
+   "quantification": [
+    {
+     "value": "label_free",
+     "label": "Label-free (proteomics)",
+     "cv": "MS:1001834"
+    },
+    {
+     "value": "spectral_counting",
+     "label": "Spectral counting",
+     "cv": "MS:1001836"
+    }
+   ],
+   "separation": [
+    {
+     "value": "rplc",
+     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
+    }
+   ],
+   "digestion_enzyme": [
+    {
+     "value": "trypsin",
+     "label": "Trypsin"
+    }
+   ],
+   "instrument_vendor": "Thermo Fisher Scientific",
+   "instrument_model": {
+    "value": "LTQ Orbitrap Velos",
+    "cv": "MS:1001742"
+   },
+   "polarity": [
+    {
+     "value": "positive",
+     "label": "Positive",
+     "cv": "MS:1000130"
+    }
+   ],
+   "software": [
+    "Xcalibur"
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 45,
+  "filled": 10,
+  "total": 22,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "separation": [
+   "rplc"
+  ],
+  "ionization": [
+   "nano_esi"
+  ],
+  "polarity": [
+   "positive"
+  ],
+  "acquisition": [
+   "dda"
+  ],
+  "quantification": [
+   "label_free",
+   "spectral_counting"
+  ],
+  "instrument_vendor": [
+   "Thermo Fisher Scientific"
+  ],
+  "digestion_enzyme": [
+   "trypsin"
+  ],
+  "instrument_model": [
+   "LTQ Orbitrap Velos"
+  ],
+  "software": [
+   "Xcalibur"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ]
+}

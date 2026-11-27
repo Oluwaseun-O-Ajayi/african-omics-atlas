@@ -1,0 +1,82 @@
+id: AOA000583
+schema_version: '1.3'
+status: indexed
+title: Analysis of the Differentially Expressed Proteins and Metabolic Pathways of Honeybush (Cyclopia
+  subternata) in Response to Water Deficit Stress
+year: 2023
+journal: Plants (Basel, Switzerland)
+identifiers:
+  doi: 10.3390/plants12112181
+  pmid: '37299160'
+  pmcid: PMC10255181
+  openalex: W4379055152
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mary-Jane S. Mahlare
+    countries:
+    - ZAF
+    orcid: 0000-0001-5469-5854
+    institution: Cape Peninsula University of Technology
+  senior_author:
+    name: Oluwafemi James Caleb
+    countries:
+    - ZAF
+    orcid: 0000-0002-5036-0173
+    institution: Stellenbosch University
+  corresponding_authors:
+  - name: Muinat Nike Lewu
+    countries:
+    - ZAF
+    orcid: 0000-0002-8945-8100
+    institution: Institute for Deciduous Fruit, Vines and Wine
+  - name: Francis Bayo Lewu
+    countries:
+    - ZAF
+    orcid: 0000-0001-8446-9065
+    institution: Cape Peninsula University of Technology
+  - name: Oluwafemi James Caleb
+    countries:
+    - ZAF
+    orcid: 0000-0002-5036-0173
+    institution: Stellenbosch University
+  author_count: 6
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  evidence: inferred
+  digestion_enzyme:
+  - trypsin
+  polarity: positive
+  fdr_percent: 1
+  software:
+  - Proteome Discoverer
+  - Scaffold

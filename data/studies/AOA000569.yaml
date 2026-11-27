@@ -1,0 +1,63 @@
+id: AOA000569
+schema_version: '1.3'
+status: indexed
+title: Effect of Moist Cooking Blanching on Colour, Phenolic Metabolites and Glucosinolate Content in
+  Chinese Cabbage (Brassica rapa L. subsp. chinensis)
+year: 2019
+journal: Foods
+identifiers:
+  doi: 10.3390/foods8090399
+  pmid: '31500353'
+  pmcid: PMC6770643
+  openalex: W2971749254
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Gudani Millicent Managa
+    countries:
+    - ZAF
+    orcid: 0000-0002-7002-1603
+    institution: Tshwane University of Technology
+  senior_author:
+    name: Dharini Sivakumar
+    countries:
+    - ZAF
+    orcid: 0000-0001-7645-7857
+    institution: Tshwane University of Technology
+  corresponding_authors:
+  - name: Dharini Sivakumar
+    countries:
+    - ZAF
+    orcid: 0000-0001-7645-7857
+    institution: Tshwane University of Technology
+  author_count: 4
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

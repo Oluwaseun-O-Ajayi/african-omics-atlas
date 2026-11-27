@@ -1,0 +1,74 @@
+id: AOA000568
+schema_version: '1.3'
+status: indexed
+title: Research of Pesticide Metabolites in Human Brain Tumor Tissues by Chemometrics-Based Gas Chromatography-Mass
+  Spectrometry Analysis for a Hypothetical Correlation between Pesticide Exposure and Risk Factor of Central
+  Nervous System Tumors
+year: 2023
+journal: ACS omega
+identifiers:
+  doi: 10.1021/acsomega.3c04592
+  pmid: '37599976'
+  pmcid: PMC10433342
+  openalex: W4385549323
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - TUN
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Kaouthar Louati
+    countries:
+    - TUN
+    orcid: 0000-0001-5085-4766
+    institution: University of Monastir
+  senior_author:
+    name: Fathi Safta
+    countries:
+    - TUN
+    orcid: 0000-0002-0765-8839
+    institution: University of Monastir
+  corresponding_authors:
+  - name: Kaouthar Louati
+    countries:
+    - TUN
+    orcid: 0000-0001-5085-4766
+    institution: University of Monastir
+  author_count: 16
+  authors_with_african_affiliation: 15
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred
+  ionization:
+  - ei
+  instrument_vendor: Thermo Fisher Scientific
+  instrument_model: TRITON
+  software:
+  - SIMCA
