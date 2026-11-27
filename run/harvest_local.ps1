@@ -13,6 +13,7 @@ $year = (Get-Date).Year
 if ($Mode -eq "weekly") { python scripts/run_pipeline.py harvest --from ($year - 1) --to $year --refresh }
 else { python scripts/run_pipeline.py harvest --from 1900 --to $year }
 python scripts/run_pipeline.py enrich
+python scripts/run_pipeline.py link
 python scripts/run_pipeline.py score
 python scripts/run_pipeline.py export --size 200
 python scripts/run_pipeline.py status

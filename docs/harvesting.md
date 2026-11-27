@@ -19,6 +19,8 @@ Search terms cover English, French and Portuguese (for example *métabolomique*,
 
 Indexing coverage before about 1990 is thinner in every bibliographic database, and some early articles have no abstract online. Those studies enter through author deposits, curator additions and the correction form, which accept any year.
 
+**Linking datasets to articles.** Datasets from ProteomeXchange, ENA/SRA and the other repositories name no authors, so they are not indexed on their own. `python scripts/run_pipeline.py link` searches Europe PMC for each dataset's accession. When exactly one peer-reviewed article cites it, the article becomes a candidate with its authors and affiliations, and carries the dataset: the auto-indexer then records the deposit (data custody) and, for ENA/SRA, the sequencing location (measurement), both marked as inferred until a curator confirms them. When several articles cite the accession, they are listed on the dataset for a person to choose. Datasets with no citing article are checked again after six months. The local harvest scripts and the GitHub harvest run this step before scoring.
+
 To search only some sources, name them: `python scripts/run_pipeline.py harvest --sources proteomexchange,ena`.
 
 ## Known limits
