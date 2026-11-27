@@ -1,0 +1,70 @@
+id: AOA000548
+schema_version: '1.3'
+status: indexed
+title: Metabolites Profiling and In Vitro Biological Characterization of Different Fractions of Cliona
+  sp. Marine Sponge from the Red Sea Egypt
+year: 2023
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules28041643
+  pmid: '36838631'
+  pmcid: PMC9966995
+  openalex: W4319764594
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: microbe
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Wafaa H. B. Hassan
+    countries:
+    - EGY
+    orcid: 0000-0002-2564-4625
+    institution: Zagazig University
+  senior_author:
+    name: Sahar Abdelaziz
+    countries:
+    - EGY
+    orcid: 0000-0001-9475-6121
+    institution: Zagazig University
+  corresponding_authors:
+  - name: Wael Mostafa Abdel-Mageed
+    countries:
+    - SAU
+    - EGY
+    orcid: 0000-0002-8130-684X
+    institution: King Saud University
+  - name: Sahar Abdelaziz
+    countries:
+    - EGY
+    orcid: 0000-0001-9475-6121
+    institution: Zagazig University
+  author_count: 7
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

@@ -1,7 +1,7 @@
 {
  "generated": "2026-11-27",
  "schema": "urn:african-omics-atlas:schema:study:1.3",
- "count": 540,
+ "count": 555,
  "records": [
   {
    "id": "AOA000001",
@@ -662,7 +662,7 @@
   {
    "id": "AOA000083",
    "status": "indexed",
-   "title": "The LC-QTOF-MS/MS analysis data of detected metabolites from the crude extract of <i>Datura stramonium</i> leaves",
+   "title": "The LC-QTOF-MS/MS analysis data of detected metabolites from the crude extract of Datura stramonium leaves",
    "year": 2019,
    "doi": "10.1016/j.dib.2019.104094",
    "url": "records/AOA000083.json"
@@ -678,7 +678,7 @@
   {
    "id": "AOA000085",
    "status": "indexed",
-   "title": "GC-HRTOF-MS dataset of metabolites extracted from sorghum and <i>ting</i> (a fermented product) produced using two strains of <i>Lactobacillus fermentum</i> (singly and in combination)",
+   "title": "GC-HRTOF-MS dataset of metabolites extracted from sorghum and ting (a fermented product) produced using two strains of Lactobacillus fermentum (singly and in combination)",
    "year": 2021,
    "doi": "10.1016/j.dib.2021.107102",
    "url": "records/AOA000085.json"
@@ -686,7 +686,7 @@
   {
    "id": "AOA000086",
    "status": "indexed",
-   "title": "Dataset of metabolites extracted from African walnut (<i>Tetracarpidium conophorum</i>) using two different solvents",
+   "title": "Dataset of metabolites extracted from African walnut (Tetracarpidium conophorum) using two different solvents",
    "year": 2023,
    "doi": "10.1016/j.dib.2023.108930",
    "url": "records/AOA000086.json"
@@ -3822,7 +3822,7 @@
   {
    "id": "AOA000478",
    "status": "indexed",
-   "title": "Anticancer activity and metabolite profiling data of <i>Penicillium janthinellum</i> KTMT5",
+   "title": "Anticancer activity and metabolite profiling data of Penicillium janthinellum KTMT5",
    "year": 2020,
    "doi": "10.1016/j.dib.2019.104959",
    "url": "records/AOA000478.json"
@@ -3830,7 +3830,7 @@
   {
    "id": "AOA000479",
    "status": "indexed",
-   "title": "Influence of Geographical Location on the Metabolic Production of Giant Barrel Sponges (&lt;i&gt;Xestospongia&lt;/i&gt; spp.) Revealed by Metabolomics Tools",
+   "title": "Influence of Geographical Location on the Metabolic Production of Giant Barrel Sponges (<i>Xestospongia</i> spp.) Revealed by Metabolomics Tools",
    "year": 2020,
    "doi": "10.1021/acsomega.0c01151",
    "url": "records/AOA000479.json"
@@ -3838,7 +3838,7 @@
   {
    "id": "AOA000480",
    "status": "indexed",
-   "title": "Sponge-associated sp<i>.</i> RM66 metabolome induction with N-acetylglucosamine: Antibacterial, antifungal and anti-trypanosomal activities",
+   "title": "Sponge-associated sp. RM66 metabolome induction with N-acetylglucosamine: Antibacterial, antifungal and anti-trypanosomal activities",
    "year": 2021,
    "doi": "10.1016/j.sjbs.2021.04.082",
    "url": "records/AOA000480.json"
@@ -3854,7 +3854,7 @@
   {
    "id": "AOA000482",
    "status": "indexed",
-   "title": "Non-targeted metabolomics of cooked cowpea <i>(Vigna unguiculata)</i> and pigeon pea <i>(Cajanus cajan)</i> from Ghana using two distinct and complementary analytical platforms",
+   "title": "Non-targeted metabolomics of cooked cowpea (Vigna unguiculata) and pigeon pea (Cajanus cajan) from Ghana using two distinct and complementary analytical platforms",
    "year": 2022,
    "doi": "10.1016/j.fochms.2022.100087",
    "url": "records/AOA000482.json"
@@ -3878,7 +3878,7 @@
   {
    "id": "AOA000485",
    "status": "indexed",
-   "title": "Metabolic Profile of Senegalese Sole (&lt;i&gt;Solea senegalensis&lt;/i&gt;) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture",
+   "title": "Metabolic Profile of Senegalese Sole (<i>Solea senegalensis</i>) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture",
    "year": 2025,
    "doi": "10.3390/molecules30122518",
    "url": "records/AOA000485.json"
@@ -3918,7 +3918,7 @@
   {
    "id": "AOA000490",
    "status": "indexed",
-   "title": "Dataset on the differential metabolite composition of ripe and green fruit coats of &lt;i&gt;Solanum mauritianum&lt;/i&gt;",
+   "title": "Dataset on the differential metabolite composition of ripe and green fruit coats of <i>Solanum mauritianum</i>",
    "year": 2026,
    "doi": "10.1016/j.dib.2026.112829",
    "url": "records/AOA000490.json"
@@ -4318,10 +4318,130 @@
   {
    "id": "AOA000540",
    "status": "indexed",
-   "title": "<i>Turbina oblongata</i> Protects Against Oxidative Cardiotoxicity by Suppressing Lipid Dysmetabolism and Modulating Cardiometabolic Activities Linked to Cardiac Dysfunctions",
+   "title": "Turbina oblongata Protects Against Oxidative Cardiotoxicity by Suppressing Lipid Dysmetabolism and Modulating Cardiometabolic Activities Linked to Cardiac Dysfunctions",
    "year": 2021,
    "doi": "10.3389/fphar.2021.610835",
    "url": "records/AOA000540.json"
+  },
+  {
+   "id": "AOA000541",
+   "status": "indexed",
+   "title": "Valorization potential of Egyptian mango kernel waste product as analyzed via GC/MS metabolites profiling from different cultivars and geographical origins",
+   "year": 2024,
+   "doi": "10.1038/s41598-024-53379-4",
+   "url": "records/AOA000541.json"
+  },
+  {
+   "id": "AOA000542",
+   "status": "indexed",
+   "title": "Headspace aroma and secondary metabolites profiling in 3 Pelargonium taxa using a multiplex approach of SPME ‐ GC / MS and high resolution ‐ UPLC / MS / MS coupled to chemometrics",
+   "year": 2024,
+   "doi": "10.1002/jsfa.13892",
+   "url": "records/AOA000542.json"
+  },
+  {
+   "id": "AOA000543",
+   "status": "indexed",
+   "title": "Metabolite‐Profiling and DNA‐Fingerprinting of Some Selected Species of Family Zygophyllaceae With Assessment of Their Bioactive Potential",
+   "year": 2025,
+   "doi": "10.1002/cbdv.202402695",
+   "url": "records/AOA000543.json"
+  },
+  {
+   "id": "AOA000544",
+   "status": "indexed",
+   "title": "Genotype × Environment Shapes Fig Seed Oil Metabolic Fingerprinting",
+   "year": 2026,
+   "doi": "10.3390/metabo16020127",
+   "url": "records/AOA000544.json"
+  },
+  {
+   "id": "AOA000545",
+   "status": "indexed",
+   "title": "Antimicrobial Metabolites Profile and Inhibitory Activity of Streptomyces xinghaiensis-OY62 Isolated from Soil against Indicator Strains",
+   "year": 2018,
+   "doi": "10.9734/sajrm/2018/v1i3785",
+   "url": "records/AOA000545.json"
+  },
+  {
+   "id": "AOA000546",
+   "status": "indexed",
+   "title": "Molecular Identification, Metabolites profiling, Anti-breast cancer, Anti-colorectal cancer, and antioxidant potentials of Streptomyces zaomyceticus AA1 isolated from a remote bat cave in Egypt",
+   "year": 2020,
+   "doi": "10.5958/0974-360x.2020.00545.4",
+   "url": "records/AOA000546.json"
+  },
+  {
+   "id": "AOA000547",
+   "status": "indexed",
+   "title": "Secondary metabolites profiling of Vernonia amygdalina Del. in response to copper-induced abiotic stress",
+   "year": 2021,
+   "doi": "10.4102/jomped.v5i1.91",
+   "url": "records/AOA000547.json"
+  },
+  {
+   "id": "AOA000548",
+   "status": "indexed",
+   "title": "Metabolites Profiling and In Vitro Biological Characterization of Different Fractions of Cliona sp. Marine Sponge from the Red Sea Egypt",
+   "year": 2023,
+   "doi": "10.3390/molecules28041643",
+   "url": "records/AOA000548.json"
+  },
+  {
+   "id": "AOA000549",
+   "status": "indexed",
+   "title": "Botanical, genetic and secondary metabolites profiling of Citrus reshni hort. ex Tanaka (Cleopatra mandarin) family Rutaceae cultivated in Egypt",
+   "year": 2023,
+   "doi": "10.54634/2090-9101.1037",
+   "url": "records/AOA000549.json"
+  },
+  {
+   "id": "AOA000550",
+   "status": "indexed",
+   "title": "Antibacterial Potential of Endophytic Fungi from Xylopia aethiopica and Metabolites Profiling of Penicillium sp. XAFac2 and Aspergillus sp. XAFac4 by GC-MS",
+   "year": 2023,
+   "doi": "10.26538/tjnpr/v7i7.37",
+   "url": "records/AOA000550.json"
+  },
+  {
+   "id": "AOA000551",
+   "status": "indexed",
+   "title": "SECONDARY METABOLITES PROFILING USING LC-MS AND ANTIOXIDANT ACTIVITY OF ETHANOL EXTRACTS OF THE LEAVES Crassocephalum crepioides",
+   "year": 2023,
+   "doi": "10.33003/fjs-2023-0703-1869",
+   "url": "records/AOA000551.json"
+  },
+  {
+   "id": "AOA000552",
+   "status": "indexed",
+   "title": "METABOLITES PROFILING AND THE ANTIBACTERIAL ACTIVITY OF ETHANOL LEAF EXTRACT OF JATROPHA CURCA",
+   "year": 2025,
+   "doi": "10.33003/fjs-2025-09(ahbsi)-3497",
+   "url": "records/AOA000552.json"
+  },
+  {
+   "id": "AOA000553",
+   "status": "indexed",
+   "title": "Metabolites profiling of Mimusops caffra leaf via multiplex GC-MS and UPLC-MS/MS approaches in relation to its antioxidant and anti-inflammatory activities",
+   "year": 2025,
+   "doi": "10.1038/s41598-025-97161-6",
+   "url": "records/AOA000553.json"
+  },
+  {
+   "id": "AOA000554",
+   "status": "indexed",
+   "title": "Comparative Metabolite Fingerprinting of Four Different Cinnamon Species Analyzed via UPLC-MS and GC-MS and Chemometric Tools",
+   "year": 2022,
+   "doi": "10.3390/molecules27092935",
+   "url": "records/AOA000554.json"
+  },
+  {
+   "id": "AOA000555",
+   "status": "indexed",
+   "title": "Neuroprotective potential of Erigeron bonariensis ethanolic extract against ovariectomized/D-galactose-induced memory impairments in female rats in relation to its metabolite fingerprint as revealed using UPLC/MS",
+   "year": 2024,
+   "doi": "10.1007/s10787-023-01418-3",
+   "url": "records/AOA000555.json"
   }
  ]
 }

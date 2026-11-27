@@ -1,0 +1,149 @@
+{
+ "id": "AOA000555",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Neuroprotective potential of Erigeron bonariensis ethanolic extract against ovariectomized/D-galactose-induced memory impairments in female rats in relation to its metabolite fingerprint as revealed using UPLC/MS",
+ "year": 2024,
+ "journal": "Inflammopharmacology",
+ "identifiers": {
+  "doi": "10.1007/s10787-023-01418-3",
+  "pmid": "38294617",
+  "pmcid": "PMC11006746",
+  "openalex": "W4391394566"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Weam W. Ibrahim",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-4713-0318",
+   "institution": "Cairo University"
+  },
+  "senior_author": {
+   "name": "Sherif Mahmoud Afifi",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "University of Sadat City"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Noha F. Abdelkader",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0001-7026-283X",
+    "institution": "Cairo University"
+   },
+   {
+    "name": "Abdelsamed I. Elshamy",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0003-3302-3623",
+    "institution": "National Research Centre"
+   }
+  ],
+  "author_count": 9,
+  "authors_with_african_affiliation": 9,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Sadat City",
+   "ror": "https://ror.org/05p2q6194",
+   "ror_name": "University of Sadat City",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

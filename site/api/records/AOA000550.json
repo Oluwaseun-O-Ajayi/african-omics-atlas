@@ -1,0 +1,122 @@
+{
+ "id": "AOA000550",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Antibacterial Potential of Endophytic Fungi from Xylopia aethiopica and Metabolites Profiling of Penicillium sp. XAFac2 and Aspergillus sp. XAFac4 by GC-MS",
+ "year": 2023,
+ "journal": "Tropical Journal of Natural Product Research",
+ "identifiers": {
+  "doi": "10.26538/tjnpr/v7i7.37",
+  "openalex": "W4385493257"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Chijioke Emmanuel Ezeobiora",
+   "countries": [
+    "NGA"
+   ],
+   "orcid": "0000-0002-3486-3870",
+   "institution": "University of Lagos"
+  },
+  "senior_author": {
+   "name": "Udoma E. Mendie",
+   "countries": [
+    "NGA"
+   ],
+   "orcid": "0000-0001-9565-3853",
+   "institution": "University of Lagos"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Chijioke Emmanuel Ezeobiora",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0002-3486-3870",
+    "institution": "University of Lagos"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Lagos"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Lagos"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Lagos"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "NGA"
+ ],
+ "assays": []
+}

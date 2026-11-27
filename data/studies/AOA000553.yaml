@@ -1,0 +1,62 @@
+id: AOA000553
+schema_version: '1.3'
+status: indexed
+title: Metabolites profiling of Mimusops caffra leaf via multiplex GC-MS and UPLC-MS/MS approaches in
+  relation to its antioxidant and anti-inflammatory activities
+year: 2025
+journal: Scientific Reports
+identifiers:
+  doi: 10.1038/s41598-025-97161-6
+  pmid: '40301498'
+  pmcid: PMC12041594
+  openalex: W4409905807
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Mostafa H. Baky
+    countries:
+    - EGY
+    orcid: 0000-0002-8597-7974
+    institution: Egyptian Russian University
+  senior_author:
+    name: Safwat A. Ahmed
+    countries:
+    - EGY
+    orcid: 0000-0002-8753-6400
+    institution: Suez Canal University
+  corresponding_authors:
+  - name: Mostafa H. Baky
+    countries:
+    - EGY
+    orcid: 0000-0002-8597-7974
+    institution: Egyptian Russian University
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

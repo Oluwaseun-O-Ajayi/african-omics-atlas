@@ -1,0 +1,134 @@
+{
+ "id": "AOA000546",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Molecular Identification, Metabolites profiling, Anti-breast cancer, Anti-colorectal cancer, and antioxidant potentials of Streptomyces zaomyceticus AA1 isolated from a remote bat cave in Egypt",
+ "year": 2020,
+ "journal": "Research Journal of Pharmacy and Technology",
+ "identifiers": {
+  "doi": "10.5958/0974-360x.2020.00545.4",
+  "openalex": "W3046034783"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Waill A. Elkhateeb",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-3303-4245",
+   "institution": "National Research Centre"
+  },
+  "senior_author": {
+   "name": "Ghoson Mosbah Daba",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0002-0908-6811",
+   "institution": "National Research Centre"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Ghoson Mosbah Daba",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-0908-6811",
+    "institution": "National Research Centre"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

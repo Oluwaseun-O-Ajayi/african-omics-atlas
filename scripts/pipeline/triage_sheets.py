@@ -10,6 +10,7 @@ Excel, LibreOffice or Google Sheets. Importing a sheet mints AOA IDs for include
 from __future__ import annotations
 
 import csv
+import re
 import json
 import datetime as dt
 import sys
@@ -296,6 +297,7 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
     """
     sys.path.insert(0, str(lib.ROOT / "scripts"))
     from triage import candidate_to_record
+    import harvest_openalex as oa
     africa = lib.african_iso3()
     terms = lib.load_terms()
     ctx_countries = lib.load_countries()
@@ -315,6 +317,8 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         if not (c.get("doi") and c.get("year") and c.get("first_author") and c.get("senior_author")):
             continue
         omics = [o for o in g.get("omics_types") or [] if o in terms["omics_types"]]
+        if not omics:  # guesses are stored at harvest time; re-read the title with the current patterns
+            omics = [k for k, pat in oa.OMICS_PATTERNS.items() if k in terms["omics_types"] and re.search(pat, c.get("title") or "", re.I)]
         platforms = [p for p in g.get("platforms") or [] if p in terms["platforms"]]
         organism = g.get("organism_group")
         if not omics or not platforms or organism not in terms["organism_groups"]:

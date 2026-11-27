@@ -44,7 +44,8 @@ OMICS_PATTERNS = {
     "lipidomics": r"lipidom|lipoprotein subclass|liposcale",
     "peptidomics": r"peptidom",
     "proteomics": r"proteom",
-    "metabolomics": r"metabolom|metabolite profil|metabolic profil|metabonom",
+    # [\s\W]* also takes the non-ASCII hyphens some publishers use (Metabolite‐Profiling).
+    "metabolomics": r"metabolom|metabonom|metabolites?[\s\W_]*(?:profil|fingerprint)|metabolic[\s\W_]*(?:profil|fingerprint)|untargeted metabolite",
     "metallomics": r"metallom|ionom",
 }
 PLATFORM_PATTERNS = {

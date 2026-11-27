@@ -1,0 +1,107 @@
+{
+ "id": "AOA000554",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Comparative Metabolite Fingerprinting of Four Different Cinnamon Species Analyzed via UPLC-MS and GC-MS and Chemometric Tools",
+ "year": 2022,
+ "journal": "Molecules (Basel, Switzerland)",
+ "identifiers": {
+  "doi": "10.3390/molecules27092935",
+  "pmid": "35566284",
+  "pmcid": "PMC9104325"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS",
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Farag MA",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "Pharmacognosy Department"
+  },
+  "senior_author": {
+   "name": "Afifi SM",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "Pharmacognosy Department"
+  },
+  "corresponding_authors": [],
+  "author_count": 6,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 0,
+  "filled": 0,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Pharmacognosy Department"
+  },
+  {
+   "role": "senior_author",
+   "name": "Pharmacognosy Department"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}
