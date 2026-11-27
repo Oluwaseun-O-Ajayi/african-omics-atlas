@@ -516,3 +516,4 @@ AOA000503,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000504,1,lipidomics,LC-MS,,,,,,both_separate,,,,,,,inferred
 AOA000506,1,metabolomics,GC-MS,,,,,,,,,,,,MetaboAnalyst,inferred
 AOA000507,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
+AOA000509,1,metagenomics,sequencing,Oxford Nanopore Technologies,MinION,,,,,,,,,,,inferred

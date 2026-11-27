@@ -12,6 +12,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 - **Discoverability:** schema.org DataCatalog and Dataset markup for the Atlas as a whole; main pages and guides in the sitemap; re3data, FAIRsharing and Search Console in the launch steps.
 - **Governance:** scientific advisory board terms of reference and invitation template; draft contributor terms for counsel; data-protection basis (Nigeria Data Protection Act 2023) in the privacy notice.
 - **Scope:** established laboratory strains, colonies and cell lines kept outside Africa are out of scope unless another African condition holds (exclusion code R7). Auto-indexing now also considers candidates already written to triage sheets.
+- **Dataset linking:** `run_pipeline.py link` ties repository datasets to the articles that cite them (Europe PMC); auto-indexed records then carry the data deposit and, for ENA/SRA, the sequencing location, marked as inferred.
+- **Linking speed:** a short search first and the full article record only when one article matches; 30-second timeout with three tries, so a slow answer is skipped and retried next run; progress every 50 datasets.
 - **New sources:** ProteomeXchange (all member repositories) and ENA (with NCBI SRA and DDBJ), both in the harvest check; a search that fails is not marked done, so the next run repeats it. Empty responses from a service no longer stop the harvest.
 - **Accuracy scoring** refuses an unfilled sheet instead of saving an empty result.
 - **Tests:** run on a fixed copy of the six seed records, so they pass however large the catalog grows, and skip the candidate database, so they take seconds.

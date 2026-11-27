@@ -71,6 +71,7 @@ jobs:
           if [ -z "$TO" ]; then TO=$Y; fi
           python scripts/run_pipeline.py harvest --from "$FROM" --to "$TO" $EXTRA
       - run: python scripts/run_pipeline.py enrich
+      - run: python scripts/run_pipeline.py link --max 1000 || echo "Dataset linking incomplete; it continues on the next run."
       - run: python scripts/run_pipeline.py score
 
   index:

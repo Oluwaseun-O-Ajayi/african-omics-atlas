@@ -25,6 +25,7 @@ fi
 
 # 4. Enrich, score, export sheets, and show where things stand
 python scripts/run_pipeline.py enrich
+python scripts/run_pipeline.py link
 python scripts/run_pipeline.py score
 python scripts/run_pipeline.py export --size 200
 python scripts/run_pipeline.py status
