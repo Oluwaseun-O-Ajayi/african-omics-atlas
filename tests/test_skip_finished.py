@@ -1,5 +1,4 @@
 """A resumed harvest must skip finished searches before fetching anything."""
-import sqlite3
 
 from pipeline import sources as S
 from pipeline import terms as T

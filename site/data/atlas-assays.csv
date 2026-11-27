@@ -517,3 +517,28 @@ AOA000504,1,lipidomics,LC-MS,,,,,,both_separate,,,,,,,inferred
 AOA000506,1,metabolomics,GC-MS,,,,,,,,,,,,MetaboAnalyst,inferred
 AOA000507,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000509,1,metagenomics,sequencing,Oxford Nanopore Technologies,MinION,,,,,,,,,,,inferred
+AOA000513,1,proteomics,LC-MS,,,,rplc,,,,,dda,label_free,,MaxQuant;Perseus,inferred
+AOA000515,1,metabolomics,LC-MS,Waters,LCT Premier,MS:1003506,rplc,esi,both_separate,,,,,,MetaboAnalyst,inferred
+AOA000515,2,metabolomics,NMR,Waters,LCT Premier,MS:1003506,,,,,,,,,MetaboAnalyst,inferred
+AOA000516,1,proteomics,LC-MS,,,,,,,,,dda;dia,,,Skyline;Perseus,inferred
+AOA000518,1,metabolomics,GC-MS,,,,gc,,,,,,,,,inferred
+AOA000519,1,metabolomics,LC-MS,Waters,Synapt G2 HDMS,MS:1001777,rplc,,both_separate,,,,,,MZmine;Xcalibur,inferred
+AOA000522,1,metabolomics,LC-MS,SCIEX,API 4000,MS:1000147,rplc,,,,,srm_mrm,,,,inferred
+AOA000522,2,metabolomics,DI-MS,SCIEX,API 4000,MS:1000147,rplc,,,,,srm_mrm,,,,inferred
+AOA000523,1,metabolomics,LC-MS,,,,,esi,both_separate,,,,,,,inferred
+AOA000526,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
+AOA000528,1,metabolomics,NMR,,,,,,,,,,,,TopSpin,inferred
+AOA000529,1,proteomics,LC-MS,Bruker Daltonics,timsTOF Pro,MS:1003005,rplc,,positive,,,dda;dia,,,,inferred
+AOA000530,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000531,1,metabolomics,LC-MS,,,,,esi,,,,,,,GNPS,inferred
+AOA000532,1,proteomics,LC-MS,Bruker Daltonics,timsTOF HT,MS:1003404,,,positive,,,dia,label_free,,Spectronaut,inferred
+AOA000532,2,proteomics,IM-MS,Bruker Daltonics,timsTOF HT,MS:1003404,,,positive,,,dia,label_free,,Spectronaut,inferred
+AOA000533,1,proteomics,LC-MS,SCIEX,TripleTOF 5600,MS:1000932,hilic,,,,,dia,,,Spectronaut,inferred
+AOA000534,1,metabolomics,LC-MS,,,,,esi,positive,,,,,,MetaboAnalyst,inferred
+AOA000535,1,metabolomics,LC-MS,,,,rplc,esi,both_separate,,,,,,MZmine;MetaboAnalyst,inferred
+AOA000536,1,metabolomics,LC-MS,,,,rplc,esi,both_separate,,,,,,MZmine;GNPS;SIRIUS,inferred
+AOA000536,2,metabolomics,NMR,,,,,,,,,,,,MZmine;GNPS;SIRIUS,inferred
+AOA000538,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000539,1,proteomics,LC-MS,Bruker Daltonics,timsTOF HT,MS:1003404,rplc,,,,,dia,label_free,,Spectronaut,inferred
+AOA000539,2,proteomics,IM-MS,Bruker Daltonics,timsTOF HT,MS:1003404,rplc,,,,,dia,label_free,,Spectronaut,inferred
+AOA000540,1,metabolomics,GC-MS,Thermo Fisher Scientific,TRITON,MS:1000198,gc,ei,,,,,,,MetaboAnalyst,inferred

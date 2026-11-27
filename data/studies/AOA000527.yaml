@@ -1,0 +1,67 @@
+id: AOA000527
+schema_version: '1.3'
+status: indexed
+title: Diet changes due to urbanization in South Africa are linked to microbiome and metabolome signatures
+  of Westernization and colorectal cancer
+year: 2024
+journal: Nature Communications
+identifiers:
+  doi: 10.1038/s41467-024-46265-0
+  pmid: '38643180'
+  pmcid: PMC11032404
+  openalex: W4394987432
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+- LC-MS
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Matsepo C. Ramaboli
+    countries:
+    - ZAF
+    orcid: 0000-0002-5295-5277
+    institution: Stellenbosch University
+  senior_author:
+    name: Stephen J. O’Keefe
+    countries:
+    - ZAF
+    - USA
+    orcid: 0000-0003-4422-3145
+    institution: University of Pittsburgh
+  corresponding_authors:
+  - name: Stephen J. O’Keefe
+    countries:
+    - ZAF
+    - USA
+    orcid: 0000-0003-4422-3145
+    institution: University of Pittsburgh
+  author_count: 27
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

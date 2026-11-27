@@ -1,0 +1,65 @@
+id: AOA000526
+schema_version: '1.3'
+status: indexed
+title: DNA barcoding, micromorphology and metabolic traits of selected Ficus L. (Moraceae) species from
+  Egypt
+year: 2024
+journal: BMC Plant Biology
+identifiers:
+  doi: 10.1186/s12870-024-05683-4
+  pmid: '39538137'
+  pmcid: PMC11559249
+  openalex: W4404302939
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Marwa M. El-Demerdash
+    countries:
+    - EGY
+    institution: Zagazig University
+  senior_author:
+    name: Heba H Elsehely
+    countries:
+    - EGY
+    institution: Tanta University
+  corresponding_authors:
+  - name: Ashraf S. A. El‐Sayed
+    countries:
+    - EGY
+    orcid: 0000-0002-2261-333X
+    institution: Zagazig University
+  author_count: 5
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  evidence: inferred

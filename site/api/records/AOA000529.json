@@ -1,0 +1,276 @@
+{
+ "id": "AOA000529",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Malaria exposure remodels the plasma proteome of Ghanaian children",
+ "year": 2025,
+ "journal": "BMC Infectious Diseases",
+ "identifiers": {
+  "doi": "10.1186/s12879-025-10495-4",
+  "pmid": "39901099",
+  "pmcid": "PMC11789395",
+  "openalex": "W4407113020"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "GHA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Aisha M. Mohammed",
+   "countries": [
+    "GHA"
+   ],
+   "institution": "University of Ghana"
+  },
+  "senior_author": {
+   "name": "Yaw Bediako",
+   "countries": [
+    "GHA"
+   ],
+   "orcid": "0000-0001-9786-7564",
+   "institution": "University of Ghana"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Danielle L. Swaney",
+    "countries": [
+     "USA"
+    ],
+    "orcid": "0000-0001-6119-6084",
+    "institution": "Gladstone Institutes"
+   },
+   {
+    "name": "Gordon A. Awandare",
+    "countries": [
+     "GHA"
+    ],
+    "orcid": "0000-0002-8793-3641",
+    "institution": "University of Ghana"
+   },
+   {
+    "name": "Nevan J. Krogan",
+    "countries": [
+     "USA"
+    ],
+    "orcid": "0000-0003-4902-337X",
+    "institution": "Gladstone Institutes"
+   },
+   {
+    "name": "Mehdi Bouhaddou",
+    "countries": [
+     "USA"
+    ],
+    "orcid": "0000-0002-9526-1427",
+    "institution": "University of California, Los Angeles"
+   },
+   {
+    "name": "Yaw Bediako",
+    "countries": [
+     "GHA"
+    ],
+    "orcid": "0000-0001-9786-7564",
+    "institution": "University of Ghana"
+   }
+  ],
+  "author_count": 12,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "public_repository",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD060218"
+   }
+  ],
+  "evidence": "inferred",
+  "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "acquisition": [
+    {
+     "value": "dda",
+     "label": "Data-dependent acquisition (DDA)",
+     "cv": "MS:1003221"
+    },
+    {
+     "value": "dia",
+     "label": "Data-independent acquisition (DIA, SWATH, MSE)",
+     "cv": "MS:1003215"
+    }
+   ],
+   "separation": [
+    {
+     "value": "rplc",
+     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
+    }
+   ],
+   "digestion_enzyme": [
+    {
+     "value": "trypsin",
+     "label": "Trypsin"
+    },
+    {
+     "value": "lys_c",
+     "label": "Lys-C"
+    }
+   ],
+   "instrument_vendor": "Bruker Daltonics",
+   "instrument_model": {
+    "value": "timsTOF Pro",
+    "cv": "MS:1003005"
+   },
+   "polarity": [
+    {
+     "value": "positive",
+     "label": "Positive",
+     "cv": "MS:1000130"
+    }
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 36,
+  "filled": 8,
+  "total": 22,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Ion source",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ],
+  "separation": [
+   "rplc"
+  ],
+  "polarity": [
+   "positive"
+  ],
+  "acquisition": [
+   "dda",
+   "dia"
+  ],
+  "instrument_vendor": [
+   "Bruker Daltonics"
+  ],
+  "digestion_enzyme": [
+   "lys_c",
+   "trypsin"
+  ],
+  "instrument_model": [
+   "timsTOF Pro"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Ghana",
+   "ror": "https://ror.org/01r22mr83",
+   "ror_name": "University of Ghana",
+   "ror_country": "GH",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Ghana",
+   "ror": "https://ror.org/01r22mr83",
+   "ror_name": "University of Ghana",
+   "ror_country": "GH",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Gladstone Institutes"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Ghana",
+   "ror": "https://ror.org/01r22mr83",
+   "ror_name": "University of Ghana",
+   "ror_country": "GH",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Gladstone Institutes"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of California, Los Angeles"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Ghana",
+   "ror": "https://ror.org/01r22mr83",
+   "ror_name": "University of Ghana",
+   "ror_country": "GH",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "abroad",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "GHA"
+ ]
+}

@@ -1,0 +1,85 @@
+id: AOA000522
+schema_version: '1.3'
+status: indexed
+title: Serum Metabolome Signatures Characterizing Co-Infection of Plasmodium falciparum and HBV in Pregnant
+  Women
+year: 2023
+journal: Diseases
+identifiers:
+  doi: 10.3390/diseases11030094
+  pmid: '37489446'
+  pmcid: PMC10366841
+  openalex: W4383226763
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- DI-MS
+organism_group: human
+sample_origin:
+  countries:
+  - GHA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Gloria Asantewaa
+    countries:
+    - GHA
+    orcid: 0000-0002-1420-4448
+    institution: University of Ghana
+  senior_author:
+    name: Gideon Kofi Helegbe
+    countries:
+    - GHA
+    orcid: 0000-0003-1468-301X
+    institution: University of Ghana
+  corresponding_authors:
+  - name: Gideon Kofi Helegbe
+    countries:
+    - GHA
+    orcid: 0000-0003-1468-301X
+    institution: University of Ghana
+  author_count: 7
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  acquisition:
+  - srm_mrm
+  separation: rplc
+  qc:
+  - internal_standards
+  instrument_vendor: SCIEX
+  instrument_model: API 4000
+- omics_type: metabolomics
+  platform: DI-MS
+  evidence: inferred
+  acquisition:
+  - srm_mrm
+  separation: rplc
+  qc:
+  - internal_standards
+  instrument_vendor: SCIEX
+  instrument_model: API 4000

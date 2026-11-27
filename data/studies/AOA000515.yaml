@@ -1,0 +1,83 @@
+id: AOA000515
+schema_version: '1.3'
+status: indexed
+title: Unravelling the Antibacterial Activity of Terminalia sericea Root Bark through a Metabolomic Approach
+year: 2020
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules25163683
+  pmid: '32823484'
+  pmcid: PMC7464275
+  openalex: W3048636843
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- NMR
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Chinedu P. Anokwuru
+    countries:
+    - ZAF
+    orcid: 0000-0003-2459-6075
+    institution: Tshwane University of Technology
+  senior_author:
+    name: Sandra Combrinck
+    countries:
+    - ZAF
+    orcid: 0000-0002-4765-7435
+    institution: Tshwane University of Technology
+  corresponding_authors:
+  - name: Sandra Combrinck
+    countries:
+    - ZAF
+    orcid: 0000-0002-4765-7435
+    institution: Tshwane University of Technology
+  author_count: 7
+  authors_with_african_affiliation: 6
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+  separation: rplc
+  instrument_vendor: Waters
+  instrument_model: LCT Premier
+  polarity: both_separate
+  software:
+  - MetaboAnalyst
+- omics_type: metabolomics
+  platform: NMR
+  evidence: inferred
+  instrument_vendor: Waters
+  instrument_model: LCT Premier
+  nmr_field_mhz: 400
+  software:
+  - MetaboAnalyst

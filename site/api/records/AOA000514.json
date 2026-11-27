@@ -1,0 +1,124 @@
+{
+ "id": "AOA000514",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Untargeted analysis of the airway proteomes of children with respiratory infections using mass spectrometry based proteomics",
+ "year": 2018,
+ "journal": "Scientific Reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-018-32072-3",
+  "pmid": "30217988",
+  "pmcid": "PMC6138648",
+  "openalex": "W2890477283"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "KEN"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Charles Sande",
+   "countries": [
+    "KEN"
+   ],
+   "orcid": "0000-0002-8364-6063",
+   "institution": "Kenya Medical Research Institute"
+  },
+  "senior_author": {
+   "name": "James M. Njunge",
+   "countries": [
+    "KEN"
+   ],
+   "orcid": "0000-0002-8524-9133",
+   "institution": "Kenya Medical Research Institute"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Charles Sande",
+    "countries": [
+     "KEN"
+    ],
+    "orcid": "0000-0002-8364-6063",
+    "institution": "Kenya Medical Research Institute"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Kenya Medical Research Institute"
+  },
+  {
+   "role": "senior_author",
+   "name": "Kenya Medical Research Institute"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Kenya Medical Research Institute"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "KEN"
+ ],
+ "assays": []
+}

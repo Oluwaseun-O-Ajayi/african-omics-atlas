@@ -1,0 +1,136 @@
+{
+ "id": "AOA000521",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Chemical Composition and Metabolomic Analysis of Amaranthus cruentus Grains Harvested at Different Stages",
+ "year": 2022,
+ "journal": "Molecules",
+ "identifiers": {
+  "doi": "10.3390/molecules27030623",
+  "pmid": "35163888",
+  "pmcid": "PMC8839114",
+  "openalex": "W4205151486"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "human",
+ "sample_origin": {
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Tlou Grace Manyelo",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-6394-8913",
+   "institution": "University of South Africa"
+  },
+  "senior_author": {
+   "name": "Monnye Mabelebele",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-9096-9461",
+   "institution": "University of South Africa"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Monnye Mabelebele",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-9096-9461",
+    "institution": "University of South Africa"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of South Africa",
+   "ror": "https://ror.org/048cwvf49",
+   "ror_name": "University of South Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of South Africa",
+   "ror": "https://ror.org/048cwvf49",
+   "ror_name": "University of South Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of South Africa",
+   "ror": "https://ror.org/048cwvf49",
+   "ror_name": "University of South Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ],
+ "assays": []
+}

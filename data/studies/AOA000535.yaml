@@ -1,0 +1,81 @@
+id: AOA000535
+schema_version: '1.3'
+status: indexed
+title: Metabolomic Changes Underpinning Permethrin Resistance in the Anopheles gambiae Vector from Cameroon
+year: 2026
+journal: ACS Measurement Science Au
+identifiers:
+  doi: 10.1021/acsmeasuresciau.6c00054
+  pmid: '42631101'
+  pmcid: PMC13495491
+  openalex: W7162696228
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - CMR
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Steve Valdi Djova
+    countries:
+    - CMR
+    - USA
+    orcid: 0000-0001-7868-8632
+    institution: University of Bamenda
+  senior_author:
+    name: Charles Sinclair Wondji
+    countries:
+    - CMR
+    - GBR
+    orcid: 0000-0003-0791-3673
+    institution: University of Liverpool
+  corresponding_authors:
+  - name: Timothy J. Garrett
+    countries:
+    - USA
+    orcid: 0000-0003-1623-009X
+    institution: University of Florida
+  - name: Charles Sinclair Wondji
+    countries:
+    - CMR
+    - GBR
+    orcid: 0000-0003-0791-3673
+    institution: University of Liverpool
+  author_count: 7
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-11-27'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  ionization:
+  - esi
+  separation: rplc
+  polarity: both_separate
+  software:
+  - MZmine
+  - MetaboAnalyst

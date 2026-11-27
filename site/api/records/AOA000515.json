@@ -1,0 +1,232 @@
+{
+ "id": "AOA000515",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Unravelling the Antibacterial Activity of Terminalia sericea Root Bark through a Metabolomic Approach",
+ "year": 2020,
+ "journal": "Molecules",
+ "identifiers": {
+  "doi": "10.3390/molecules25163683",
+  "pmid": "32823484",
+  "pmcid": "PMC7464275",
+  "openalex": "W3048636843"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "NMR",
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Chinedu P. Anokwuru",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0003-2459-6075",
+   "institution": "Tshwane University of Technology"
+  },
+  "senior_author": {
+   "name": "Sandra Combrinck",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0002-4765-7435",
+   "institution": "Tshwane University of Technology"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Sandra Combrinck",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-4765-7435",
+    "institution": "Tshwane University of Technology"
+   }
+  ],
+  "author_count": 7,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-11-27",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "ionization": [
+    {
+     "value": "esi",
+     "label": "Electrospray (ESI)",
+     "cv": "MS:1000073"
+    }
+   ],
+   "separation": [
+    {
+     "value": "rplc",
+     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
+    }
+   ],
+   "instrument_vendor": "Waters",
+   "instrument_model": {
+    "value": "LCT Premier",
+    "cv": "MS:1003506"
+   },
+   "polarity": [
+    {
+     "value": "both_separate",
+     "label": "Both, in separate runs"
+    }
+   ],
+   "software": [
+    "MetaboAnalyst"
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "NMR",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "instrument_vendor": "Waters",
+   "instrument_model": {
+    "value": "LCT Premier",
+    "cv": "MS:1003506"
+   },
+   "nmr_field_mhz": 400,
+   "software": [
+    "MetaboAnalyst"
+   ]
+  }
+ ],
+ "completeness": {
+  "percent": 31,
+  "filled": 10,
+  "total": 32,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Nuclei observed",
+   "Assay 2: NMR experiments",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
+  ]
+ },
+ "facets": {
+  "platform": [
+   "LC-MS",
+   "NMR"
+  ],
+  "separation": [
+   "rplc"
+  ],
+  "ionization": [
+   "esi"
+  ],
+  "polarity": [
+   "both_separate"
+  ],
+  "instrument_vendor": [
+   "Waters"
+  ],
+  "instrument_model": [
+   "LCT Premier"
+  ],
+  "software": [
+   "MetaboAnalyst"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Tshwane University of Technology",
+   "ror": "https://ror.org/037mrss42",
+   "ror_name": "Tshwane University of Technology",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Tshwane University of Technology",
+   "ror": "https://ror.org/037mrss42",
+   "ror_name": "Tshwane University of Technology",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Tshwane University of Technology",
+   "ror": "https://ror.org/037mrss42",
+   "ror_name": "Tshwane University of Technology",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ]
+}
