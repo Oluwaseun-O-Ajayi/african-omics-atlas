@@ -162,7 +162,11 @@
   },
   {
    "role": "funder",
-   "name": "Sapienza Università di Roma"
+   "name": "Sapienza Università di Roma",
+   "ror": "https://ror.org/02be6w209",
+   "ror_name": "Sapienza University of Rome",
+   "ror_country": "IT",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

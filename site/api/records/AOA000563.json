@@ -108,11 +108,19 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Laboratoire d'Ecologie Alpine (LECA)"
+   "name": "Laboratoire d'Ecologie Alpine (LECA)",
+   "ror": "https://ror.org/03x1z2w73",
+   "ror_name": "Laboratoire d'Écologie Alpine",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Laboratoire d'Ecologie Alpine (LECA)"
+   "name": "Laboratoire d'Ecologie Alpine (LECA)",
+   "ror": "https://ror.org/03x1z2w73",
+   "ror_name": "Laboratoire d'Écologie Alpine",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

@@ -133,7 +133,11 @@
   },
   {
    "role": "funder",
-   "name": "Agence Nationale de la Recherche"
+   "name": "Agence Nationale de la Recherche",
+   "ror": "https://ror.org/00rbzpz17",
+   "ror_name": "Agence Nationale de la Recherche",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

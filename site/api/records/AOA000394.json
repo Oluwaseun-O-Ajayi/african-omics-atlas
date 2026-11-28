@@ -142,7 +142,11 @@
   },
   {
    "role": "funder",
-   "name": "Leibniz-Gemeinschaft"
+   "name": "Leibniz-Gemeinschaft",
+   "ror": "https://ror.org/01n6r0e97",
+   "ror_name": "Leibniz Association",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

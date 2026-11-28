@@ -168,7 +168,11 @@
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

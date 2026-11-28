@@ -190,7 +190,11 @@
   },
   {
    "role": "funder",
-   "name": "Agence Nationale de la Recherche"
+   "name": "Agence Nationale de la Recherche",
+   "ror": "https://ror.org/00rbzpz17",
+   "ror_name": "Agence Nationale de la Recherche",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -202,19 +206,35 @@
   },
   {
    "role": "funder",
-   "name": "Université de Rouen"
+   "name": "Université de Rouen",
+   "ror": "https://ror.org/03nhjew95",
+   "ror_name": "Université de Rouen Normandie",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Institut Carnot Santé Animale"
+   "name": "Institut Carnot Santé Animale",
+   "ror": "https://ror.org/011xwe428",
+   "ror_name": "Institut Carnot Santé Animale",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Région Normandie"
+   "name": "Région Normandie",
+   "ror": "https://ror.org/03cq89j92",
+   "ror_name": "Région Normandie",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Regional Development Fund"
+   "name": "European Regional Development Fund",
+   "ror": "https://ror.org/01rkhv978",
+   "ror_name": "Development Fund",
+   "ror_country": "NO",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

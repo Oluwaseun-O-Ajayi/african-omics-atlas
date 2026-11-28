@@ -165,7 +165,11 @@
   },
   {
    "role": "funder",
-   "name": "Les Laboratories Pierre Fabre"
+   "name": "Les Laboratories Pierre Fabre",
+   "ror": "https://ror.org/04hdhz511",
+   "ror_name": "Pierre Fabre (France)",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

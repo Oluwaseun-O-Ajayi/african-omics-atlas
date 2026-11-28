@@ -177,11 +177,19 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation of Korea"
+   "name": "National Research Foundation of Korea",
+   "ror": "https://ror.org/013aysd81",
+   "ror_name": "National Research Foundation of Korea",
+   "ror_country": "KR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ministry of Science and ICT, South Korea"
+   "name": "Ministry of Science and ICT, South Korea",
+   "ror": "https://ror.org/01wpjm123",
+   "ror_name": "Ministry of Science and ICT",
+   "ror_country": "KR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

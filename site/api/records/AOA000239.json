@@ -55,7 +55,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -134,7 +136,11 @@
   },
   {
    "role": "funder",
-   "name": "Faculty of Pharmacy, Cairo University"
+   "name": "Faculty of Pharmacy, Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

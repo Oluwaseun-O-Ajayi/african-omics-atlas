@@ -180,7 +180,11 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of General Medical Sciences"
+   "name": "National Institute of General Medical Sciences",
+   "ror": "https://ror.org/04q48ey07",
+   "ror_name": "National Institute of General Medical Sciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

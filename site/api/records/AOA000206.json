@@ -160,7 +160,11 @@
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch"
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

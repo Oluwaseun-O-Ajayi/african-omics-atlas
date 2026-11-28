@@ -64,7 +64,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Bordeaux Metabolome Platform"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -141,12 +145,24 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "European Commission"
+   "role": "facility",
+   "name": "Bordeaux Metabolome Platform"
   },
   {
    "role": "funder",
-   "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+   "ror": "https://ror.org/003vg9w96",
+   "ror_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

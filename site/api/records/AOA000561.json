@@ -143,7 +143,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Institut Pasteur de Tunis"
+   "name": "Institut Pasteur de Tunis",
+   "ror": "https://ror.org/04pwyer06",
+   "ror_name": "Institut Pasteur de Tunis",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",

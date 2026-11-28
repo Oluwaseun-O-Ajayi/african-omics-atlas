@@ -60,7 +60,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "public_repository",
@@ -283,7 +285,11 @@
   },
   {
    "role": "funder",
-   "name": "Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy"
+   "name": "Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy",
+   "ror": "https://ror.org/02k3v9512",
+   "ror_name": "National Veterinary Research Institute",
+   "ror_country": "PL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -59,7 +59,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "RIKEN Centre for Sustainable Resource Science"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -125,6 +129,14 @@
    "ror": "https://ror.org/03eq22881",
    "ror_name": "Institute for Deciduous Fruit, Vines and Wine",
    "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "RIKEN Centre for Sustainable Resource Science",
+   "ror": "https://ror.org/010rf2m76",
+   "ror_name": "RIKEN Center for Sustainable Resource Science",
+   "ror_country": "JP",
    "ror_source": "ror_affiliation"
   },
   {

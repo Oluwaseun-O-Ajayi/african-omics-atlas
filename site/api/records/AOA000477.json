@@ -156,7 +156,11 @@
   },
   {
    "role": "funder",
-   "name": "National Science Foundation"
+   "name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62",
+   "ror_name": "U.S. National Science Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -164,7 +168,11 @@
   },
   {
    "role": "funder",
-   "name": "Samuel Roberts Noble Foundation"
+   "name": "Samuel Roberts Noble Foundation",
+   "ror": "https://ror.org/02zta5505",
+   "ror_name": "Noble Research Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -176,11 +184,19 @@
   },
   {
    "role": "funder",
-   "name": "Agricultural Research Service"
+   "name": "Agricultural Research Service",
+   "ror": "https://ror.org/02d2m2044",
+   "ror_name": "Agricultural Research Service",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Division of Molecular and Cellular Biosciences"
+   "name": "Division of Molecular and Cellular Biosciences",
+   "ror": "https://ror.org/002jdaq33",
+   "ror_name": "Division of Molecular & Cellular Biosciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

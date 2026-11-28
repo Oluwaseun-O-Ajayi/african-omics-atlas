@@ -161,7 +161,11 @@
   },
   {
    "role": "funder",
-   "name": "Texas Tech University"
+   "name": "Texas Tech University",
+   "ror": "https://ror.org/0405mnx93",
+   "ror_name": "Texas Tech University",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

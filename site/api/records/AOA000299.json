@@ -143,15 +143,27 @@
   },
   {
    "role": "funder",
-   "name": "National Science Foundation"
+   "name": "National Science Foundation",
+   "ror": "https://ror.org/021nxhr62",
+   "ror_name": "U.S. National Science Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Helwan University"
+   "name": "Helwan University",
+   "ror": "https://ror.org/00h55v928",
+   "ror_name": "Capital University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute of General Medical Sciences"
+   "name": "National Institute of General Medical Sciences",
+   "ror": "https://ror.org/04q48ey07",
+   "ror_name": "National Institute of General Medical Sciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

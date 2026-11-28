@@ -147,19 +147,35 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Rwanda"
+   "name": "University of Rwanda",
+   "ror": "https://ror.org/00286hs46",
+   "ror_name": "University of Rwanda",
+   "ror_country": "RW",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Sahlgrenska University Hospital"
+   "name": "Sahlgrenska University Hospital",
+   "ror": "https://ror.org/04vgqjj36",
+   "ror_name": "Sahlgrenska University Hospital",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Sahlgrenska University Hospital"
+   "name": "Sahlgrenska University Hospital",
+   "ror": "https://ror.org/04vgqjj36",
+   "ror_name": "Sahlgrenska University Hospital",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Styrelsen för Internationellt Utvecklingssamarbete"
+   "name": "Styrelsen för Internationellt Utvecklingssamarbete",
+   "ror": "https://ror.org/01fn7me06",
+   "ror_name": "Swedish International Development Cooperation Agency",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -167,7 +183,11 @@
   },
   {
    "role": "funder",
-   "name": "Göteborgs Universitet"
+   "name": "Göteborgs Universitet",
+   "ror": "https://ror.org/01tm6cn81",
+   "ror_name": "University of Gothenburg",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

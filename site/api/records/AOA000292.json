@@ -209,7 +209,11 @@
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia e Innovación"
+   "name": "Ministerio de Ciencia e Innovación",
+   "ror": "https://ror.org/05r0vyz12",
+   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -225,7 +229,11 @@
   },
   {
    "role": "funder",
-   "name": "Faculty of Veterinary Medicine, Cairo University"
+   "name": "Faculty of Veterinary Medicine, Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

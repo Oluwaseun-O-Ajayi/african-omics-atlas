@@ -168,7 +168,11 @@
   },
   {
    "role": "funder",
-   "name": "King Khalid University"
+   "name": "King Khalid University",
+   "ror": "https://ror.org/052kwzs30",
+   "ror_name": "King Khalid University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

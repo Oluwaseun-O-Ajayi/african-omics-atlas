@@ -285,11 +285,19 @@
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Foreign, Commonwealth and Development Office"
+   "name": "Foreign, Commonwealth and Development Office",
+   "ror": "https://ror.org/037wke960",
+   "ror_name": "Foreign, Commonwealth & Development Office",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -297,7 +305,11 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

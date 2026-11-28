@@ -168,7 +168,11 @@
   },
   {
    "role": "funder",
-   "name": "National Natural Science Foundation of China"
+   "name": "National Natural Science Foundation of China",
+   "ror": "https://ror.org/01h0zpd94",
+   "ror_name": "National Natural Science Foundation of China",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -184,7 +188,11 @@
   },
   {
    "role": "funder",
-   "name": "National Heart, Lung, and Blood Institute"
+   "name": "National Heart, Lung, and Blood Institute",
+   "ror": "https://ror.org/012pb6c26",
+   "ror_name": "National Heart, Lung, and Blood Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -192,11 +200,19 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Division of Cancer Epidemiology and Genetics"
+   "name": "Division of Cancer Epidemiology and Genetics",
+   "ror": "https://ror.org/00vkwep27",
+   "ror_name": "Division of Cancer Epidemiology and Genetics",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

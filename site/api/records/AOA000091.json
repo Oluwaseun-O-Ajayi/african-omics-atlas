@@ -158,7 +158,11 @@
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia e Innovación"
+   "name": "Ministerio de Ciencia e Innovación",
+   "ror": "https://ror.org/05r0vyz12",
+   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

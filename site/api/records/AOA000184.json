@@ -180,7 +180,11 @@
   },
   {
    "role": "funder",
-   "name": "Ministry of Education of the Republic of Belarus"
+   "name": "Ministry of Education of the Republic of Belarus",
+   "ror": "https://ror.org/02bffdv67",
+   "ror_name": "Ministry of Education of the Republic of Belarus",
+   "ror_country": "BY",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

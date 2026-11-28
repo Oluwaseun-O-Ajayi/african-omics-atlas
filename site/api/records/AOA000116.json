@@ -179,7 +179,11 @@
   },
   {
    "role": "funder",
-   "name": "Andrew W. Mellon Foundation"
+   "name": "Andrew W. Mellon Foundation",
+   "ror": "https://ror.org/04jsh2530",
+   "ror_name": "Andrew W. Mellon Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

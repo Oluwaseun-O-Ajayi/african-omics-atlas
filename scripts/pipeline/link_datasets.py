@@ -125,7 +125,8 @@ def link(store, client, ctx: dict, max_lookups: int = 2000, today: dt.date | Non
             else:
                 counts["no_article"] += 1
             store.set(d["key"], guesses=g)
-        if counts["checked"] % 25 == 0:
-            store.commit()
+        # Commit after every dataset: a write lock is held only for milliseconds, so other commands
+        # (auto, facilities, the nightly harvest) never wait behind slow network lookups.
+        store.commit()
     store.commit()
     return counts

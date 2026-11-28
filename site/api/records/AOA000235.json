@@ -59,7 +59,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "The Metabolomics Innovation Centre"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -173,8 +177,20 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "The Metabolomics Innovation Centre",
+   "ror": "https://ror.org/03r5x2b75",
+   "ror_name": "The Metabolomics Innovation Centre",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
+  },
+  {
    "role": "funder",
-   "name": "Philipps-Universität Marburg"
+   "name": "Philipps-Universität Marburg",
+   "ror": "https://ror.org/01rdrb571",
+   "ror_name": "Philipps University of Marburg",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -194,11 +210,19 @@
   },
   {
    "role": "funder",
-   "name": "Monash University"
+   "name": "Monash University",
+   "ror": "https://ror.org/02bfwt286",
+   "ror_name": "Monash University",
+   "ror_country": "AU",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universiteit Maastricht"
+   "name": "Universiteit Maastricht",
+   "ror": "https://ror.org/02jz4aj89",
+   "ror_name": "Maastricht University",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -210,7 +234,11 @@
   },
   {
    "role": "funder",
-   "name": "Chiba University"
+   "name": "Chiba University",
+   "ror": "https://ror.org/01hjzeq58",
+   "ror_name": "Chiba University",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -222,15 +250,27 @@
   },
   {
    "role": "funder",
-   "name": "Worldwide Universities Network"
+   "name": "Worldwide Universities Network",
+   "ror": "https://ror.org/00q1y5994",
+   "ror_name": "Worldwide Universities Network",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Canadian Institutes of Health Research"
+   "name": "Canadian Institutes of Health Research",
+   "ror": "https://ror.org/01gavpb45",
+   "ror_name": "Canadian Institutes of Health Research",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Norwegian Institute of Public Health"
+   "name": "Norwegian Institute of Public Health",
+   "ror": "https://ror.org/046nvst19",
+   "ror_name": "Norwegian Institute of Public Health",
+   "ror_country": "NO",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

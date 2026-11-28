@@ -59,7 +59,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -158,7 +160,11 @@
   },
   {
    "role": "funder",
-   "name": "University of the Witwatersrand, Johannesburg"
+   "name": "University of the Witwatersrand, Johannesburg",
+   "ror": "https://ror.org/03rp50x72",
+   "ror_name": "University of the Witwatersrand",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

@@ -122,7 +122,11 @@
   },
   {
    "role": "funder",
-   "name": "University of Illinois at Chicago"
+   "name": "University of Illinois at Chicago",
+   "ror": "https://ror.org/02mpq6x41",
+   "ror_name": "University of Illinois Chicago",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -130,15 +134,27 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center"
+   "name": "Fogarty International Center",
+   "ror": "https://ror.org/02xey9a22",
+   "ror_name": "Fogarty International Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute of Biomedical Imaging and Bioengineering"
+   "name": "National Institute of Biomedical Imaging and Bioengineering",
+   "ror": "https://ror.org/00372qc85",
+   "ror_name": "National Institute of Biomedical Imaging and Bioengineering",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

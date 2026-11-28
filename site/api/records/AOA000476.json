@@ -138,7 +138,11 @@
   },
   {
    "role": "funder",
-   "name": "School of Medicine, Indiana University"
+   "name": "School of Medicine, Indiana University",
+   "ror": "https://ror.org/01kg8sb98",
+   "ror_name": "Indiana University",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

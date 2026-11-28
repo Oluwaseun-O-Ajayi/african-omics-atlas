@@ -166,7 +166,11 @@
   },
   {
    "role": "funder",
-   "name": "auDA Foundation"
+   "name": "auDA Foundation",
+   "ror": "https://ror.org/00602dv83",
+   "ror_name": "AuDA Foundation",
+   "ror_country": "AU",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -186,11 +190,19 @@
   },
   {
    "role": "funder",
-   "name": "New Partnership for Africa's Development"
+   "name": "New Partnership for Africa's Development",
+   "ror": "https://ror.org/02wvztg94",
+   "ror_name": "African Union Development Agency-New Partnership for Africa's Development",
+   "ror_country": "ZM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "African Academy of Sciences"
+   "name": "African Academy of Sciences",
+   "ror": "https://ror.org/05px9k635",
+   "ror_name": "African Academy of Sciences",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -198,7 +210,11 @@
   },
   {
    "role": "funder",
-   "name": "Alliance for Accelerating Excellence in Science in Africa"
+   "name": "Alliance for Accelerating Excellence in Science in Africa",
+   "ror": "https://ror.org/05wn4z044",
+   "ror_name": "Alliance for Accelerating Excellence in Science in Africa",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

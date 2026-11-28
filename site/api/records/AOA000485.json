@@ -138,23 +138,43 @@
   },
   {
    "role": "funder",
-   "name": "Havforskningsinstituttet"
+   "name": "Havforskningsinstituttet",
+   "ror": "https://ror.org/05vg74d16",
+   "ror_name": "Norwegian Institute of Marine Research",
+   "ror_country": "NO",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Università degli Studi di Firenze"
+   "name": "Università degli Studi di Firenze",
+   "ror": "https://ror.org/04jr1s763",
+   "ror_name": "University of Florence",
+   "ror_country": "IT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia e Innovación"
+   "name": "Ministerio de Ciencia e Innovación",
+   "ror": "https://ror.org/05r0vyz12",
+   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Università di Bologna"
+   "name": "Università di Bologna",
+   "ror": "https://ror.org/01111rn36",
+   "ror_name": "University of Bologna",
+   "ror_country": "IT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Xunta de Galicia"
+   "name": "Xunta de Galicia",
+   "ror": "https://ror.org/0181xnw06",
+   "ror_name": "Xunta de Galicia",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

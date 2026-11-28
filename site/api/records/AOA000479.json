@@ -188,15 +188,27 @@
   },
   {
    "role": "funder",
-   "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+   "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+   "ror": "https://ror.org/04jsz6e67",
+   "ror_name": "Dutch Research Council",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Muséum National d'Histoire Naturelle"
+   "name": "Muséum National d'Histoire Naturelle",
+   "ror": "https://ror.org/03wkt5x30",
+   "ror_name": "Muséum national d'Histoire naturelle",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Agence des Aires Marines Protégées"
+   "name": "Agence des Aires Marines Protégées",
+   "ror": "https://ror.org/03qps9x60",
+   "ror_name": "Agence des Aires Marines Protégées",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -204,7 +216,11 @@
   },
   {
    "role": "funder",
-   "name": "European Regional Development Fund"
+   "name": "European Regional Development Fund",
+   "ror": "https://ror.org/01rkhv978",
+   "ror_name": "Development Fund",
+   "ror_country": "NO",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -145,11 +145,19 @@
   },
   {
    "role": "funder",
-   "name": "World Health Organization"
+   "name": "World Health Organization",
+   "ror": "https://ror.org/01f80g185",
+   "ror_name": "World Health Organization",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "The World Academy of Sciences"
+   "name": "The World Academy of Sciences",
+   "ror": "https://ror.org/00twbd828",
+   "ror_name": "The World Academy of Sciences",
+   "ror_country": "IT",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

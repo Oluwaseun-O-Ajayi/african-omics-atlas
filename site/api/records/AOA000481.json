@@ -164,11 +164,19 @@
   },
   {
    "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft"
+   "name": "Deutsche Forschungsgemeinschaft",
+   "ror": "https://ror.org/018mejw64",
+   "ror_name": "Deutsche Forschungsgemeinschaft",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "H2020 European Research Council"
+   "name": "H2020 European Research Council",
+   "ror": "https://ror.org/0472cxd90",
+   "ror_name": "European Research Council",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

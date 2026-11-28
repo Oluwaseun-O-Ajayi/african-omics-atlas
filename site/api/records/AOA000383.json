@@ -157,7 +157,11 @@
   },
   {
    "role": "funder",
-   "name": "Helwan University"
+   "name": "Helwan University",
+   "ror": "https://ror.org/00h55v928",
+   "ror_name": "Capital University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

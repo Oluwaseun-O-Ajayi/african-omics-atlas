@@ -196,7 +196,11 @@
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch"
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -204,7 +208,11 @@
   },
   {
    "role": "funder",
-   "name": "South African National Parks"
+   "name": "South African National Parks",
+   "ror": "https://ror.org/037adk771",
+   "ror_name": "South African National Parks",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

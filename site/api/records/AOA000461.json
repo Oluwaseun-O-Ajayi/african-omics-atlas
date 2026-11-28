@@ -189,7 +189,11 @@
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center"
+   "name": "Fogarty International Center",
+   "ror": "https://ror.org/02xey9a22",
+   "ror_name": "Fogarty International Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

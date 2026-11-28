@@ -60,7 +60,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -171,11 +173,19 @@
   },
   {
    "role": "funder",
-   "name": "University of Karachi"
+   "name": "University of Karachi",
+   "ror": "https://ror.org/05bbbc791",
+   "ror_name": "University of Karachi",
+   "ror_country": "PK",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Directorate for Biological Sciences"
+   "name": "Directorate for Biological Sciences",
+   "ror": "https://ror.org/001xhss06",
+   "ror_name": "Directorate for Biological Sciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

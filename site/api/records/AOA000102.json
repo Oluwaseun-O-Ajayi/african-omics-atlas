@@ -185,7 +185,11 @@
   },
   {
    "role": "funder",
-   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror": "https://ror.org/04pz7b180",
+   "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -116,7 +116,11 @@
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -124,7 +128,11 @@
   },
   {
    "role": "funder",
-   "name": "European and Developing Countries Clinical Trials Partnership"
+   "name": "European and Developing Countries Clinical Trials Partnership",
+   "ror": "https://ror.org/031jv9v19",
+   "ror_name": "European & Developing Countries Clinical Trials Partnership",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

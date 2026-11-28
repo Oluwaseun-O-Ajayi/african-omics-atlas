@@ -134,7 +134,11 @@
    },
    {
     "role": "funder",
-    "name": "School of Medicine, Indiana University"
+    "name": "School of Medicine, Indiana University",
+    "ror": "https://ror.org/01kg8sb98",
+    "ror_name": "Indiana University",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -244,11 +248,19 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Laboratoire d'Ecologie Alpine (LECA)"
+    "name": "Laboratoire d'Ecologie Alpine (LECA)",
+    "ror": "https://ror.org/03x1z2w73",
+    "ror_name": "Laboratoire d'Écologie Alpine",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Laboratoire d'Ecologie Alpine (LECA)"
+    "name": "Laboratoire d'Ecologie Alpine (LECA)",
+    "ror": "https://ror.org/03x1z2w73",
+    "ror_name": "Laboratoire d'Écologie Alpine",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -596,7 +608,11 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Columbia University Irving Medical Center"
+    "name": "Columbia University Irving Medical Center",
+    "ror": "https://ror.org/01esghr10",
+    "ror_name": "Columbia University Irving Medical Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
@@ -608,7 +624,11 @@
    },
    {
     "role": "corresponding_author",
-    "name": "Columbia University Irving Medical Center"
+    "name": "Columbia University Irving Medical Center",
+    "ror": "https://ror.org/01esghr10",
+    "ror_name": "Columbia University Irving Medical Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -706,11 +726,19 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Umaru Musa Yar'adua University"
+    "name": "Umaru Musa Yar'adua University",
+    "ror": "https://ror.org/05gwcqj56",
+    "ror_name": "Umaru Musa Yar'adua University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Umaru Musa Yar'adua University"
+    "name": "Umaru Musa Yar'adua University",
+    "ror": "https://ror.org/05gwcqj56",
+    "ror_name": "Umaru Musa Yar'adua University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -2498,7 +2526,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -2576,7 +2608,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Radboud University Medical Centre in Nijmegen"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -2663,6 +2699,10 @@
     "ror_name": "North-West University",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Radboud University Medical Centre in Nijmegen"
    },
    {
     "role": "funder",
@@ -3154,11 +3194,19 @@
    },
    {
     "role": "funder",
-    "name": "World Health Organization"
+    "name": "World Health Organization",
+    "ror": "https://ror.org/01f80g185",
+    "ror_name": "World Health Organization",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "The World Academy of Sciences"
+    "name": "The World Academy of Sciences",
+    "ror": "https://ror.org/00twbd828",
+    "ror_name": "The World Academy of Sciences",
+    "ror_country": "IT",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -3738,11 +3786,19 @@
    },
    {
     "role": "funder",
-    "name": "Deutscher Akademischer Austauschdienst"
+    "name": "Deutscher Akademischer Austauschdienst",
+    "ror": "https://ror.org/039djdh30",
+    "ror_name": "German Academic Exchange Service",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universität Bielefeld"
+    "name": "Universität Bielefeld",
+    "ror": "https://ror.org/02hpadn98",
+    "ror_name": "Bielefeld University",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -4420,7 +4476,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -4614,11 +4674,19 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Mauritius Research Council"
+    "name": "Mauritius Research Council",
+    "ror": "https://ror.org/012ak5d18",
+    "ror_name": "Mauritius Research Council",
+    "ror_country": "MU",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -5499,7 +5567,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -5575,7 +5647,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -5941,7 +6015,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -6197,7 +6273,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -6404,7 +6484,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -6412,7 +6496,11 @@
    },
    {
     "role": "funder",
-    "name": "South African National Parks"
+    "name": "South African National Parks",
+    "ror": "https://ror.org/037adk771",
+    "ror_name": "South African National Parks",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -6588,7 +6676,11 @@
    },
    {
     "role": "funder",
-    "name": "Academy of Medical Sciences"
+    "name": "Academy of Medical Sciences",
+    "ror": "https://ror.org/00c489v88",
+    "ror_name": "Academy of Medical Sciences",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -6608,11 +6700,19 @@
    },
    {
     "role": "funder",
-    "name": "Economic and Social Research Council"
+    "name": "Economic and Social Research Council",
+    "ror": "https://ror.org/03n0ht308",
+    "ror_name": "Economic and Social Research Council",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "DSI-NRF Centre of Excellence in Human Development, University of the Witwatersrand, Johannesburg"
+    "name": "DSI-NRF Centre of Excellence in Human Development, University of the Witwatersrand, Johannesburg",
+    "ror": "https://ror.org/03rp50x72",
+    "ror_name": "University of the Witwatersrand",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -6791,7 +6891,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -6867,7 +6971,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -7071,7 +7177,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -7172,11 +7280,19 @@
    },
    {
     "role": "funder",
-    "name": "University of Karachi"
+    "name": "University of Karachi",
+    "ror": "https://ror.org/05bbbc791",
+    "ror_name": "University of Karachi",
+    "ror_country": "PK",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Directorate for Biological Sciences"
+    "name": "Directorate for Biological Sciences",
+    "ror": "https://ror.org/001xhss06",
+    "ror_name": "Directorate for Biological Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -8277,7 +8393,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -8371,7 +8489,11 @@
    },
    {
     "role": "funder",
-    "name": "University of the Witwatersrand, Johannesburg"
+    "name": "University of the Witwatersrand, Johannesburg",
+    "ror": "https://ror.org/03rp50x72",
+    "ror_name": "University of the Witwatersrand",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -8698,7 +8820,11 @@
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership"
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -8955,7 +9081,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "National Institute of Agronomic Research in Tunisia"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -9039,6 +9169,10 @@
     "ror_name": "National Research Institute of Rural Engineering, Water and Forests",
     "ror_country": "TN",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "National Institute of Agronomic Research in Tunisia"
    }
   ],
   "indicators": {
@@ -9453,7 +9587,12 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Proteomics Laboratory of Children Cancer Hospital",
+    "Central Laboratories Network, National Research Center"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -9564,6 +9703,18 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Proteomics Laboratory of Children Cancer Hospital",
+    "ror": "https://ror.org/054dhw748",
+    "ror_name": "Children Cancer Hospital",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Central Laboratories Network, National Research Center"
+   },
+   {
     "role": "funder",
     "name": "Science and Technology Development Fund"
    },
@@ -9648,7 +9799,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -9737,7 +9890,11 @@
    },
    {
     "role": "funder",
-    "name": "Helwan University"
+    "name": "Helwan University",
+    "ror": "https://ror.org/00h55v928",
+    "ror_name": "Capital University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -10258,7 +10415,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -10274,7 +10435,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -10641,7 +10806,11 @@
    },
    {
     "role": "funder",
-    "name": "auDA Foundation"
+    "name": "auDA Foundation",
+    "ror": "https://ror.org/00602dv83",
+    "ror_name": "AuDA Foundation",
+    "ror_country": "AU",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -10661,11 +10830,19 @@
    },
    {
     "role": "funder",
-    "name": "New Partnership for Africa's Development"
+    "name": "New Partnership for Africa's Development",
+    "ror": "https://ror.org/02wvztg94",
+    "ror_name": "African Union Development Agency-New Partnership for Africa's Development",
+    "ror_country": "ZM",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "African Academy of Sciences"
+    "name": "African Academy of Sciences",
+    "ror": "https://ror.org/05px9k635",
+    "ror_name": "African Academy of Sciences",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -10673,7 +10850,11 @@
    },
    {
     "role": "funder",
-    "name": "Alliance for Accelerating Excellence in Science in Africa"
+    "name": "Alliance for Accelerating Excellence in Science in Africa",
+    "ror": "https://ror.org/05wn4z044",
+    "ror_name": "Alliance for Accelerating Excellence in Science in Africa",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -10869,7 +11050,11 @@
    },
    {
     "role": "funder",
-    "name": "Cancer Association of South Africa"
+    "name": "Cancer Association of South Africa",
+    "ror": "https://ror.org/00ppjep56",
+    "ror_name": "Cancer Association of South Africa",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -11219,7 +11404,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation"
+    "name": "Poliomyelitis Research Foundation",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -11378,7 +11567,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation"
+    "name": "Poliomyelitis Research Foundation",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -11462,7 +11655,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre for Human Metabolomics"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -11554,6 +11751,10 @@
     "ror_name": "North-West University",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Centre for Human Metabolomics"
    },
    {
     "role": "funder",
@@ -11726,7 +11927,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation"
+    "name": "Poliomyelitis Research Foundation",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -12617,11 +12822,19 @@
    },
    {
     "role": "funder",
-    "name": "Directorate for Biological Sciences"
+    "name": "Directorate for Biological Sciences",
+    "ror": "https://ror.org/001xhss06",
+    "ror_name": "Directorate for Biological Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Direction Générale de la Recherche Scientifique et du Développement Technologique"
+    "name": "Direction Générale de la Recherche Scientifique et du Développement Technologique",
+    "ror": "https://ror.org/04jpfrv51",
+    "ror_name": "Directorate General for Scientific Research and Technological Development",
+    "ror_country": "DZ",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -13001,7 +13214,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -13009,7 +13226,11 @@
    },
    {
     "role": "funder",
-    "name": "Chinese Academy of Agricultural Sciences"
+    "name": "Chinese Academy of Agricultural Sciences",
+    "ror": "https://ror.org/0313jb750",
+    "ror_name": "Chinese Academy of Agricultural Sciences",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -14195,7 +14416,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -14700,7 +14923,11 @@
    },
    {
     "role": "funder",
-    "name": "Fonds National de la Recherche Luxembourg"
+    "name": "Fonds National de la Recherche Luxembourg",
+    "ror": "https://ror.org/039z13y21",
+    "ror_name": "National Research Fund Luxembourg",
+    "ror_country": "LU",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -15255,7 +15482,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -15347,7 +15578,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Bordeaux Metabolome Platform"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -15423,12 +15658,24 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Agence Nationale de la Recherche"
+    "role": "facility",
+    "name": "Bordeaux Metabolome Platform"
    },
    {
     "role": "funder",
-    "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    "name": "Agence Nationale de la Recherche",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+    "ror": "https://ror.org/003vg9w96",
+    "ror_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -15508,7 +15755,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "RIKEN Centre for Sustainable Resource Science"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -15574,6 +15825,14 @@
     "ror": "https://ror.org/03eq22881",
     "ror_name": "Institute for Deciduous Fruit, Vines and Wine",
     "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "RIKEN Centre for Sustainable Resource Science",
+    "ror": "https://ror.org/010rf2m76",
+    "ror_name": "RIKEN Center for Sustainable Resource Science",
+    "ror_country": "JP",
     "ror_source": "ror_affiliation"
    },
    {
@@ -15950,11 +16209,19 @@
    },
    {
     "role": "funder",
-    "name": "Hamilton Health Sciences"
+    "name": "Hamilton Health Sciences",
+    "ror": "https://ror.org/02dqdxm48",
+    "ror_name": "Hamilton Health Sciences",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "McMaster University"
+    "name": "McMaster University",
+    "ror": "https://ror.org/02fa3aq29",
+    "ror_name": "McMaster University",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -15970,7 +16237,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation"
+    "name": "Poliomyelitis Research Foundation",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -16599,7 +16870,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre for Human Metabolomics"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -16653,8 +16928,16 @@
     "name": "Department of Surgery"
    },
    {
+    "role": "facility",
+    "name": "Centre for Human Metabolomics"
+   },
+   {
     "role": "funder",
-    "name": "University of the Witwatersrand, Johannesburg"
+    "name": "University of the Witwatersrand, Johannesburg",
+    "ror": "https://ror.org/03rp50x72",
+    "ror_name": "University of the Witwatersrand",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -16795,7 +17078,11 @@
    },
    {
     "role": "funder",
-    "name": "Carnegie Corporation of New York"
+    "name": "Carnegie Corporation of New York",
+    "ror": "https://ror.org/02gp85x20",
+    "ror_name": "Carnegie Corporation of New York",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -16811,7 +17098,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation"
+    "name": "Poliomyelitis Research Foundation",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -16819,15 +17110,27 @@
    },
    {
     "role": "funder",
-    "name": "National Health and Medical Research Council"
+    "name": "National Health and Medical Research Council",
+    "ror": "https://ror.org/011kf5r70",
+    "ror_name": "National Health and Medical Research Council",
+    "ror_country": "AU",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership"
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -17177,11 +17480,19 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Leibniz-Gemeinschaft"
+    "name": "Leibniz-Gemeinschaft",
+    "ror": "https://ror.org/01n6r0e97",
+    "ror_name": "Leibniz Association",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -17347,7 +17658,11 @@
    },
    {
     "role": "funder",
-    "name": "Ministerio de Ciencia e Innovación"
+    "name": "Ministerio de Ciencia e Innovación",
+    "ror": "https://ror.org/05r0vyz12",
+    "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -17567,7 +17882,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Biotecnology Center Lab of the Eduardo Mondlane University"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -17659,12 +17978,28 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Fundação para a Ciência e a Tecnologia"
+    "role": "facility",
+    "name": "Biotecnology Center Lab of the Eduardo Mondlane University",
+    "ror": "https://ror.org/05n8n9378",
+    "ror_name": "Eduardo Mondlane University",
+    "ror_country": "MZ",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa"
+    "name": "Fundação para a Ciência e a Tecnologia",
+    "ror": "https://ror.org/00snfqn58",
+    "ror_name": "Fundação para a Ciência e Tecnologia",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa",
+    "ror": "https://ror.org/02xankh89",
+    "ror_name": "Universidade Nova de Lisboa",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -17849,7 +18184,11 @@
    },
    {
     "role": "funder",
-    "name": "Grantová Agentura České Republiky"
+    "name": "Grantová Agentura České Republiky",
+    "ror": "https://ror.org/01pv73b02",
+    "ror_name": "Czech Science Foundation",
+    "ror_country": "CZ",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -18171,11 +18510,19 @@
    },
    {
     "role": "funder",
-    "name": "United States Agency for International Development"
+    "name": "United States Agency for International Development",
+    "ror": "https://ror.org/01n6e6j62",
+    "ror_name": "United States Agency for International Development",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Agencia Española de Cooperación Internacional para el Desarrollo"
+    "name": "Agencia Española de Cooperación Internacional para el Desarrollo",
+    "ror": "https://ror.org/00r6akf90",
+    "ror_name": "Spanish Agency for International Development Cooperation",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -18540,11 +18887,19 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute for Health and Care Research"
+    "name": "National Institute for Health and Care Research",
+    "ror": "https://ror.org/0187kwz08",
+    "ror_name": "National Institute for Health and Care Research",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -18886,15 +19241,27 @@
    },
    {
     "role": "funder",
-    "name": "University of the Western Cape"
+    "name": "University of the Western Cape",
+    "ror": "https://ror.org/00h2vm590",
+    "ror_name": "University of the Western Cape",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universiteit Gent"
+    "name": "Universiteit Gent",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Organization for Women in Science for the Developing World"
+    "name": "Organization for Women in Science for the Developing World",
+    "ror": "https://ror.org/00fszdj92",
+    "ror_name": "Organization for Women in Science for the Developing World",
+    "ror_country": "IT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -19258,7 +19625,11 @@
    },
    {
     "role": "funder",
-    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror": "https://ror.org/04pz7b180",
+    "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -19431,7 +19802,11 @@
    },
    {
     "role": "funder",
-    "name": "Deutscher Akademischer Austauschdienst"
+    "name": "Deutscher Akademischer Austauschdienst",
+    "ror": "https://ror.org/039djdh30",
+    "ror_name": "German Academic Exchange Service",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -19439,11 +19814,19 @@
    },
    {
     "role": "funder",
-    "name": "National Human Genome Research Institute"
+    "name": "National Human Genome Research Institute",
+    "ror": "https://ror.org/00baak391",
+    "ror_name": "National Human Genome Research Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Fogarty International Center"
+    "name": "Fogarty International Center",
+    "ror": "https://ror.org/02xey9a22",
+    "ror_name": "Fogarty International Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -20091,19 +20474,35 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Quadram Institute Bioscience"
+    "name": "Quadram Institute Bioscience",
+    "ror": "https://ror.org/04td3ys19",
+    "ror_name": "Quadram Institute",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Directorate for Biological Sciences"
+    "name": "Directorate for Biological Sciences",
+    "ror": "https://ror.org/001xhss06",
+    "ror_name": "Directorate for Biological Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Biotechnology and Biological Sciences Research Council"
+    "name": "Biotechnology and Biological Sciences Research Council",
+    "ror": "https://ror.org/00cwqg982",
+    "ror_name": "Biotechnology and Biological Sciences Research Council",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -20266,11 +20665,19 @@
    },
    {
     "role": "funder",
-    "name": "National Science Foundation"
+    "name": "National Science Foundation",
+    "ror": "https://ror.org/021nxhr62",
+    "ror_name": "U.S. National Science Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of General Medical Sciences"
+    "name": "National Institute of General Medical Sciences",
+    "ror": "https://ror.org/04q48ey07",
+    "ror_name": "National Institute of General Medical Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -20455,11 +20862,19 @@
    },
    {
     "role": "funder",
-    "name": "Junta de Andalucía"
+    "name": "Junta de Andalucía",
+    "ror": "https://ror.org/01jem9c82",
+    "ror_name": "Junta de Andalucía",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Erasmus+"
+    "name": "Erasmus+",
+    "ror": "https://ror.org/01v2m4n16",
+    "ror_name": "Erasmus+",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -20546,7 +20961,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "West Coast Metabolomic Center, University of California"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -20665,8 +21084,20 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "West Coast Metabolomic Center, University of California",
+    "ror": "https://ror.org/00pjdza24",
+    "ror_name": "University of California System",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
+   },
+   {
     "role": "funder",
-    "name": "United States Agency for International Development"
+    "name": "United States Agency for International Development",
+    "ror": "https://ror.org/01n6e6j62",
+    "ror_name": "United States Agency for International Development",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -20962,7 +21393,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre de Recherches Médicales de Lambaréné"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -21053,12 +21488,28 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Deutsches Zentrum für Infektionsforschung"
+    "role": "facility",
+    "name": "Centre de Recherches Médicales de Lambaréné",
+    "ror": "https://ror.org/00rg88503",
+    "ror_name": "Centre de Recherche Médicales de Lambaréné",
+    "ror_country": "GA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "Deutsches Zentrum für Infektionsforschung",
+    "ror": "https://ror.org/028s4q594",
+    "ror_name": "German Center for Infection Research",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -21232,11 +21683,19 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Deutsche Forschungsgemeinschaft"
+    "name": "Deutsche Forschungsgemeinschaft",
+    "ror": "https://ror.org/018mejw64",
+    "ror_name": "Deutsche Forschungsgemeinschaft",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -21619,11 +22078,19 @@
    },
    {
     "role": "funder",
-    "name": "Faculty of Science, Zagazig University"
+    "name": "Faculty of Science, Zagazig University",
+    "ror": "https://ror.org/053g6we49",
+    "ror_name": "Zagazig University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University"
+    "name": "Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University",
+    "ror": "https://ror.org/05b0cyh02",
+    "ror_name": "Princess Nourah bint Abdulrahman University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -21814,7 +22281,11 @@
    },
    {
     "role": "funder",
-    "name": "Andrew W. Mellon Foundation"
+    "name": "Andrew W. Mellon Foundation",
+    "ror": "https://ror.org/04jsh2530",
+    "ror_name": "Andrew W. Mellon Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -22011,7 +22482,11 @@
    },
    {
     "role": "funder",
-    "name": "Academy of Scientific Research and Technology"
+    "name": "Academy of Scientific Research and Technology",
+    "ror": "https://ror.org/02k284p70",
+    "ror_name": "Academy of Scientific Research and Technology",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -22674,7 +23149,11 @@
    },
    {
     "role": "funder",
-    "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research"
+    "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research",
+    "ror": "https://ror.org/014ktry78",
+    "ror_name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -22932,7 +23411,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Affinity Proteomics Stockholm Unit"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -23022,6 +23505,10 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Affinity Proteomics Stockholm Unit"
+   },
+   {
     "role": "funder",
     "name": "Imperial College London",
     "ror": "https://ror.org/041kmwe10",
@@ -23031,7 +23518,11 @@
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership"
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -24302,15 +24793,27 @@
    },
    {
     "role": "funder",
-    "name": "Ministerio de Ciencia e Innovación"
+    "name": "Ministerio de Ciencia e Innovación",
+    "ror": "https://ror.org/05r0vyz12",
+    "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Agencia Estatal de Investigación"
+    "name": "Agencia Estatal de Investigación",
+    "ror": "https://ror.org/003x0zc53",
+    "ror_name": "Agencia Estatal de Investigación",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Social Fund"
+    "name": "European Social Fund",
+    "ror": "https://ror.org/048snh465",
+    "ror_name": "Den sociale fond for børn og unge",
+    "ror_country": "DK",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -25488,7 +25991,11 @@
    },
    {
     "role": "funder",
-    "name": "Al-Imam Muhammad Ibn Saud Islamic University"
+    "name": "Al-Imam Muhammad Ibn Saud Islamic University",
+    "ror": "https://ror.org/05gxjyb39",
+    "ror_name": "Imam Mohammad ibn Saud Islamic University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -26077,7 +26584,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -26173,19 +26682,35 @@
    },
    {
     "role": "funder",
-    "name": "Ministerio de Ciencia, Innovación y Universidades"
+    "name": "Ministerio de Ciencia, Innovación y Universidades",
+    "ror": "https://ror.org/05r0vyz12",
+    "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universitat de València"
+    "name": "Universitat de València",
+    "ror": "https://ror.org/043nxc105",
+    "ror_name": "Universitat de València",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ministerio de Ciencia e Innovación"
+    "name": "Ministerio de Ciencia e Innovación",
+    "ror": "https://ror.org/05r0vyz12",
+    "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -26193,7 +26718,11 @@
    },
    {
     "role": "funder",
-    "name": "Agencia Estatal de Investigación"
+    "name": "Agencia Estatal de Investigación",
+    "ror": "https://ror.org/003x0zc53",
+    "ror_name": "Agencia Estatal de Investigación",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -26903,7 +27432,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -27179,7 +27710,11 @@
    },
    {
     "role": "funder",
-    "name": "Universidade de São Paulo"
+    "name": "Universidade de São Paulo",
+    "ror": "https://ror.org/036rp1748",
+    "ror_name": "Universidade de São Paulo",
+    "ror_country": "BR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -27361,7 +27896,11 @@
    },
    {
     "role": "funder",
-    "name": "Department of Science and Innovation, South Africa"
+    "name": "Department of Science and Innovation, South Africa",
+    "ror": "https://ror.org/048kh7197",
+    "ror_name": "Department of Science,Technology and Innovation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -27574,27 +28113,51 @@
    },
    {
     "role": "funder",
-    "name": "Universidade de Aveiro"
+    "name": "Universidade de Aveiro",
+    "ror": "https://ror.org/00nt41z93",
+    "ror_name": "University of Aveiro",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+    "name": "Ministério da Ciência, Tecnologia e Ensino Superior",
+    "ror": "https://ror.org/045b9pr88",
+    "ror_name": "Ministry of Science Technology and Higher Education",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Rede de Química e Tecnologia"
+    "name": "Rede de Química e Tecnologia",
+    "ror": "https://ror.org/04j14t006",
+    "ror_name": "Rede de Química e Tecnologia",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Laboratório Associado para a Química Verde"
+    "name": "Laboratório Associado para a Química Verde",
+    "ror": "https://ror.org/047td8p12",
+    "ror_name": "LAQV Requimte",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Centro de Estudos Ambientais e Marinhos, Universidade de Aveiro"
+    "name": "Centro de Estudos Ambientais e Marinhos, Universidade de Aveiro",
+    "ror": "https://ror.org/00nt41z93",
+    "ror_name": "University of Aveiro",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Fundação para a Ciência e a Tecnologia"
+    "name": "Fundação para a Ciência e a Tecnologia",
+    "ror": "https://ror.org/00snfqn58",
+    "ror_name": "Fundação para a Ciência e Tecnologia",
+    "ror_country": "PT",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -28124,19 +28687,35 @@
    },
    {
     "role": "funder",
-    "name": "Deutscher Akademischer Austauschdienst"
+    "name": "Deutscher Akademischer Austauschdienst",
+    "ror": "https://ror.org/039djdh30",
+    "ror_name": "German Academic Exchange Service",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universität Leipzig"
+    "name": "Universität Leipzig",
+    "ror": "https://ror.org/03s7gtk40",
+    "ror_name": "Leipzig University",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Regional Development Fund"
+    "name": "European Regional Development Fund",
+    "ror": "https://ror.org/01rkhv978",
+    "ror_name": "Development Fund",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ústav analytické chemie, Akademie Věd České Republiky"
+    "name": "Ústav analytické chemie, Akademie Věd České Republiky",
+    "ror": "https://ror.org/053avzc18",
+    "ror_name": "Czech Academy of Sciences",
+    "ror_country": "CZ",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -28863,11 +29442,19 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Gauteng Department of Agriculture and Rural Development"
+    "name": "Gauteng Department of Agriculture and Rural Development",
+    "ror": "https://ror.org/03msax388",
+    "ror_name": "Gauteng Department of Agriculture and Rural Development",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -30217,7 +30804,11 @@
    },
    {
     "role": "funder",
-    "name": "Faculty of Science, Cairo University"
+    "name": "Faculty of Science, Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -31119,7 +31710,11 @@
    },
    {
     "role": "funder",
-    "name": "European Society of Cardiology"
+    "name": "European Society of Cardiology",
+    "ror": "https://ror.org/02ahe3232",
+    "ror_name": "European Society of Cardiology",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -31572,15 +32167,27 @@
    },
    {
     "role": "funder",
-    "name": "Royal Society of Chemistry"
+    "name": "Royal Society of Chemistry",
+    "ror": "https://ror.org/025sbr097",
+    "ror_name": "Royal Society of Chemistry",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universität Wien"
+    "name": "Universität Wien",
+    "ror": "https://ror.org/03prydq77",
+    "ror_name": "University of Vienna",
+    "ror_country": "AT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Medizinische Universität Wien"
+    "name": "Medizinische Universität Wien",
+    "ror": "https://ror.org/05n3x4p02",
+    "ror_name": "Medical University of Vienna",
+    "ror_country": "AT",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -33271,7 +33878,11 @@
    },
    {
     "role": "funder",
-    "name": "Ministry of Education of the Republic of Belarus"
+    "name": "Ministry of Education of the Republic of Belarus",
+    "ror": "https://ror.org/02bffdv67",
+    "ror_name": "Ministry of Education of the Republic of Belarus",
+    "ror_country": "BY",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -34240,7 +34851,11 @@
    },
    {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche"
+    "name": "Agence Nationale de la Recherche",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -34252,19 +34867,35 @@
    },
    {
     "role": "funder",
-    "name": "Université de Rouen"
+    "name": "Université de Rouen",
+    "ror": "https://ror.org/03nhjew95",
+    "ror_name": "Université de Rouen Normandie",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Institut Carnot Santé Animale"
+    "name": "Institut Carnot Santé Animale",
+    "ror": "https://ror.org/011xwe428",
+    "ror_name": "Institut Carnot Santé Animale",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Région Normandie"
+    "name": "Région Normandie",
+    "ror": "https://ror.org/03cq89j92",
+    "ror_name": "Région Normandie",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Regional Development Fund"
+    "name": "European Regional Development Fund",
+    "ror": "https://ror.org/01rkhv978",
+    "ror_name": "Development Fund",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -36597,7 +37228,11 @@
    },
    {
     "role": "funder",
-    "name": "Department of Science and Innovation, South Africa"
+    "name": "Department of Science and Innovation, South Africa",
+    "ror": "https://ror.org/048kh7197",
+    "ror_name": "Department of Science,Technology and Innovation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -36967,7 +37602,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -37959,7 +38598,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -37967,7 +38610,11 @@
    },
    {
     "role": "funder",
-    "name": "Danmarks Grundforskningsfond"
+    "name": "Danmarks Grundforskningsfond",
+    "ror": "https://ror.org/00znyv691",
+    "ror_name": "Danish National Research Foundation",
+    "ror_country": "DK",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -37975,7 +38622,11 @@
    },
    {
     "role": "funder",
-    "name": "Novo Nordisk Fonden"
+    "name": "Novo Nordisk Fonden",
+    "ror": "https://ror.org/04txyc737",
+    "ror_name": "Novo Nordisk Foundation",
+    "ror_country": "DK",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -38301,19 +38952,35 @@
    },
    {
     "role": "funder",
-    "name": "World Health Organization"
+    "name": "World Health Organization",
+    "ror": "https://ror.org/01f80g185",
+    "ror_name": "World Health Organization",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Materials and Energy Research Center"
+    "name": "Materials and Energy Research Center",
+    "ror": "https://ror.org/02p3y5t84",
+    "ror_name": "Materials and Energy Research Center",
+    "ror_country": "IR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Institut Pasteur de Tunis"
+    "name": "Institut Pasteur de Tunis",
+    "ror": "https://ror.org/04pwyer06",
+    "ror_name": "Institut Pasteur de Tunis",
+    "ror_country": "TN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -38325,7 +38992,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -38853,7 +39524,11 @@
    },
    {
     "role": "funder",
-    "name": "Inha University"
+    "name": "Inha University",
+    "ror": "https://ror.org/01easw929",
+    "ror_name": "Inha University",
+    "ror_country": "KR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -39233,7 +39908,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -39245,11 +39924,19 @@
    },
    {
     "role": "funder",
-    "name": "U.S. Food and Drug Administration"
+    "name": "U.S. Food and Drug Administration",
+    "ror": "https://ror.org/034xvzb47",
+    "ror_name": "United States Food and Drug Administration",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -39607,7 +40294,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of General Medical Sciences"
+    "name": "National Institute of General Medical Sciences",
+    "ror": "https://ror.org/04q48ey07",
+    "ror_name": "National Institute of General Medical Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -39785,15 +40476,27 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Leibniz-Institut für Pflanzenbiochemie"
+    "name": "Leibniz-Institut für Pflanzenbiochemie",
+    "ror": "https://ror.org/01mzk5576",
+    "ror_name": "Leibniz Institute of Plant Biochemistry",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Leibniz-Gemeinschaft"
+    "name": "Leibniz-Gemeinschaft",
+    "ror": "https://ror.org/01n6r0e97",
+    "ror_name": "Leibniz Association",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -39940,7 +40643,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -39948,11 +40655,19 @@
    },
    {
     "role": "funder",
-    "name": "Leibniz-Institut für Pflanzenbiochemie"
+    "name": "Leibniz-Institut für Pflanzenbiochemie",
+    "ror": "https://ror.org/01mzk5576",
+    "ror_name": "Leibniz Institute of Plant Biochemistry",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Leibniz-Gemeinschaft"
+    "name": "Leibniz-Gemeinschaft",
+    "ror": "https://ror.org/01n6r0e97",
+    "ror_name": "Leibniz Association",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -40816,15 +41531,27 @@
    },
    {
     "role": "funder",
-    "name": "United States Agency for International Development"
+    "name": "United States Agency for International Development",
+    "ror": "https://ror.org/01n6e6j62",
+    "ror_name": "United States Agency for International Development",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation"
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Bern"
+    "name": "University of Bern",
+    "ror": "https://ror.org/02k7v4d05",
+    "ror_name": "University of Bern",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -40840,11 +41567,19 @@
    },
    {
     "role": "funder",
-    "name": "Consortium of International Agricultural Research Centers"
+    "name": "Consortium of International Agricultural Research Centers",
+    "ror": "https://ror.org/04c4bm785",
+    "ror_name": "CGIAR",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Agricultural Research Service"
+    "name": "Agricultural Research Service",
+    "ror": "https://ror.org/02d2m2044",
+    "ror_name": "Agricultural Research Service",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -41103,7 +41838,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Radboud University Medical Centre in Nijmegen"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -41197,6 +41936,10 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Radboud University Medical Centre in Nijmegen"
+   },
+   {
     "role": "funder",
     "name": "National Research Foundation"
    },
@@ -41206,7 +41949,11 @@
    },
    {
     "role": "funder",
-    "name": "Radboud Universiteit"
+    "name": "Radboud Universiteit",
+    "ror": "https://ror.org/016xsfp80",
+    "ror_name": "Radboud University Nijmegen",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -41380,15 +42127,27 @@
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation"
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Paul G. Allen Family Foundation"
+    "name": "Paul G. Allen Family Foundation",
+    "ror": "https://ror.org/01degd278",
+    "ror_name": "Paul G. Allen Family Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Harvard University"
+    "name": "Harvard University",
+    "ror": "https://ror.org/03vek6s52",
+    "ror_name": "Harvard University",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -41396,11 +42155,19 @@
    },
    {
     "role": "funder",
-    "name": "Montana State University"
+    "name": "Montana State University",
+    "ror": "https://ror.org/02w0trx84",
+    "ror_name": "Montana State University",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Broad Institute"
+    "name": "Broad Institute",
+    "ror": "https://ror.org/05a0ya142",
+    "ror_name": "Broad Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -41408,7 +42175,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -41603,7 +42374,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Surrey"
+    "name": "University of Surrey",
+    "ror": "https://ror.org/00ks66431",
+    "ror_name": "University of Surrey",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -41784,7 +42559,11 @@
    },
    {
     "role": "funder",
-    "name": "Georgia Clinical and Translational Science Alliance"
+    "name": "Georgia Clinical and Translational Science Alliance",
+    "ror": "https://ror.org/034hw7m59",
+    "ror_name": "Georgia Clinical and Translational Science Alliance",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -41796,15 +42575,27 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of Diabetes and Digestive and Kidney Diseases"
+    "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "ror": "https://ror.org/00adh9b73",
+    "ror_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Center for Advancing Translational Sciences"
+    "name": "National Center for Advancing Translational Sciences",
+    "ror": "https://ror.org/04pw6fb54",
+    "ror_name": "National Center for Advancing Translational Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -42032,7 +42823,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "The Metabolomics Innovation Centre"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -42141,8 +42936,20 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "The Metabolomics Innovation Centre",
+    "ror": "https://ror.org/03r5x2b75",
+    "ror_name": "The Metabolomics Innovation Centre",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
+   },
+   {
     "role": "funder",
-    "name": "Philipps-Universität Marburg"
+    "name": "Philipps-Universität Marburg",
+    "ror": "https://ror.org/01rdrb571",
+    "ror_name": "Philipps University of Marburg",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -42162,11 +42969,19 @@
    },
    {
     "role": "funder",
-    "name": "Monash University"
+    "name": "Monash University",
+    "ror": "https://ror.org/02bfwt286",
+    "ror_name": "Monash University",
+    "ror_country": "AU",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universiteit Maastricht"
+    "name": "Universiteit Maastricht",
+    "ror": "https://ror.org/02jz4aj89",
+    "ror_name": "Maastricht University",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -42178,7 +42993,11 @@
    },
    {
     "role": "funder",
-    "name": "Chiba University"
+    "name": "Chiba University",
+    "ror": "https://ror.org/01hjzeq58",
+    "ror_name": "Chiba University",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -42190,15 +43009,27 @@
    },
    {
     "role": "funder",
-    "name": "Worldwide Universities Network"
+    "name": "Worldwide Universities Network",
+    "ror": "https://ror.org/00q1y5994",
+    "ror_name": "Worldwide Universities Network",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Canadian Institutes of Health Research"
+    "name": "Canadian Institutes of Health Research",
+    "ror": "https://ror.org/01gavpb45",
+    "ror_name": "Canadian Institutes of Health Research",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Norwegian Institute of Public Health"
+    "name": "Norwegian Institute of Public Health",
+    "ror": "https://ror.org/046nvst19",
+    "ror_name": "Norwegian Institute of Public Health",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -42367,15 +43198,27 @@
    },
    {
     "role": "funder",
-    "name": "Foundation for the National Institutes of Health"
+    "name": "Foundation for the National Institutes of Health",
+    "ror": "https://ror.org/00k86s890",
+    "ror_name": "Foundation for the National Institutes of Health",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation"
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -42819,7 +43662,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -42898,7 +43743,11 @@
    },
    {
     "role": "funder",
-    "name": "Faculty of Pharmacy, Cairo University"
+    "name": "Faculty of Pharmacy, Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -42974,7 +43823,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -43075,7 +43926,11 @@
    },
    {
     "role": "funder",
-    "name": "Ministry of Education, Culture, Sports, Science and Technology"
+    "name": "Ministry of Education, Culture, Sports, Science and Technology",
+    "ror": "https://ror.org/048rj2z13",
+    "ror_name": "Ministry of Education, Culture, Sports, Science and Technology",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -43083,7 +43938,11 @@
    },
    {
     "role": "funder",
-    "name": "Japan Science and Technology Agency"
+    "name": "Japan Science and Technology Agency",
+    "ror": "https://ror.org/00097mb19",
+    "ror_name": "Japan Science and Technology Agency",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -43251,7 +44110,11 @@
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation"
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -43275,7 +44138,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -43889,7 +44756,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -44035,7 +44904,11 @@
    },
    {
     "role": "funder",
-    "name": "Government of the United Kingdom"
+    "name": "Government of the United Kingdom",
+    "ror": "https://ror.org/05wnh3t63",
+    "ror_name": "Government of the United Kingdom",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -44059,7 +44932,11 @@
    },
    {
     "role": "funder",
-    "name": "National Treasury"
+    "name": "National Treasury",
+    "ror": "https://ror.org/03fbgfy04",
+    "ror_name": "National Treasury",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -44136,7 +45013,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Mass Spectrometry Unit of the Molecular and Cell Biology Department, University of Cape Town"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -44230,12 +45111,24 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Mass Spectrometry Unit of the Molecular and Cell Biology Department, University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
     "role": "funder",
     "name": "National Research Foundation"
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -45062,7 +45955,11 @@
    },
    {
     "role": "funder",
-    "name": "Schlumberger Foundation"
+    "name": "Schlumberger Foundation",
+    "ror": "https://ror.org/03kkzdv75",
+    "ror_name": "Clinicians Report Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -45070,7 +45967,11 @@
    },
    {
     "role": "funder",
-    "name": "Fondation Schlumberger pour l’Education et la Recherche"
+    "name": "Fondation Schlumberger pour l’Education et la Recherche",
+    "ror": "https://ror.org/004pwee45",
+    "ror_name": "Fondation Schlumberger pour l’Education et la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -45410,7 +46311,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -45957,11 +46862,19 @@
    },
    {
     "role": "funder",
-    "name": "Office of Dietary Supplements"
+    "name": "Office of Dietary Supplements",
+    "ror": "https://ror.org/01wtjyf13",
+    "ror_name": "Office of Dietary Supplements",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "City University of New York"
+    "name": "City University of New York",
+    "ror": "https://ror.org/00453a208",
+    "ror_name": "City University of New York",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -45973,7 +46886,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -45981,7 +46898,11 @@
    },
    {
     "role": "funder",
-    "name": "National Center for Complementary and Integrative Health"
+    "name": "National Center for Complementary and Integrative Health",
+    "ror": "https://ror.org/00190t495",
+    "ror_name": "National Center for Complementary and Integrative Health",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -46309,19 +47230,35 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universidade de Vigo"
+    "name": "Universidade de Vigo",
+    "ror": "https://ror.org/05rdf8595",
+    "ror_name": "Universidade de Vigo",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Centro Singular de Investigación de Galicia"
+    "name": "Centro Singular de Investigación de Galicia",
+    "ror": "https://ror.org/0280bnq76",
+    "ror_name": "Center for Research in Molecular Medicine and Chronic Diseases",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Servicio Gallego de Salud"
+    "name": "Servicio Gallego de Salud",
+    "ror": "https://ror.org/0591s4t67",
+    "ror_name": "Servicio Gallego de Salud",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -47168,7 +48105,11 @@
    },
    {
     "role": "funder",
-    "name": "Centre National pour la Recherche Scientifique et Technique"
+    "name": "Centre National pour la Recherche Scientifique et Technique",
+    "ror": "https://ror.org/00675rp98",
+    "ror_name": "Centre National pour la Recherche Scientifique et Technique (CNRST)",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -47325,27 +48266,51 @@
    },
    {
     "role": "funder",
-    "name": "Oak Foundation"
+    "name": "Oak Foundation",
+    "ror": "https://ror.org/006ss0h52",
+    "ror_name": "Oak Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund"
+    "name": "Thrasher Research Fund",
+    "ror": "https://ror.org/03hnrwx04",
+    "ror_name": "Thrasher Research Fund",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Government of the United Kingdom"
+    "name": "Government of the United Kingdom",
+    "ror": "https://ror.org/05wnh3t63",
+    "ror_name": "Government of the United Kingdom",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute for Health and Care Research"
+    "name": "National Institute for Health and Care Research",
+    "ror": "https://ror.org/0187kwz08",
+    "ror_name": "National Institute for Health and Care Research",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Department of Health and Social Care"
+    "name": "Department of Health and Social Care",
+    "ror": "https://ror.org/03sbpja79",
+    "ror_name": "Department of Health and Social Care",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -47541,11 +48506,19 @@
    },
    {
     "role": "funder",
-    "name": "World Health Organization"
+    "name": "World Health Organization",
+    "ror": "https://ror.org/01f80g185",
+    "ror_name": "World Health Organization",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -48067,7 +49040,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -48242,7 +49219,11 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, Prince Sattam bin Abdulaziz University"
+    "name": "Deanship of Scientific Research, Prince Sattam bin Abdulaziz University",
+    "ror": "https://ror.org/04jt46d36",
+    "ror_name": "Prince Sattam Bin Abdulaziz University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -48409,7 +49390,11 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, Prince Sattam bin Abdulaziz University"
+    "name": "Deanship of Scientific Research, Prince Sattam bin Abdulaziz University",
+    "ror": "https://ror.org/04jt46d36",
+    "ror_name": "Prince Sattam Bin Abdulaziz University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -48672,7 +49657,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Scripps Institute"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -48783,20 +49772,40 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Bill and Melinda Gates Foundation"
+    "role": "facility",
+    "name": "Scripps Institute"
    },
    {
     "role": "funder",
-    "name": "Deutsches Zentrum für Infektionsforschung"
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Deutsche Forschungsgemeinschaft"
+    "name": "Deutsches Zentrum für Infektionsforschung",
+    "ror": "https://ror.org/028s4q594",
+    "ror_name": "German Center for Infection Research",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Rheinische Friedrich-Wilhelms-Universität Bonn"
+    "name": "Deutsche Forschungsgemeinschaft",
+    "ror": "https://ror.org/018mejw64",
+    "ror_name": "Deutsche Forschungsgemeinschaft",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+    "ror": "https://ror.org/041nas322",
+    "ror_name": "University of Bonn",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -48877,7 +49886,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -49459,7 +50470,11 @@
    },
    {
     "role": "funder",
-    "name": "Fondation René Touraine"
+    "name": "Fondation René Touraine",
+    "ror": "https://ror.org/037esb296",
+    "ror_name": "Fondation René Touraine",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -49789,7 +50804,11 @@
    },
    {
     "role": "funder",
-    "name": "Centre National pour la Recherche Scientifique et Technique"
+    "name": "Centre National pour la Recherche Scientifique et Technique",
+    "ror": "https://ror.org/00675rp98",
+    "ror_name": "Centre National pour la Recherche Scientifique et Technique (CNRST)",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -50533,7 +51552,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -50665,11 +51686,19 @@
    },
    {
     "role": "funder",
-    "name": "Water Research Commission"
+    "name": "Water Research Commission",
+    "ror": "https://ror.org/02qv02186",
+    "ror_name": "Water Research Commission",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -51712,7 +52741,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -52328,7 +53361,11 @@
    },
    {
     "role": "funder",
-    "name": "Ministerio de Ciencia e Innovación"
+    "name": "Ministerio de Ciencia e Innovación",
+    "ror": "https://ror.org/05r0vyz12",
+    "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -52344,7 +53381,11 @@
    },
    {
     "role": "funder",
-    "name": "Faculty of Veterinary Medicine, Cairo University"
+    "name": "Faculty of Veterinary Medicine, Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -52596,7 +53637,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -52852,11 +53895,19 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Academy of Scientific Research and Technology"
+    "name": "Academy of Scientific Research and Technology",
+    "ror": "https://ror.org/02k284p70",
+    "ror_name": "Academy of Scientific Research and Technology",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -53241,7 +54292,11 @@
    },
    {
     "role": "funder",
-    "name": "Umm Al-Qura University"
+    "name": "Umm Al-Qura University",
+    "ror": "https://ror.org/01xjqrm90",
+    "ror_name": "Umm al-Qura University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -53574,15 +54629,27 @@
    },
    {
     "role": "funder",
-    "name": "National Science Foundation"
+    "name": "National Science Foundation",
+    "ror": "https://ror.org/021nxhr62",
+    "ror_name": "U.S. National Science Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Helwan University"
+    "name": "Helwan University",
+    "ror": "https://ror.org/00h55v928",
+    "ror_name": "Capital University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of General Medical Sciences"
+    "name": "National Institute of General Medical Sciences",
+    "ror": "https://ror.org/04q48ey07",
+    "ror_name": "National Institute of General Medical Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -54069,7 +55136,11 @@
    },
    {
     "role": "funder",
-    "name": "King Khalid University"
+    "name": "King Khalid University",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -54341,7 +55412,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Swedish Metabolomics Centre"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -54436,12 +55511,20 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Swedish Metabolomics Centre"
+   },
+   {
     "role": "funder",
     "name": "Åke Wiberg Stiftelse"
    },
    {
     "role": "funder",
-    "name": "Jeanssons Stiftelser"
+    "name": "Jeanssons Stiftelser",
+    "ror": "https://ror.org/00r6p8t42",
+    "ror_name": "Jeansson Foundations",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -54453,7 +55536,11 @@
    },
    {
     "role": "funder",
-    "name": "Vetenskapsrådet"
+    "name": "Vetenskapsrådet",
+    "ror": "https://ror.org/03zttf063",
+    "ror_name": "Swedish Research Council",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -54784,7 +55871,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -54966,7 +56057,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -54974,15 +56069,27 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of Diabetes and Digestive and Kidney Diseases"
+    "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "ror": "https://ror.org/00adh9b73",
+    "ror_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership"
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -56351,7 +57458,11 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -56436,7 +57547,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "African Centre for DNA Barcoding, University of Johannesburg"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -56522,6 +57637,14 @@
    {
     "role": "corresponding_author",
     "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "African Centre for DNA Barcoding, University of Johannesburg",
     "ror": "https://ror.org/04z6c2n17",
     "ror_name": "University of Johannesburg",
     "ror_country": "ZA",
@@ -56680,7 +57803,11 @@
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund"
+    "name": "Thrasher Research Fund",
+    "ror": "https://ror.org/03hnrwx04",
+    "ror_name": "Thrasher Research Fund",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -57043,7 +58170,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -57388,23 +58519,43 @@
    },
    {
     "role": "funder",
-    "name": "Sumitomo Foundation"
+    "name": "Sumitomo Foundation",
+    "ror": "https://ror.org/01nmpj461",
+    "ror_name": "Sumitomo Foundation",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Environmental Restoration and Conservation Agency"
+    "name": "Environmental Restoration and Conservation Agency",
+    "ror": "https://ror.org/01c9agy38",
+    "ror_name": "Environmental Restoration and Conservation Agency",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ministry of Education, Culture, Sports, Science and Technology"
+    "name": "Ministry of Education, Culture, Sports, Science and Technology",
+    "ror": "https://ror.org/048rj2z13",
+    "ror_name": "Ministry of Education, Culture, Sports, Science and Technology",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Japan Prize Foundation"
+    "name": "Japan Prize Foundation",
+    "ror": "https://ror.org/01z7s7j95",
+    "ror_name": "Japan Prize Foundation",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Japan International Cooperation Agency"
+    "name": "Japan International Cooperation Agency",
+    "ror": "https://ror.org/022es3t03",
+    "ror_name": "Japan International Cooperation Agency",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -57416,7 +58567,11 @@
    },
    {
     "role": "funder",
-    "name": "Chiba University"
+    "name": "Chiba University",
+    "ror": "https://ror.org/01hjzeq58",
+    "ror_name": "Chiba University",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -57693,7 +58848,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -57957,7 +59114,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -58150,7 +59311,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -58796,11 +59961,19 @@
    },
    {
     "role": "funder",
-    "name": "National Research Foundation of Korea"
+    "name": "National Research Foundation of Korea",
+    "ror": "https://ror.org/013aysd81",
+    "ror_name": "National Research Foundation of Korea",
+    "ror_country": "KR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ministry of Science and ICT, South Korea"
+    "name": "Ministry of Science and ICT, South Korea",
+    "ror": "https://ror.org/01wpjm123",
+    "ror_name": "Ministry of Science and ICT",
+    "ror_country": "KR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -60017,7 +61190,11 @@
    },
    {
     "role": "funder",
-    "name": "Government of the United Kingdom"
+    "name": "Government of the United Kingdom",
+    "ror": "https://ror.org/05wnh3t63",
+    "ror_name": "Government of the United Kingdom",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -60113,7 +61290,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre for Human Metabolomics"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -60213,8 +61394,16 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Centre for Human Metabolomics"
+   },
+   {
     "role": "funder",
-    "name": "Department of Science and Innovation, South Africa"
+    "name": "Department of Science and Innovation, South Africa",
+    "ror": "https://ror.org/048kh7197",
+    "ror_name": "Department of Science,Technology and Innovation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -60622,7 +61811,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Proteomics Unit of the University of Bergen"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -60720,20 +61913,44 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "European Commission"
+    "role": "facility",
+    "name": "Proteomics Unit of the University of Bergen",
+    "ror": "https://ror.org/03zga2b32",
+    "ror_name": "University of Bergen",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universitetet i Bergen"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Norges Forskningsråd"
+    "name": "Universitetet i Bergen",
+    "ror": "https://ror.org/03zga2b32",
+    "ror_name": "University of Bergen",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership"
+    "name": "Norges Forskningsråd",
+    "ror": "https://ror.org/00epmv149",
+    "ror_name": "The Research Council of Norway",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -60903,7 +62120,11 @@
    },
    {
     "role": "funder",
-    "name": "Department of Science and Innovation, South Africa"
+    "name": "Department of Science and Innovation, South Africa",
+    "ror": "https://ror.org/048kh7197",
+    "ror_name": "Department of Science,Technology and Innovation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -60915,7 +62136,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit van die Vrystaat"
+    "name": "Universiteit van die Vrystaat",
+    "ror": "https://ror.org/009xwd568",
+    "ror_name": "University of the Free State",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -60989,7 +62214,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "LCMS Central Analytical Facility Unit"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -61097,6 +62326,10 @@
     "ror_name": "Stellenbosch University",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "LCMS Central Analytical Facility Unit"
    },
    {
     "role": "funder",
@@ -62414,7 +63647,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -62586,7 +63821,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -62649,7 +63886,11 @@
    },
    {
     "role": "funder",
-    "name": "Helwan University"
+    "name": "Helwan University",
+    "ror": "https://ror.org/00h55v928",
+    "ror_name": "Capital University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -62721,7 +63962,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -62977,7 +64220,11 @@
    },
    {
     "role": "funder",
-    "name": "Indian National Science Academy"
+    "name": "Indian National Science Academy",
+    "ror": "https://ror.org/051475v86",
+    "ror_name": "Indian National Science Academy",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -63001,7 +64248,11 @@
    },
    {
     "role": "funder",
-    "name": "Agencia Estatal de Investigación"
+    "name": "Agencia Estatal de Investigación",
+    "ror": "https://ror.org/003x0zc53",
+    "ror_name": "Agencia Estatal de Investigación",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -63074,7 +64325,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -63361,11 +64614,19 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universiteit Gent"
+    "name": "Universiteit Gent",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -63723,7 +64984,11 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, Prince Sattam bin Abdulaziz University"
+    "name": "Deanship of Scientific Research, Prince Sattam bin Abdulaziz University",
+    "ror": "https://ror.org/04jt46d36",
+    "ror_name": "Prince Sattam Bin Abdulaziz University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -64432,7 +65697,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -64696,7 +65965,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Oxford Genomics Centre"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -64796,8 +66069,16 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Oxford Genomics Centre"
+   },
+   {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -64805,15 +66086,27 @@
    },
    {
     "role": "funder",
-    "name": "UK Research and Innovation"
+    "name": "UK Research and Innovation",
+    "ror": "https://ror.org/001aqnf71",
+    "ror_name": "UK Research and Innovation",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Cancer Research UK"
+    "name": "Cancer Research UK",
+    "ror": "https://ror.org/054225q67",
+    "ror_name": "Cancer Research UK",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute for Health and Care Research"
+    "name": "National Institute for Health and Care Research",
+    "ror": "https://ror.org/0187kwz08",
+    "ror_name": "National Institute for Health and Care Research",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -64833,15 +66126,27 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "British Infection Association"
+    "name": "British Infection Association",
+    "ror": "https://ror.org/02bvbqy06",
+    "ror_name": "British Infection Association",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Foreign, Commonwealth and Development Office"
+    "name": "Foreign, Commonwealth and Development Office",
+    "ror": "https://ror.org/037wke960",
+    "ror_name": "Foreign, Commonwealth & Development Office",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -64853,15 +66158,27 @@
    },
    {
     "role": "funder",
-    "name": "Innovate UK"
+    "name": "Innovate UK",
+    "ror": "https://ror.org/05ar5fy68",
+    "ror_name": "Innovate UK",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Fogarty International Center"
+    "name": "Fogarty International Center",
+    "ror": "https://ror.org/02xey9a22",
+    "ror_name": "Fogarty International Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership"
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -65229,7 +66546,11 @@
    },
    {
     "role": "funder",
-    "name": "National Human Genome Research Institute"
+    "name": "National Human Genome Research Institute",
+    "ror": "https://ror.org/00baak391",
+    "ror_name": "National Human Genome Research Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -65237,15 +66558,27 @@
    },
    {
     "role": "funder",
-    "name": "Fogarty International Center"
+    "name": "Fogarty International Center",
+    "ror": "https://ror.org/02xey9a22",
+    "ror_name": "Fogarty International Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of Diabetes and Digestive and Kidney Diseases"
+    "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "ror": "https://ror.org/00adh9b73",
+    "ror_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Center for Information Technology"
+    "name": "Center for Information Technology",
+    "ror": "https://ror.org/03jh5a977",
+    "ror_name": "Center for Information Technology",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -65957,7 +67290,11 @@
    },
    {
     "role": "funder",
-    "name": "Center for High Performance Computing"
+    "name": "Center for High Performance Computing",
+    "ror": "https://ror.org/021f4v087",
+    "ror_name": "Center for High Performance Computing",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -66139,7 +67476,11 @@
    },
    {
     "role": "funder",
-    "name": "Government of the United Kingdom"
+    "name": "Government of the United Kingdom",
+    "ror": "https://ror.org/05wnh3t63",
+    "ror_name": "Government of the United Kingdom",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -66533,7 +67874,11 @@
    },
    {
     "role": "funder",
-    "name": "International AIDS Society"
+    "name": "International AIDS Society",
+    "ror": "https://ror.org/00p8ta394",
+    "ror_name": "International AIDS Society",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -67029,7 +68374,11 @@
    },
    {
     "role": "funder",
-    "name": "National Natural Science Foundation of China"
+    "name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94",
+    "ror_name": "National Natural Science Foundation of China",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -67045,7 +68394,11 @@
    },
    {
     "role": "funder",
-    "name": "National Heart, Lung, and Blood Institute"
+    "name": "National Heart, Lung, and Blood Institute",
+    "ror": "https://ror.org/012pb6c26",
+    "ror_name": "National Heart, Lung, and Blood Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -67053,11 +68406,19 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Division of Cancer Epidemiology and Genetics"
+    "name": "Division of Cancer Epidemiology and Genetics",
+    "ror": "https://ror.org/00vkwep27",
+    "ror_name": "Division of Cancer Epidemiology and Genetics",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -67422,11 +68783,19 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, King Khalid University"
+    "name": "Deanship of Scientific Research, King Khalid University",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "King Khalid University"
+    "name": "King Khalid University",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -67598,7 +68967,11 @@
    },
    {
     "role": "funder",
-    "name": "Indian National Science Academy"
+    "name": "Indian National Science Academy",
+    "ror": "https://ror.org/051475v86",
+    "ror_name": "Indian National Science Academy",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -67622,7 +68995,11 @@
    },
    {
     "role": "funder",
-    "name": "Agencia Estatal de Investigación"
+    "name": "Agencia Estatal de Investigación",
+    "ror": "https://ror.org/003x0zc53",
+    "ror_name": "Agencia Estatal de Investigación",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -68327,7 +69704,11 @@
    },
    {
     "role": "funder",
-    "name": "Les Laboratories Pierre Fabre"
+    "name": "Les Laboratories Pierre Fabre",
+    "ror": "https://ror.org/04hdhz511",
+    "ror_name": "Pierre Fabre (France)",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -68496,7 +69877,11 @@
    },
    {
     "role": "funder",
-    "name": "Helwan University"
+    "name": "Helwan University",
+    "ror": "https://ror.org/00h55v928",
+    "ror_name": "Capital University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -68665,7 +70050,11 @@
    },
    {
     "role": "funder",
-    "name": "Helwan University"
+    "name": "Helwan University",
+    "ror": "https://ror.org/00h55v928",
+    "ror_name": "Capital University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -68747,7 +70136,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Central Laboratories Network of the National Research Centre in Cairo"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -68841,6 +70234,14 @@
    {
     "role": "corresponding_author",
     "name": "National Research Centre",
+    "ror": "https://ror.org/02n85j827",
+    "ror_name": "National Research Centre",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Central Laboratories Network of the National Research Centre in Cairo",
     "ror": "https://ror.org/02n85j827",
     "ror_name": "National Research Centre",
     "ror_country": "EG",
@@ -69026,7 +70427,11 @@
    },
    {
     "role": "funder",
-    "name": "Indian National Science Academy"
+    "name": "Indian National Science Academy",
+    "ror": "https://ror.org/051475v86",
+    "ror_name": "Indian National Science Academy",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -69050,7 +70455,11 @@
    },
    {
     "role": "funder",
-    "name": "Agencia Estatal de Investigación"
+    "name": "Agencia Estatal de Investigación",
+    "ror": "https://ror.org/003x0zc53",
+    "ror_name": "Agencia Estatal de Investigación",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -69542,7 +70951,11 @@
    },
    {
     "role": "funder",
-    "name": "King Khalid University"
+    "name": "King Khalid University",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -69748,7 +71161,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -70415,7 +71832,11 @@
    },
    {
     "role": "funder",
-    "name": "Leibniz-Gemeinschaft"
+    "name": "Leibniz-Gemeinschaft",
+    "ror": "https://ror.org/01n6r0e97",
+    "ror_name": "Leibniz Association",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -70496,7 +71917,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -70680,7 +72103,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -70734,7 +72159,11 @@
    },
    {
     "role": "funder",
-    "name": "King Khalid University"
+    "name": "King Khalid University",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -71159,7 +72588,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -71729,7 +73160,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation"
+    "name": "Poliomyelitis Research Foundation",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -71745,7 +73180,11 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Centre for Infectious Diseases Research in Africa"
+    "name": "Wellcome Centre for Infectious Diseases Research in Africa",
+    "ror": "https://ror.org/040b19m18",
+    "ror_name": "Wellcome Centre for Infectious Diseases Research in Africa",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -72262,7 +73701,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -72663,7 +74106,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Cambridge"
+    "name": "University of Cambridge",
+    "ror": "https://ror.org/013meh722",
+    "ror_name": "University of Cambridge",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -72930,7 +74377,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre for Human Metabolomics"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -73022,6 +74473,10 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Centre for Human Metabolomics"
+   },
+   {
     "role": "funder",
     "name": "South African Medical Research Council",
     "ror": "https://ror.org/05q60vz69",
@@ -73106,7 +74561,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre for Proteomic and Genomic Research in South Africa"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -73215,12 +74674,24 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Deutsche Forschungsgemeinschaft"
+    "role": "facility",
+    "name": "Centre for Proteomic and Genomic Research in South Africa"
    },
    {
     "role": "funder",
-    "name": "Deutsche Stiftung für Herzforschung"
+    "name": "Deutsche Forschungsgemeinschaft",
+    "ror": "https://ror.org/018mejw64",
+    "ror_name": "Deutsche Forschungsgemeinschaft",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Deutsche Stiftung für Herzforschung",
+    "ror": "https://ror.org/02yjb3a91",
+    "ror_name": "German Heart Research Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -73388,7 +74859,11 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -74045,7 +75520,11 @@
    },
    {
     "role": "funder",
-    "name": "Bundesamt für Landwirtschaft"
+    "name": "Bundesamt für Landwirtschaft",
+    "ror": "https://ror.org/04mk29570",
+    "ror_name": "Federal Office for Agriculture",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -74053,7 +75532,11 @@
    },
    {
     "role": "funder",
-    "name": "Bundesanstalt für Landwirtschaft und Ernährung"
+    "name": "Bundesanstalt für Landwirtschaft und Ernährung",
+    "ror": "https://ror.org/01526pb12",
+    "ror_name": "Federal Office for Food and Agriculture",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -74587,15 +76070,27 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Harry Crossley Foundation"
+    "name": "Harry Crossley Foundation",
+    "ror": "https://ror.org/03t1asa17",
+    "ror_name": "Harry Crossley Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Faculty of Medicine and Health, University of Sydney"
+    "name": "Faculty of Medicine and Health, University of Sydney",
+    "ror": "https://ror.org/0384j8v12",
+    "ror_name": "The University of Sydney",
+    "ror_country": "AU",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -75164,7 +76659,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -75355,7 +76854,11 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -75363,7 +76866,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute for Health and Care Research"
+    "name": "National Institute for Health and Care Research",
+    "ror": "https://ror.org/0187kwz08",
+    "ror_name": "National Institute for Health and Care Research",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -75375,7 +76882,11 @@
    },
    {
     "role": "funder",
-    "name": "Biotechnology and Biological Sciences Research Council"
+    "name": "Biotechnology and Biological Sciences Research Council",
+    "ror": "https://ror.org/00cwqg982",
+    "ror_name": "Biotechnology and Biological Sciences Research Council",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -75528,11 +77039,19 @@
    },
    {
     "role": "funder",
-    "name": "Université de Tunis"
+    "name": "Université de Tunis",
+    "ror": "https://ror.org/02q1spa57",
+    "ror_name": "Tunis University",
+    "ror_country": "TN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Université de Tunis El Manar"
+    "name": "Université de Tunis El Manar",
+    "ror": "https://ror.org/02q1spa57",
+    "ror_name": "Tunis University",
+    "ror_country": "TN",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -76646,7 +78165,11 @@
    },
    {
     "role": "funder",
-    "name": "Euskal Herriko Unibertsitatea"
+    "name": "Euskal Herriko Unibertsitatea",
+    "ror": "https://ror.org/000xsnr85",
+    "ror_name": "University of the Basque Country",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -76996,7 +78519,11 @@
    },
    {
     "role": "funder",
-    "name": "School of Medicine, Indiana University"
+    "name": "School of Medicine, Indiana University",
+    "ror": "https://ror.org/01kg8sb98",
+    "ror_name": "Indiana University",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -77376,7 +78903,11 @@
    },
    {
     "role": "funder",
-    "name": "Faculty of Science, Cairo University"
+    "name": "Faculty of Science, Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -78358,7 +79889,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Proteomics and Metabolomics Unit, Department of Basic Research"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -78452,12 +79987,20 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Proteomics and Metabolomics Unit, Department of Basic Research"
+   },
+   {
     "role": "funder",
     "name": "Deanship of Scientific Research, Imam Mohammed Ibn Saud Islamic University"
    },
    {
     "role": "funder",
-    "name": "Al-Imam Muhammad Ibn Saud Islamic University"
+    "name": "Al-Imam Muhammad Ibn Saud Islamic University",
+    "ror": "https://ror.org/05gxjyb39",
+    "ror_name": "Imam Mohammad ibn Saud Islamic University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -78818,7 +80361,11 @@
    },
    {
     "role": "funder",
-    "name": "Texas Tech University"
+    "name": "Texas Tech University",
+    "ror": "https://ror.org/0405mnx93",
+    "ror_name": "Texas Tech University",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -79508,7 +81055,11 @@
    },
    {
     "role": "funder",
-    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror": "https://ror.org/04pz7b180",
+    "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -79520,7 +81071,11 @@
    },
    {
     "role": "funder",
-    "name": "Southern African Science Service Centre for Climate Change and Adaptive Land Management"
+    "name": "Southern African Science Service Centre for Climate Change and Adaptive Land Management",
+    "ror": "https://ror.org/03jpb1072",
+    "ror_name": "Southern African Science Service Centre for Climate Change and Adaptive Land Management",
+    "ror_country": "NA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -80173,7 +81728,11 @@
    },
    {
     "role": "funder",
-    "name": "King Khalid University"
+    "name": "King Khalid University",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -80480,7 +82039,11 @@
    },
    {
     "role": "funder",
-    "name": "Al-Imam Muhammad Ibn Saud Islamic University"
+    "name": "Al-Imam Muhammad Ibn Saud Islamic University",
+    "ror": "https://ror.org/05gxjyb39",
+    "ror_name": "Imam Mohammad ibn Saud Islamic University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -81125,11 +82688,19 @@
    },
    {
     "role": "funder",
-    "name": "German Network for Bioinformatics Infrastructure"
+    "name": "German Network for Bioinformatics Infrastructure",
+    "ror": "https://ror.org/01vmpm840",
+    "ror_name": "German Network for Bioinformatics Infrastructure – de.NBI",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "South African Agency for Science and Technology Advancement"
+    "name": "South African Agency for Science and Technology Advancement",
+    "ror": "https://ror.org/02zehhs18",
+    "ror_name": "South African Agency for Science and Technology Advancement",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -81385,7 +82956,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -81569,7 +83142,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Horticulture Research Centre, University of South Africa"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -81657,6 +83234,14 @@
    {
     "role": "corresponding_author",
     "name": "University of South Africa",
+    "ror": "https://ror.org/048cwvf49",
+    "ror_name": "University of South Africa",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Horticulture Research Centre, University of South Africa",
     "ror": "https://ror.org/048cwvf49",
     "ror_name": "University of South Africa",
     "ror_country": "ZA",
@@ -82024,7 +83609,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit van die Vrystaat"
+    "name": "Universiteit van die Vrystaat",
+    "ror": "https://ror.org/009xwd568",
+    "ror_name": "University of the Free State",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -82233,7 +83822,11 @@
    },
    {
     "role": "funder",
-    "name": "Fogarty International Center"
+    "name": "Fogarty International Center",
+    "ror": "https://ror.org/02xey9a22",
+    "ror_name": "Fogarty International Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -82471,7 +84064,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Bordeaux Metabolome Platform"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -82548,12 +84145,24 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "European Commission"
+    "role": "facility",
+    "name": "Bordeaux Metabolome Platform"
    },
    {
     "role": "funder",
-    "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+    "ror": "https://ror.org/003vg9w96",
+    "ror_name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -82629,7 +84238,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -83083,7 +84694,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation"
+    "name": "Poliomyelitis Research Foundation",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -83443,7 +85058,11 @@
    },
    {
     "role": "funder",
-    "name": "Water Research Commission"
+    "name": "Water Research Commission",
+    "ror": "https://ror.org/02qv02186",
+    "ror_name": "Water Research Commission",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -83524,7 +85143,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -84651,7 +86272,11 @@
    },
    {
     "role": "funder",
-    "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research"
+    "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research",
+    "ror": "https://ror.org/014ktry78",
+    "ror_name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -84663,7 +86288,11 @@
    },
    {
     "role": "funder",
-    "name": "Imperial College Healthcare NHS Trust"
+    "name": "Imperial College Healthcare NHS Trust",
+    "ror": "https://ror.org/056ffv270",
+    "ror_name": "Imperial College Healthcare NHS Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -84675,7 +86304,11 @@
    },
    {
     "role": "funder",
-    "name": "Economic and Social Research Council"
+    "name": "Economic and Social Research Council",
+    "ror": "https://ror.org/03n0ht308",
+    "ror_name": "Economic and Social Research Council",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -84843,7 +86476,11 @@
    },
    {
     "role": "funder",
-    "name": "National Science Foundation"
+    "name": "National Science Foundation",
+    "ror": "https://ror.org/021nxhr62",
+    "ror_name": "U.S. National Science Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -84851,7 +86488,11 @@
    },
    {
     "role": "funder",
-    "name": "Samuel Roberts Noble Foundation"
+    "name": "Samuel Roberts Noble Foundation",
+    "ror": "https://ror.org/02zta5505",
+    "ror_name": "Noble Research Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -84863,11 +86504,19 @@
    },
    {
     "role": "funder",
-    "name": "Agricultural Research Service"
+    "name": "Agricultural Research Service",
+    "ror": "https://ror.org/02d2m2044",
+    "ror_name": "Agricultural Research Service",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Division of Molecular and Cellular Biosciences"
+    "name": "Division of Molecular and Cellular Biosciences",
+    "ror": "https://ror.org/002jdaq33",
+    "ror_name": "Division of Molecular & Cellular Biosciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -85205,15 +86854,27 @@
    },
    {
     "role": "funder",
-    "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+    "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+    "ror": "https://ror.org/04jsz6e67",
+    "ror_name": "Dutch Research Council",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Muséum National d'Histoire Naturelle"
+    "name": "Muséum National d'Histoire Naturelle",
+    "ror": "https://ror.org/03wkt5x30",
+    "ror_name": "Muséum national d'Histoire naturelle",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Agence des Aires Marines Protégées"
+    "name": "Agence des Aires Marines Protégées",
+    "ror": "https://ror.org/03qps9x60",
+    "ror_name": "Agence des Aires Marines Protégées",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -85221,7 +86882,11 @@
    },
    {
     "role": "funder",
-    "name": "European Regional Development Fund"
+    "name": "European Regional Development Fund",
+    "ror": "https://ror.org/01rkhv978",
+    "ror_name": "Development Fund",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -85398,7 +87063,11 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University"
+    "name": "Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University",
+    "ror": "https://ror.org/05b0cyh02",
+    "ror_name": "Princess Nourah bint Abdulrahman University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -85574,11 +87243,19 @@
    },
    {
     "role": "funder",
-    "name": "Deutsche Forschungsgemeinschaft"
+    "name": "Deutsche Forschungsgemeinschaft",
+    "ror": "https://ror.org/018mejw64",
+    "ror_name": "Deutsche Forschungsgemeinschaft",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "H2020 European Research Council"
+    "name": "H2020 European Research Council",
+    "ror": "https://ror.org/0472cxd90",
+    "ror_name": "European Research Council",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -85718,7 +87395,11 @@
    },
    {
     "role": "funder",
-    "name": "United States Agency for International Development"
+    "name": "United States Agency for International Development",
+    "ror": "https://ror.org/01n6e6j62",
+    "ror_name": "United States Agency for International Development",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -85863,7 +87544,11 @@
    },
    {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche"
+    "name": "Agence Nationale de la Recherche",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -86041,7 +87726,11 @@
    },
    {
     "role": "funder",
-    "name": "King Abdullah University of Science and Technology"
+    "name": "King Abdullah University of Science and Technology",
+    "ror": "https://ror.org/01q3tbs38",
+    "ror_name": "King Abdullah University of Science and Technology",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -86191,23 +87880,43 @@
    },
    {
     "role": "funder",
-    "name": "Havforskningsinstituttet"
+    "name": "Havforskningsinstituttet",
+    "ror": "https://ror.org/05vg74d16",
+    "ror_name": "Norwegian Institute of Marine Research",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Università degli Studi di Firenze"
+    "name": "Università degli Studi di Firenze",
+    "ror": "https://ror.org/04jr1s763",
+    "ror_name": "University of Florence",
+    "ror_country": "IT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ministerio de Ciencia e Innovación"
+    "name": "Ministerio de Ciencia e Innovación",
+    "ror": "https://ror.org/05r0vyz12",
+    "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Università di Bologna"
+    "name": "Università di Bologna",
+    "ror": "https://ror.org/01111rn36",
+    "ror_name": "University of Bologna",
+    "ror_country": "IT",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Xunta de Galicia"
+    "name": "Xunta de Galicia",
+    "ror": "https://ror.org/0181xnw06",
+    "ror_name": "Xunta de Galicia",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -86358,19 +88067,35 @@
    },
    {
     "role": "funder",
-    "name": "Infrastructures en Biologie Santé et Agronomie"
+    "name": "Infrastructures en Biologie Santé et Agronomie",
+    "ror": "https://ror.org/054q97b08",
+    "ror_name": "Infrastructures en Biologie Santé et Agronomie",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche"
+    "name": "Agence Nationale de la Recherche",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Université de Paris"
+    "name": "Université de Paris",
+    "ror": "https://ror.org/05f82e368",
+    "ror_name": "Université Paris Cité",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Regional Development Fund"
+    "name": "European Regional Development Fund",
+    "ror": "https://ror.org/01rkhv978",
+    "ror_name": "Development Fund",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -86542,11 +88267,19 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Barts Charity"
+    "name": "Barts Charity",
+    "ror": "https://ror.org/0513pp416",
+    "ror_name": "Barts Charity",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -86554,11 +88287,19 @@
    },
    {
     "role": "funder",
-    "name": "National Heart, Lung, and Blood Institute"
+    "name": "National Heart, Lung, and Blood Institute",
+    "ror": "https://ror.org/012pb6c26",
+    "ror_name": "National Heart, Lung, and Blood Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Barts Cancer Institute"
+    "name": "Barts Cancer Institute",
+    "ror": "https://ror.org/0266wrt04",
+    "ror_name": "Barts Cancer Institute",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -86716,7 +88457,11 @@
    },
    {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche"
+    "name": "Agence Nationale de la Recherche",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -86888,15 +88633,27 @@
    },
    {
     "role": "funder",
-    "name": "National Institute on Aging"
+    "name": "National Institute on Aging",
+    "ror": "https://ror.org/049v75w11",
+    "ror_name": "National Institute on Aging",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Heart, Lung, and Blood Institute"
+    "name": "National Heart, Lung, and Blood Institute",
+    "ror": "https://ror.org/012pb6c26",
+    "ror_name": "National Heart, Lung, and Blood Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -87809,7 +89566,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -88692,7 +90453,11 @@
    },
    {
     "role": "funder",
-    "name": "National Research Foundation of Korea"
+    "name": "National Research Foundation of Korea",
+    "ror": "https://ror.org/013aysd81",
+    "ror_name": "National Research Foundation of Korea",
+    "ror_country": "KR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -88880,7 +90645,11 @@
    },
    {
     "role": "funder",
-    "name": "Hortgro Science"
+    "name": "Hortgro Science",
+    "ror": "https://ror.org/01v7ra871",
+    "ror_name": "Hortgro Science",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -89210,11 +90979,19 @@
    },
    {
     "role": "funder",
-    "name": "China Postdoctoral Science Foundation"
+    "name": "China Postdoctoral Science Foundation",
+    "ror": "https://ror.org/0426zh255",
+    "ror_name": "China Postdoctoral Science Foundation",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "China Scholarship Council"
+    "name": "China Scholarship Council",
+    "ror": "https://ror.org/04atp4p48",
+    "ror_name": "China Scholarship Council",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -89513,11 +91290,19 @@
    },
    {
     "role": "funder",
-    "name": "Indian Council of Agricultural Research"
+    "name": "Indian Council of Agricultural Research",
+    "ror": "https://ror.org/04fw54a43",
+    "ror_name": "Indian Council of Agricultural Research",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Federation of Indian Chambers of Commerce and Industry"
+    "name": "Federation of Indian Chambers of Commerce and Industry",
+    "ror": "https://ror.org/05r0ybf40",
+    "ror_name": "Federation of Indian Chambers of Commerce and Industry",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -89691,7 +91476,11 @@
    },
    {
     "role": "funder",
-    "name": "Sapienza Università di Roma"
+    "name": "Sapienza Università di Roma",
+    "ror": "https://ror.org/02be6w209",
+    "ror_name": "Sapienza University of Rome",
+    "ror_country": "IT",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -89985,7 +91774,11 @@
    },
    {
     "role": "funder",
-    "name": "King Khalid University"
+    "name": "King Khalid University",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -90124,7 +91917,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Illinois at Chicago"
+    "name": "University of Illinois at Chicago",
+    "ror": "https://ror.org/02mpq6x41",
+    "ror_name": "University of Illinois Chicago",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -90132,15 +91929,27 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Fogarty International Center"
+    "name": "Fogarty International Center",
+    "ror": "https://ror.org/02xey9a22",
+    "ror_name": "Fogarty International Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute of Biomedical Imaging and Bioengineering"
+    "name": "National Institute of Biomedical Imaging and Bioengineering",
+    "ror": "https://ror.org/00372qc85",
+    "ror_name": "National Institute of Biomedical Imaging and Bioengineering",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -90220,7 +92029,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "public_repository",
@@ -90472,11 +92283,19 @@
    },
    {
     "role": "funder",
-    "name": "Infrastructures en Biologie Santé et Agronomie"
+    "name": "Infrastructures en Biologie Santé et Agronomie",
+    "ror": "https://ror.org/054q97b08",
+    "ror_name": "Infrastructures en Biologie Santé et Agronomie",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche"
+    "name": "Agence Nationale de la Recherche",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -90852,7 +92671,11 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -91094,7 +92917,11 @@
    },
    {
     "role": "funder",
-    "name": "Division of Chemistry"
+    "name": "Division of Chemistry",
+    "ror": "https://ror.org/01ar8dr59",
+    "ror_name": "Division of Chemistry",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -91295,7 +93122,11 @@
    },
    {
     "role": "funder",
-    "name": "Cancer Association of South Africa"
+    "name": "Cancer Association of South Africa",
+    "ror": "https://ror.org/00ppjep56",
+    "ror_name": "Cancer Association of South Africa",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -91468,7 +93299,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -91714,7 +93549,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -91827,7 +93664,11 @@
    },
    {
     "role": "funder",
-    "name": "Academy of Scientific Research and Technology"
+    "name": "Academy of Scientific Research and Technology",
+    "ror": "https://ror.org/02k284p70",
+    "ror_name": "Academy of Scientific Research and Technology",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -92381,35 +94222,67 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Government of the United Kingdom"
+    "name": "Government of the United Kingdom",
+    "ror": "https://ror.org/05wnh3t63",
+    "ror_name": "Government of the United Kingdom",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror": "https://ror.org/04pz7b180",
+    "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universitätsklinikum Jena"
+    "name": "Universitätsklinikum Jena",
+    "ror": "https://ror.org/035rzkx15",
+    "ror_name": "Jena University Hospital",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "New Partnership for Africa's Development"
+    "name": "New Partnership for Africa's Development",
+    "ror": "https://ror.org/02wvztg94",
+    "ror_name": "African Union Development Agency-New Partnership for Africa's Development",
+    "ror_country": "ZM",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "African Academy of Sciences"
+    "name": "African Academy of Sciences",
+    "ror": "https://ror.org/05px9k635",
+    "ror_name": "African Academy of Sciences",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Center for Sepsis Control and Care"
+    "name": "Center for Sepsis Control and Care",
+    "ror": "https://ror.org/00g364847",
+    "ror_name": "Center for Sepsis Control and Care",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Alliance for Accelerating Excellence in Science in Africa"
+    "name": "Alliance for Accelerating Excellence in Science in Africa",
+    "ror": "https://ror.org/05wn4z044",
+    "ror_name": "Alliance for Accelerating Excellence in Science in Africa",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -92887,7 +94760,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -92895,7 +94772,11 @@
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership"
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -93063,7 +94944,11 @@
    },
    {
     "role": "funder",
-    "name": "Academy of Scientific Research and Technology"
+    "name": "Academy of Scientific Research and Technology",
+    "ror": "https://ror.org/02k284p70",
+    "ror_name": "Academy of Scientific Research and Technology",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -93270,19 +95155,35 @@
    },
    {
     "role": "funder",
-    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror": "https://ror.org/04pz7b180",
+    "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of the Western Cape"
+    "name": "University of the Western Cape",
+    "ror": "https://ror.org/00h2vm590",
+    "ror_name": "University of the Western Cape",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Technische Universität München"
+    "name": "Technische Universität München",
+    "ror": "https://ror.org/02kkvpp62",
+    "ror_name": "Technical University of Munich",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -93298,11 +95199,19 @@
    },
    {
     "role": "funder",
-    "name": "Directorate for Biological Sciences"
+    "name": "Directorate for Biological Sciences",
+    "ror": "https://ror.org/001xhss06",
+    "ror_name": "Directorate for Biological Sciences",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Faculty of Medicine and Health, University of Sydney"
+    "name": "Faculty of Medicine and Health, University of Sydney",
+    "ror": "https://ror.org/0384j8v12",
+    "ror_name": "The University of Sydney",
+    "ror_country": "AU",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -93310,7 +95219,11 @@
    },
    {
     "role": "funder",
-    "name": "Division of Cancer Epidemiology and Genetics"
+    "name": "Division of Cancer Epidemiology and Genetics",
+    "ror": "https://ror.org/00vkwep27",
+    "ror_name": "Division of Cancer Epidemiology and Genetics",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -93386,7 +95299,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre for Human Metabolomics"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -93479,6 +95396,10 @@
     "ror_name": "University of Pretoria",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Centre for Human Metabolomics"
    },
    {
     "role": "funder",
@@ -93763,11 +95684,19 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Foreign, Commonwealth and Development Office"
+    "name": "Foreign, Commonwealth and Development Office",
+    "ror": "https://ror.org/037wke960",
+    "ror_name": "Foreign, Commonwealth & Development Office",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -93775,7 +95704,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -94013,7 +95946,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -94196,7 +96131,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "public_repository",
@@ -94369,7 +96306,11 @@
    },
    {
     "role": "funder",
-    "name": "Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy"
+    "name": "Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy",
+    "ror": "https://ror.org/02k3v9512",
+    "ror_name": "National Veterinary Research Institute",
+    "ror_country": "PL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -94585,7 +96526,11 @@
    },
    {
     "role": "funder",
-    "name": "Fonds National de la Recherche Luxembourg"
+    "name": "Fonds National de la Recherche Luxembourg",
+    "ror": "https://ror.org/039z13y21",
+    "ror_name": "National Research Fund Luxembourg",
+    "ror_country": "LU",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -94978,7 +96923,11 @@
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation"
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -94986,7 +96935,11 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -95064,7 +97017,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -95267,7 +97222,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Beijing Genomics Institute"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -95327,6 +97286,14 @@
     "ror": "https://ror.org/00jsjm362",
     "ror_name": "University of Abou Bekr Belkaïd",
     "ror_country": "DZ",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Beijing Genomics Institute",
+    "ror": "https://ror.org/045pn2j94",
+    "ror_name": "BGI Group (China)",
+    "ror_country": "CN",
     "ror_source": "ror_affiliation"
    }
   ],
@@ -95755,7 +97722,11 @@
    },
    {
     "role": "funder",
-    "name": "University of the Witwatersrand, Johannesburg"
+    "name": "University of the Witwatersrand, Johannesburg",
+    "ror": "https://ror.org/03rp50x72",
+    "ror_name": "University of the Witwatersrand",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -95795,7 +97766,11 @@
    },
    {
     "role": "funder",
-    "name": "South African Agency for Science and Technology Advancement"
+    "name": "South African Agency for Science and Technology Advancement",
+    "ror": "https://ror.org/02zehhs18",
+    "ror_name": "South African Agency for Science and Technology Advancement",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -95989,7 +97964,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit van die Vrystaat"
+    "name": "Universiteit van die Vrystaat",
+    "ror": "https://ror.org/009xwd568",
+    "ror_name": "University of the Free State",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -97684,7 +99663,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Regional Center for Mycology and Biotechnology"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -97743,6 +99726,10 @@
    {
     "role": "corresponding_author",
     "name": "Egyptian Russian University"
+   },
+   {
+    "role": "facility",
+    "name": "Regional Center for Mycology and Biotechnology"
    },
    {
     "role": "funder",
@@ -97863,11 +99850,19 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung"
+    "name": "Alexander von Humboldt-Stiftung",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Leibniz-Gemeinschaft"
+    "name": "Leibniz-Gemeinschaft",
+    "ror": "https://ror.org/01n6r0e97",
+    "ror_name": "Leibniz Association",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -98209,23 +100204,43 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Ahmadu Bello University"
+    "name": "Ahmadu Bello University",
+    "ror": "https://ror.org/019apvn83",
+    "ror_name": "Ahmadu Bello University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Ahmadu Bello University"
+    "name": "Ahmadu Bello University",
+    "ror": "https://ror.org/019apvn83",
+    "ror_name": "Ahmadu Bello University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Ahmadu Bello University"
+    "name": "Ahmadu Bello University",
+    "ror": "https://ror.org/019apvn83",
+    "ror_name": "Ahmadu Bello University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ahmadu Bello University"
+    "name": "Ahmadu Bello University",
+    "ror": "https://ror.org/019apvn83",
+    "ror_name": "Ahmadu Bello University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universidad de Costa Rica"
+    "name": "Universidad de Costa Rica",
+    "ror": "https://ror.org/02yzgww51",
+    "ror_name": "Universidad de Costa Rica",
+    "ror_country": "CR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -98381,15 +100396,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Institut Pasteur du Maroc"
+    "name": "Institut Pasteur du Maroc",
+    "ror": "https://ror.org/04yb4j419",
+    "ror_name": "Institut Pasteur du Maroc",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Institut Pasteur du Maroc"
+    "name": "Institut Pasteur du Maroc",
+    "ror": "https://ror.org/04yb4j419",
+    "ror_name": "Institut Pasteur du Maroc",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Institut Pasteur du Maroc"
+    "name": "Institut Pasteur du Maroc",
+    "ror": "https://ror.org/04yb4j419",
+    "ror_name": "Institut Pasteur du Maroc",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -98506,15 +100533,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Institut Pasteur du Maroc"
+    "name": "Institut Pasteur du Maroc",
+    "ror": "https://ror.org/04yb4j419",
+    "ror_name": "Institut Pasteur du Maroc",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Institut Pasteur du Maroc"
+    "name": "Institut Pasteur du Maroc",
+    "ror": "https://ror.org/04yb4j419",
+    "ror_name": "Institut Pasteur du Maroc",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Institut Pasteur du Maroc"
+    "name": "Institut Pasteur du Maroc",
+    "ror": "https://ror.org/04yb4j419",
+    "ror_name": "Institut Pasteur du Maroc",
+    "ror_country": "MA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -98652,15 +100691,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "University of Maiduguri"
+    "name": "University of Maiduguri",
+    "ror": "https://ror.org/016na8197",
+    "ror_name": "University of Maiduguri",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "University of Maiduguri"
+    "name": "University of Maiduguri",
+    "ror": "https://ror.org/016na8197",
+    "ror_name": "University of Maiduguri",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Tertiary Education Trust Fund"
+    "name": "Tertiary Education Trust Fund",
+    "ror": "https://ror.org/03p8jwd38",
+    "ror_name": "Tertiary Education Trust Fund",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -98979,7 +101030,11 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Institut Pasteur de Tunis"
+    "name": "Institut Pasteur de Tunis",
+    "ror": "https://ror.org/04pwyer06",
+    "ror_name": "Institut Pasteur de Tunis",
+    "ror_country": "TN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
@@ -99293,15 +101348,27 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Natural Environment Research Council"
+    "name": "Natural Environment Research Council",
+    "ror": "https://ror.org/02b5d8509",
+    "ror_name": "Natural Environment Research Council",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Research England"
+    "name": "Research England",
+    "ror": "https://ror.org/02wxr8x18",
+    "ror_name": "Research England",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -99378,7 +101445,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -99427,19 +101496,35 @@
    },
    {
     "role": "senior_author",
-    "name": "Technical University of Denmark"
+    "name": "Technical University of Denmark",
+    "ror": "https://ror.org/04qtj9h94",
+    "ror_name": "Technical University of Denmark",
+    "ror_country": "DK",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Technical University of Denmark"
+    "name": "Technical University of Denmark",
+    "ror": "https://ror.org/04qtj9h94",
+    "ror_name": "Technical University of Denmark",
+    "ror_country": "DK",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Danmarks Tekniske Universitet"
+    "name": "Danmarks Tekniske Universitet",
+    "ror": "https://ror.org/04qtj9h94",
+    "ror_name": "Technical University of Denmark",
+    "ror_country": "DK",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wageningen University and Research"
+    "name": "Wageningen University and Research",
+    "ror": "https://ror.org/04qw24q55",
+    "ror_name": "Wageningen University & Research",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -99770,7 +101855,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -99908,15 +101997,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "University of Oxford"
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110",
+    "ror_name": "University of Oxford",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "MRC Unit the Gambia"
+    "name": "MRC Unit the Gambia",
+    "ror": "https://ror.org/025wfj672",
+    "ror_name": "MRC Unit the Gambia",
+    "ror_country": "GM",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "University of Oxford"
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110",
+    "ror_name": "University of Oxford",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -99924,15 +102025,27 @@
    },
    {
     "role": "funder",
-    "name": "American Cancer Society"
+    "name": "American Cancer Society",
+    "ror": "https://ror.org/02e463172",
+    "ror_name": "American Cancer Society",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Institute for Health and Care Research"
+    "name": "National Institute for Health and Care Research",
+    "ror": "https://ror.org/0187kwz08",
+    "ror_name": "National Institute for Health and Care Research",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -99944,7 +102057,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -100039,7 +102156,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Wellcome Trust Sanger Institute"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "public_repository",
@@ -100135,19 +102256,43 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Pwani University"
+    "name": "Pwani University",
+    "ror": "https://ror.org/02952pd71",
+    "ror_name": "Pwani University",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Wellcome Sanger Institute"
+    "name": "Wellcome Sanger Institute",
+    "ror": "https://ror.org/05cy4wa09",
+    "ror_name": "Wellcome Sanger Institute",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Pwani University"
+    "name": "Pwani University",
+    "ror": "https://ror.org/02952pd71",
+    "ror_name": "Pwani University",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "Wellcome Trust Sanger Institute",
+    "ror": "https://ror.org/05cy4wa09",
+    "ror_name": "Wellcome Sanger Institute",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -100363,7 +102508,11 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -100371,7 +102520,11 @@
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -100578,11 +102731,19 @@
    },
    {
     "role": "senior_author",
-    "name": "University of Neuchâtel"
+    "name": "University of Neuchâtel",
+    "ror": "https://ror.org/00vasag41",
+    "ror_name": "University of Neuchâtel",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "University of Neuchâtel"
+    "name": "University of Neuchâtel",
+    "ror": "https://ror.org/00vasag41",
+    "ror_name": "University of Neuchâtel",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -100741,19 +102902,35 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "University of Rwanda"
+    "name": "University of Rwanda",
+    "ror": "https://ror.org/00286hs46",
+    "ror_name": "University of Rwanda",
+    "ror_country": "RW",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Sahlgrenska University Hospital"
+    "name": "Sahlgrenska University Hospital",
+    "ror": "https://ror.org/04vgqjj36",
+    "ror_name": "Sahlgrenska University Hospital",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Sahlgrenska University Hospital"
+    "name": "Sahlgrenska University Hospital",
+    "ror": "https://ror.org/04vgqjj36",
+    "ror_name": "Sahlgrenska University Hospital",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Styrelsen för Internationellt Utvecklingssamarbete"
+    "name": "Styrelsen för Internationellt Utvecklingssamarbete",
+    "ror": "https://ror.org/01fn7me06",
+    "ror_name": "Swedish International Development Cooperation Agency",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -100761,7 +102938,11 @@
    },
    {
     "role": "funder",
-    "name": "Göteborgs Universitet"
+    "name": "Göteborgs Universitet",
+    "ror": "https://ror.org/01tm6cn81",
+    "ror_name": "University of Gothenburg",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -100844,7 +103025,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Centre de Recherches Médicales de Lambaréné"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -100989,16 +103174,36 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Deutsches Zentrum für Infektionsforschung"
+    "role": "facility",
+    "name": "Centre de Recherches Médicales de Lambaréné",
+    "ror": "https://ror.org/00rg88503",
+    "ror_name": "Centre de Recherche Médicales de Lambaréné",
+    "ror_country": "GA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "Deutsches Zentrum für Infektionsforschung",
+    "ror": "https://ror.org/028s4q594",
+    "ror_name": "German Center for Infection Research",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Leids Universitair Medisch Centrum"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Leids Universitair Medisch Centrum",
+    "ror": "https://ror.org/05xvt9f17",
+    "ror_name": "Leiden University Medical Center",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -101180,7 +103385,11 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "University of Toronto"
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087",
+    "ror_name": "University of Toronto",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
@@ -101192,7 +103401,11 @@
    },
    {
     "role": "corresponding_author",
-    "name": "University of Toronto"
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087",
+    "ror_name": "University of Toronto",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
@@ -101220,19 +103433,35 @@
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation"
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund"
+    "name": "Thrasher Research Fund",
+    "ror": "https://ror.org/03hnrwx04",
+    "ror_name": "Thrasher Research Fund",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust"
+    "name": "Wellcome Trust",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Oxford"
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110",
+    "ror_name": "University of Oxford",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -101240,11 +103469,19 @@
    },
    {
     "role": "funder",
-    "name": "University of Toronto"
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087",
+    "ror_name": "University of Toronto",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Universiteit Gent"
+    "name": "Universiteit Gent",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -101256,7 +103493,11 @@
    },
    {
     "role": "funder",
-    "name": "Canadian Institutes of Health Research"
+    "name": "Canadian Institutes of Health Research",
+    "ror": "https://ror.org/01gavpb45",
+    "ror_name": "Canadian Institutes of Health Research",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -101345,7 +103586,11 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [
+    "Biodiscovery Center"
+   ],
+   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
   },
   "data": {
    "status": "not_reviewed",
@@ -101446,8 +103691,16 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Biodiscovery Center"
+   },
+   {
     "role": "funder",
-    "name": "Department of Science and Innovation, South Africa"
+    "name": "Department of Science and Innovation, South Africa",
+    "ror": "https://ror.org/048kh7197",
+    "ror_name": "Department of Science,Technology and Innovation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -101638,27 +103891,51 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Usmanu Danfodiyo University"
+    "name": "Usmanu Danfodiyo University",
+    "ror": "https://ror.org/006er0w72",
+    "ror_name": "Usmanu Danfodiyo University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Usmanu Danfodiyo University"
+    "name": "Usmanu Danfodiyo University",
+    "ror": "https://ror.org/006er0w72",
+    "ror_name": "Usmanu Danfodiyo University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Usmanu Danfodiyo University"
+    "name": "Usmanu Danfodiyo University",
+    "ror": "https://ror.org/006er0w72",
+    "ror_name": "Usmanu Danfodiyo University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Texas Emerging Technology Fund"
+    "name": "Texas Emerging Technology Fund",
+    "ror": "https://ror.org/02yyzvz79",
+    "ror_name": "Texas Emerging Technology Fund",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Ahmadu Bello University"
+    "name": "Ahmadu Bello University",
+    "ror": "https://ror.org/019apvn83",
+    "ror_name": "Ahmadu Bello University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Fonds National de la Recherche Luxembourg"
+    "name": "Fonds National de la Recherche Luxembourg",
+    "ror": "https://ror.org/039z13y21",
+    "ror_name": "National Research Fund Luxembourg",
+    "ror_country": "LU",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -101666,7 +103943,11 @@
    },
    {
     "role": "funder",
-    "name": "Tertiary Education Trust Fund"
+    "name": "Tertiary Education Trust Fund",
+    "ror": "https://ror.org/03p8jwd38",
+    "ror_name": "Tertiary Education Trust Fund",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -101744,7 +104025,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -101795,7 +104078,11 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "University of Bamako"
+    "name": "University of Bamako",
+    "ror": "https://ror.org/02s6w8y22",
+    "ror_name": "University of Bamako",
+    "ror_country": "ML",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
@@ -101811,7 +104098,11 @@
    },
    {
     "role": "funder",
-    "name": "Hebei North University"
+    "name": "Hebei North University",
+    "ror": "https://ror.org/03hqwnx39",
+    "ror_name": "Hebei North University",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -101823,11 +104114,19 @@
    },
    {
     "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases"
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "ror": "https://ror.org/043z4tv69",
+    "ror_name": "National Institute of Allergy and Infectious Diseases",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Fogarty International Center"
+    "name": "Fogarty International Center",
+    "ror": "https://ror.org/02xey9a22",
+    "ror_name": "Fogarty International Center",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -101936,7 +104235,9 @@
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_reviewed",
+   "facilities": [],
+   "note": ""
   },
   "data": {
    "status": "not_reviewed",
@@ -101990,7 +104291,11 @@
    },
    {
     "role": "senior_author",
-    "name": "Cheikh Anta Diop University"
+    "name": "Cheikh Anta Diop University",
+    "ror": "https://ror.org/04je6yw13",
+    "ror_name": "Cheikh Anta Diop University",
+    "ror_country": "SN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
@@ -102026,23 +104331,43 @@
    },
    {
     "role": "corresponding_author",
-    "name": "Cheikh Anta Diop University"
+    "name": "Cheikh Anta Diop University",
+    "ror": "https://ror.org/04je6yw13",
+    "ror_name": "Cheikh Anta Diop University",
+    "ror_country": "SN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Silicon Valley Community Foundation"
+    "name": "Silicon Valley Community Foundation",
+    "ror": "https://ror.org/001ader08",
+    "ror_name": "Silicon Valley Community Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Commission"
+    "name": "European Commission",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+    "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+    "ror": "https://ror.org/04jsz6e67",
+    "ror_name": "Dutch Research Council",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Leids Universitair Medisch Centrum"
+    "name": "Leids Universitair Medisch Centrum",
+    "ror": "https://ror.org/05xvt9f17",
+    "ror_name": "Leiden University Medical Center",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -102401,7 +104726,11 @@
    },
    {
     "role": "funder",
-    "name": "Universiteit Stellenbosch"
+    "name": "Universiteit Stellenbosch",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -102648,7 +104977,11 @@
    },
    {
     "role": "senior_author",
-    "name": "Fezzan University"
+    "name": "Fezzan University",
+    "ror": "https://ror.org/02vk1k895",
+    "ror_name": "Fezzan University",
+    "ror_country": "LY",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {

@@ -60,7 +60,12 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Proteomics Laboratory of Children Cancer Hospital",
+   "Central Laboratories Network, National Research Center"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -179,6 +184,18 @@
    "ror_name": "Desert Research Center",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "Proteomics Laboratory of Children Cancer Hospital",
+   "ror": "https://ror.org/054dhw748",
+   "ror_name": "Children Cancer Hospital",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "Central Laboratories Network, National Research Center"
   },
   {
    "role": "funder",

@@ -167,7 +167,11 @@
   },
   {
    "role": "funder",
-   "name": "Center for High Performance Computing"
+   "name": "Center for High Performance Computing",
+   "ror": "https://ror.org/021f4v087",
+   "ror_name": "Center for High Performance Computing",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

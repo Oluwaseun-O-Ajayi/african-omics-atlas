@@ -180,23 +180,43 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Ahmadu Bello University"
+   "name": "Ahmadu Bello University",
+   "ror": "https://ror.org/019apvn83",
+   "ror_name": "Ahmadu Bello University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Ahmadu Bello University"
+   "name": "Ahmadu Bello University",
+   "ror": "https://ror.org/019apvn83",
+   "ror_name": "Ahmadu Bello University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Ahmadu Bello University"
+   "name": "Ahmadu Bello University",
+   "ror": "https://ror.org/019apvn83",
+   "ror_name": "Ahmadu Bello University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ahmadu Bello University"
+   "name": "Ahmadu Bello University",
+   "ror": "https://ror.org/019apvn83",
+   "ror_name": "Ahmadu Bello University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universidad de Costa Rica"
+   "name": "Universidad de Costa Rica",
+   "ror": "https://ror.org/02yzgww51",
+   "ror_name": "Universidad de Costa Rica",
+   "ror_country": "CR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

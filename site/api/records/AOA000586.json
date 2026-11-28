@@ -93,11 +93,19 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Umaru Musa Yar'adua University"
+   "name": "Umaru Musa Yar'adua University",
+   "ror": "https://ror.org/05gwcqj56",
+   "ror_name": "Umaru Musa Yar'adua University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Umaru Musa Yar'adua University"
+   "name": "Umaru Musa Yar'adua University",
+   "ror": "https://ror.org/05gwcqj56",
+   "ror_name": "Umaru Musa Yar'adua University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

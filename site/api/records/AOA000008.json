@@ -57,7 +57,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Radboud University Medical Centre in Nijmegen"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -149,6 +153,10 @@
    "ror_name": "North-West University",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "Radboud University Medical Centre in Nijmegen"
   },
   {
    "role": "funder",

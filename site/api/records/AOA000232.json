@@ -188,7 +188,11 @@
   },
   {
    "role": "funder",
-   "name": "University of Surrey"
+   "name": "University of Surrey",
+   "ror": "https://ror.org/00ks66431",
+   "ror_name": "University of Surrey",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

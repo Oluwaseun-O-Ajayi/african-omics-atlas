@@ -145,11 +145,19 @@
   },
   {
    "role": "funder",
-   "name": "Alexander von Humboldt-Stiftung"
+   "name": "Alexander von Humboldt-Stiftung",
+   "ror": "https://ror.org/012kf4317",
+   "ror_name": "Alexander von Humboldt Foundation",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft"
+   "name": "Deutsche Forschungsgemeinschaft",
+   "ror": "https://ror.org/018mejw64",
+   "ror_name": "Deutsche Forschungsgemeinschaft",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

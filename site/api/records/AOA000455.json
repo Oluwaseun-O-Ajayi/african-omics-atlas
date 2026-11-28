@@ -143,11 +143,19 @@
   },
   {
    "role": "funder",
-   "name": "German Network for Bioinformatics Infrastructure"
+   "name": "German Network for Bioinformatics Infrastructure",
+   "ror": "https://ror.org/01vmpm840",
+   "ror_name": "German Network for Bioinformatics Infrastructure – de.NBI",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "South African Agency for Science and Technology Advancement"
+   "name": "South African Agency for Science and Technology Advancement",
+   "ror": "https://ror.org/02zehhs18",
+   "ror_name": "South African Agency for Science and Technology Advancement",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

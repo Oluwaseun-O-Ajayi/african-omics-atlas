@@ -160,7 +160,11 @@
   },
   {
    "role": "funder",
-   "name": "Water Research Commission"
+   "name": "Water Research Commission",
+   "ror": "https://ror.org/02qv02186",
+   "ror_name": "Water Research Commission",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

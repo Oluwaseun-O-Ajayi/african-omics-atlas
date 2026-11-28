@@ -144,15 +144,27 @@
   },
   {
    "role": "funder",
-   "name": "National Institute on Aging"
+   "name": "National Institute on Aging",
+   "ror": "https://ror.org/049v75w11",
+   "ror_name": "National Institute on Aging",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Heart, Lung, and Blood Institute"
+   "name": "National Heart, Lung, and Blood Institute",
+   "ror": "https://ror.org/012pb6c26",
+   "ror_name": "National Heart, Lung, and Blood Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -160,7 +160,11 @@
   },
   {
    "role": "funder",
-   "name": "Indian National Science Academy"
+   "name": "Indian National Science Academy",
+   "ror": "https://ror.org/051475v86",
+   "ror_name": "Indian National Science Academy",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -184,7 +188,11 @@
   },
   {
    "role": "funder",
-   "name": "Agencia Estatal de Investigación"
+   "name": "Agencia Estatal de Investigación",
+   "ror": "https://ror.org/003x0zc53",
+   "ror_name": "Agencia Estatal de Investigación",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

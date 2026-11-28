@@ -92,7 +92,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -146,7 +148,11 @@
   },
   {
    "role": "senior_author",
-   "name": "Cheikh Anta Diop University"
+   "name": "Cheikh Anta Diop University",
+   "ror": "https://ror.org/04je6yw13",
+   "ror_name": "Cheikh Anta Diop University",
+   "ror_country": "SN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -182,23 +188,43 @@
   },
   {
    "role": "corresponding_author",
-   "name": "Cheikh Anta Diop University"
+   "name": "Cheikh Anta Diop University",
+   "ror": "https://ror.org/04je6yw13",
+   "ror_name": "Cheikh Anta Diop University",
+   "ror_country": "SN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Silicon Valley Community Foundation"
+   "name": "Silicon Valley Community Foundation",
+   "ror": "https://ror.org/001ader08",
+   "ror_name": "Silicon Valley Community Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+   "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+   "ror": "https://ror.org/04jsz6e67",
+   "ror_name": "Dutch Research Council",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Leids Universitair Medisch Centrum"
+   "name": "Leids Universitair Medisch Centrum",
+   "ror": "https://ror.org/05xvt9f17",
+   "ror_name": "Leiden University Medical Center",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

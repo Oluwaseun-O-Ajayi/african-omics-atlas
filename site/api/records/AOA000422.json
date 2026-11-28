@@ -184,7 +184,11 @@
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -192,7 +196,11 @@
   },
   {
    "role": "funder",
-   "name": "National Institute for Health and Care Research"
+   "name": "National Institute for Health and Care Research",
+   "ror": "https://ror.org/0187kwz08",
+   "ror_name": "National Institute for Health and Care Research",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -204,7 +212,11 @@
   },
   {
    "role": "funder",
-   "name": "Biotechnology and Biological Sciences Research Council"
+   "name": "Biotechnology and Biological Sciences Research Council",
+   "ror": "https://ror.org/00cwqg982",
+   "ror_name": "Biotechnology and Biological Sciences Research Council",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

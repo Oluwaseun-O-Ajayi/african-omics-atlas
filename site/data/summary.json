@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-28",
- "revision": "fff64fa",
+ "revision": "418aaea",
  "osi_min_assessed": 10,
  "totals": {
   "studies": 580,
@@ -3176,15 +3176,57 @@
  "organisations": {
   "facility": [
    {
+    "ror": "https://ror.org/00rg88503",
+    "name": "Centre de Recherche Médicales de Lambaréné",
+    "country": "GA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/045pn2j94",
+    "name": "BGI Group (China)",
+    "country": "CN",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/054dhw748",
+    "name": "Children Cancer Hospital",
+    "country": "EG",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/05n8n9378",
+    "name": "Eduardo Mondlane University",
+    "country": "MZ",
+    "studies": 1
+   },
+   {
     "ror": "https://ror.org/00cv9y106",
     "name": "Ghent University",
     "country": "BE",
     "studies": 1
    },
    {
+    "ror": "https://ror.org/02n85j827",
+    "name": "National Research Centre",
+    "country": "EG",
+    "studies": 1
+   },
+   {
     "ror": "https://ror.org/010f1sq29",
     "name": "North-West University",
     "country": "ZA",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/010rf2m76",
+    "name": "RIKEN Center for Sustainable Resource Science",
+    "country": "JP",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/03r5x2b75",
+    "name": "The Metabolomics Innovation Centre",
+    "country": "CA",
     "studies": 1
    },
    {
@@ -3200,8 +3242,44 @@
     "studies": 1
    },
    {
+    "ror": "https://ror.org/03zga2b32",
+    "name": "University of Bergen",
+    "country": "NO",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/00pjdza24",
+    "name": "University of California System",
+    "country": "US",
+    "studies": 1
+   },
+   {
     "ror": "https://ror.org/013meh722",
     "name": "University of Cambridge",
+    "country": "GB",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/03p74gp79",
+    "name": "University of Cape Town",
+    "country": "ZA",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/04z6c2n17",
+    "name": "University of Johannesburg",
+    "country": "ZA",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/048cwvf49",
+    "name": "University of South Africa",
+    "country": "ZA",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/05cy4wa09",
+    "name": "Wellcome Sanger Institute",
     "country": "GB",
     "studies": 1
    }
@@ -3226,6 +3304,12 @@
     "studies": 23
    },
    {
+    "ror": "https://ror.org/00k4n6c32",
+    "name": "European Commission",
+    "country": "BE",
+    "studies": 21
+   },
+   {
     "ror": "https://ror.org/048cwvf49",
     "name": "University of South Africa",
     "country": "ZA",
@@ -3238,15 +3322,39 @@
     "studies": 19
    },
    {
+    "ror": "https://ror.org/043z4tv69",
+    "name": "National Institute of Allergy and Infectious Diseases",
+    "country": "US",
+    "studies": 17
+   },
+   {
     "ror": "https://ror.org/02n85j827",
     "name": "National Research Centre",
     "country": "EG",
     "studies": 17
    },
    {
+    "ror": "https://ror.org/05bk57929",
+    "name": "Stellenbosch University",
+    "country": "ZA",
+    "studies": 17
+   },
+   {
+    "ror": "https://ror.org/012kf4317",
+    "name": "Alexander von Humboldt Foundation",
+    "country": "DE",
+    "studies": 16
+   },
+   {
     "ror": "https://ror.org/0338xea48",
     "name": "University of Venda",
     "country": "ZA",
+    "studies": 15
+   },
+   {
+    "ror": "https://ror.org/029chgv08",
+    "name": "Wellcome Trust",
+    "country": "GB",
     "studies": 15
    },
    {
@@ -3286,16 +3394,100 @@
     "studies": 9
    },
    {
+    "ror": "https://ror.org/031jv9v19",
+    "name": "European & Developing Countries Clinical Trials Partnership",
+    "country": "NL",
+    "studies": 7
+   },
+   {
+    "ror": "https://ror.org/02xey9a22",
+    "name": "Fogarty International Center",
+    "country": "US",
+    "studies": 7
+   },
+   {
+    "ror": "https://ror.org/0456r8d26",
+    "name": "Gates Foundation",
+    "country": "US",
+    "studies": 7
+   },
+   {
+    "ror": "https://ror.org/02d540t02",
+    "name": "Poliomyelitis Research Foundation",
+    "country": "ZA",
+    "studies": 7
+   },
+   {
     "ror": "https://ror.org/037mrss42",
     "name": "Tshwane University of Technology",
     "country": "ZA",
     "studies": 7
    },
    {
+    "ror": "https://ror.org/00rbzpz17",
+    "name": "Agence Nationale de la Recherche",
+    "country": "FR",
+    "studies": 6
+   },
+   {
     "ror": "https://ror.org/041kmwe10",
     "name": "Imperial College London",
     "country": "GB",
     "studies": 6
+   },
+   {
+    "ror": "https://ror.org/052kwzs30",
+    "name": "King Khalid University",
+    "country": "SA",
+    "studies": 6
+   },
+   {
+    "ror": "https://ror.org/003x0zc53",
+    "name": "Agencia Estatal de Investigación",
+    "country": "ES",
+    "studies": 5
+   },
+   {
+    "ror": "https://ror.org/00h55v928",
+    "name": "Capital University",
+    "country": "EG",
+    "studies": 5
+   },
+   {
+    "ror": "https://ror.org/048kh7197",
+    "name": "Department of Science,Technology and Innovation",
+    "country": "ZA",
+    "studies": 5
+   },
+   {
+    "ror": "https://ror.org/05wnh3t63",
+    "name": "Government of the United Kingdom",
+    "country": "GB",
+    "studies": 5
+   },
+   {
+    "ror": "https://ror.org/01n6r0e97",
+    "name": "Leibniz Association",
+    "country": "DE",
+    "studies": 5
+   },
+   {
+    "ror": "https://ror.org/05r0vyz12",
+    "name": "Ministerio de Ciencia, Innovación y Universidades",
+    "country": "ES",
+    "studies": 5
+   },
+   {
+    "ror": "https://ror.org/0187kwz08",
+    "name": "National Institute for Health and Care Research",
+    "country": "GB",
+    "studies": 5
+   },
+   {
+    "ror": "https://ror.org/02k284p70",
+    "name": "Academy of Scientific Research and Technology",
+    "country": "EG",
+    "studies": 4
    },
    {
     "ror": "https://ror.org/038b8e254",
@@ -3310,9 +3502,51 @@
     "studies": 4
    },
    {
+    "ror": "https://ror.org/04pz7b180",
+    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+    "country": "DE",
+    "studies": 4
+   },
+   {
+    "ror": "https://ror.org/018mejw64",
+    "name": "Deutsche Forschungsgemeinschaft",
+    "country": "DE",
+    "studies": 4
+   },
+   {
+    "ror": "https://ror.org/01rkhv978",
+    "name": "Development Fund",
+    "country": "NO",
+    "studies": 4
+   },
+   {
+    "ror": "https://ror.org/001xhss06",
+    "name": "Directorate for Biological Sciences",
+    "country": "US",
+    "studies": 4
+   },
+   {
+    "ror": "https://ror.org/00cv9y106",
+    "name": "Ghent University",
+    "country": "BE",
+    "studies": 4
+   },
+   {
+    "ror": "https://ror.org/01n6e6j62",
+    "name": "United States Agency for International Development",
+    "country": "US",
+    "studies": 4
+   },
+   {
     "ror": "https://ror.org/021018s57",
     "name": "Universitat de Barcelona",
     "country": "ES",
+    "studies": 4
+   },
+   {
+    "ror": "https://ror.org/03rp50x72",
+    "name": "University of the Witwatersrand",
+    "country": "ZA",
     "studies": 4
    },
    {
@@ -3328,9 +3562,81 @@
     "studies": 3
    },
    {
+    "ror": "https://ror.org/039djdh30",
+    "name": "German Academic Exchange Service",
+    "country": "DE",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/028s4q594",
+    "name": "German Center for Infection Research",
+    "country": "DE",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/05gxjyb39",
+    "name": "Imam Mohammad ibn Saud Islamic University",
+    "country": "SA",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/051475v86",
+    "name": "Indian National Science Academy",
+    "country": "IN",
+    "studies": 3
+   },
+   {
     "ror": "https://ror.org/02ma4wv74",
     "name": "King Abdulaziz University",
     "country": "SA",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/012pb6c26",
+    "name": "National Heart, Lung, and Blood Institute",
+    "country": "US",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/00baak391",
+    "name": "National Human Genome Research Institute",
+    "country": "US",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/00adh9b73",
+    "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "country": "US",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/04q48ey07",
+    "name": "National Institute of General Medical Sciences",
+    "country": "US",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/039z13y21",
+    "name": "National Research Fund Luxembourg",
+    "country": "LU",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/04jt46d36",
+    "name": "Prince Sattam Bin Abdulaziz University",
+    "country": "SA",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/03hnrwx04",
+    "name": "Thrasher Research Fund",
+    "country": "US",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/021nxhr62",
+    "name": "U.S. National Science Foundation",
+    "country": "US",
     "studies": 3
    },
    {
@@ -3340,15 +3646,177 @@
     "studies": 3
    },
    {
+    "ror": "https://ror.org/009xwd568",
+    "name": "University of the Free State",
+    "country": "ZA",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/01f80g185",
+    "name": "World Health Organization",
+    "country": "CH",
+    "studies": 3
+   },
+   {
     "ror": "https://ror.org/053g6we49",
     "name": "Zagazig University",
     "country": "EG",
     "studies": 3
    },
    {
+    "ror": "https://ror.org/05px9k635",
+    "name": "African Academy of Sciences",
+    "country": "KE",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/02wvztg94",
+    "name": "African Union Development Agency-New Partnership for Africa's Development",
+    "country": "ZM",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/02d2m2044",
+    "name": "Agricultural Research Service",
+    "country": "US",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/019apvn83",
+    "name": "Ahmadu Bello University",
+    "country": "NG",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/05wn4z044",
+    "name": "Alliance for Accelerating Excellence in Science in Africa",
+    "country": "KE",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/00cwqg982",
+    "name": "Biotechnology and Biological Sciences Research Council",
+    "country": "GB",
+    "studies": 2
+   },
+   {
     "ror": "https://ror.org/0066fxv63",
     "name": "British University in Egypt",
     "country": "EG",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/01gavpb45",
+    "name": "Canadian Institutes of Health Research",
+    "country": "CA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/00ppjep56",
+    "name": "Cancer Association of South Africa",
+    "country": "ZA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/00675rp98",
+    "name": "Centre National pour la Recherche Scientifique et Technique (CNRST)",
+    "country": "MA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/01hjzeq58",
+    "name": "Chiba University",
+    "country": "JP",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/00vkwep27",
+    "name": "Division of Cancer Epidemiology and Genetics",
+    "country": "US",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/04jsz6e67",
+    "name": "Dutch Research Council",
+    "country": "NL",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/03n0ht308",
+    "name": "Economic and Social Research Council",
+    "country": "GB",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/037wke960",
+    "name": "Foreign, Commonwealth & Development Office",
+    "country": "GB",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/00snfqn58",
+    "name": "Fundação para a Ciência e Tecnologia",
+    "country": "PT",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/054q97b08",
+    "name": "Infrastructures en Biologie Santé et Agronomie",
+    "country": "FR",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/003vg9w96",
+    "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+    "country": "FR",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/01mzk5576",
+    "name": "Leibniz Institute of Plant Biochemistry",
+    "country": "DE",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/05xvt9f17",
+    "name": "Leiden University Medical Center",
+    "country": "NL",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/048rj2z13",
+    "name": "Ministry of Education, Culture, Sports, Science and Technology",
+    "country": "JP",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/014ktry78",
+    "name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
+    "country": "GB",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/013aysd81",
+    "name": "National Research Foundation of Korea",
+    "country": "KR",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/02zehhs18",
+    "name": "South African Agency for Science and Technology Advancement",
+    "country": "ZA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/03p8jwd38",
+    "name": "Tertiary Education Trust Fund",
+    "country": "NG",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/0384j8v12",
+    "name": "The University of Sydney",
+    "country": "AU",
     "studies": 2
    },
    {
@@ -3358,9 +3826,33 @@
     "studies": 2
    },
    {
+    "ror": "https://ror.org/00h2vm590",
+    "name": "University of the Western Cape",
+    "country": "ZA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/02qv02186",
+    "name": "Water Research Commission",
+    "country": "ZA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/00c489v88",
+    "name": "Academy of Medical Sciences",
+    "country": "GB",
+    "studies": 1
+   },
+   {
     "ror": "https://ror.org/02ccba128",
     "name": "Adama Science and Technology University",
     "country": "ET",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/03qps9x60",
+    "name": "Agence des Aires Marines Protégées",
+    "country": "FR",
     "studies": 1
    },
    {
@@ -3370,189 +3862,27 @@
     "studies": 1
    },
    {
+    "ror": "https://ror.org/02e463172",
+    "name": "American Cancer Society",
+    "country": "US",
+    "studies": 1
+   },
+   {
+    "ror": "https://ror.org/04jsh2530",
+    "name": "Andrew W. Mellon Foundation",
+    "country": "US",
+    "studies": 1
+   },
+   {
     "ror": "https://ror.org/01jaj8n65",
     "name": "Assiut University",
     "country": "EG",
     "studies": 1
    },
    {
-    "ror": "https://ror.org/00f1zfq44",
-    "name": "Central South University",
-    "country": "CN",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/033z08192",
-    "name": "Central University of Technology",
-    "country": "ZA",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/02gfc7t72",
-    "name": "Consejo Superior de Investigaciones Científicas",
-    "country": "ES",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/03fgtjr33",
-    "name": "Copperbelt University",
-    "country": "ZM",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/04dzf3m45",
-    "name": "Desert Research Center",
-    "country": "EG",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/0303y7a51",
-    "name": "Durban University of Technology",
-    "country": "ZA",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/02xey9a22",
-    "name": "Fogarty International Center",
-    "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/00cv9y106",
-    "name": "Ghent University",
-    "country": "BE",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/059yk7s89",
-    "name": "Haramaya University",
-    "country": "ET",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/02e16g702",
-    "name": "Hokkaido University",
-    "country": "JP",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/0492wrx28",
-    "name": "Indian Council of Medical Research",
-    "country": "IN",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/01jxjwb74",
-    "name": "International Livestock Research Institute",
-    "country": "KE",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/01mh5ph17",
-    "name": "Kangwon National University",
-    "country": "KR",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/056d84691",
-    "name": "Karolinska Institutet",
-    "country": "SE",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/02gjqpv16",
-    "name": "Moroccan Foundation for Advanced Science, Innovation and Research",
-    "country": "MA",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/00znvbk37",
-    "name": "National Health Laboratory Service",
-    "country": "ZA",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/00baak391",
-    "name": "National Human Genome Research Institute",
-    "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/052cjbe24",
-    "name": "National Institute of Oceanography and Fisheries",
-    "country": "EG",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/02m82p074",
-    "name": "Suez Canal University",
-    "country": "EG",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/04d4dr544",
-    "name": "Theodor Bilharz Research Institute",
-    "country": "EG",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/04njjy449",
-    "name": "Universidad de Granada",
-    "country": "ES",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/003109y17",
-    "name": "University of Cagliari",
-    "country": "IT",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/05rrcem69",
-    "name": "University of California, Davis",
-    "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/01nrxwf90",
-    "name": "University of Edinburgh",
-    "country": "GB",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/01r22mr83",
-    "name": "University of Ghana",
-    "country": "GH",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/054tfvs49",
-    "name": "University of Health and Allied Sciences",
-    "country": "GH",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/02ymw8z06",
-    "name": "University of Missouri",
-    "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/01an3r305",
-    "name": "University of Pittsburgh",
-    "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/01ryk1543",
-    "name": "University of Southampton",
-    "country": "GB",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/03v8ter60",
-    "name": "University of Zululand",
-    "country": "ZA",
+    "ror": "https://ror.org/00602dv83",
+    "name": "AuDA Foundation",
+    "country": "AU",
     "studies": 1
    }
   ],
@@ -3972,6 +4302,12 @@
     "studies": 2
    },
    {
+    "ror": "https://ror.org/04yb4j419",
+    "name": "Institut Pasteur du Maroc",
+    "country": "MA",
+    "studies": 2
+   },
+   {
     "ror": "https://ror.org/04gj69425",
     "name": "King Salman International University",
     "country": "EG",
@@ -4134,6 +4470,12 @@
     "studies": 1
    },
    {
+    "ror": "https://ror.org/019apvn83",
+    "name": "Ahmadu Bello University",
+    "country": "NG",
+    "studies": 1
+   },
+   {
     "ror": "https://ror.org/02t055680",
     "name": "Ahram Canadian University",
     "country": "EG",
@@ -4144,24 +4486,12 @@
     "name": "Al-Neelain University",
     "country": "SD",
     "studies": 1
-   },
-   {
-    "ror": "https://ror.org/014hfaw95",
-    "name": "Albany College of Pharmacy and Health Sciences",
-    "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/05cf8a891",
-    "name": "Albert Einstein College of Medicine",
-    "country": "US",
-    "studies": 1
    }
   ]
  },
  "ror_linked": {
-  "names": 3022,
-  "linked": 1927
+  "names": 3056,
+  "linked": 2426
  },
  "reach": {
   "deposits": {

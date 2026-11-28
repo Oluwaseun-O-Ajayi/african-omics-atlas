@@ -192,7 +192,11 @@
   },
   {
    "role": "funder",
-   "name": "Inha University"
+   "name": "Inha University",
+   "ror": "https://ror.org/01easw929",
+   "ror_name": "Inha University",
+   "ror_country": "KR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

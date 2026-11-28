@@ -160,7 +160,11 @@
   },
   {
    "role": "funder",
-   "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research"
+   "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research",
+   "ror": "https://ror.org/014ktry78",
+   "ror_name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

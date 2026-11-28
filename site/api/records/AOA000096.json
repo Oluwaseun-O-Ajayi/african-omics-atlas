@@ -152,11 +152,19 @@
   },
   {
    "role": "funder",
-   "name": "United States Agency for International Development"
+   "name": "United States Agency for International Development",
+   "ror": "https://ror.org/01n6e6j62",
+   "ror_name": "United States Agency for International Development",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Agencia Española de Cooperación Internacional para el Desarrollo"
+   "name": "Agencia Española de Cooperación Internacional para el Desarrollo",
+   "ror": "https://ror.org/00r6akf90",
+   "ror_name": "Spanish Agency for International Development Cooperation",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

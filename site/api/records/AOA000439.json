@@ -55,7 +55,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Proteomics and Metabolomics Unit, Department of Basic Research"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -154,12 +158,20 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Proteomics and Metabolomics Unit, Department of Basic Research"
+  },
+  {
    "role": "funder",
    "name": "Deanship of Scientific Research, Imam Mohammed Ibn Saud Islamic University"
   },
   {
    "role": "funder",
-   "name": "Al-Imam Muhammad Ibn Saud Islamic University"
+   "name": "Al-Imam Muhammad Ibn Saud Islamic University",
+   "ror": "https://ror.org/05gxjyb39",
+   "ror_name": "Imam Mohammad ibn Saud Islamic University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

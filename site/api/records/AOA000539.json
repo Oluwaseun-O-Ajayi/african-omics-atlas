@@ -280,7 +280,11 @@
   },
   {
    "role": "funder",
-   "name": "University of the Witwatersrand, Johannesburg"
+   "name": "University of the Witwatersrand, Johannesburg",
+   "ror": "https://ror.org/03rp50x72",
+   "ror_name": "University of the Witwatersrand",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -320,7 +324,11 @@
   },
   {
    "role": "funder",
-   "name": "South African Agency for Science and Technology Advancement"
+   "name": "South African Agency for Science and Technology Advancement",
+   "ror": "https://ror.org/02zehhs18",
+   "ror_name": "South African Agency for Science and Technology Advancement",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

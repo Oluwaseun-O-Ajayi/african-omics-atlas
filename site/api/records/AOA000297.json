@@ -181,7 +181,11 @@
   },
   {
    "role": "funder",
-   "name": "Umm Al-Qura University"
+   "name": "Umm Al-Qura University",
+   "ror": "https://ror.org/01xjqrm90",
+   "ror_name": "Umm al-Qura University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

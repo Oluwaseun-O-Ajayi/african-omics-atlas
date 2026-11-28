@@ -162,15 +162,27 @@
   },
   {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation"
+   "name": "Bill and Melinda Gates Foundation",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Paul G. Allen Family Foundation"
+   "name": "Paul G. Allen Family Foundation",
+   "ror": "https://ror.org/01degd278",
+   "ror_name": "Paul G. Allen Family Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Harvard University"
+   "name": "Harvard University",
+   "ror": "https://ror.org/03vek6s52",
+   "ror_name": "Harvard University",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -178,11 +190,19 @@
   },
   {
    "role": "funder",
-   "name": "Montana State University"
+   "name": "Montana State University",
+   "ror": "https://ror.org/02w0trx84",
+   "ror_name": "Montana State University",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Broad Institute"
+   "name": "Broad Institute",
+   "ror": "https://ror.org/05a0ya142",
+   "ror_name": "Broad Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -190,7 +210,11 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -56,7 +56,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Centre for Human Metabolomics"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -151,6 +155,10 @@
    "ror_name": "University of South Africa",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "Centre for Human Metabolomics"
   },
   {
    "role": "funder",

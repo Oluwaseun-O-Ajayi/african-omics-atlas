@@ -56,7 +56,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Mass Spectrometry Unit of the Molecular and Cell Biology Department, University of Cape Town"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -155,12 +159,24 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Mass Spectrometry Unit of the Molecular and Cell Biology Department, University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
    "role": "funder",
    "name": "National Research Foundation"
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch"
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

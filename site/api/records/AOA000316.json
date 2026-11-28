@@ -56,7 +56,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "African Centre for DNA Barcoding, University of Johannesburg"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -147,6 +151,14 @@
   {
    "role": "corresponding_author",
    "name": "University of Johannesburg",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "African Centre for DNA Barcoding, University of Johannesburg",
    "ror": "https://ror.org/04z6c2n17",
    "ror_name": "University of Johannesburg",
    "ror_country": "ZA",

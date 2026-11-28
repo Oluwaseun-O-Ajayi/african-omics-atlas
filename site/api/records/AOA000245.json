@@ -58,7 +58,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -219,7 +221,11 @@
   },
   {
    "role": "funder",
-   "name": "Government of the United Kingdom"
+   "name": "Government of the United Kingdom",
+   "ror": "https://ror.org/05wnh3t63",
+   "ror_name": "Government of the United Kingdom",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -243,7 +249,11 @@
   },
   {
    "role": "funder",
-   "name": "National Treasury"
+   "name": "National Treasury",
+   "ror": "https://ror.org/03fbgfy04",
+   "ror_name": "National Treasury",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

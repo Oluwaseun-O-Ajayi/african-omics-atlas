@@ -143,15 +143,27 @@
   },
   {
    "role": "funder",
-   "name": "University of the Western Cape"
+   "name": "University of the Western Cape",
+   "ror": "https://ror.org/00h2vm590",
+   "ror_name": "University of the Western Cape",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universiteit Gent"
+   "name": "Universiteit Gent",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Organization for Women in Science for the Developing World"
+   "name": "Organization for Women in Science for the Developing World",
+   "ror": "https://ror.org/00fszdj92",
+   "ror_name": "Organization for Women in Science for the Developing World",
+   "ror_country": "IT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

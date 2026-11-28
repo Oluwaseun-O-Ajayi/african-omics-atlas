@@ -167,15 +167,27 @@
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch"
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Harry Crossley Foundation"
+   "name": "Harry Crossley Foundation",
+   "ror": "https://ror.org/03t1asa17",
+   "ror_name": "Harry Crossley Foundation",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Faculty of Medicine and Health, University of Sydney"
+   "name": "Faculty of Medicine and Health, University of Sydney",
+   "ror": "https://ror.org/0384j8v12",
+   "ror_name": "The University of Sydney",
+   "ror_country": "AU",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
