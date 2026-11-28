@@ -1,6 +1,6 @@
 # Contributor terms (draft for counsel review)
 
-These terms are a working draft prepared for review by counsel before launch (see the brief for counsel, section 3). They are written in plain language so that contributors can read them in full. Until counsel approves a final version, the licences in `LICENSE`, `LICENSE-DATA.md` and `NOTICE` govern.
+These terms are a working draft prepared for review by counsel before launch. They are written in plain language so that contributors can read them in full. Until counsel approves a final version, the licences in `LICENSE`, `LICENSE-DATA.md` and `NOTICE` govern.
 
 ## Who these terms cover
 
@@ -38,5 +38,5 @@ Contributions are voluntary and unpaid unless agreed in writing. The Atlas is pr
 ## Questions for counsel
 
 - Whether a click-through acceptance on the deposit and facility forms (the declarations already ticked) is sufficient under Nigerian law, or whether curators and board members should sign a short agreement.
-- Whether section 3 adequately protects the name, logo and identifier prefixes alongside the trademark filings.
+- Whether section 3 adequately protects the name, logo and identifier prefixes, and whether the name should be registered as a trademark, in which countries and classes.
 - Whether the terms should name a governing law and forum (for example, the laws of Nigeria).
