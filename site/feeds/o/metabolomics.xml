@@ -1,11 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>African Omics Atlas: new metabolomics studies</title>
+  <title>African Omics Atlas: newly added metabolomics studies</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metabolomics.xml</id>
   <updated>2026-11-27T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>UHPLC–MS/MS Metabolite Fingerprinting and Antimicrobial Mechanisms of Gymnocarpos sclerocephalus (syn. Sclerocephalus arabicus) from the Saharo–Arabian Desert, Libya</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000585.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000585.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; AlQalam Journal of Medical and Applied Sciences 2026; AOA000585</summary>
+  </entry>
+  <entry>
+    <title>Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; Diversity 2025; AOA000584</summary>
+  </entry>
   <entry>
     <title>Metabolites from chia seed (Salvia Hispanica L.) exert antioxidant effects through activation of the DAF-16 pathway and neuroprotective activity in the Caenorhabditis elegans model of Huntington’s disease</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000582.html</id>
@@ -691,19 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000448.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; RSC Advances 2026; AOA000448</summary>
-  </entry>
-  <entry>
-    <title>Untargeted GC–MS metabolic profiling of Eurotium chevalieri AUMC 16390 (PX498623) reveals a putative steroidal metabolite with antibacterial and anti-inflammatory potential</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000447.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000447.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; BMC Biotechnology 2026; AOA000447</summary>
-  </entry>
-  <entry>
-    <title>Metabolic profiling and systems biology analysis of Flammulina filiformis Fv19 extract: an integrated computational and experimental approach for dual anti-cancer and immunomodulatory therapy</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000446.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000446.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; BMC Biotechnology 2026; AOA000446</summary>
   </entry>
 </feed>

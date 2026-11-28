@@ -74,8 +74,15 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "funders": [
+   "Cairo University",
+   "Science and Technology Development Fund"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -90,8 +97,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -99,7 +106,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -136,13 +142,25 @@
    "ror_name": "Cairo University",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Science and Technology Development Fund"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "african",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

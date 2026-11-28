@@ -18,9 +18,8 @@
     leadership: { african_led: "African-led", co_led: "Co-led", external: "Led from outside Africa", unknown: "Unknown" },
     measurement: { in_africa: "Measured in Africa", partly: "Partly measured in Africa", abroad: "Measured outside Africa", unknown: "Not stated in article", not_reviewed: "Not yet reviewed", not_applicable: "No new measurements (computational)" },
     data_custody: { in_africa: "Data held in Africa", partly: "Data partly held in Africa", abroad: "Data held outside Africa", not_deposited: "Not deposited in a repository", unknown: "Unknown", not_reviewed: "Not yet reviewed" },
-    funding: { african: "African-funded", mixed: "Mixed African and external funding", external: "Funded from outside Africa", unknown: "Not stated in article", not_reviewed: "Not yet reviewed" },
+    funding: { african: "African-funded", mixed: "Mixed African and external funding", external: "Funded from outside Africa", none: "No external funding (stated in article)", unknown: "Not stated in article", not_reviewed: "Not yet reviewed" },
   };
-  const EVIDENCE = { stated: "stated in the article", inferred: "inferred by curator", structured_metadata: "from OpenAlex institution records", not_stated: "not stated in the article", not_reviewed: "not yet reviewed" };
   const OMICS = { proteomics: "Proteomics", metabolomics: "Metabolomics", lipidomics: "Lipidomics", glycomics: "Glycomics", glycoproteomics: "Glycoproteomics", peptidomics: "Peptidomics", metallomics: "Metallomics", genomics: "Genomics", transcriptomics: "Transcriptomics", epigenomics: "Epigenomics", metagenomics: "Metagenomics", other: "Other omics" };
   const ORGS = { human: "Human", animal: "Animal", plant: "Plant", microbe: "Microbe", environmental: "Environmental", food: "Food" };
   const DATA_STATUS = { public_repository: "Public repository", controlled_access: "Controlled access", supplement_only: "Supplementary files only", on_request: "On request from authors", not_available: "Not shared", not_stated: "Not stated", not_reviewed: "Not yet reviewed" };
@@ -484,6 +483,17 @@
     $("#f-org").insertAdjacentHTML("beforeend", Object.entries(ORGS).map(([k, v]) => `<option value="${k}">${v}</option>`).join(""));
     $("#f-lead").insertAdjacentHTML("beforeend", Object.entries(LABELS.leadership).map(([k, v]) => `<option value="${k}">${v}</option>`).join(""));
     const bind = (id, key, ev) => $(id).addEventListener(ev || "change", (e) => { state.filters[key] = e.target.value; renderCatalog(); });
+    /* The full search words load on first use, so the page opens fast on slow connections. */
+    const loadSearch = () => {
+      if (state.searchLoading) return;
+      state.searchLoading = fetch("data/search.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((s) => {
+        state.search = s;
+        state.records.forEach((r) => { delete r._hay; });
+        if (state.filters.q) renderCatalog();
+      });
+    };
+    $("#q").addEventListener("focus", loadSearch);
+    $("#q").addEventListener("input", loadSearch);
     bind("#q", "q", "input"); bind("#f-country", "country"); bind("#f-omics", "omics"); bind("#f-org", "org"); bind("#f-lead", "lead"); bind("#f-status", "status");
     bind("#f-year-from", "yearFrom", "input"); bind("#f-year-to", "yearTo", "input"); bind("#f-complete", "complete");
     const box = $("#facet-filters");
@@ -520,8 +530,7 @@
     if (f.complete && !((r.completeness || {}).percent >= Number(f.complete))) return false;
     for (const [k, v] of Object.entries(state.facets)) if (!facetValues(r, k).includes(v)) return false;
     if (f.q) {
-      const a = r.authorship;
-      const hay = r._hay || (r._hay = searchText(r));
+      const hay = r._hay || (r._hay = searchText(r) + " " + ((state.search || {})[r.id] || ""));
       if (!f.q.toLowerCase().split(/\s+/).filter(Boolean).every((t) => hay.includes(t))) return false;
     }
     return true;
@@ -550,20 +559,15 @@
     const list = state.records.filter(matches).sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
     $("#count").textContent = `${list.length} of ${state.records.length} studies`;
     $("#records").innerHTML = list.length ? list.map((r) => `
-      <button class="record" data-id="${r.id}" aria-haspopup="dialog">
+      <a class="record" href="s/${r.id}.html">
         <span class="title">${esc(r.title)}</span>
         <span class="meta">${esc(r.journal || "")} ${r.year} · ${esc(r.atlas_countries.map(cname).join(", "))} · ${esc(r.omics_types.map((o) => OMICS[o]).join(", "))} · <span class="badge ${r.status}">${r.status}</span></span>
         <span class="chips">${DIMENSIONS.map((d) => dotChip(d.key, r.indicators[d.key])).join("")}</span>
-      </button>`).join("") : `<p class="empty">No studies match these filters.</p>`;
+      </a>`).join("") : `<p class="empty">No studies match these filters.</p>`;
   }
-  $("#records").addEventListener("click", (e) => {
-    const card = e.target.closest(".record");
-    if (card) openDetail(card.dataset.id);
-  });
+  /* Each study in the catalog is a link to its permanent record page, so there is one full view of every record. */
 
-  /* -------------------------------------------------------------- detail */
-  function people(list) { return (list || []).map((p) => `${esc(p.name)}${p.institution ? `, ${esc(p.institution)}` : ""} (${(p.countries || []).map(cname).map(esc).join(" / ") || "country unknown"})`).join("<br>"); }
-  function ev(block) { return `<div class="evidence">Evidence: ${esc(EVIDENCE[block.evidence] || block.evidence)}${block.note ? `. ${esc(block.note)}` : ""}</div>`; }
+  /* -------------------------------------------------------------- search */
   /* Every value in the record is searchable: IDs, DOI, accessions, people, institutions, funders,
      organisms, sites, methods and notes, plus the readable labels of coded values and country names. */
   function searchText(r) {
@@ -581,85 +585,6 @@
     walk(r, "");
     return out.join(" ").toLowerCase();
   }
-  function assaysHtml(r) {
-    const skip = new Set(["omics_type", "platform", "evidence", "label"]);
-    if (!(r.assays || []).length) return "Not yet recorded";
-    return r.assays.map((x, i) => {
-      const head = `<strong>${esc(x.label || `Assay ${i + 1}`)}</strong>: ${esc(OMICS[x.omics_type] || x.omics_type_other || x.omics_type)}, ${esc(x.platform === "other" ? x.platform_other || "other" : x.platform)}`;
-      const rows = Object.entries(x).filter(([k]) => !skip.has(k) && !k.endsWith("_other")).map(([k, v]) => {
-        const spec = state.methods && state.methods.fields[k];
-        const show = (Array.isArray(v) ? v : [v]).map((y) => (y === "other" && x[`${k}_other`]) ? x[`${k}_other`] : termLabel(k, y)).join(", ");
-        return `${esc(spec ? spec.question : k)}: ${esc(show)}`;
-      });
-      const evd = x.evidence === "inferred" ? " (extracted automatically from the article; not yet checked)" : "";
-      return `<div class="assay-detail">${head}${evd}<br>${rows.join("<br>")}</div>`;
-    }).join("");
-  }
-  /* Ways to improve a record (same wording as the permanent page). contact.js fills in the addresses. */
-  function improveHtml(r) {
-    const base = (state.config.site_url || "").replace(/\/$/, "");
-    const url = base ? `${base}/s/${r.id}.html` : `s/${r.id}.html`;
-    const name = state.config.name || "African Omics Atlas";
-    const nl = "\\n";
-    const corr = [`Record: ${r.id} (${url})`, "Field to change (for example omics type, platform, sample origin, an author's country, a dataset):",
-      "Current value:", "Suggested value:", "Evidence (section, table or figure of the article, or a data accession):", "Your name and affiliation (optional):", ""].join(nl);
-    const auth = [`Record: ${r.id} (${url})`, "Your name, ORCID and role in the study (first, last or corresponding author):",
-      "What to confirm, correct or add (for example data accession, facility, funder, sample origin, ethics approval):", ""].join(nl);
-    const invite = ["Hello,", "", `Your study "${(r.title || "").slice(0, 150)}" is listed in the ${name}, an open catalog of omics research involving Africa:`, url, "",
-      "Authors can confirm or complete the record from that page.", "", "Best regards,", ""].join(nl);
-    return `<h3>Improve this record</h3><ul class="improve">
-      <li data-needs-contact hidden><a href="#" data-mail-subject="Correction: ${esc(r.id)}" data-mail-body="${esc(corr)}">Suggest a correction or a better category</a>. Say what should change and where the article shows it. A curator checks every suggestion against the article before the record changes.</li>
-      <li data-needs-contact hidden><a href="#" data-mail-subject="Author update: ${esc(r.id)}" data-mail-body="${esc(auth)}">Are you an author? Confirm or complete this record</a>. Write from your institutional address or include your ORCID. A curator checks the details before they are added, and the change appears in the record history.</li>
-      <li><a href="#" data-invite-subject="Your study is in the ${esc(name)} (${esc(r.id)})" data-invite-body="${esc(invite)}">Know the authors? Tell them about this record</a>. This opens an email that you address yourself.</li>
-    </ul>`;
-  }
-
-  function openDetail(id) {
-    const r = (state.all || state.records).find((x) => x.id === id);
-    if (!r) return;
-    if (!r.indicators) { window.location.href = `s/${encodeURIComponent(id)}.html`; return; }
-    const ids = r.identifiers, a = r.authorship;
-    const links = [ids.doi && `<a href="https://doi.org/${esc(ids.doi)}" target="_blank" rel="noopener">DOI ${esc(ids.doi)}</a>`,
-      ids.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(ids.pmid)}/" target="_blank" rel="noopener">PubMed ${esc(ids.pmid)}</a>`].filter(Boolean).join(" · ");
-    const deposits = (r.data.deposits || []).map((d) => `${esc(d.repository)}: ${esc(d.accession)}`).join("<br>") || "None";
-    $("#detail-body").innerHTML = `
-      <button class="dialog-close" id="detail-close">Close</button>
-      <p class="meta" style="color:var(--ink-2);margin:0 0 6px">${esc(r.id)} · <span class="badge ${r.status}">${r.status}</span></p>
-      <h3 id="detail-title">${esc(r.title)}</h3>
-      <p style="margin:0;color:var(--ink-2)">${esc(r.journal || "")} ${r.year}. ${links}</p>
-      <div class="ownership">${DIMENSIONS.map((d) => {
-        const b = BUCKETS.find((x) => x.key === bucketOf(d, r.indicators[d.key]));
-        return `<div class="own"><span class="k">${d.name}</span><span class="v"><span class="swatch" style="background:${css(b.cssVar)}"></span>${esc(LABELS[d.key][r.indicators[d.key]])}</span></div>`;
-      }).join("")}</div>
-      <dl class="dl">
-        <dt>Omics</dt><dd>${esc(r.omics_types.map((o) => OMICS[o]).join(", "))}; ${esc(r.platforms.join(", "))}</dd>
-        <dt>Topic</dt><dd>${esc(r.topic || "")}</dd>
-        ${(r.sample_origin || {}).material_origin ? `<dt>Material of African origin</dt><dd>${esc(r.sample_origin.material_origin.description)} (from ${r.sample_origin.material_origin.countries.map(cname).map(esc).join(", ")})</dd>` : ""}
-        ${(r.keywords || []).length ? `<dt>Keywords</dt><dd>${esc(r.keywords.join(", "))}</dd>` : ""}
-        ${r.additional_information ? `<dt>About the study</dt><dd>${r.additional_information.split("\n").filter((x) => x.trim()).map((x) => `<p>${esc(x)}</p>`).join("")}</dd>` : ""}
-        ${(r.related || []).length ? `<dt>Related outputs</dt><dd>${r.related.map((x) => `${esc(x.relation.replace(/_/g, " "))}: ${esc(x.identifier)}`).join("<br>")}</dd>` : ""}
-        <dt>Organisms</dt><dd>${esc((r.organisms || []).map((o) => o.name).join(", ") || ORGS[r.organism_group])}</dd>
-        <dt>Samples</dt><dd>${esc((r.sample_types || []).map((t) => t.replace(/_/g, " ")).join(", ").replace(/^./, (c) => c.toUpperCase()))}${r.sample_size && r.sample_size.detail ? `. ${esc(r.sample_size.detail)}` : ""}</dd>
-        <dt>Sample origin</dt><dd>${esc(r.sample_origin.countries.map(cname).join(", ") || "Not stated")}${(r.sample_origin.sites || []).length ? `<br>${esc(r.sample_origin.sites.join("; "))}` : ""}${ev(r.sample_origin)}</dd>
-        <dt>First author</dt><dd>${people([a.first_author])}</dd>
-        <dt>Last author</dt><dd>${people([a.senior_author])}</dd>
-        <dt>Corresponding</dt><dd>${people(a.corresponding_authors) || "Not recorded"}${ev(a)}</dd>
-        <dt>Measured in</dt><dd>${esc(r.measurement.countries.map(cname).join(", ") || "Not stated")}${(r.measurement.facilities || []).length ? `<br>${esc(r.measurement.facilities.join("; "))}` : ""}${ev(r.measurement)}</dd>
-        <dt>Data</dt><dd>${esc(DATA_STATUS[r.data.status] || r.data.status)}<br>${deposits}${ev(r.data)}</dd>
-        <dt>Funding</dt><dd>${esc(r.funding.countries.map(cname).join(", ") || "Not stated")}${(r.funding.funders || []).length ? `<br>${esc(r.funding.funders.join("; "))}` : ""}${ev(r.funding)}</dd>
-        <dt>Methods</dt><dd>${assaysHtml(r)}</dd>
-        <dt>Completeness</dt><dd>${(r.completeness || {}).percent ?? "?"}% of the reporting checklist filled</dd>
-        <dt>Curation</dt><dd>Created ${esc(r.provenance.created)}${r.provenance.last_reviewed ? `, last reviewed ${esc(r.provenance.last_reviewed)}` : ""}. Source: ${esc(r.provenance.source.replace(/_/g, " "))}.</dd>
-      </dl>
-      <p class="note"><a href="s/${esc(r.id)}.html">Permanent page for ${esc(r.id)}</a> (cite this, and use it in data availability statements).</p>
-      ${improveHtml(r)}`;
-    if (window.aoaContact) window.aoaContact($("#detail-body") || document);
-    const dlg = $("#detail");
-    dlg.showModal();
-    $("#detail-close").addEventListener("click", () => dlg.close());
-  }
-  $("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") e.target.close(); });
-
   /* ---------------------------------------------------------------- boot */
   async function boot() {
     try {
@@ -713,7 +638,7 @@
       (acc.recall || []).forEach((r) => accParts.push(`Against ${r.name} (${r.reference_size} studies, ${r.date}): ${pct(r.recall_harvest)} found by the harvest (95% CI ${pct(r.ci95_harvest[0])} to ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} already in the Atlas.`));
       if (accParts.length) $("#accuracy").textContent = accParts.join(" ");
       $("#build-info").textContent = `Data built ${summary.generated} from revision ${summary.revision}: ${summary.totals.studies} studies (${summary.totals.verified} verified, ${summary.totals.indexed} indexed).`;
-      const openFromHash = () => { const m = /^#(AOA\d{6})$/.exec(location.hash); if (m) openDetail(m[1]); };
+      const openFromHash = () => { const m = /^#(AOA\d{6})$/.exec(location.hash); if (m) location.replace(`s/${m[1]}.html`); };
       window.addEventListener("hashchange", openFromHash);
       openFromHash();
       let lastDark = darkMode();

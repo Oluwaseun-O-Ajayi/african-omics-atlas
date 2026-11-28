@@ -63,8 +63,21 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR",
+   "USA",
+   "ZAF"
+  ],
+  "funders": [
+   "Bill and Melinda Gates Foundation",
+   "National Research Foundation",
+   "South African Medical Research Council",
+   "National Institutes of Health",
+   "Medical Research Council",
+   "National Institute of Allergy and Infectious Diseases"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -95,8 +108,8 @@
   }
  ],
  "completeness": {
-  "percent": 17,
-  "filled": 3,
+  "percent": 22,
+  "filled": 4,
   "total": 18,
   "missing": [
    "Study design",
@@ -104,7 +117,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Number of targets measured",
    "Assay 1: Quantification",
@@ -143,13 +155,41 @@
    "ror_name": "University of Cape Town",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Bill and Melinda Gates Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute of Allergy and Infectious Diseases"
   }
  ],
  "indicators": {
   "leadership": "unknown",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

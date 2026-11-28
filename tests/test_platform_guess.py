@@ -1,6 +1,10 @@
 """Platform and omics guesses, including those filled from full-text Methods."""
-import harvest_openalex as oa
-from pipeline import enrich as E
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import harvest_openalex as oa  # noqa: E402
+from pipeline import enrich as E  # noqa: E402
 
 
 def plats(text):

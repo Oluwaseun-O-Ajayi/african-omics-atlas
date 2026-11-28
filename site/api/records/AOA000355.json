@@ -75,7 +75,14 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "European Commission",
+   "Universiteit Gent",
+   "Addis Ababa University",
+   "VLIRUOS"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -108,8 +115,8 @@
   }
  ],
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 19,
+  "filled": 4,
   "total": 21,
   "missing": [
    "Study design",
@@ -117,7 +124,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -172,13 +178,33 @@
    "ror_name": "Ghent University",
    "ror_country": "BE",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission"
+  },
+  {
+   "role": "funder",
+   "name": "Universiteit Gent"
+  },
+  {
+   "role": "funder",
+   "name": "Addis Ababa University",
+   "ror": "https://ror.org/038b8e254",
+   "ror_name": "Addis Ababa University",
+   "ror_country": "ET",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "VLIRUOS"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

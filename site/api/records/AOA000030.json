@@ -66,8 +66,21 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR",
+   "ZAF"
+  ],
+  "funders": [
+   "Newton Fund",
+   "Academy of Medical Sciences",
+   "National Research Foundation",
+   "South African Medical Research Council",
+   "Medical Research Council",
+   "Economic and Social Research Council",
+   "DSI-NRF Centre of Excellence in Human Development, University of the Witwatersrand, Johannesburg"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -94,8 +107,8 @@
   }
  ],
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 17,
+  "filled": 3,
   "total": 18,
   "missing": [
    "Study design",
@@ -103,7 +116,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Number of targets measured",
@@ -145,13 +157,45 @@
    "ror_name": "South African Medical Research Council",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Newton Fund"
+  },
+  {
+   "role": "funder",
+   "name": "Academy of Medical Sciences"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "Economic and Social Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "DSI-NRF Centre of Excellence in Human Development, University of the Witwatersrand, Johannesburg"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

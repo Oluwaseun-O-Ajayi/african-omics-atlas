@@ -19,7 +19,7 @@ def test_french_dictionary_is_valid():
 
 def test_switch_is_on_every_public_page():
     for page in ("index.html", "deposit.html", "facilities.html", "get-involved.html"):
-        assert 'src="i18n.js"' in (SITE / page).read_text(encoding="utf-8"), page
+        assert re.search(r'src="i18n\.js(\?v=[0-9a-f]+)?"', (SITE / page).read_text(encoding="utf-8")), page
 
 
 def test_get_involved_page_is_fully_translated():

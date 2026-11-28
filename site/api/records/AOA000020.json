@@ -67,8 +67,19 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ITA",
+   "USA",
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "International Centre for Genetic Engineering and Biotechnology",
+   "National Institutes of Health",
+   "National Cancer Institute"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -95,8 +106,8 @@
   }
  ],
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 16,
+  "filled": 3,
   "total": 19,
   "missing": [
    "Study design",
@@ -104,7 +115,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -135,13 +145,29 @@
   {
    "role": "corresponding_author",
    "name": "International Centre for Genetic Engineering and Biotechnology"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "International Centre for Genetic Engineering and Biotechnology"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "National Cancer Institute"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

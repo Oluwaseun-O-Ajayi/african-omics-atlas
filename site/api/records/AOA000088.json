@@ -56,8 +56,24 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "AUS",
+   "NLD",
+   "USA",
+   "ZAF"
+  ],
+  "funders": [
+   "Carnegie Corporation of New York",
+   "National Research Foundation",
+   "South African Medical Research Council",
+   "Poliomyelitis Research Foundation",
+   "Department of Science and Technology, Republic of South Africa",
+   "National Health and Medical Research Council",
+   "National Institute of Allergy and Infectious Diseases",
+   "European and Developing Countries Clinical Trials Partnership"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -72,8 +88,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -81,7 +97,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -94,13 +109,49 @@
   {
    "role": "senior_author",
    "name": "Division of Medical Virology"
+  },
+  {
+   "role": "funder",
+   "name": "Carnegie Corporation of New York"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Poliomyelitis Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Department of Science and Technology, Republic of South Africa"
+  },
+  {
+   "role": "funder",
+   "name": "National Health and Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute of Allergy and Infectious Diseases"
+  },
+  {
+   "role": "funder",
+   "name": "European and Developing Countries Clinical Trials Partnership"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

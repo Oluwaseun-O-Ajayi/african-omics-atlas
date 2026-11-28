@@ -118,7 +118,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          python scripts/run_pipeline.py funders || echo "Funder fill incomplete; it continues next week."
           python scripts/run_pipeline.py ror --max 600 || echo "ROR lookups incomplete; they continue on the next run."
+          python scripts/run_pipeline.py retractions || echo "Retraction check incomplete; it runs again next week."
           python scripts/validate.py
           python scripts/build.py
           if [ -n "$(git status --porcelain data/ candidates/excluded.csv)" ]; then

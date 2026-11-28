@@ -5,6 +5,9 @@ __pycache__/
 .DS_Store
 .cache/
 candidates/atlas_candidates.sqlite
+candidates/atlas_candidates.sqlite-wal
+candidates/atlas_candidates.sqlite-shm
+candidates/atlas_candidates.sqlite-journal
 candidates/sheets/
 logs/
 private/

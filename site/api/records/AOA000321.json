@@ -65,8 +65,22 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "JPN"
+  ],
+  "funders": [
+   "Sumitomo Foundation",
+   "Environmental Restoration and Conservation Agency",
+   "Ministry of Education, Culture, Sports, Science and Technology",
+   "Japan Prize Foundation",
+   "Japan International Cooperation Agency",
+   "Hokkaido University",
+   "Chiba University",
+   "Japan Society for the Promotion of Science",
+   "Science and Technology Research Partnership for Sustainable Development"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -93,8 +107,8 @@
   }
  ],
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 14,
+  "filled": 3,
   "total": 21,
   "missing": [
    "Study design",
@@ -102,7 +116,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -147,13 +160,53 @@
    "ror_name": "Hokkaido University",
    "ror_country": "JP",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Sumitomo Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Environmental Restoration and Conservation Agency"
+  },
+  {
+   "role": "funder",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology"
+  },
+  {
+   "role": "funder",
+   "name": "Japan Prize Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Japan International Cooperation Agency"
+  },
+  {
+   "role": "funder",
+   "name": "Hokkaido University",
+   "ror": "https://ror.org/02e16g702",
+   "ror_name": "Hokkaido University",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Chiba University"
+  },
+  {
+   "role": "funder",
+   "name": "Japan Society for the Promotion of Science"
+  },
+  {
+   "role": "funder",
+   "name": "Science and Technology Research Partnership for Sustainable Development"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

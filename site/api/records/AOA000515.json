@@ -67,8 +67,20 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR",
+   "USA",
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "South African Medical Research Council",
+   "University of Venda",
+   "Medical Research Council",
+   "Division of Chemistry"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -141,8 +153,8 @@
   }
  ],
  "completeness": {
-  "percent": 31,
-  "filled": 10,
+  "percent": 34,
+  "filled": 11,
   "total": 32,
   "missing": [
    "Study design",
@@ -150,7 +162,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
@@ -217,13 +228,41 @@
    "ror_name": "Tshwane University of Technology",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "University of Venda",
+   "ror": "https://ror.org/0338xea48",
+   "ror_name": "University of Venda",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "Division of Chemistry"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

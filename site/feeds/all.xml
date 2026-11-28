@@ -1,11 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>African Omics Atlas: new studies</title>
+  <title>African Omics Atlas: newly added studies</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/all.xml</id>
   <updated>2026-11-27T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/all.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>UHPLC–MS/MS Metabolite Fingerprinting and Antimicrobial Mechanisms of Gymnocarpos sclerocephalus (syn. Sclerocephalus arabicus) from the Saharo–Arabian Desert, Libya</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000585.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000585.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; AlQalam Journal of Medical and Applied Sciences 2026; AOA000585</summary>
+  </entry>
+  <entry>
+    <title>Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; Diversity 2025; AOA000584</summary>
+  </entry>
   <entry>
     <title>Analysis of the Differentially Expressed Proteins and Metabolic Pathways of Honeybush (Cyclopia subternata) in Response to Water Deficit Stress</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000583.html</id>
@@ -691,19 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000482.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Food chemistry. Molecular sciences 2022; AOA000482</summary>
-  </entry>
-  <entry>
-    <title>Species- and Caste-Specific Gut Metabolomes in Fungus-Farming Termites</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000481.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000481.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2021; AOA000481</summary>
-  </entry>
-  <entry>
-    <title>Sponge-associated sp. RM66 metabolome induction with N-acetylglucosamine: Antibacterial, antifungal and anti-trypanosomal activities</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000480.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000480.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Saudi journal of biological sciences 2021; AOA000480</summary>
   </entry>
 </feed>

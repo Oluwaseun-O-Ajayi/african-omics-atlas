@@ -63,8 +63,17 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "AUT",
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "Department of Science and Technology, Republic of South Africa",
+   "Austrian Centre of Industrial Biotechnology"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -79,8 +88,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 0,
-  "filled": 0,
+  "percent": 12,
+  "filled": 1,
   "total": 8,
   "missing": [
    "Countries where samples were collected",
@@ -89,7 +98,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -118,13 +126,25 @@
    "ror_name": "University of the Witwatersrand",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Department of Science and Technology, Republic of South Africa"
+  },
+  {
+   "role": "funder",
+   "name": "Austrian Centre of Industrial Biotechnology"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

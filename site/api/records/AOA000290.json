@@ -80,8 +80,15 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "funders": [
+   "National Research Centre",
+   "Science and Technology Development Fund"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -108,8 +115,8 @@
   }
  ],
  "completeness": {
-  "percent": 5,
-  "filled": 1,
+  "percent": 11,
+  "filled": 2,
   "total": 19,
   "missing": [
    "Countries where samples were collected",
@@ -118,7 +125,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -177,13 +183,25 @@
    "ror_name": "National Research Centre",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Centre",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Science and Technology Development Fund"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "african",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

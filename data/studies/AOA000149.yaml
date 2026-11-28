@@ -55,8 +55,18 @@ data:
   status: not_reviewed
   evidence: not_reviewed
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - PRT
+  funders:
+  - Universidade de Aveiro
+  - Ministério da Ciência, Tecnologia e Ensino Superior
+  - Rede de Química e Tecnologia
+  - Laboratório Associado para a Química Verde
+  - Centro de Estudos Ambientais e Marinhos, Universidade de Aveiro
+  - Fundação para a Ciência e a Tecnologia
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
@@ -64,6 +74,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed
 assays:

@@ -61,8 +61,22 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "FRA",
+   "USA"
+  ],
+  "funders": [
+   "Northwestern University",
+   "National Institutes of Health",
+   "University of Illinois at Chicago",
+   "National Cancer Institute",
+   "National Institute of Allergy and Infectious Diseases",
+   "Fogarty International Center",
+   "National Institute of Biomedical Imaging and Bioengineering",
+   "CHIST-ERA"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -77,15 +91,14 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
+  "percent": 38,
+  "filled": 3,
   "total": 8,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -98,13 +111,45 @@
   {
    "role": "senior_author",
    "name": "University Clinical Research Center (UCRC)"
+  },
+  {
+   "role": "funder",
+   "name": "Northwestern University"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "University of Illinois at Chicago"
+  },
+  {
+   "role": "funder",
+   "name": "National Cancer Institute"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute of Allergy and Infectious Diseases"
+  },
+  {
+   "role": "funder",
+   "name": "Fogarty International Center"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute of Biomedical Imaging and Bioengineering"
+  },
+  {
+   "role": "funder",
+   "name": "CHIST-ERA"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

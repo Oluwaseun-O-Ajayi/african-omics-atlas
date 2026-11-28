@@ -66,8 +66,34 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "AUS",
+   "CAN",
+   "CHE",
+   "DEU",
+   "GBR",
+   "JPN",
+   "NLD",
+   "NOR",
+   "RUS",
+   "ZAF"
+  ],
+  "funders": [
+   "Philipps-Universität Marburg",
+   "University of Alberta",
+   "Imperial College London",
+   "Monash University",
+   "Universiteit Maastricht",
+   "University of Cape Town",
+   "Chiba University",
+   "Medela",
+   "I.M. Sechenov First Moscow State Medical University",
+   "Worldwide Universities Network",
+   "Canadian Institutes of Health Research",
+   "Norwegian Institute of Public Health"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -94,8 +120,8 @@
   }
  ],
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 16,
+  "filled": 3,
   "total": 19,
   "missing": [
    "Study design",
@@ -103,7 +129,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -146,13 +171,73 @@
    "ror_name": "University of Alberta",
    "ror_country": "CA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Philipps-Universität Marburg"
+  },
+  {
+   "role": "funder",
+   "name": "University of Alberta",
+   "ror": "https://ror.org/0160cpw27",
+   "ror_name": "University of Alberta",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Imperial College London",
+   "ror": "https://ror.org/041kmwe10",
+   "ror_name": "Imperial College London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Monash University"
+  },
+  {
+   "role": "funder",
+   "name": "Universiteit Maastricht"
+  },
+  {
+   "role": "funder",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Chiba University"
+  },
+  {
+   "role": "funder",
+   "name": "Medela"
+  },
+  {
+   "role": "funder",
+   "name": "I.M. Sechenov First Moscow State Medical University"
+  },
+  {
+   "role": "funder",
+   "name": "Worldwide Universities Network"
+  },
+  {
+   "role": "funder",
+   "name": "Canadian Institutes of Health Research"
+  },
+  {
+   "role": "funder",
+   "name": "Norwegian Institute of Public Health"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

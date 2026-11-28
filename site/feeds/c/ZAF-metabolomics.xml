@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>African Omics Atlas: new metabolomics studies, South Africa</title>
+  <title>African Omics Atlas: newly added metabolomics studies, South Africa</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-metabolomics.xml</id>
   <updated>2026-11-27T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; Diversity 2025; AOA000584</summary>
+  </entry>
   <entry>
     <title>Quorum sensing inhibition by South African medicinal plants species: an in vitro and an untargeted metabolomics study</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000578.html</id>
@@ -698,12 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000275.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2021; AOA000275</summary>
-  </entry>
-  <entry>
-    <title>NMR-Based Metabolomic Analyses to Identify the Effect of Harvesting Frequencies on the Leaf Metabolite Profile of a Moringa oleifera Cultivar Grown in an Open Hydroponic System</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000274.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000274.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules 2021; AOA000274</summary>
   </entry>
 </feed>

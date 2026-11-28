@@ -67,8 +67,19 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR"
+  ],
+  "funders": [
+   "Wellcome Trust",
+   "Global Challenges Research Fund",
+   "National Institute for Health and Care Research",
+   "National Institute for Health Research Southampton Biomedical Research Centre",
+   "Medical Research Council",
+   "Biotechnology and Biological Sciences Research Council"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -105,8 +116,8 @@
   }
  ],
  "completeness": {
-  "percent": 6,
-  "filled": 2,
+  "percent": 9,
+  "filled": 3,
   "total": 32,
   "missing": [
    "Study design",
@@ -114,7 +125,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -171,13 +181,37 @@
    "ror_name": "University of Southampton",
    "ror_country": "GB",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Wellcome Trust"
+  },
+  {
+   "role": "funder",
+   "name": "Global Challenges Research Fund"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute for Health and Care Research"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute for Health Research Southampton Biomedical Research Centre"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "Biotechnology and Biological Sciences Research Council"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

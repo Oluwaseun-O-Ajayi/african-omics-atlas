@@ -76,7 +76,14 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "European Commission",
+   "Quadram Institute Bioscience",
+   "Directorate for Biological Sciences",
+   "Biotechnology and Biological Sciences Research Council"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -103,8 +110,8 @@
   }
  ],
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 16,
+  "filled": 3,
   "total": 19,
   "missing": [
    "Study design",
@@ -112,7 +119,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -155,13 +161,29 @@
   {
    "role": "corresponding_author",
    "name": "Council for Scientific and Industrial Research"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission"
+  },
+  {
+   "role": "funder",
+   "name": "Quadram Institute Bioscience"
+  },
+  {
+   "role": "funder",
+   "name": "Directorate for Biological Sciences"
+  },
+  {
+   "role": "funder",
+   "name": "Biotechnology and Biological Sciences Research Council"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

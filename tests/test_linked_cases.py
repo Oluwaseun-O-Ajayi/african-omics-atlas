@@ -1,9 +1,13 @@
 """Cases taken from the first dataset-linking run (27 Nov 2026)."""
-import re
+import sys
+from pathlib import Path
 
-import harvest_openalex as oa
-from pipeline import terms as T
-from pipeline import triage_sheets as TS
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import re  # noqa: E402
+
+import harvest_openalex as oa  # noqa: E402
+from pipeline import terms as T  # noqa: E402
+from pipeline import triage_sheets as TS  # noqa: E402
 
 ANIMAL = oa.ORGANISM_PATTERNS["animal"]
 
@@ -46,3 +50,8 @@ def test_protocol_titles_not_auto_indexed():
     assert rx.search("An observational cohort study of dolutegravir in pregnancy: Study protocol")
     assert rx.search("Plasma metabolomics in Ghanaian children: a protocol")
     assert not rx.search("A standardised protocol-driven LC-MS metabolomics study of Ghanaian children")
+
+
+def test_spectra_only_studies_go_to_a_curator():
+    assert {"vibrational_spectroscopy"} <= TS.SPECTRA_ONLY
+    assert not {"LC-MS", "vibrational_spectroscopy"} <= TS.SPECTRA_ONLY

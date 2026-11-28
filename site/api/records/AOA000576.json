@@ -98,8 +98,27 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "BEL",
+   "CAN",
+   "GBR",
+   "USA"
+  ],
+  "funders": [
+   "Bill and Melinda Gates Foundation",
+   "Thrasher Research Fund",
+   "Wellcome Trust",
+   "University of Oxford",
+   "Fonds Wetenschappelijk Onderzoek",
+   "University of Toronto",
+   "Universiteit Gent",
+   "Hospital for Sick Children",
+   "VLIRUOS",
+   "Canadian Institutes of Health Research",
+   "Medical Research Council"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -114,8 +133,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -123,7 +142,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -168,13 +186,57 @@
    "ror_name": "University of Malawi",
    "ror_country": "MW",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Bill and Melinda Gates Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Thrasher Research Fund"
+  },
+  {
+   "role": "funder",
+   "name": "Wellcome Trust"
+  },
+  {
+   "role": "funder",
+   "name": "University of Oxford"
+  },
+  {
+   "role": "funder",
+   "name": "Fonds Wetenschappelijk Onderzoek"
+  },
+  {
+   "role": "funder",
+   "name": "University of Toronto"
+  },
+  {
+   "role": "funder",
+   "name": "Universiteit Gent"
+  },
+  {
+   "role": "funder",
+   "name": "Hospital for Sick Children"
+  },
+  {
+   "role": "funder",
+   "name": "VLIRUOS"
+  },
+  {
+   "role": "funder",
+   "name": "Canadian Institutes of Health Research"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

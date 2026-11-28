@@ -74,8 +74,23 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR",
+   "ITA",
+   "ZAF"
+  ],
+  "funders": [
+   "University of the Witwatersrand, Johannesburg",
+   "National Research Foundation",
+   "South African Medical Research Council",
+   "University of Pretoria",
+   "International Centre for Genetic Engineering and Biotechnology",
+   "University of Cape Town",
+   "Medical Research Council",
+   "South African Agency for Science and Technology Advancement"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -188,15 +203,14 @@
   }
  ],
  "completeness": {
-  "percent": 42,
-  "filled": 15,
+  "percent": 44,
+  "filled": 16,
   "total": 36,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
@@ -263,13 +277,57 @@
    "ror_name": "University of South Africa",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "University of the Witwatersrand, Johannesburg"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "International Centre for Genetic Engineering and Biotechnology"
+  },
+  {
+   "role": "funder",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "South African Agency for Science and Technology Advancement"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

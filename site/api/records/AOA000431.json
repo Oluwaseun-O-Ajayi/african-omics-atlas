@@ -53,8 +53,16 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GHA",
+   "USA"
+  ],
+  "funders": [
+   "University of Ghana",
+   "School of Medicine, Indiana University"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -62,7 +70,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Reports the same participants and protein counts as AOA000476 (Proteome Science, 2017, doi:10.1186/s12953-017-0113-5), which the publisher retracted on 27 February 2026.",
   "last_modified": "2026-11-26"
  },
  "tags": [
@@ -81,8 +89,8 @@
   }
  ],
  "completeness": {
-  "percent": 5,
-  "filled": 1,
+  "percent": 9,
+  "filled": 2,
   "total": 22,
   "missing": [
    "Countries where samples were collected",
@@ -91,7 +99,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -129,13 +136,25 @@
    "ror_name": "University of Ghana",
    "ror_country": "GH",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "University of Ghana",
+   "ror": "https://ror.org/01r22mr83",
+   "ror_name": "University of Ghana",
+   "ror_country": "GH",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "School of Medicine, Indiana University"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

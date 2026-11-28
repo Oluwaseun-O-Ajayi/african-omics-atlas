@@ -73,8 +73,14 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "IND"
+  ],
+  "funders": [
+   "Indian Council of Medical Research"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -89,15 +95,14 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
+  "percent": 38,
+  "filled": 3,
   "total": 8,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -126,13 +131,21 @@
    "ror_name": "Indian Council of Medical Research",
    "ror_country": "IN",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Indian Council of Medical Research",
+   "ror": "https://ror.org/0492wrx28",
+   "ror_name": "Indian Council of Medical Research",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

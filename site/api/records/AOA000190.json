@@ -67,7 +67,16 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "Agence Nationale de la Recherche",
+   "Centre National de la Recherche Scientifique",
+   "Université de Rouen",
+   "Institut Carnot Santé Animale",
+   "Région Normandie",
+   "European Regional Development Fund"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -111,8 +120,8 @@
   }
  ],
  "completeness": {
-  "percent": 9,
-  "filled": 3,
+  "percent": 12,
+  "filled": 4,
   "total": 32,
   "missing": [
    "Study design",
@@ -120,7 +129,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -179,13 +187,41 @@
    "ror_name": "Centre National de la Recherche Scientifique",
    "ror_country": "FR",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Agence Nationale de la Recherche"
+  },
+  {
+   "role": "funder",
+   "name": "Centre National de la Recherche Scientifique",
+   "ror": "https://ror.org/02feahw73",
+   "ror_name": "Centre National de la Recherche Scientifique",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Université de Rouen"
+  },
+  {
+   "role": "funder",
+   "name": "Institut Carnot Santé Animale"
+  },
+  {
+   "role": "funder",
+   "name": "Région Normandie"
+  },
+  {
+   "role": "funder",
+   "name": "European Regional Development Fund"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

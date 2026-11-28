@@ -1,8 +1,16 @@
 {
  "generated": "2026-11-27",
  "schema": "urn:african-omics-atlas:schema:study:1.3",
- "count": 583,
+ "count": 586,
  "records": [
+  {
+   "id": "AOA000476",
+   "status": "indexed",
+   "title": "Proteomic analysis of microparticles isolated from malaria positive blood samples",
+   "year": 2016,
+   "doi": "10.1186/s12953-017-0113-5",
+   "url": "records/AOA000476.json"
+  },
   {
    "id": "AOA000563",
    "status": "withdrawn",
@@ -34,6 +42,14 @@
    "year": 2024,
    "doi": "10.1371/journal.pone.0307296",
    "url": "records/AOA000577.json"
+  },
+  {
+   "id": "AOA000586",
+   "status": "withdrawn",
+   "title": "Fungal Contamination and FTIR-Based Metabolic Profiling of Mycotoxigenic Fungi in Tea Sold in Katsina Metropolis, Nigeria",
+   "year": 2026,
+   "doi": "10.56919/usci.2653.030",
+   "url": "records/AOA000586.json"
   },
   {
    "id": "AOA000001",
@@ -3836,14 +3852,6 @@
    "url": "records/AOA000475.json"
   },
   {
-   "id": "AOA000476",
-   "status": "indexed",
-   "title": "Proteomic analysis of microparticles isolated from malaria positive blood samples",
-   "year": 2016,
-   "doi": "10.1186/s12953-017-0113-5",
-   "url": "records/AOA000476.json"
-  },
-  {
    "id": "AOA000477",
    "status": "indexed",
    "title": "Identification and Quantification of Bioactive Molecules Inhibiting Pro-inflammatory Cytokine Production in Spent Coffee Grounds Using Metabolomics Analyses",
@@ -4666,6 +4674,22 @@
    "year": 2023,
    "doi": "10.3390/plants12112181",
    "url": "records/AOA000583.json"
+  },
+  {
+   "id": "AOA000584",
+   "status": "indexed",
+   "title": "Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species",
+   "year": 2025,
+   "doi": "10.3390/d17100729",
+   "url": "records/AOA000584.json"
+  },
+  {
+   "id": "AOA000585",
+   "status": "indexed",
+   "title": "UHPLC–MS/MS Metabolite Fingerprinting and Antimicrobial Mechanisms of Gymnocarpos sclerocephalus (syn. Sclerocephalus arabicus) from the Saharo–Arabian Desert, Libya",
+   "year": 2026,
+   "doi": "10.54361/ajmas.269121",
+   "url": "records/AOA000585.json"
   }
  ]
 }

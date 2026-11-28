@@ -74,8 +74,19 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "USA"
+  ],
+  "funders": [
+   "National Institutes of Health",
+   "National Human Genome Research Institute",
+   "NIH Office of the Director",
+   "Fogarty International Center",
+   "National Institute of Diabetes and Digestive and Kidney Diseases",
+   "Center for Information Technology"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -108,8 +119,8 @@
   }
  ],
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 19,
+  "filled": 4,
   "total": 21,
   "missing": [
    "Study design",
@@ -117,7 +128,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Ion source",
@@ -156,13 +166,37 @@
   {
    "role": "corresponding_author",
    "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "National Human Genome Research Institute"
+  },
+  {
+   "role": "funder",
+   "name": "NIH Office of the Director"
+  },
+  {
+   "role": "funder",
+   "name": "Fogarty International Center"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute of Diabetes and Digestive and Kidney Diseases"
+  },
+  {
+   "role": "funder",
+   "name": "Center for Information Technology"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

@@ -14,7 +14,7 @@ LABELS = {
     "leadership": {"african_led": "African-led", "co_led": "Co-led", "external": "Led from outside Africa", "unknown": "Unknown"},
     "measurement": {"in_africa": "Measured in Africa", "partly": "Partly measured in Africa", "abroad": "Measured outside Africa", "unknown": "Not stated in article", "not_reviewed": "Not yet reviewed", "not_applicable": "No new measurements (computational)"},
     "data_custody": {"in_africa": "Data held in Africa", "partly": "Data partly held in Africa", "abroad": "Data held outside Africa", "not_deposited": "Not deposited in a repository", "unknown": "Unknown", "not_reviewed": "Not yet reviewed"},
-    "funding": {"african": "African-funded", "mixed": "Mixed African and external funding", "external": "Funded from outside Africa", "unknown": "Not stated in article", "not_reviewed": "Not yet reviewed"},
+    "funding": {"african": "African-funded", "mixed": "Mixed African and external funding", "external": "Funded from outside Africa", "none": "No external funding (stated in article)", "unknown": "Not stated in article", "not_reviewed": "Not yet reviewed"},
 }
 DIM_NAMES = {"leadership": "Leadership", "measurement": "Measurement", "data_custody": "Data custody", "funding": "Funding"}
 ETHICS_TEXT = {"approved": "Approved", "not_required": "Not required", "not_stated": "Not stated in the article"}
@@ -252,6 +252,11 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
         row("Omics", e(", ".join(o.capitalize() for o in r.get("omics_types") or [])) + (f"; {e(', '.join(r.get('platforms') or []))}" if r.get("platforms") else ""))
         row("Topic", e(r.get("topic")))
         row("Keywords", e(", ".join(r.get("keywords") or [])))
+        orgs = ", ".join(o.get("name", "") for o in r.get("organisms") or [] if o.get("name"))
+        row("Organisms", e(orgs or (r.get("organism_group") or "").replace("_", " ").capitalize()))
+        st = ", ".join(t.replace("_", " ") for t in r.get("sample_types") or [])
+        size = (r.get("sample_size") or {}).get("detail")
+        row("Samples", e((st[:1].upper() + st[1:]) if st else "") + (f". {e(size)}" if size else ""))
         so = r.get("sample_origin") or {}
         row("Sample origin", e(", ".join(cname(c) for c in so.get("countries", [])) or "Not stated"))
         mo = so.get("material_origin")
@@ -261,8 +266,11 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
         for key, label in (("first_author", "First author"), ("senior_author", "Last author")):
             p = a.get(key)
             if p:
-                row(label, e(p["name"]) + profile_link(p) + (f", {e(p.get('institution'))}{ror_link(r, key, p['institution'])}" if p.get("institution") else "")
-                    + f" ({e(' / '.join(cname(c) for c in p.get('countries', [])) or 'country unknown')})")
+                row(label, e(p["name"]) + (f", {e(p.get('institution'))}{ror_link(r, key, p['institution'])}" if p.get("institution") else "")
+                    + f" ({e(' / '.join(cname(c) for c in p.get('countries', [])) or 'country unknown')})" + profile_link(p))
+        corr = [p for p in a.get("corresponding_authors") or [] if p.get("name")]
+        if corr:
+            row("Corresponding", "<br>".join(e(p["name"]) + (f", {e(p['institution'])}" if p.get("institution") else "") + profile_link(p) for p in corr))
         m = r.get("measurement")
         if m:
             row("Measured in", e(", ".join(cname(c) for c in m.get("countries", [])) or m["evidence"].replace("_", " ")))
@@ -274,8 +282,10 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
             row("Data", e(d["status"].replace("_", " ").capitalize()) + (f": {e(deps)}" if deps else ""))
         f = r.get("funding")
         if f:
+            none_stated = f.get("evidence") == "stated" and not f.get("countries") and not f.get("funders")
             row("Funding", "; ".join(e(x) + ror_link(r, "funder", x) for x in f.get("funders") or [])
-                or e(", ".join(cname(c) for c in f.get("countries", [])) or f["evidence"].replace("_", " ")))
+                or e(", ".join(cname(c) for c in f.get("countries", []))
+                     or ("No external funding stated in the article" if none_stated else f["evidence"].replace("_", " "))))
         eth = r.get("ethics")
         if eth:
             appr = "; ".join(f"{a['body']} ({cname(a['country'])})" + (f", {a['reference']}" if a.get("reference") else "")
@@ -371,7 +381,7 @@ def _atom(title: str, self_url: str, site_url: str, entries: list[dict], updated
 
 
 def write_feeds(site_dir: Path, records: list[dict], base: str, name: str, countries: dict, generated: str) -> dict:
-    """Atom feeds of the newest studies: all, per African country, per omics type, and per country and omics type.
+    """Atom feeds of the studies most recently added to the Atlas (by date added, not publication date): all, per African country, per omics type, and per country and omics type.
     Readers subscribe in a feed reader or forward a feed to email with any feed-to-email service."""
     out = site_dir / "feeds"
     if out.exists():
@@ -382,15 +392,15 @@ def write_feeds(site_dir: Path, records: list[dict], base: str, name: str, count
     live = [r for r in records if r.get("status") in ("indexed", "verified") and not r.get("embargo")]
     live.sort(key=lambda r: ((r.get("provenance") or {}).get("created") or "", r["id"]), reverse=True)
     b = base.rstrip("/") if base else ""
-    groups: dict[str, tuple[str, list]] = {"all": (f"{name}: new studies", live)}
+    groups: dict[str, tuple[str, list]] = {"all": (f"{name}: newly added studies", live)}
     for r in live:
         cs = r.get("atlas_countries") or []
         for c in cs:
-            groups.setdefault(f"c/{c}", (f"{name}: new studies, {countries.get(c, c)}", []))[1].append(r)
+            groups.setdefault(f"c/{c}", (f"{name}: newly added studies, {countries.get(c, c)}", []))[1].append(r)
         for o in r.get("omics_types") or []:
-            groups.setdefault(f"o/{o}", (f"{name}: new {o} studies", []))[1].append(r)
+            groups.setdefault(f"o/{o}", (f"{name}: newly added {o} studies", []))[1].append(r)
             for c in cs:
-                groups.setdefault(f"c/{c}-{o}", (f"{name}: new {o} studies, {countries.get(c, c)}", []))[1].append(r)
+                groups.setdefault(f"c/{c}-{o}", (f"{name}: newly added {o} studies, {countries.get(c, c)}", []))[1].append(r)
     index = {}
     for key, (title, rs) in groups.items():
         path = f"feeds/{key}.xml"

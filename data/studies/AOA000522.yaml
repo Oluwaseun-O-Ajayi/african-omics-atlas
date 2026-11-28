@@ -51,8 +51,23 @@ data:
   status: not_reviewed
   evidence: not_reviewed
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - DEU
+  - GBR
+  - KEN
+  - ZAF
+  funders:
+  - Wellcome Trust
+  - Government of the United Kingdom
+  - Bundesministerium für Forschung, Technologie und Raumfahrt
+  - Universitätsklinikum Jena
+  - New Partnership for Africa's Development
+  - African Academy of Sciences
+  - Center for Sepsis Control and Care
+  - Alliance for Accelerating Excellence in Science in Africa
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
@@ -60,6 +75,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed
 assays:

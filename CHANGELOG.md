@@ -2,6 +2,14 @@
 
 Changes to definitions in `docs/curation-guide.md` change published indicators and are always listed here.
 
+## Unreleased
+
+- **Funding definitions:** an article stating that the work received no external funding is shown as "No external funding (stated in article)", counted in the report and left out of the funding share. Funders of auto-indexed records are filled from publisher funding metadata (evidence `structured_metadata`), with funder countries only when every funder's country is known. Exports gain `funders` and `funding_evidence` columns.
+- **Retractions:** indexed and verified records are checked weekly against the OpenAlex retraction flag; retracted articles keep their identifier, are tagged and leave all counts; records by the same authors with overlapping titles are listed for a curator.
+- **Automatic indexing:** studies whose only platform is infrared or Raman spectroscopy go to a curator, because spectra do not name analytes and omics scale has to be judged from the methods.
+- **Faster homepage:** the homepage loads a slim copy of each record; the remaining words for search load on first search. Full records are unchanged in study pages, the API and downloads.
+- **Feeds** are titled "newly added studies", since they list studies by the date they entered the Atlas.
+
 ## 0.3.0 (2026-11-25)
 
 - **Ethics and benefit-sharing (schema 1.3):** each record can state ethics approval (committees and their countries), consent (including community consent), and access and benefit-sharing or collection permits for non-human material; a derived indicator shows whether approval came from a country where samples were collected; deposit form section 8; explore filters; record pages; curation guide rules.

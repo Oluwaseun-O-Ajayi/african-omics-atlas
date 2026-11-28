@@ -64,8 +64,25 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "CHE",
+   "FRA",
+   "GBR",
+   "KEN",
+   "USA"
+  ],
+  "funders": [
+   "U.S. Department of Agriculture",
+   "United States Agency for International Development",
+   "Bill and Melinda Gates Foundation",
+   "University of Bern",
+   "Department for International Development, UK Government",
+   "International Livestock Research Institute",
+   "Consortium of International Agricultural Research Centers",
+   "Agricultural Research Service"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -92,8 +109,8 @@
   }
  ],
  "completeness": {
-  "percent": 5,
-  "filled": 1,
+  "percent": 9,
+  "filled": 2,
   "total": 22,
   "missing": [
    "Countries where samples were collected",
@@ -102,7 +119,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -148,13 +164,49 @@
    "ror_name": "International Livestock Research Institute",
    "ror_country": "KE",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "U.S. Department of Agriculture"
+  },
+  {
+   "role": "funder",
+   "name": "United States Agency for International Development"
+  },
+  {
+   "role": "funder",
+   "name": "Bill and Melinda Gates Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "University of Bern"
+  },
+  {
+   "role": "funder",
+   "name": "Department for International Development, UK Government"
+  },
+  {
+   "role": "funder",
+   "name": "International Livestock Research Institute",
+   "ror": "https://ror.org/01jxjwb74",
+   "ror_name": "International Livestock Research Institute",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Consortium of International Agricultural Research Centers"
+  },
+  {
+   "role": "funder",
+   "name": "Agricultural Research Service"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

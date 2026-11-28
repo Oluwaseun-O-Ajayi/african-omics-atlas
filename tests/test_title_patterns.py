@@ -1,8 +1,12 @@
 """Metabolite-profiling titles, and titles with publisher markup."""
-import re
+import sys
+from pathlib import Path
 
-import atlas_lib as lib
-import harvest_openalex as oa
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import re  # noqa: E402
+
+import atlas_lib as lib  # noqa: E402
+import harvest_openalex as oa  # noqa: E402
 
 META = oa.OMICS_PATTERNS["metabolomics"]
 
