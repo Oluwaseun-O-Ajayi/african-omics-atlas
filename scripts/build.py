@@ -245,11 +245,11 @@ def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
         title = text.splitlines()[0].lstrip("# ").strip()
         page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{_html.escape(title)} · {_html.escape(name)}</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"></head>
+<title>{_html.escape(title)} · {_html.escape(name)}</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"><script src="../contact.js" defer></script></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> {_html.escape(name)}</a>
-<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
+{pages.SUB_NAV}</div></header>
 <main><div class="wrap narrow prose doc">{body}</div></main>
-<footer class="site-footer"><div class="wrap">{_html.escape(name)}. Founded by Oluwaseun O. Ajayi. <a href="privacy.html">Privacy</a>.</div></footer></body></html>
+{pages.SUB_FOOTER.format(name=_html.escape(name), extra="")}</body></html>
 """
         (out / f"{slug}.html").write_text(page, encoding="utf-8")
 
@@ -403,12 +403,17 @@ def main() -> int:
         json.dump(sorted(({"iso3": k, "name": v} for k, v in names.items()), key=lambda x: x["name"]), fh, ensure_ascii=False)
     import report
     report.write_report(lib.ROOT / "site", site_records, summary, config, names)
+    import profiles
+    prof = profiles.write_profiles(lib.ROOT / "site", site_records, config.get("site_url", ""),
+                                   config.get("name", "African Omics Atlas"), names)
     pages.write_pages(lib.ROOT / "site", site_records, config.get("site_url", ""),
+                      config.get("name", "African Omics Atlas"), names, summary["generated"])
+    pages.write_feeds(lib.ROOT / "site", site_records, config.get("site_url", ""),
                       config.get("name", "African Omics Atlas"), names, summary["generated"])
 
     t = summary["totals"]
     print(f"Built {t['studies']} studies ({t['verified']} verified, {t['indexed']} indexed) "
-          f"across {t['countries']} African countries.")
+          f"across {t['countries']} African countries; {prof['researchers']} researcher profiles, {prof['institutions']} institution pages.")
     return 0
 
 

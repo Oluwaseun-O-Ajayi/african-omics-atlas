@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new metabolomics studies, Eswatini</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/SWZ-metabolomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/SWZ-metabolomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Metabolite profiling, antioxidant and antibacterial properties of four medicinal plants from Eswatini and their relevance in food preservation</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000176.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000176.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; South African Journal of Botany 2023; AOA000176</summary>
+  </entry>
+  <entry>
+    <title>Metabolite Profiling of Different Tissues of Barleria dinteri through the GC-MS Analysis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000166.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000166.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Asian Journal of Chemistry 2021; AOA000166</summary>
+  </entry>
+</feed>

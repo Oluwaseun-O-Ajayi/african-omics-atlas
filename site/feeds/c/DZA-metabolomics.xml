@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new metabolomics studies, Algeria</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA-metabolomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA-metabolomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Durum Wheat Stress Tolerance Induced by Endophyte Pantoea agglomerans with Genes Contributing to Plant Functions and Secondary Metabolite Arsenal</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000573.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000573.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; International Journal of Molecular Sciences 2019; AOA000573</summary>
+  </entry>
+  <entry>
+    <title>Comparative genome mining and metabolomics reveal divergent NRPS-derived fengycin biosynthetic gene clusters in Bacillus halotolerans</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000537.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000537.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; FEMS Microbes 2026; AOA000537</summary>
+  </entry>
+  <entry>
+    <title>Volatilome and derivatized metabolome via GC-MS of Heliotropium europaeum: antioxidant potential and anti-inflammatory activity with in-silico study</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000507.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000507.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Chemical Papers 2026; AOA000507</summary>
+  </entry>
+  <entry>
+    <title>Edaphoclimatic Modulation of Nutritional Quality, Bioactivity, and Metabolomic Profiles of Grass Pea (Lathyrus sativus L.) Seeds</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000197.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000197.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Legume Science 2026; AOA000197</summary>
+  </entry>
+  <entry>
+    <title>Impact of Cymbopogon citratus Stapf Essential Oil on the Metabolic Profile of Culex pipiens S L: A Vector of West Nile Virus</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000189.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000189.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Indian Journal of Entomology 2025; AOA000189</summary>
+  </entry>
+  <entry>
+    <title>Metabolite Profiling and Bioactivity of Eastern Algerian Posidonia oceanica: Cholinesterase and Urease Inhibition with Low Cytotoxicity</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000137.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000137.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; ACS Omega 2025; AOA000137</summary>
+  </entry>
+  <entry>
+    <title>Comparative LC–MS-based metabolite profiling, antioxidant, and antibacterial properties of Bunium bulbocastanum tubers from two regions in Algeria</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000129.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000129.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific Reports 2024; AOA000129</summary>
+  </entry>
+  <entry>
+    <title>HR-LC-ESI-Orbitrap-MS-Based Metabolic Profiling Coupled with Chemometrics for the Discrimination of Different Echinops spinosus Organs and Evaluation of Their Antioxidant Activity</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000114.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000114.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Antioxidants 2022; AOA000114</summary>
+  </entry>
+</feed>

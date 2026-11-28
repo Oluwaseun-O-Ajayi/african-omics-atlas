@@ -7,6 +7,7 @@ The African Omics Atlas is a catalog of published and registered research. It ru
 | Data | Source | Why | Public? |
 |---|---|---|---|
 | Author names, affiliations, countries and ORCID iDs | The published article, or the depositor | To describe who led the study, as printed in the article | Yes |
+| Researcher profiles and institution pages | Compiled from the records above at every build | To show each researcher's and institution's studies in one place, with no score or ranking | Yes |
 | Depositor name and ORCID iD | The deposit form | To show who registered the study and to link the record to them | Yes |
 | GitHub username of the depositor | The deposit issue | Provenance and anti-spam limits | Yes (also visible on GitHub) |
 | Facility details and the facility's contact email | The facility registration form | To list the facility in the directory | Yes, with the registrant's consent |
@@ -24,7 +25,7 @@ The deposit form keeps a draft in your own browser (local storage) so you do not
 
 ## Your rights
 
-To correct your name, affiliation or ORCID iD on a record, open a "Correct a record" issue or email the contact address on the website. To remove your depositor name from a record you registered, ask in the same way; the study record itself stays, because AOA identifiers are permanent and may already be cited. Author details printed in a published article stay as printed, since they are part of the scholarly record.
+To correct your name, affiliation or ORCID iD on a record, open a "Correct a record" issue or email the contact address on the website. To remove your depositor name from a record you registered, ask in the same way; the study record itself stays, because AOA identifiers are permanent and may already be cited. Author details printed in a published article stay as printed, since they are part of the scholarly record. A researcher may ask for their profile page to be removed at any time; the ORCID iD is then listed in `data/profile_optout.csv`, no profile page is built, and study records are unchanged.
 
 ## Legal basis and data protection law
 

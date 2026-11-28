@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new proteomics studies, Nigeria</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA-proteomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Comparative Label-Based Proteomics of Venoms from Echis ocellatus, Naja nigricollis, and Bitis arietans</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000579.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000579.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; Proteomes 2025; AOA000579</summary>
+  </entry>
+  <entry>
+    <title>Protein Profiling in Hepatocellular Carcinoma by Label-Free Quantitative Proteomics in Two West African Populations</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000570.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000570.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; PLoS ONE 2013; AOA000570</summary>
+  </entry>
+  <entry>
+    <title>Abundance of Proteases in Nigerian Echis ocellatus Venom Revealed through Qualitative Proteomic Analysis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000559.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000559.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; International Journal of Research and Innovation in Applied Science 2025; AOA000559</summary>
+  </entry>
+  <entry>
+    <title>Venom proteomic analysis of medically important Nigerian viper Echis ocellatus and Bitis arietans snake species</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000556.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000556.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; Biochemistry and Biophysics Reports 2021; AOA000556</summary>
+  </entry>
+  <entry>
+    <title>Proteome Profiling of Rabies-Infected and Uninfected Dog Brain Tissues, Cerebrospinal Fluids and Serum Samples</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000532.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000532.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; Proteomes 2025; AOA000532</summary>
+  </entry>
+  <entry>
+    <title>Quantitative label-free proteomic analysis of human urine to identify novel candidate protein biomarkers for schistosomiasis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000513.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000513.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; PLoS neglected tropical diseases 2017; AOA000513</summary>
+  </entry>
+</feed>

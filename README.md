@@ -2,9 +2,9 @@
 
 # African Omics Atlas
 
-An open, curated catalog of proteomics, metabolomics, lipidomics, glycomics, glycoproteomics, peptidomics and metallomics research on African samples or led from African institutions, from the earliest published work to today.
+An open, curated catalog of omics research on African samples or material, or led from African institutions: proteomics, metabolomics, lipidomics, glycomics, glycoproteomics, peptidomics, metallomics, genomics, transcriptomics, microbiome and more, from the earliest published work to today.
 
-For every study the Atlas records four facts that existing databases do not:
+For every study the Atlas records four facts that omics data repositories do not:
 
 | Dimension | Question |
 |---|---|
@@ -17,7 +17,7 @@ Together they give the **Omics Sovereignty Index (OSI)**, a 0 to 100 score for a
 
 Each record also states ethics approval and consent, and, for plants, animals and microbes, access and benefit-sharing permits, so the Atlas shows whether approval came from a country where the samples were collected. Institutions, facilities and funders are linked to ROR identifiers. The accuracy of the catalog is measured on hand-checked random samples and published with confidence intervals ([`docs/accuracy.md`](docs/accuracy.md)). A report of what the Atlas shows is written from the data at every build, in English and French ([`docs/translation.md`](docs/translation.md)).
 
-The Atlas accepts every omics type. Its automatic search concentrates on the molecular omics that no African resource indexes yet, on every platform: LC-, GC-, CE-, MALDI-, ambient, ion-mobility and ICP-MS; NMR; LC and CE with optical detection; infrared and Raman spectroscopy; microarrays; mass cytometry; affinity panels; gel-based proteomics; and any other technique a depositor names. Genomic, transcriptomic, epigenomic and microbiome studies are accepted by deposit and curator addition, with sequencing methods recorded in the same way; the pipeline indexes one automatically only when the article is confirmed to cite a deposited dataset.
+The Atlas accepts every omics type. Its automatic search concentrates on the molecular omics that the existing African genomics resources do not index, on every platform: LC-, GC-, CE-, MALDI-, ambient, ion-mobility and ICP-MS; NMR; LC and CE with optical detection; infrared and Raman spectroscopy; microarrays; mass cytometry; affinity panels; gel-based proteomics; and any other technique a depositor names. Genomic, transcriptomic, epigenomic and microbiome studies are accepted by deposit and curator addition, with sequencing methods recorded in the same way; the pipeline indexes one automatically only when the article is confirmed to cite a deposited dataset.
 
 Founded by Oluwaseun O. Ajayi. See [`NOTICE`](NOTICE) and [`docs/ownership-and-continuity.md`](docs/ownership-and-continuity.md).
 

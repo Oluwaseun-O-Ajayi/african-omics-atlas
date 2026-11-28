@@ -16,8 +16,7 @@
 "African Omics Atlas. Founded by Oluwaseun O. Ajayi.": "African Omics Atlas. Fondé par Oluwaseun O. Ajayi.",
 ". Open data (CC BY 4.0), open code (Apache 2.0).": ". Données ouvertes (CC BY 4.0), code ouvert (Apache 2.0).",
 ". Records are CC BY 4.0; code is Apache 2.0.": ". Fiches sous CC BY 4.0 ; code sous Apache 2.0.",
-"Mapping who leads Africa's omics research": "Qui dirige la recherche omique en Afrique",
-"An open catalog of omics research on African samples or led from African institutions: proteomics, metabolomics, lipidomics, glycomics, metallomics, genomics, transcriptomics, microbiome and more, on every analytical platform. For every study it records four facts: who led it, where it was measured, where the data are held, and who funded it. It also documents the contribution of African laboratories, research teams and funders to global science.": "Un catalogue ouvert de la recherche omique sur des échantillons africains ou dirigée depuis des institutions africaines : protéomique, métabolomique, lipidomique, glycomique, métallomique, génomique, transcriptomique, microbiome et plus, sur toutes les plateformes analytiques. Pour chaque étude, il enregistre quatre faits : qui l'a dirigée, où les mesures ont été faites, où les données sont conservées et qui l'a financée. Il documente aussi la contribution des laboratoires, des équipes de recherche et des bailleurs de fonds africains à la science mondiale.",
+"The global reference for African omics science": "La référence mondiale de la science omique africaine",
 "Every record traces back to the published article. The curation rules are public, so any number on this page can be checked and challenged.": "Chaque fiche renvoie à l'article publié. Les règles de curation sont publiques : chaque chiffre de cette page peut être vérifié et contesté.",
 "Studies by country": "Études par pays",
 "Counted under each African country where samples were collected, or under the lead authors' African country when samples came from elsewhere.": "Comptées sous chaque pays africain où les échantillons ont été prélevés, ou sous le pays africain des auteurs principaux lorsque les échantillons viennent d'ailleurs.",
@@ -74,9 +73,7 @@
 "75% or more": "75 % ou plus",
 "90% or more": "90 % ou plus",
 "Clear all filters": "Effacer tous les filtres",
-"A study is in scope when it reports omics measurements at omics scale (untargeted profiling, spectroscopic profiling, sequencing, a targeted panel of at least 20 analytes, or a complete profile of one molecular class) on any platform, or a secondary analysis of existing omics data, and at least one of the following holds: samples were collected in an African country; the material is of African origin but was studied elsewhere; or the first, last or corresponding author has a primary affiliation at an African institution. Reviews and preprints without a peer-reviewed version are excluded.": "Une étude entre dans le champ lorsqu'elle rapporte des mesures à l'échelle omique (profilage non ciblé, profilage spectroscopique, séquençage, panel ciblé d'au moins 20 analytes, ou profil complet d'une classe moléculaire) sur n'importe quelle plateforme, ou une analyse secondaire de données omiques existantes, et qu'au moins une condition est remplie : les échantillons ont été prélevés dans un pays africain ; le matériel est d'origine africaine mais a été étudié ailleurs ; ou le premier, le dernier ou l'auteur correspondant a son affiliation principale dans une institution africaine. Les revues de littérature et les prépublications sans version évaluée par les pairs sont exclues.",
 "Indexed": "Indexées",
-"records are confirmed in scope; each field carries its evidence level, so values declared by authors or suggested by the pipeline are never presented as checked.": "sont des fiches confirmées dans le champ ; chaque champ porte son niveau de preuve, de sorte que les valeurs déclarées par les auteurs ou proposées par le système ne sont jamais présentées comme vérifiées.",
 "Verified": "Vérifiées",
 "records have been checked against the full text by a curator and approved by a second.": "sont des fiches contrôlées sur le texte intégral par un curateur et approuvées par un second.",
 "Ownership indicators": "Indicateurs de maîtrise",
@@ -136,7 +133,6 @@
 "facilities directory": "annuaire des plateformes",
 ", receive a permanent AOAF identifier, and are linked automatically to the Atlas studies measured on their instruments.": ", recevoir un identifiant AOAF permanent, et être reliés automatiquement aux études de l'Atlas mesurées sur leurs instruments.",
 "Data and reuse": "Données et réutilisation",
-"All records are open under the Creative Commons Attribution 4.0 licence; the code is under the Apache License 2.0. Each release is versioned and archived with a DOI.": "Toutes les fiches sont ouvertes sous licence Creative Commons Attribution 4.0 ; le code est sous licence Apache 2.0. Chaque version est numérotée et archivée avec un DOI.",
 "Download CSV": "Télécharger en CSV",
 "Download JSON": "Télécharger en JSON",
 "How to cite": "Comment citer",
@@ -212,7 +208,6 @@
 "2. Instruments and services": "2. Instruments et services",
 "3. Registrant": "3. Déclarant",
 "Download registration file": "Télécharger le fichier d'enregistrement",
-"Submitting opens GitHub with the registration filled in (a free GitHub account is needed). Without an account, download the file and email it to the address on the home page.": "L'envoi ouvre GitHub avec l'enregistrement prérempli (un compte GitHub gratuit est nécessaire). Sans compte, téléchargez le fichier et envoyez-le par courriel à l'adresse indiquée sur la page d'accueil.",
 "Partly African": "En partie africain",
 "Not stated or not yet reviewed": "Non précisé ou pas encore examiné",
 "African-led": "Dirigée en Afrique",
@@ -538,7 +533,6 @@
 "Declarations: tick all three boxes.": "Déclarations : cochez les trois cases.",
 "Scope: the Atlas covers studies with samples or material from Africa, or a first, last or corresponding author whose main affiliation is in Africa.": "Champ : l'Atlas couvre les études avec des échantillons ou du matériel d'Afrique, ou dont le premier, dernier ou auteur correspondant a son affiliation principale en Afrique.",
 "Embargoed deposits are sealed (encrypted) in your browser before submission. Only the AOA ID and the embargo date are public until the date.": "Les dépôts sous embargo sont scellés (chiffrés) dans votre navigateur avant l'envoi. Seuls l'identifiant AOA et la date d'embargo sont publics jusqu'à cette date.",
-"Submitting opens GitHub with your deposit filled in (a free GitHub account is needed). No account? Download the file and email it to the address on the home page.": "L'envoi ouvre GitHub avec votre dépôt prérempli (un compte GitHub gratuit est nécessaire). Pas de compte ? Téléchargez le fichier et envoyez-le par courriel à l'adresse de la page d'accueil.",
 "Your sealed deposit has been copied. On GitHub, paste it into the Deposit file box, then press Submit new issue. Only the Atlas can read it.": "Votre dépôt scellé a été copié. Sur GitHub, collez-le dans la case « Deposit file », puis cliquez sur « Submit new issue ». Seul l'Atlas peut le lire.",
 "Your deposit is long, so it has been copied. On GitHub, paste it into the Deposit file box, then press Submit new issue.": "Votre dépôt est long : il a été copié. Sur GitHub, collez-le dans la case « Deposit file », puis cliquez sur « Submit new issue ».",
 "Deposit file copied.": "Fichier de dépôt copié.",
@@ -618,88 +612,6 @@
 "Method and limits": "Méthode et limites",
 "Cite this report": "Citer ce rapport",
 "Recent years are incomplete while indexing catches up with publication.": "Les années récentes sont incomplètes tant que l'indexation rattrape les publications.",
-"_patterns": [
-[
-"^Data built (\\S+) from revision (\\S+): (\\d+) studies \\((\\d+) verified, (\\d+) indexed\\)\\.$",
-"Données construites le $1 à partir de la révision $2 : $3 études ($4 vérifiées, $5 indexées)."
-],
-[
-"^(\\d[\\d,]*) of (\\d[\\d,]*) studies$",
-"$1 études sur $2"
-],
-[
-"^(\\d[\\d,]*) studies$",
-"$1 études"
-],
-[
-"^(\\d[\\d,]*) study$",
-"$1 étude"
-],
-[
-"^African-led \\(first and last author\\), n = (\\d+)$",
-"Dirigées en Afrique (premier et dernier auteurs), n = $1"
-],
-[
-"^with data in a public or controlled repository, n = (\\d+)$",
-"avec des données dans un entrepôt public ou à accès contrôlé, n = $1"
-],
-[
-"^All (\\d+) studies\\. Percentages are of all studies, including those not yet assessed\\.$",
-"Les $1 études. Les pourcentages portent sur toutes les études, y compris celles pas encore évaluées."
-],
-[
-"^The Omics Sovereignty Index is published once every dimension has at least (\\d+) assessed studies\\. Assessed so far: leadership (\\d+), measurement (\\d+), data custody (\\d+), funding (\\d+)\\.(.*)$",
-"L'indice de souveraineté omique est publié lorsque chaque dimension compte au moins $1 études évaluées. Évaluées à ce jour : direction $2, mesure $3, garde des données $4, financement $5.$6"
-],
-[
-"^(.*) Verified records only: leadership (\\S+), measurement (\\S+), data custody (\\S+), funding (\\S+) \\(scores out of 100; n = (\\d+)\\)\\.$",
-"$1 Fiches vérifiées seulement : direction $2, mesure $3, garde des données $4, financement $5 (scores sur 100 ; n = $6)."
-],
-[
-"^(\\d+) studies\\. A study in several groups is counted in each\\. Bar length is the number of studies; colour shows (.+)\\.$",
-"$1 études. Une étude présente dans plusieurs groupes est comptée dans chacun. La longueur des barres indique le nombre d'études ; la couleur indique la dimension « $2 »."
-],
-[
-"^(\\d+) stud(?:y|ies) measured fully or partly in Africa\\.$",
-"$1 étude(s) mesurée(s) entièrement ou en partie en Afrique."
-],
-[
-"^(\\d+) African-led and (\\d+) co-led stud(?:y|ies)\\.$",
-"$1 dirigée(s) en Afrique et $2 codirigée(s)."
-],
-[
-"^(\\d+) method-development stud(?:y|ies) with African leadership\\.$",
-"$1 étude(s) de développement de méthode dirigée(s) en Afrique."
-],
-[
-"^(\\d+) stud(?:y|ies) with data in an African-operated repository\\.$",
-"$1 étude(s) avec des données dans un entrepôt géré en Afrique."
-],
-[
-"^(\\d+) stud(?:y|ies) funded fully or partly from Africa\\.$",
-"$1 étude(s) financée(s) entièrement ou en partie depuis l'Afrique."
-],
-[
-"^(\\d[\\d,]*) of 3,000 characters$",
-"$1 caractères sur 3 000"
-],
-[
-"^(\\d+) items? still to complete\\. Press a submit button to see the list\\.$",
-"$1 élément(s) à compléter. Cliquez sur un bouton d'envoi pour voir la liste."
-],
-[
-"^(\\d+) of (\\d+) facilities$",
-"$1 plateformes sur $2"
-],
-[
-"^measured fully or partly in Africa, n = (\\d+)$",
-"mesurées entièrement ou en partie en Afrique, n = $1"
-],
-[
-"^(\\d+) items? still to complete\\.$",
-"$1 élément(s) à compléter."
-]
-],
 "Studies per year by publication year, coloured by leadership. Hover a bar for counts.": "Études par année de publication, colorées selon la direction. Survolez une barre pour voir les effectifs.",
 "facilities in the directory ·": "plateformes dans l'annuaire ·",
 "None recorded yet. New methods, protocols and validated workflows from African laboratories appear here.": "Rien d'enregistré pour l'instant. Les nouvelles méthodes, protocoles et procédures validées des laboratoires africains apparaîtront ici.",
@@ -770,5 +682,126 @@
 "None recorded yet. Deposits that name the facility add it here.": "Rien d'enregistré pour l'instant. Les dépôts qui nomment la plateforme l'ajoutent ici.",
 "None recorded yet. African repositories used by deposits appear here.": "Rien d'enregistré pour l'instant. Les entrepôts africains utilisés par les dépôts apparaîtront ici.",
 "None recorded yet.": "Rien d'enregistré pour l'instant.",
-"governance and advisory board": "gouvernance et conseil scientifique"
+"governance and advisory board": "gouvernance et conseil scientifique",
+"Submitting opens GitHub with the registration filled in (a free GitHub account is needed). Without an account, download the file and email it to the Atlas address shown at the foot of this page.": "L'envoi ouvre GitHub avec l'enregistrement prérempli (un compte GitHub gratuit est nécessaire). Sans compte, téléchargez le fichier et envoyez-le par courriel à l'adresse de l'Atlas indiquée en bas de cette page.",
+"Submitting opens GitHub with your deposit filled in (a free GitHub account is needed). No account? Download the file and email it to the Atlas address shown at the foot of every page.": "L'envoi ouvre GitHub avec votre dépôt prérempli (un compte GitHub gratuit est nécessaire). Pas de compte ? Téléchargez le fichier et envoyez-le par courriel à l'adresse de l'Atlas indiquée en bas de chaque page.",
+"All records are open under the Creative Commons Attribution 4.0 licence; the code is under the Apache License 2.0. Releases are versioned, and each public release is archived with a DOI.": "Toutes les fiches sont ouvertes sous licence Creative Commons Attribution 4.0 ; le code est sous licence Apache 2.0. Les versions sont numérotées, et chaque version publique est archivée avec un DOI.",
+"Get involved": "Participer",
+"Contact:": "Contact :",
+"Improve this record": "Améliorer cette fiche",
+"Suggest a correction or a better category": "Proposer une correction ou une meilleure catégorie",
+". Say what should change and where the article shows it. A curator checks every suggestion against the article before the record changes.": ". Indiquez ce qui doit changer et où l'article le montre. Un curateur vérifie chaque proposition dans l'article avant toute modification de la fiche.",
+"Are you an author? Confirm or complete this record": "Vous êtes auteur ? Confirmez ou complétez cette fiche",
+". Write from your institutional address or include your ORCID. A curator checks the details before they are added, and the change appears in the record history.": ". Écrivez depuis votre adresse institutionnelle ou indiquez votre ORCID. Un curateur vérifie les informations avant de les ajouter, et la modification figure dans l'historique de la fiche.",
+"Know the authors? Tell them about this record": "Vous connaissez les auteurs ? Signalez-leur cette fiche",
+". This opens an email that you address yourself.": ". Un courriel s'ouvre ; vous choisissez vous-même le destinataire.",
+"African Omics Atlas. Founded by Oluwaseun O. Ajayi. Record data CC BY 4.0.": "African Omics Atlas. Fondé par Oluwaseun O. Ajayi. Données de la fiche sous licence CC BY 4.0.",
+"Follow new studies:": "Suivre les nouvelles études :",
+"feed for": "flux pour",
+"all studies": "toutes les études",
+"New studies are also published as feeds:": "Les nouvelles études sont aussi publiées sous forme de flux :",
+"all new studies": "toutes les nouvelles études",
+", or by country and omics type from the link under the catalog filters.": ", ou par pays et type omique grâce au lien sous les filtres du catalogue.",
+"Improve a record.": "Améliorer une fiche.",
+"Every record has links to suggest a correction or a better category, for authors to confirm or complete their own record, and to tell the authors about it. A curator checks each suggestion against the article, and accepted corrections are applied within 30 days.": "Chaque fiche propose des liens pour suggérer une correction ou une meilleure catégorie, pour que les auteurs confirment ou complètent leur fiche, et pour la signaler aux auteurs. Un curateur vérifie chaque proposition dans l'article, et les corrections acceptées sont appliquées sous 30 jours.",
+"Join the curators or the advisory board.": "Rejoindre les curateurs ou le conseil consultatif.",
+"describes each role, what it involves and how to express interest.": "décrit chaque rôle, ce qu'il implique et comment manifester votre intérêt.",
+"Get involved · African Omics Atlas": "Participer · African Omics Atlas",
+"The African Omics Atlas was founded by Oluwaseun O. Ajayi, who directs it. It grows through researchers who check its records, advise on its scope and rules, and bring it to their communities.": "L'African Omics Atlas a été fondé par Oluwaseun O. Ajayi, qui le dirige. Il se développe grâce aux chercheurs qui vérifient ses fiches, conseillent sur son périmètre et ses règles, et le font connaître dans leurs communautés.",
+"Roles": "Rôles",
+"Scientific advisory board member": "Membre du conseil scientifique consultatif",
+"What you do": "Votre rôle",
+"Who we look for": "Profil recherché",
+"Commitment": "Engagement",
+"Term": "Durée",
+"Advise on scope, curation rules, ethics fields and partnerships. Review the annual report and the accuracy measurements. Give written advice when asked, within 30 days.": "Conseiller sur le périmètre, les règles de curation, les champs éthiques et les partenariats. Examiner le rapport annuel et les mesures d'exactitude. Rendre un avis écrit sur demande, sous 30 jours.",
+"Senior researchers in omics, bioinformatics, research ethics or research policy. Most members hold appointments at African institutions, with at least two African regions represented.": "Chercheurs confirmés en omique, bio-informatique, éthique ou politique de la recherche. La plupart des membres sont rattachés à des institutions africaines, et au moins deux régions africaines sont représentées.",
+"Two online meetings a year and occasional written reviews.": "Deux réunions en ligne par an et des avis écrits ponctuels.",
+"Country or regional curator": "Curateur national ou régional",
+"Check candidate studies for your country or region, verify records against the full text, and review other curators' changes. Every change needs a second curator, and no curator verifies a study they co-authored.": "Examiner les études candidates de votre pays ou de votre région, vérifier les fiches à partir du texte intégral et relire les modifications des autres curateurs. Chaque modification requiert un second curateur, et aucun curateur ne vérifie une étude dont il est coauteur.",
+"Researchers, postdoctoral fellows and doctoral candidates who read omics papers routinely and know the research community in their country.": "Chercheurs, postdoctorants et doctorants qui lisent régulièrement des articles d'omique et connaissent la communauté scientifique de leur pays.",
+"About two hours a month, at times that suit you. Your first records are reviewed with you.": "Environ deux heures par mois, aux moments qui vous conviennent. Vos premières fiches sont relues avec vous.",
+"One year, renewable.": "Un an, renouvelable.",
+"French-language reviewer": "Relecteur de la version française",
+"Review the French version of the website and the annual report before each release, and correct terminology.": "Relire la version française du site et du rapport annuel avant chaque version, et corriger la terminologie.",
+"Scientists who write in French professionally, preferably in the life sciences.": "Scientifiques qui rédigent en français dans leur métier, de préférence en sciences de la vie.",
+"A few hours per release.": "Quelques heures par version.",
+"Technical contributor": "Contributeur technique",
+"Improve the code, the harvesting of new studies or the website, through the code repository.": "Améliorer le code, la collecte des nouvelles études ou le site, via le dépôt de code.",
+"Developers and data scientists with Python or web experience.": "Développeurs et scientifiques des données ayant une expérience de Python ou du web.",
+"As your time allows.": "Selon vos disponibilités.",
+"No fixed term.": "Sans durée fixe.",
+"Recognition": "Reconnaissance",
+"Advisory board members and curators are listed on this page with their affiliation, once they agree.": "Les membres du conseil consultatif et les curateurs figurent sur cette page avec leur affiliation, avec leur accord.",
+"Contributions are acknowledged in the annual report and in release notes, and curators are named in the history of each record they check.": "Les contributions sont citées dans le rapport annuel et dans les notes de version, et les curateurs sont nommés dans l'historique de chaque fiche qu'ils vérifient.",
+"A letter describing your role and contribution is available on request.": "Une lettre décrivant votre rôle et votre contribution est disponible sur demande.",
+"contributor terms": "conditions des contributeurs",
+"and in": "et dans",
+"Everyone in a role declares relevant conflicts of interest and follows the": "Toute personne exerçant un rôle déclare ses conflits d'intérêts pertinents et suit le",
+". How decisions are made is set out in": ". Le mode de décision est décrit dans",
+"governance": "gouvernance",
+"Express interest": "Manifester votre intérêt",
+"with the subject \"Get involved: [role]\" and include:": "avec l'objet « Get involved: [rôle] » et joignez :",
+"The address for applications will be published here shortly. Applications should include:": "L'adresse pour les candidatures sera publiée ici prochainement. Une candidature comprend :",
+"your CV (two pages are enough);": "votre CV (deux pages suffisent) ;",
+"a short statement, up to 300 words: the role, why you are interested, and the countries and fields you know;": "une courte présentation, 300 mots au plus : le rôle, vos motivations, et les pays et domaines que vous connaissez ;",
+"your ORCID iD.": "votre identifiant ORCID.",
+"Every message is acknowledged, and we follow up when a role matches your interests and experience.": "Chaque message reçoit un accusé de réception, et nous revenons vers vous lorsqu'un rôle correspond à vos intérêts et à votre expérience.",
+"Without a role": "Sans rôle",
+"Suggest a correction or a better category on any record, from the record itself.": "Proposer une correction ou une meilleure catégorie sur n'importe quelle fiche, depuis la fiche elle-même.",
+"Tell the authors of a study that their record is in the Atlas.": "Signaler aux auteurs d'une étude que leur fiche figure dans l'Atlas.",
+"Who owns the Atlas": "À qui appartient l'Atlas",
+"Send an email to": "Écrivez à",
+"in the directory.": "dans l'annuaire.",
+"Deposit a study": "Déposer une étude",
+"that is not yet in the Atlas.": "qui ne figure pas encore dans l'Atlas.",
+"The Atlas, its name, its logo, the AOA and AOAF identifiers, its code and its data remain the property of Oluwaseun O. Ajayi. Taking a role gives you a defined part in the work and public credit for it; it does not give ownership of, or decision rights over, the Atlas. The full terms are in the": "L'Atlas, son nom, son logo, les identifiants AOA et AOAF, son code et ses données restent la propriété d'Oluwaseun O. Ajayi. Un rôle vous confie une part définie du travail et la reconnaissance publique qui l'accompagne ; il ne confère ni propriété ni pouvoir de décision sur l'Atlas. Les conditions complètes figurent dans les",
+"An open catalog of omics research on African samples or material, or led from African institutions: proteomics, metabolomics, lipidomics, glycomics, metallomics, genomics, transcriptomics, microbiome and more, on every analytical platform. For every study it records four facts: who led it, where it was measured, where the data are held, and who funded it. It also documents the contribution of African laboratories, research teams and funders to global science.": "Un catalogue ouvert de la recherche omique sur des échantillons ou du matériel africains, ou dirigée depuis des institutions africaines : protéomique, métabolomique, lipidomique, glycomique, métallomique, génomique, transcriptomique, microbiome et plus, sur toutes les plateformes analytiques. Pour chaque étude, il enregistre quatre faits : qui l'a dirigée, où les mesures ont été faites, où les données sont conservées et qui l'a financée. Il documente aussi la contribution des laboratoires, des équipes de recherche et des bailleurs de fonds africains à la science mondiale.",
+"A study is in scope when it reports omics measurements at omics scale (untargeted profiling, spectroscopic profiling, sequencing, a targeted panel of at least 20 analytes, or a complete profile of one molecular class) on any platform, or a secondary analysis of existing omics data, and at least one of the following holds: samples were collected in an African country; the material is of African origin but was studied elsewhere; or the first, last or corresponding author has a primary affiliation at an African institution. Reviews, conference abstracts, study protocols without results, and preprints without a peer-reviewed version are excluded.": "Une étude entre dans le champ lorsqu'elle rapporte des mesures à l'échelle omique (profilage non ciblé, profilage spectroscopique, séquençage, panel ciblé d'au moins 20 analytes, ou profil complet d'une classe moléculaire) sur n'importe quelle plateforme, ou une analyse secondaire de données omiques existantes, et qu'au moins une condition est remplie : les échantillons ont été prélevés dans un pays africain ; le matériel est d'origine africaine mais a été étudié ailleurs ; ou le premier, le dernier ou l'auteur correspondant a son affiliation principale dans une institution africaine. Les revues de littérature, les résumés de congrès, les protocoles d'étude sans résultats et les prépublications sans version évaluée par les pairs sont exclus.",
+"records were accepted as in scope by a curator or by the automatic checks set out in the curation guide, whose accuracy is measured and reported below. Each field carries its evidence level, so values declared by authors or suggested by the pipeline are never presented as checked.": "sont des fiches acceptées dans le champ par un curateur ou par les contrôles automatiques décrits dans le guide de curation, dont l'exactitude est mesurée et publiée ci-dessous. Chaque champ porte son niveau de preuve, de sorte que les valeurs déclarées par les auteurs ou proposées par le système ne sont jamais présentées comme vérifiées.",
+"About the study": "À propos de l'étude",
+"Benefit-sharing and permits": "Partage des avantages et permis",
+"Cite this record": "Citer cette fiche",
+"Completeness": "Complétude",
+"Consent": "Consentement",
+"Corresponding": "Auteur correspondant",
+"Curation": "Curation",
+"For a data availability statement:": "Pour une déclaration de disponibilité des données :",
+"Material of African origin": "Matériel d'origine africaine",
+"Measured in": "Mesuré en",
+"Methods": "Méthodes",
+"Omics": "Omique",
+"Organisms": "Organismes",
+"Record history": "Historique de la fiche",
+"Reference:": "Référence :",
+"Sample origin": "Origine des échantillons",
+"Samples": "Échantillons",
+"Topic": "Sujet",
+"Researcher profile ·": "Profil de chercheur ·",
+"Institution ·": "Institution ·",
+"Studies in the Atlas": "Études dans l'Atlas",
+"Corresponding author": "Auteur correspondant",
+"Affiliations as printed": "Affiliations telles qu'imprimées",
+"Study": "Étude",
+"Role": "Rôle",
+"Researchers": "Chercheurs",
+"Institutions": "Institutions",
+"First author's institution": "Institution du premier auteur",
+"Last author's institution": "Institution du dernier auteur",
+"Measurement facility": "Plateforme de mesure",
+"Profile": "Profil",
+"Atlas page": "Page de l'Atlas",
+"This profile lists the studies in the Atlas in which this researcher is the first, last or corresponding author and is identified by ORCID, with the details printed in each article. It is not a complete list of publications and carries no score.": "Ce profil recense les études de l'Atlas dont ce chercheur est le premier, le dernier ou l'auteur correspondant et où il est identifié par ORCID, avec les informations imprimées dans chaque article. Ce n'est pas une liste complète de publications et il ne comporte aucun score.",
+"To confirm, correct or remove this profile, write to": "Pour confirmer, corriger ou supprimer ce profil, écrivez à",
+"Roles are taken from the affiliations, facilities and funding statements printed in each article, matched to the Research Organization Registry. The list covers studies in the Atlas only.": "Les rôles proviennent des affiliations, des plateformes et des déclarations de financement imprimées dans chaque article, rapprochées du Research Organization Registry. La liste ne couvre que les études de l'Atlas.",
+"Researchers identified by ORCID as first, last or corresponding author of a study in the Atlas, with the number of studies.": "Chercheurs identifiés par ORCID comme premier, dernier ou auteur correspondant d'une étude de l'Atlas, avec le nombre d'études.",
+"Institutions matched to the Research Organization Registry, with the number of studies in which each is named as an author's institution, a measurement facility or a funder.": "Institutions rapprochées du Research Organization Registry, avec le nombre d'études où chacune est citée comme institution d'un auteur, plateforme de mesure ou bailleur de fonds.",
+"Researcher profiles": "Profils de chercheurs",
+"list the studies of each author identified by ORCID.": "recensent les études de chaque auteur identifié par ORCID.",
+"Institution pages": "Pages des institutions",
+"list the studies of each organisation.": "recensent les études de chaque organisation.",
+"Two years, renewable.": "Deux ans, renouvelable.",
+"The roles below are voluntary and publicly credited, and most are held for a renewable term. The number of places is open: roles are filled as the Atlas grows, and expressions of interest are welcome at any time.": "Les rôles ci-dessous sont bénévoles et reconnus publiquement, et la plupart sont exercés pour une durée renouvelable. Le nombre de places est ouvert : les rôles sont pourvus à mesure que l'Atlas se développe, et les manifestations d'intérêt sont bienvenues à tout moment.",
+". The feed changes with the country and omics filters above. Add its address to a feed reader, or to a feed-to-email service to receive new matching studies by email, for example weekly.": ". Le flux s'adapte aux filtres de pays et de type omique ci-dessus. Ajoutez son adresse à un lecteur de flux, ou à un service qui envoie un flux par courriel, pour recevoir les nouvelles études correspondantes, par exemple chaque semaine.",
+"_patterns": [["^Data built (\\S+) from revision (\\S+): (\\d+) studies \\((\\d+) verified, (\\d+) indexed\\)\\.$", "Données construites le $1 à partir de la révision $2 : $3 études ($4 vérifiées, $5 indexées)."], ["^(\\d[\\d,]*) of (\\d[\\d,]*) studies$", "$1 études sur $2"], ["^(\\d[\\d,]*) studies$", "$1 études"], ["^(\\d[\\d,]*) study$", "$1 étude"], ["^African-led \\(first and last author\\), n = (\\d+)$", "Dirigées en Afrique (premier et dernier auteurs), n = $1"], ["^with data in a public or controlled repository, n = (\\d+)$", "avec des données dans un entrepôt public ou à accès contrôlé, n = $1"], ["^All (\\d+) studies\\. Percentages are of all studies, including those not yet assessed\\.$", "Les $1 études. Les pourcentages portent sur toutes les études, y compris celles pas encore évaluées."], ["^The Omics Sovereignty Index is published once every dimension has at least (\\d+) assessed studies\\. Assessed so far: leadership (\\d+), measurement (\\d+), data custody (\\d+), funding (\\d+)\\.(.*)$", "L'indice de souveraineté omique est publié lorsque chaque dimension compte au moins $1 études évaluées. Évaluées à ce jour : direction $2, mesure $3, garde des données $4, financement $5.$6"], ["^(.*) Verified records only: leadership (\\S+), measurement (\\S+), data custody (\\S+), funding (\\S+) \\(scores out of 100; n = (\\d+)\\)\\.$", "$1 Fiches vérifiées seulement : direction $2, mesure $3, garde des données $4, financement $5 (scores sur 100 ; n = $6)."], ["^(\\d+) studies\\. A study in several groups is counted in each\\. Bar length is the number of studies; colour shows (.+)\\.$", "$1 études. Une étude présente dans plusieurs groupes est comptée dans chacun. La longueur des barres indique le nombre d'études ; la couleur indique la dimension « $2 »."], ["^(\\d+) stud(?:y|ies) measured fully or partly in Africa\\.$", "$1 étude(s) mesurée(s) entièrement ou en partie en Afrique."], ["^(\\d+) African-led and (\\d+) co-led stud(?:y|ies)\\.$", "$1 dirigée(s) en Afrique et $2 codirigée(s)."], ["^(\\d+) method-development stud(?:y|ies) with African leadership\\.$", "$1 étude(s) de développement de méthode dirigée(s) en Afrique."], ["^(\\d+) stud(?:y|ies) with data in an African-operated repository\\.$", "$1 étude(s) avec des données dans un entrepôt géré en Afrique."], ["^(\\d+) stud(?:y|ies) funded fully or partly from Africa\\.$", "$1 étude(s) financée(s) entièrement ou en partie depuis l'Afrique."], ["^(\\d[\\d,]*) of 3,000 characters$", "$1 caractères sur 3 000"], ["^(\\d+) items? still to complete\\. Press a submit button to see the list\\.$", "$1 élément(s) à compléter. Cliquez sur un bouton d'envoi pour voir la liste."], ["^(\\d+) of (\\d+) facilities$", "$1 plateformes sur $2"], ["^measured fully or partly in Africa, n = (\\d+)$", "mesurées entièrement ou en partie en Afrique, n = $1"], ["^(\\d+) items? still to complete\\.$", "$1 élément(s) à compléter."]]
 }

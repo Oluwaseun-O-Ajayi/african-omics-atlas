@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new metagenomics studies, Egypt</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metagenomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metagenomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Metagenomic nanopore sequencing for exploring the nature of antimicrobial metabolites of Bacillus haynesii</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000509.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000509.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metagenomics; AMB Express 2024; AOA000509</summary>
+  </entry>
+</feed>

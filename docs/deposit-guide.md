@@ -1,6 +1,6 @@
 # Depositing a study
 
-Deposit on the Atlas website: **Deposit** in the top menu (`deposit.html`). The form checks each answer as you type, keeps a draft in your browser, and produces a deposit file. Pressing **Submit on GitHub** opens a pre-filled issue; within minutes a reply gives your AOA ID or lists exactly what to fix. A free GitHub account is needed for online submission. Without one, download the deposit file and email it to the address on the home page.
+Deposit on the Atlas website: **Deposit** in the top menu (`deposit.html`). The form checks each answer as you type, keeps a draft in your browser, and produces a deposit file. Pressing **Submit on GitHub** opens a pre-filled issue; within minutes a reply gives your AOA ID or lists exactly what to fix. A free GitHub account is needed for online submission. Without one, download the deposit file and email it to the Atlas address shown at the foot of every page.
 
 ## Who can deposit
 

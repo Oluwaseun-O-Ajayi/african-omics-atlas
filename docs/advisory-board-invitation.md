@@ -20,7 +20,7 @@ The board has three to five members, mostly at African institutions. Members are
 - review the annual report and the accuracy measurements, and advise on proposed changes to scope, indicators and ethics fields;
 - suggest curators and partner institutions where they can.
 
-The role is advisory and unpaid, for a two-year term. Members are named on the website, in the annual report and in the acknowledgements of the Atlas data paper. The terms of reference are at [website address]/docs/governance.html.
+The role is advisory and unpaid, for a two-year term that can be renewed. Members are named on the website, in the annual report and in the acknowledgements of the Atlas data paper. The terms of reference are at [website address]/docs/governance.html.
 
 If you are willing, a short reply is enough; I will then send the dates for the first meeting. I would also welcome a conversation before you decide.
 

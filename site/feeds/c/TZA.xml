@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new studies, Tanzania</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/TZA.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/TZA.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Influence of Geographical Location on the Metabolic Production of Giant Barrel Sponges (&lt;i&gt;Xestospongia&lt;/i&gt; spp.) Revealed by Metabolomics Tools</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000479.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000479.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; ACS omega 2020; AOA000479</summary>
+  </entry>
+  <entry>
+    <title>Proteomic analysis of peripheral blood mononuclear cells isolated from patients with pulmonary tuberculosis: A pilot study from Zanzibar, Tanzania</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000340.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000340.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; PLoS ONE 2023; AOA000340</summary>
+  </entry>
+  <entry>
+    <title>Exploratory Serum Metabolomic Profiling of Asymptomatic Malaria Children Infected with Plasmodium falciparum in Tanzania</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000134.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000134.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Journal of Proteome Research 2025; AOA000134</summary>
+  </entry>
+</feed>

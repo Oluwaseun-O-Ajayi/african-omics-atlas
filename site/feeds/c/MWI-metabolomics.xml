@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new metabolomics studies, Malawi</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MWI-metabolomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MWI-metabolomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Systemic inflammation and metabolic disturbances underlie inpatient mortality among ill children with severe malnutrition</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics, Proteomics; Science Advances 2022; AOA000576</summary>
+  </entry>
+  <entry>
+    <title>Postmalnutrition weight gain is associated with changes to muscle and energy metabolism in adolescence: a cohort analysis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000422.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000422.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; American Journal of Clinical Nutrition 2025; AOA000422</summary>
+  </entry>
+  <entry>
+    <title>Extensive alterations of blood metabolites in pediatric cerebral malaria</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000233.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000233.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; PLoS ONE 2017; AOA000233</summary>
+  </entry>
+  <entry>
+    <title>Metabolomics in plasma of Malawian children 7 years after surviving severe acute malnutrition: “ChroSAM” a cohort study</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000098.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000098.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; EBioMedicine 2019; AOA000098</summary>
+  </entry>
+</feed>

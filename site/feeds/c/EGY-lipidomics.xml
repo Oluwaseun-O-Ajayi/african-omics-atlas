@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new lipidomics studies, Egypt</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-lipidomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-lipidomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Profiling of secondary metabolites and DNA typing of three different Annona cultivars grown in Egypt</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000520.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000520.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Lipidomics, Metabolomics; Metabolomics 2022; AOA000520</summary>
+  </entry>
+  <entry>
+    <title>Functional lipidomics of Egyptian scorpions Androctonus amoreuxi and Androctonus bicolor venom reveals bioactive lipid signatures with translational potential in cancer and neuroimmune modulation</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000504.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000504.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Lipidomics; Toxin Reviews 2025; AOA000504</summary>
+  </entry>
+  <entry>
+    <title>Application of a comprehensive metabolomics approach for the selection of flaxseed varieties with the highest nutritional and medicinal attributes</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000015.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000015.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Lipidomics, Metabolomics; Journal of Food and Drug Analysis 2021; AOA000015</summary>
+  </entry>
+</feed>

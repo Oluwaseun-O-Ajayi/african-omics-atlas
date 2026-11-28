@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new metabolomics studies, Ghana</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-metabolomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-metabolomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Serum Metabolome Signatures Characterizing Co-Infection of Plasmodium falciparum and HBV in Pregnant Women</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000522.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000522.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; Diseases 2023; AOA000522</summary>
+  </entry>
+  <entry>
+    <title>Non-targeted metabolomics of cooked cowpea (Vigna unguiculata) and pigeon pea (Cajanus cajan) from Ghana using two distinct and complementary analytical platforms</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000482.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000482.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Food chemistry. Molecular sciences 2022; AOA000482</summary>
+  </entry>
+  <entry>
+    <title>Metabolite profiling, antifungal, biofilm formation prevention and disruption of mature biofilm activities of Erythrina senegalensis stem bark extract against Candida albicans and Candida glabrata</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000301.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000301.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; PLoS ONE 2022; AOA000301</summary>
+  </entry>
+  <entry>
+    <title>GC-MS-based metabolomics, antibacterial and anti-inflammatory investigations to characterize the quality of essential oil obtained from dried Xylopia aethiopica fruits from Ghana and Nigeria</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000247.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000247.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Journal of Pharmacy and Pharmacology 2019; AOA000247</summary>
+  </entry>
+  <entry>
+    <title>Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko, a Ghanaian Fermented Cereal Porridge</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in Microbiology 2021; AOA000107</summary>
+  </entry>
+  <entry>
+    <title>Seed coat metabolite profiling of cowpea (Vigna unguiculata L. Walp.) accessions from Ghana using UPLC-PDA-QTOF-MS and chemometrics</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000099.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000099.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Natural Product Research 2019; AOA000099</summary>
+  </entry>
+</feed>

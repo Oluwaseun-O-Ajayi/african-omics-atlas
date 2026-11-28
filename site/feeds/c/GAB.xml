@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new studies, Gabon</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GAB.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GAB.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Urinary Metabolic Profiling in Volunteers Undergoing Malaria Challenge in Gabon</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000575.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000575.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2022; AOA000575</summary>
+  </entry>
+  <entry>
+    <title>PO 8439 EFFECT OF PLASMODIUM FALCIPARUM EXPOSURE ON HUMAN URINARY METABOLOMICS PROFILING</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000497.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000497.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; BMJ Global Health 2019; AOA000497</summary>
+  </entry>
+  <entry>
+    <title>Investigation of urinary metabolomics in a phase I hookworm vaccine trial in Gabon</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000112.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000112.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; PLoS ONE 2022; AOA000112</summary>
+  </entry>
+</feed>

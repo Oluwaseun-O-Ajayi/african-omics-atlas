@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new studies, Niger</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NER.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NER.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Multi-omics, multi-tissue analysis reveal role of extracellular matrix remodeling and sphingolipid homeostasis in edematous malnutrition (kwashiorkor)</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000004.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000004.html"/>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <summary>Proteomics, Metabolomics, Lipidomics; Biomarker Research 2026; AOA000004</summary>
+  </entry>
+</feed>

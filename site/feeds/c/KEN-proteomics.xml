@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new proteomics studies, Kenya</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/KEN-proteomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/KEN-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Systemic inflammation and metabolic disturbances underlie inpatient mortality among ill children with severe malnutrition</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics, Proteomics; Science Advances 2022; AOA000576</summary>
+  </entry>
+  <entry>
+    <title>Proteomic analysis of extracellular vesicles from a Plasmodium falciparum Kenyan clinical isolate defines a core parasite secretome</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000571.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000571.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; Wellcome Open Research 2017; AOA000571</summary>
+  </entry>
+  <entry>
+    <title>Untargeted analysis of the airway proteomes of children with respiratory infections using mass spectrometry based proteomics</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000514.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000514.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; Scientific Reports 2018; AOA000514</summary>
+  </entry>
+  <entry>
+    <title>Characterization of the Theileria parva sporozoite proteome</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000228.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000228.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; International Journal for Parasitology 2017; AOA000228</summary>
+  </entry>
+</feed>

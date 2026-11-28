@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new metabolomics studies, Lesotho</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/LSO-metabolomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/LSO-metabolomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Metabolomic Fingerprinting of Potato Cultivars Differing in Susceptibility to Spongospora subterranea f. sp. subterranea Root Infection</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000251.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000251.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; International Journal of Molecular Sciences 2020; AOA000251</summary>
+  </entry>
+</feed>

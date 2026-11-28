@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new proteomics studies, Ghana</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-proteomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Malaria exposure remodels the plasma proteome of Ghanaian children</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000529.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000529.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; BMC Infectious Diseases 2025; AOA000529</summary>
+  </entry>
+  <entry>
+    <title>Proteomic analysis of microparticles isolated from malaria positive blood samples</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000476.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000476.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; Proteome science 2016; AOA000476</summary>
+  </entry>
+  <entry>
+    <title>Integrative proteomic profiling of malaria-derived microparticles: A mass spectrometry–based study</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000431.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000431.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; MalariaWorld journal 2026; AOA000431</summary>
+  </entry>
+</feed>
