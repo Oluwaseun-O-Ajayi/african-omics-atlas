@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-27",
- "revision": "34115ab",
+ "generated": "2026-11-28",
+ "revision": "5f4b709",
  "osi_min_assessed": 10,
  "totals": {
   "studies": 580,
@@ -11,7 +11,8 @@
   "auto_indexed": 580,
   "verified": 6,
   "indexed": 574,
-  "countries": 36
+  "countries": 36,
+  "countries_searched": 55
  },
  "groups": {
   "all": {

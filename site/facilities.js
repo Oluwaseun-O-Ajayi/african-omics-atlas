@@ -56,7 +56,7 @@
       ${(f.studies || []).length ? `<p><strong>Atlas studies measured here:</strong> ${f.studies.map((id) => `<a href="s/${esc(id)}.html">${esc(id)}</a>`).join(", ")}</p>` : ""}
       <p class="note">${f.website ? `<a href="${esc(f.website)}" rel="noopener">Website</a>` : ""}${f.website && f.contact_email ? " · " : ""}${f.contact_email ? `<a href="mailto:${esc(f.contact_email)}">${esc(f.contact_email)}</a>` : ""}
       ${f.status === "verified" ? " · Verified" : " · As declared by the facility"}</p></article>`).join("")
-      : `<p class="note">${V.facilities.length ? "No facility matches these filters." : "No facilities registered yet. Register yours below; it will appear here within minutes of approval by the automatic checks."}</p>`;
+      : `<p class="note">${V.facilities.length ? "No registered facility matches these filters yet. If you run one, register it below." : "No facilities registered yet. Register yours below; it will appear here within minutes of approval by the automatic checks."}</p>`;
   }
   function termsTable(f) {
     const t = f.access_terms || {};
@@ -190,8 +190,10 @@
       instruments: (ins || {}).instruments || [], config: cfg || {}, facilities: (facs || {}).facilities || [],
       services: (facs || {}).services || {}, groups: (facs || {}).groups || {}, fees: (facs || {}).terms || {} });
     const opts = (sel, pairs) => pairs.forEach(([v, l]) => $(sel).append(el("option", { value: v, text: l })));
-    opts("#fcountry", [...new Set(V.facilities.map((f) => f.country))].map((c) => [c, cname(c)]).sort((a, b) => a[1].localeCompare(b[1])));
-    opts("#fplatform", [...new Set(V.facilities.flatMap((f) => f.platforms))].map((p) => [p, pname(p)]));
+    // Every African country and every platform is listed, whether or not a facility is registered there yet,
+    // so the filters look and behave the same as the catalog's and nobody has to guess what is covered.
+    opts("#fcountry", V.africa.map((c) => [c, cname(c)]).sort((a, b) => a[1].localeCompare(b[1])));
+    opts("#fplatform", Object.keys(PLATFORM).filter((k) => k !== "other").map((p) => [p, pname(p)]));
     opts("#fservice", Object.entries(V.services));
     opts("#faccess", Object.keys(V.groups).flatMap((g) => [[`${g}:free`, `Free for ${V.groups[g].toLowerCase()}`]]));
     ["#fq", "#fcountry", "#fplatform", "#fservice", "#faccess"].forEach((s) => $(s).addEventListener("input", renderDirectory));

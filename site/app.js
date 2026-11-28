@@ -125,7 +125,7 @@
     const ledShare = lead.assessed ? (lead.counts.african_led || 0) / lead.assessed : null;
     const tiles = [
       { value: t.studies, label: "studies in the Atlas" },
-      { value: t.countries, label: "African countries represented" },
+      { value: t.countries, label: t.countries_searched ? `of the ${t.countries_searched} African countries and territories represented` : "African countries represented" },
       { value: t.verified, label: "records verified against full text" },
       { value: ledShare === null ? "n/a" : fmtPct(ledShare), label: `African-led (first and last author), n = ${lead.assessed}` },
       share("measurement", ["in_africa", "partly"], "measured fully or partly in Africa"),

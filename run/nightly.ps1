@@ -1,4 +1,4 @@
-﻿# Nightly run on Windows, started by Task Scheduler after the OpenAlex daily budget resets.
+# Nightly run on Windows, started by Task Scheduler after the OpenAlex daily budget resets.
 # Continues any unfinished harvest searches, links datasets to articles, and scores candidates.
 # It does not index records: run "auto" yourself, so new records are checked before they are pushed.
 # Log: candidates\logs\nightly-YYYY-MM-DD.log
