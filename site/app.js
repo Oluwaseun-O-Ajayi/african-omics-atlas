@@ -318,7 +318,7 @@
     const start = Math.floor(lo / step) * step;
     const bins = d3.range(start, hi + 1, step).map((y) => ({ y, label: step === 1 ? String(y) : `${y}–${y + step - 1}`, pos: 0, part: 0, neg: 0, na: 0, n: 0 }));
     recs.forEach((r) => { const b = bins[Math.floor((r.year - start) / step)]; b[bucketOf(dim, r.indicators[dim.key])] += 1; b.n += 1; });
-    $("#trend-sub").textContent = `Studies per ${step === 1 ? "year" : step + "-year period"} by publication year, coloured by ${dim.name.toLowerCase()}. Hover a bar for counts.`;
+    $("#trend-sub").textContent = `Studies per ${step === 1 ? "year" : step + "-year period"} by publication year, coloured by ${dim.name.toLowerCase()}. Tap or hover over a bar for counts.`;
     const W = Math.max(340, Math.round($("#trend").clientWidth || 760)), H = 220, m = { t: 12, r: 8, b: 28, l: 34 };
     const x = d3.scaleBand().domain(bins.map((b) => b.label)).range([m.l, W - m.r]).padding(0.2);
     const y = d3.scaleLinear().domain([0, Math.max(1, d3.max(bins, (b) => b.n))]).nice().range([H - m.b, m.t]);
@@ -493,6 +493,7 @@
       });
     };
     $("#q").addEventListener("focus", loadSearch);
+    document.querySelectorAll("[data-focus-search]").forEach((a) => a.addEventListener("click", () => setTimeout(() => $("#q").focus({ preventScroll: true }), 300)));
     $("#q").addEventListener("input", loadSearch);
     bind("#q", "q", "input"); bind("#f-country", "country"); bind("#f-omics", "omics"); bind("#f-org", "org"); bind("#f-lead", "lead"); bind("#f-status", "status");
     bind("#f-year-from", "yearFrom", "input"); bind("#f-year-to", "yearTo", "input"); bind("#f-complete", "complete");
@@ -558,12 +559,20 @@
     updateFollow();
     const list = state.records.filter(matches).sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
     $("#count").textContent = `${list.length} of ${state.records.length} studies`;
-    $("#records").innerHTML = list.length ? list.map((r) => `
+    // Fifty at a time, so the page stays quick on phones as the Atlas grows.
+    state.shown = state.listKey === JSON.stringify(state.filters) ? Math.max(state.shown || 50, 50) : 50;
+    state.listKey = JSON.stringify(state.filters);
+    const card = (r) => `
       <a class="record" href="s/${r.id}.html">
         <span class="title">${esc(r.title)}</span>
         <span class="meta">${esc(r.journal || "")} ${r.year} · ${esc(r.atlas_countries.map(cname).join(", "))} · ${esc(r.omics_types.map((o) => OMICS[o]).join(", "))} · <span class="badge ${r.status}">${r.status}</span></span>
         <span class="chips">${DIMENSIONS.map((d) => dotChip(d.key, r.indicators[d.key])).join("")}</span>
-      </a>`).join("") : `<p class="empty">No studies match these filters.</p>`;
+      </a>`;
+    $("#records").innerHTML = list.length ? list.slice(0, state.shown).map(card).join("")
+      + (list.length > state.shown ? `<button type="button" class="btn secondary" id="more-records">Show ${Math.min(50, list.length - state.shown)} more</button>` : "")
+      : `<p class="empty">No studies match these filters.</p>`;
+    const more = $("#more-records");
+    if (more) more.addEventListener("click", () => { state.shown += 50; renderCatalog(); });
   }
   /* Each study in the catalog is a link to its permanent record page, so there is one full view of every record. */
 

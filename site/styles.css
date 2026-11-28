@@ -275,10 +275,15 @@ section { scroll-margin-top: 70px; }
 .ex-controls select { font: inherit; font-size: 14px; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: var(--radius); padding: 6px 8px; min-width: 210px; }
 #ex-chart svg, #trend svg { width: 100%; height: auto; display: block; }
 #ex-chart svg text, #trend svg text { font-size: 12px; fill: var(--ink-2); }
+/* Phones: menu items wrap onto a second line, so every page and the language switch stay visible. */
 @media (max-width: 720px) {
-  .site-header nav ul { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; white-space: nowrap; }
-  .site-header nav ul::-webkit-scrollbar { display: none; }
+  .site-header nav ul { flex-wrap: wrap; gap: 6px 16px; }
+  .site-header nav a { display: inline-block; padding: 4px 0; }
 }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 6px; }
+#more-records { margin: 14px 0; }
+/* Larger tap targets for choices on forms. */
+input[type="radio"], input[type="checkbox"] { width: 18px; height: 18px; vertical-align: -3px; margin-right: 6px; }
 .brand img { vertical-align: -6px; margin-right: 4px; }
 @media (prefers-color-scheme: dark) { .brand img { content: url("brand/aoa-mark-small-dark.svg"); } }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -318,3 +323,5 @@ ul.cols { columns: 3 260px; column-gap: 28px; padding-left: 18px; }
 ul.cols li { break-inside: avoid; margin: 0 0 4px; }
 ul.improve { padding-left: 18px; }
 ul.improve li { margin: 0 0 8px; }
+
+.stat .label { text-wrap: pretty; }

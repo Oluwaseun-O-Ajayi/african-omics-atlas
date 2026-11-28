@@ -185,8 +185,9 @@ def extra_html(r: dict) -> str:
     return out
 
 
-SUB_NAV = ('<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li>'
-           '<li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li>'
+SUB_NAV = ('<nav aria-label="Main"><ul><li><a href="../index.html#explore">Explore</a></li><li><a href="../index.html#catalog">Catalog</a></li>'
+           '<li><a href="../index.html#method">Method</a></li><li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li>'
+           '<li><a href="../deposit.html">Deposit</a></li><li><a href="../index.html#data">Data</a></li>'
            '<li><a href="../get-involved.html">Get involved</a></li></ul></nav>')
 SUB_FOOTER = ('<footer class="site-footer"><div class="wrap">{name}. Founded by Oluwaseun O. Ajayi.{extra} '
               '<span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="../docs/privacy.html">Privacy</a>.</div></footer>')
@@ -273,7 +274,8 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
             row("Corresponding", "<br>".join(e(p["name"]) + (f", {e(p['institution'])}" if p.get("institution") else "") + profile_link(p) for p in corr))
         m = r.get("measurement")
         if m:
-            row("Measured in", e(", ".join(cname(c) for c in m.get("countries", [])) or m["evidence"].replace("_", " ")))
+            row("Measured in", e(", ".join(cname(c) for c in m.get("countries", []))
+                                 or {"not_stated": "Not stated in article", "not_reviewed": "Not yet reviewed"}.get(m["evidence"], m["evidence"].replace("_", " ").capitalize())))
             if m.get("facilities"):
                 row("Facilities", "; ".join(e(x) + ror_link(r, "facility", x) for x in m["facilities"]))
         d = r.get("data")
