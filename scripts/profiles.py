@@ -154,7 +154,7 @@ def write_profiles(site_dir: Path, records: list[dict], base: str, name: str, co
         listing.append((person, orcid, n))
     listing.sort(key=lambda x: (x[0].split()[-1].lower() if x[0] else "", x[0].lower()))
     rows = "".join(f'<li><a href="{e(o)}.html">{e(p)}</a> <span class="note">({n})</span></li>' for p, o, n in listing)
-    (rdir / "index.html").write_text(_shell("Researchers", f"<h1>Researchers</h1><p>Researchers identified by ORCID as first, last or corresponding author of a study in the Atlas, with the number of studies.</p><ul class=\"cols\">{rows}</ul>",
+    (rdir / "index.html").write_text(_shell("Researchers", f"<h1>Researchers</h1><p>Researchers identified by ORCID as first, last or corresponding author of a study in the Atlas, with the number of studies.</p>" + (f"<ul class=\"cols\">{rows}</ul>" if rows else "<p class=\"note\">No researcher profiles yet.</p>"),
                                             name, f"{b}/r/index.html" if b else "", f"Researchers in the {name}."), encoding="utf-8")
 
     orgs = org_index(records)
@@ -175,7 +175,7 @@ def write_profiles(site_dir: Path, records: list[dict], base: str, name: str, co
         olist.append((d["name"], slug, len(studies), d["country"]))
     olist.sort(key=lambda x: x[0].lower())
     rows = "".join(f'<li><a href="{e(s)}.html">{e(nm)}</a> <span class="note">({cname(c) + ", " if c else ""}{n})</span></li>' for nm, s, n, c in olist)
-    (odir / "index.html").write_text(_shell("Institutions", f"<h1>Institutions</h1><p>Institutions matched to the Research Organization Registry, with the number of studies in which each is named as an author's institution, a measurement facility or a funder.</p><ul class=\"cols\">{rows}</ul>",
+    (odir / "index.html").write_text(_shell("Institutions", f"<h1>Institutions</h1><p>Institutions matched to the Research Organization Registry, with the number of studies in which each is named as an author's institution, a measurement facility or a funder.</p>" + (f"<ul class=\"cols\">{rows}</ul>" if rows else "<p class=\"note\">No institutions matched yet. Names are matched to the registry each week.</p>"),
                                             name, f"{b}/o/index.html" if b else "", f"Institutions in the {name}."), encoding="utf-8")
     summary = {"researchers": len(listing), "institutions": len(olist)}
     (site_dir / "data" / "profiles.json").write_text(json.dumps(summary), encoding="utf-8")
