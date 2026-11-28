@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new proteomics studies, Malawi</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MWI-proteomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MWI-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Systemic inflammation and metabolic disturbances underlie inpatient mortality among ill children with severe malnutrition</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics, Proteomics; Science Advances 2022; AOA000576</summary>
+  </entry>
+</feed>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new proteomics studies, Tanzania</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/TZA-proteomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/TZA-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Proteomic analysis of peripheral blood mononuclear cells isolated from patients with pulmonary tuberculosis: A pilot study from Zanzibar, Tanzania</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000340.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000340.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; PLoS ONE 2023; AOA000340</summary>
+  </entry>
+</feed>

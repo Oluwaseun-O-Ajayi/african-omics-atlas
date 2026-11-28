@@ -310,3 +310,9 @@ code { overflow-wrap: anywhere; }
 .rlegend i { width: 12px; height: 12px; border-radius: 2px; display: inline-block; }
 .table-wrap { overflow-x: auto; }
 .den { color: var(--ink-2); font-size: 12px; }
+
+/* Researcher and institution indexes; record improvement links */
+ul.cols { columns: 3 260px; column-gap: 28px; padding-left: 18px; }
+ul.cols li { break-inside: avoid; margin: 0 0 4px; }
+ul.improve { padding-left: 18px; }
+ul.improve li { margin: 0 0 8px; }

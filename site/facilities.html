@@ -10,6 +10,7 @@
 <meta name="theme-color" content="#174a7c">
 <link rel="stylesheet" href="styles.css">
 <script src="i18n.js" defer></script>
+<script src="contact.js" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -17,12 +18,14 @@
     <a class="brand" href="index.html"><img src="brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas <span>beta</span></a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="index.html#overview">Overview</a></li>
         <li><a href="index.html#explore">Explore</a></li>
         <li><a href="index.html#catalog">Catalog</a></li>
+        <li><a href="index.html#method">Method</a></li>
         <li><a href="report.html">Report</a></li>
         <li><a href="facilities.html" aria-current="page">Facilities</a></li>
         <li><a href="deposit.html">Deposit</a></li>
+        <li><a href="index.html#data">Data</a></li>
+        <li><a href="get-involved.html">Get involved</a></li>
       </ul>
     </nav>
   </div>
@@ -62,7 +65,7 @@
             <button type="button" class="btn" id="fsubmit">Submit on GitHub</button>
             <button type="button" class="btn secondary" id="fdownload">Download registration file</button>
           </div>
-          <p class="note" id="fnote">Submitting opens GitHub with the registration filled in (a free GitHub account is needed). Without an account, download the file and email it to the address on the home page.</p>
+          <p class="note" id="fnote">Submitting opens GitHub with the registration filled in (a free GitHub account is needed). Without an account, download the file and email it to the Atlas address shown at the foot of this page.</p>
         </section>
       </form>
     </section>
@@ -70,7 +73,7 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <a href="docs/privacy.html">Privacy</a>.</div>
+  <div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="docs/privacy.html">Privacy</a>.</div>
 </footer>
 <div class="tooltip" id="tooltip" role="status"></div>
 <script src="facilities.js"></script>

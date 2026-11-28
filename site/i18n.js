@@ -5,6 +5,8 @@
 (function () {
   "use strict";
   const KEY = "aoa-lang";
+  /* Resolve the dictionary next to this script, so pages in sub-folders (s/, docs/) find it too. */
+  const BASE = document.currentScript ? new URL(".", document.currentScript.src).href : "";
   const params = new URLSearchParams(window.location.search);
   let saved = null;
   try { saved = localStorage.getItem(KEY); } catch (_) { /* storage unavailable */ }
@@ -38,8 +40,8 @@
     addSwitch();
     if (lang === "en") return;
     document.documentElement.lang = "fr";
-    document.querySelectorAll('a[href="report.html"]').forEach((a) => { a.href = "report.fr.html"; });
-    fetch("i18n/fr.json").then((r) => r.json()).then((dict) => {
+    document.querySelectorAll('a[href$="report.html"]').forEach((a) => { a.href = a.getAttribute("href").replace(/report\.html$/, "report.fr.html"); });
+    fetch(BASE + "i18n/fr.json").then((r) => r.json()).then((dict) => {
       const patterns = (dict._patterns || []).map(([re, rep]) => [new RegExp(re), rep]);
       const done = new Set(Object.values(dict).filter((v) => typeof v === "string"));
       const SKIP = new Set(["SCRIPT", "STYLE", "PRE", "CODE", "TEXTAREA"]);

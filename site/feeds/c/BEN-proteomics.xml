@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new proteomics studies, Benin</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BEN-proteomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BEN-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Infected erythrocytes and plasma proteomics reveal a specific protein signature of severe malaria</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000512.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000512.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; EMBO Molecular Medicine 2024; AOA000512</summary>
+  </entry>
+  <entry>
+    <title>Global Proteomic Profiling of Cerebral Malaria-Infected Erythrocytes Reveals a Specific PfEMP1 Expression Pattern</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000486.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000486.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; Molecular &amp; cellular proteomics : MCP 2026; AOA000486</summary>
+  </entry>
+</feed>

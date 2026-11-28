@@ -18,5 +18,31 @@ def test_french_dictionary_is_valid():
 
 
 def test_switch_is_on_every_public_page():
-    for page in ("index.html", "deposit.html", "facilities.html"):
+    for page in ("index.html", "deposit.html", "facilities.html", "get-involved.html"):
         assert 'src="i18n.js"' in (SITE / page).read_text(encoding="utf-8"), page
+
+
+def test_get_involved_page_is_fully_translated():
+    from html.parser import HTMLParser
+    d = json.loads((SITE / "i18n" / "fr.json").read_text(encoding="utf-8"))
+
+    class Texts(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.skip, self.out = 0, []
+
+        def handle_starttag(self, tag, attrs):
+            self.skip += tag in ("script", "style", "pre", "code")
+
+        def handle_endtag(self, tag):
+            self.skip -= tag in ("script", "style", "pre", "code")
+
+        def handle_data(self, data):
+            t = re.sub(r"\s+", " ", data).strip()
+            if t and not self.skip and re.search(r"[a-z]{3}", t) and t not in ("African Omics Atlas", "beta"):
+                self.out.append(t)
+
+    p = Texts()
+    p.feed((SITE / "get-involved.html").read_text(encoding="utf-8"))
+    missing = [t for t in p.out if t not in d]
+    assert not missing, missing

@@ -617,7 +617,7 @@
     priv.hidden = !emb;
     $("#submit-note").textContent = emb
       ? "Embargoed deposits are sealed (encrypted) in your browser before submission. Only the AOA ID and the embargo date are public until the date."
-      : "Submitting opens GitHub with your deposit filled in (a free GitHub account is needed). No account? Download the file and email it to the address on the home page.";
+      : "Submitting opens GitHub with your deposit filled in (a free GitHub account is needed). No account? Download the file and email it to the Atlas address shown at the foot of every page.";
     if (!initial) { try { localStorage.setItem(STORE, JSON.stringify(out)); } catch (_) { /* storage unavailable */ } }
     return { d: out, errs };
   }

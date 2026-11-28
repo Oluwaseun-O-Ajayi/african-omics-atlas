@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new metagenomics studies, Mali</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MLI-metagenomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MLI-metagenomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>The human gut microbiome and its metabolic pathway dynamics before and during HIV antiretroviral therapy</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000510.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000510.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metagenomics; Microbiology spectrum 2025; AOA000510</summary>
+  </entry>
+</feed>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new studies, Burkina Faso</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BFA.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BFA.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Integrated lipidomic and transcriptomic profiling of the host response in human malaria</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000005.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000005.html"/>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <summary>Lipidomics; Genome Biology 2026; AOA000005</summary>
+  </entry>
+  <entry>
+    <title>Plasma proteomic profiling reveals distinct protein signatures associated with hepatocellular carcinoma in chronic hepatitis B infection</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000003.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000003.html"/>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <summary>Proteomics; Clinical Proteomics 2026; AOA000003</summary>
+  </entry>
+</feed>

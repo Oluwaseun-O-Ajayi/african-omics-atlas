@@ -531,7 +531,22 @@
     const b = BUCKETS.find((x) => x.key === bucketOf(dim, value));
     return `<span class="chip" title="${esc(dim.name)}"><span class="dot" style="background:${css(b.cssVar)}"></span>${esc(LABELS[dimKey][value] || value)}</span>`;
   }
+  /* The feed link follows the country and omics filters (feeds are built for every combination that has studies). */
+  function updateFollow() {
+    const a = $("#f-follow");
+    if (!a) return;
+    const idx = state.feeds || {};
+    const c = state.filters.country, o = state.filters.omics;
+    let key = "all", label = "all studies";
+    if (c && o && idx[`c/${c}-${o}`]) { key = `c/${c}-${o}`; label = `${OMICS[o]}, ${cname(c)}`; }
+    else if (c && idx[`c/${c}`]) { key = `c/${c}`; label = cname(c); }
+    else if (o && idx[`o/${o}`]) { key = `o/${o}`; label = OMICS[o]; }
+    a.href = `feeds/${key}.xml`;
+    $("#follow-scope").textContent = label;
+  }
+
   function renderCatalog() {
+    updateFollow();
     const list = state.records.filter(matches).sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
     $("#count").textContent = `${list.length} of ${state.records.length} studies`;
     $("#records").innerHTML = list.length ? list.map((r) => `
@@ -580,6 +595,25 @@
       return `<div class="assay-detail">${head}${evd}<br>${rows.join("<br>")}</div>`;
     }).join("");
   }
+  /* Ways to improve a record (same wording as the permanent page). contact.js fills in the addresses. */
+  function improveHtml(r) {
+    const base = (state.config.site_url || "").replace(/\/$/, "");
+    const url = base ? `${base}/s/${r.id}.html` : `s/${r.id}.html`;
+    const name = state.config.name || "African Omics Atlas";
+    const nl = "\\n";
+    const corr = [`Record: ${r.id} (${url})`, "Field to change (for example omics type, platform, sample origin, an author's country, a dataset):",
+      "Current value:", "Suggested value:", "Evidence (section, table or figure of the article, or a data accession):", "Your name and affiliation (optional):", ""].join(nl);
+    const auth = [`Record: ${r.id} (${url})`, "Your name, ORCID and role in the study (first, last or corresponding author):",
+      "What to confirm, correct or add (for example data accession, facility, funder, sample origin, ethics approval):", ""].join(nl);
+    const invite = ["Hello,", "", `Your study "${(r.title || "").slice(0, 150)}" is listed in the ${name}, an open catalog of omics research involving Africa:`, url, "",
+      "Authors can confirm or complete the record from that page.", "", "Best regards,", ""].join(nl);
+    return `<h3>Improve this record</h3><ul class="improve">
+      <li data-needs-contact hidden><a href="#" data-mail-subject="Correction: ${esc(r.id)}" data-mail-body="${esc(corr)}">Suggest a correction or a better category</a>. Say what should change and where the article shows it. A curator checks every suggestion against the article before the record changes.</li>
+      <li data-needs-contact hidden><a href="#" data-mail-subject="Author update: ${esc(r.id)}" data-mail-body="${esc(auth)}">Are you an author? Confirm or complete this record</a>. Write from your institutional address or include your ORCID. A curator checks the details before they are added, and the change appears in the record history.</li>
+      <li><a href="#" data-invite-subject="Your study is in the ${esc(name)} (${esc(r.id)})" data-invite-body="${esc(invite)}">Know the authors? Tell them about this record</a>. This opens an email that you address yourself.</li>
+    </ul>`;
+  }
+
   function openDetail(id) {
     const r = (state.all || state.records).find((x) => x.id === id);
     if (!r) return;
@@ -618,7 +652,8 @@
         <dt>Curation</dt><dd>Created ${esc(r.provenance.created)}${r.provenance.last_reviewed ? `, last reviewed ${esc(r.provenance.last_reviewed)}` : ""}. Source: ${esc(r.provenance.source.replace(/_/g, " "))}.</dd>
       </dl>
       <p class="note"><a href="s/${esc(r.id)}.html">Permanent page for ${esc(r.id)}</a> (cite this, and use it in data availability statements).</p>
-      <p class="note">To report an inaccuracy in this record, submit a correction request${state.config.repository_url ? ` on the <a href="${esc(state.config.repository_url)}/issues/new" target="_blank" rel="noopener">project repository</a>` : ""} citing ${esc(r.id)}.</p>`;
+      ${improveHtml(r)}`;
+    if (window.aoaContact) window.aoaContact($("#detail-body") || document);
     const dlg = $("#detail");
     dlg.showModal();
     $("#detail-close").addEventListener("click", () => dlg.close());
@@ -628,7 +663,7 @@
   /* ---------------------------------------------------------------- boot */
   async function boot() {
     try {
-      const [atlas, summary, countries, geo, config, methodsVocab, reposVocab, facilitiesData] = await Promise.all([
+      const [atlas, summary, countries, geo, config, methodsVocab, reposVocab, facilitiesData, feeds] = await Promise.all([
         fetch("data/atlas.json").then((r) => r.json()),
         fetch("data/summary.json").then((r) => r.json()),
         fetch("data/countries.json").then((r) => r.json()),
@@ -637,7 +672,9 @@
         fetch("data/vocab-methods.json").then((r) => r.ok ? r.json() : null).catch(() => null),
         fetch("data/vocab-repositories.json").then((r) => r.ok ? r.json() : null).catch(() => null),
         fetch("data/facilities.json").then((r) => r.ok ? r.json() : null).catch(() => null),
+        fetch("feeds/index.json").then((r) => r.ok ? r.json() : {}).catch(() => ({})),
       ]);
+      state.feeds = feeds || {};
       state.facilities = ((facilitiesData || {}).facilities || []);
       state.methods = methodsVocab;
       showNotice(config);

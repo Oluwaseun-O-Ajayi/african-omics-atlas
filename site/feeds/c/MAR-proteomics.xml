@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: new proteomics studies, Morocco</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MAR-proteomics.xml</id>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MAR-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Comparative Proteomic Analysis of the Venoms from the Most Dangerous Scorpions in Morocco: Androctonus mauritanicus and Buthus occitanus</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000558.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000558.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; Life 2023; AOA000558</summary>
+  </entry>
+  <entry>
+    <title>Mass spectrometry‐based top‐down and bottom‐up approaches for proteomic analysis of the Moroccan Buthus occitanus scorpion venom</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000557.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000557.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Proteomics; FEBS Open Bio 2021; AOA000557</summary>
+  </entry>
+  <entry>
+    <title>A Proteomic Analysis of Nasopharyngeal Carcinoma in a Moroccan Subpopulation</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000362.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000362.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; Cancers 2024; AOA000362</summary>
+  </entry>
+</feed>

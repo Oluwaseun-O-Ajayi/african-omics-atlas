@@ -103,12 +103,23 @@ def jsonld(r: dict, base: str, name: str, countries: dict) -> dict:
     return doc
 
 
+PROFILE_OPTOUT: set[str] = set()  # set by write_pages from data/profile_optout.csv
+
+
 def ror_link(r: dict, role: str, name: str) -> str:
-    """A link to the organisation's ROR record, when the name has been matched."""
+    """Links to the organisation's ROR record and its Atlas institution page, when the name has been matched."""
     for o in r.get("organisations") or []:
         if o["role"] == role and o["name"] == name and o.get("ror"):
-            return f' <a class="ror" href="{e(o["ror"])}" title="Research Organization Registry: {e(o.get("ror_name") or name)}">ROR</a>'
+            slug = o["ror"].rstrip("/").rsplit("/", 1)[-1]
+            return (f' <a class="ror" href="{e(o["ror"])}" title="Research Organization Registry: {e(o.get("ror_name") or name)}">ROR</a>'
+                    f' <a class="ror" href="../o/{e(slug)}.html">Atlas page</a>')
     return ""
+
+
+def profile_link(p: dict) -> str:
+    """Link to the researcher's Atlas profile, which exists for every author identified by ORCID."""
+    o = (p or {}).get("orcid")
+    return f' <a class="ror" href="../r/{e(o)}.html">Profile</a>' if o and o not in PROFILE_OPTOUT else ""
 
 
 def assays_html(r: dict) -> str:
@@ -174,6 +185,39 @@ def extra_html(r: dict) -> str:
     return out
 
 
+SUB_NAV = ('<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li>'
+           '<li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li>'
+           '<li><a href="../get-involved.html">Get involved</a></li></ul></nav>')
+SUB_FOOTER = ('<footer class="site-footer"><div class="wrap">{name}. Founded by Oluwaseun O. Ajayi.{extra} '
+              '<span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="../docs/privacy.html">Privacy</a>.</div></footer>')
+
+
+def _attr(text: str) -> str:
+    """Attribute-safe text with line breaks kept as the two characters \\n (contact.js turns them back)."""
+    return e(text.replace("\n", "\\n"))
+
+
+def improve_html(r: dict, base: str, name: str) -> str:
+    """Ways for readers and authors to improve a record. Addresses come from contact.js at view time."""
+    rid = r["id"]
+    url = record_url(base, rid) if base else f"{rid}.html"
+    title = (r.get("title") or "")[:150]
+    corr = (f"Record: {rid} ({url})\nField to change (for example omics type, platform, sample origin, an author's country, a dataset):\n"
+            "Current value:\nSuggested value:\nEvidence (section, table or figure of the article, or a data accession):\n"
+            "Your name and affiliation (optional):\n")
+    auth = (f"Record: {rid} ({url})\nYour name, ORCID and role in the study (first, last or corresponding author):\n"
+            "What to confirm, correct or add (for example data accession, facility, funder, sample origin, ethics approval):\n")
+    invite = (f'Hello,\n\nYour study "{title}" is listed in the {name}, an open catalog of omics research involving Africa:\n{url}\n\n'
+              "Authors can confirm or complete the record from that page.\n\nBest regards,\n")
+    return ('<h2 style="font-size:18px">Improve this record</h2><ul class="improve">'
+            f'<li data-needs-contact hidden><a href="#" data-mail-subject="Correction: {e(rid)}" data-mail-body="{_attr(corr)}">Suggest a correction or a better category</a>. '
+            "Say what should change and where the article shows it. A curator checks every suggestion against the article before the record changes.</li>"
+            f'<li data-needs-contact hidden><a href="#" data-mail-subject="Author update: {e(rid)}" data-mail-body="{_attr(auth)}">Are you an author? Confirm or complete this record</a>. '
+            "Write from your institutional address or include your ORCID. A curator checks the details before they are added, and the change appears in the record history.</li>"
+            f'<li><a href="#" data-invite-subject="Your study is in the {e(name)} ({e(rid)})" data-invite-body="{_attr(invite)}">Know the authors? Tell them about this record</a>. '
+            "This opens an email that you address yourself.</li></ul>")
+
+
 def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> str:
     ids = r.get("identifiers", {})
     links = []
@@ -217,7 +261,7 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
         for key, label in (("first_author", "First author"), ("senior_author", "Last author")):
             p = a.get(key)
             if p:
-                row(label, e(p["name"]) + (f", {e(p.get('institution'))}{ror_link(r, key, p['institution'])}" if p.get("institution") else "")
+                row(label, e(p["name"]) + profile_link(p) + (f", {e(p.get('institution'))}{ror_link(r, key, p['institution'])}" if p.get("institution") else "")
                     + f" ({e(' / '.join(cname(c) for c in p.get('countries', [])) or 'country unknown')})")
         m = r.get("measurement")
         if m:
@@ -257,7 +301,8 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
                 f'<p class="note">For a data availability statement:</p><pre>{e(availability_sentence(r, name))}</pre>'
                 f'<p class="note">Reference:</p><pre>{e(citation_text(r, base, name))}</pre>'
                 f'<p class="note">Reuse is free under CC BY 4.0. Cite this record and the original article; '
-                f'for reuse of the Atlas as a whole, cite <a href="../index.html#cite">the Atlas release</a>.</p>')
+                f'for reuse of the Atlas as a whole, cite <a href="../index.html#cite">the Atlas release</a>.</p>'
+                + improve_html(r, base, name))
     canonical = f'<link rel="canonical" href="{e(record_url(base, r["id"]))}">' if base else ""
     ld = json.dumps(jsonld(r, base, name, countries), ensure_ascii=False).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
@@ -265,19 +310,22 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
 <title>{e(r['id'])}: {e(r['title'][:120])}</title>
 <meta name="description" content="{e(name)} record {e(r['id'])}. {e(STATUS_TEXT_EMBARGO if r.get('embargo') else STATUS_TEXT[r['status']])}">
 {canonical}<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css">
-<script type="application/ld+json">{ld}</script></head>
+<script type="application/ld+json">{ld}</script><script src="../i18n.js" defer></script><script src="../contact.js" defer></script></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> {e(name)}</a>
-<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li></ul></nav></div></header>
+{SUB_NAV}</div></header>
 <main class="wrap" style="padding:32px 20px">
 <p class="note">{e(r['id'])} · <span class="badge {e(r['status'])}">{e(r['status'])}</span> · {e(STATUS_TEXT_EMBARGO if r.get('embargo') else STATUS_TEXT[r['status']])}</p>
 <h1 style="font-size:clamp(22px,3vw,30px);line-height:1.25;margin:6px 0 8px">{e(r['title'])}</h1>
 <p style="color:var(--ink-2);margin:0 0 12px">{e(r.get('journal') or '')} {e(r.get('year') or '')} {' · '.join(links)}</p>
 {body}
-</main><footer><div class="wrap">{e(name)}. Record data CC BY 4.0.</div></footer></body></html>
+</main>{SUB_FOOTER.format(name=e(name), extra=" Record data CC BY 4.0.")}</body></html>
 """
 
 
 def write_pages(site_dir: Path, records: list[dict], base: str, name: str, countries: dict, revision_date: str):
+    import profiles
+    PROFILE_OPTOUT.clear()
+    PROFILE_OPTOUT.update(profiles.optouts())
     out = site_dir / "s"
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("AOA*.html"):
@@ -288,10 +336,66 @@ def write_pages(site_dir: Path, records: list[dict], base: str, name: str, count
     if base:
         lines.append(f"Sitemap: {base.rstrip('/')}/sitemap.xml")
         b = base.rstrip("/")
-        urls = [f"{b}/{p}" for p in ("index.html", "report.html", "report.fr.html", "facilities.html", "deposit.html")] + \
-               [f"{b}/docs/{d}.html" for d in ("curation-guide", "deposit-guide", "accuracy")] + [record_url(base, r["id"]) for r in records]
+        urls = [f"{b}/{p}" for p in ("index.html", "report.html", "report.fr.html", "facilities.html", "deposit.html", "get-involved.html")] + \
+               [f"{b}/docs/{d}.html" for d in ("curation-guide", "deposit-guide", "accuracy")] + [record_url(base, r["id"]) for r in records] + \
+               [f"{b}/{p.relative_to(site_dir).as_posix()}" for d in ("r", "o") for p in sorted((site_dir / d).glob("*.html"))]
         xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         xml += [f"  <url><loc>{html.escape(u)}</loc><lastmod>{revision_date}</lastmod></url>" for u in urls]
         xml.append("</urlset>")
         (site_dir / "sitemap.xml").write_text("\n".join(xml) + "\n", encoding="utf-8")
     (site_dir / "robots.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+FEED_MAX = 100
+
+
+def _atom(title: str, self_url: str, site_url: str, entries: list[dict], updated: str, base: str, name: str) -> str:
+    def iri(rid):
+        return record_url(base, rid) if base else f"urn:aoa:{rid}"
+    out = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
+           f"  <title>{html.escape(title)}</title>", f"  <id>{html.escape(self_url)}</id>",
+           f"  <updated>{updated}T00:00:00Z</updated>", f"  <author><name>{html.escape(name)}</name></author>"]
+    if base:
+        out += [f'  <link rel="self" href="{html.escape(self_url)}"/>', f'  <link rel="alternate" href="{html.escape(site_url)}"/>']
+    for r in entries:
+        when = (r.get("provenance") or {}).get("created") or updated
+        summary = "; ".join(x for x in (
+            ", ".join(o.capitalize() for o in r.get("omics_types") or []),
+            f"{r.get('journal') or ''} {r.get('year') or ''}".strip(),
+            r["id"]) if x)
+        out += ["  <entry>", f"    <title>{html.escape(r['title'])}</title>", f"    <id>{html.escape(iri(r['id']))}</id>",
+                f'    <link href="{html.escape(iri(r["id"]))}"/>' if base else "", f"    <updated>{when}T00:00:00Z</updated>",
+                f"    <summary>{html.escape(summary)}</summary>", "  </entry>"]
+    out.append("</feed>")
+    return "\n".join(x for x in out if x) + "\n"
+
+
+def write_feeds(site_dir: Path, records: list[dict], base: str, name: str, countries: dict, generated: str) -> dict:
+    """Atom feeds of the newest studies: all, per African country, per omics type, and per country and omics type.
+    Readers subscribe in a feed reader or forward a feed to email with any feed-to-email service."""
+    out = site_dir / "feeds"
+    if out.exists():
+        for old in out.rglob("*.xml"):
+            old.unlink()
+    (out / "c").mkdir(parents=True, exist_ok=True)
+    (out / "o").mkdir(parents=True, exist_ok=True)
+    live = [r for r in records if r.get("status") in ("indexed", "verified") and not r.get("embargo")]
+    live.sort(key=lambda r: ((r.get("provenance") or {}).get("created") or "", r["id"]), reverse=True)
+    b = base.rstrip("/") if base else ""
+    groups: dict[str, tuple[str, list]] = {"all": (f"{name}: new studies", live)}
+    for r in live:
+        cs = r.get("atlas_countries") or []
+        for c in cs:
+            groups.setdefault(f"c/{c}", (f"{name}: new studies, {countries.get(c, c)}", []))[1].append(r)
+        for o in r.get("omics_types") or []:
+            groups.setdefault(f"o/{o}", (f"{name}: new {o} studies", []))[1].append(r)
+            for c in cs:
+                groups.setdefault(f"c/{c}-{o}", (f"{name}: new {o} studies, {countries.get(c, c)}", []))[1].append(r)
+    index = {}
+    for key, (title, rs) in groups.items():
+        path = f"feeds/{key}.xml"
+        self_url = f"{b}/{path}" if b else path
+        (site_dir / path).write_text(_atom(title, self_url, b + "/" if b else "", rs[:FEED_MAX], generated, base, name), encoding="utf-8")
+        index[key] = len(rs)
+    (out / "index.json").write_text(json.dumps(index, sort_keys=True), encoding="utf-8")
+    return index

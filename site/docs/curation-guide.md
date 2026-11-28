@@ -13,7 +13,7 @@ A study is **in scope** when all three conditions hold.
    - the material is of African origin but was studied outside Africa (a species native to Africa, or strains, isolates, cultivars, seeds, cell lines or biobank samples that came from Africa), recorded in `sample_origin.material_origin`, or
    - the first, last or corresponding author lists an African institution as their primary (first-listed) affiliation.
 
-**Out of scope in version 1:** reviews, meta-analyses, editorials, conference abstracts, preprints with no peer-reviewed version, and computational work that uses no omics data. Genomic studies listed in other African resources (for example through H3ABioNet) are welcome here too; the Atlas links to them rather than competing, and adds method details and the four ownership facts.
+**Out of scope in version 1:** reviews, meta-analyses, editorials, conference abstracts, study protocols that report no results yet, preprints with no peer-reviewed version, and computational work that uses no omics data. Genomic studies listed in other African resources (for example through H3ABioNet) are welcome here too; the Atlas links to them rather than competing, and adds method details and the four ownership facts.
 
 When a preprint is later published, index the peer-reviewed version only.
 
@@ -140,7 +140,7 @@ The OSI measures where control sits. It does not measure scientific quality, and
 
 ## 5. Corrections and disputes
 
-Authors may ask for any field in a record about their work to be amended by opening an issue with evidence (for example, a methods statement or facility invoice). Corrections are applied within 30 days and noted in `provenance.note`. Removal of a record is possible only if the article itself is retracted; retracted articles are excluded from indicators and kept with a `retracted` tag for transparency.
+Authors may ask for any field in a record about their work to be amended, from the record page by email or by opening an issue, with evidence (for example, a methods statement or facility invoice). Corrections are applied within 30 days and noted in `provenance.note`. Removal of a record is possible only if the article itself is retracted; retracted articles are excluded from indicators and kept with a `retracted` tag for transparency.
 
 ## 6. Two-curator rule
 
