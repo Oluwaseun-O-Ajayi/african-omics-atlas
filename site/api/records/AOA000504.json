@@ -164,11 +164,19 @@
   },
   {
    "role": "funder",
-   "name": "China Postdoctoral Science Foundation"
+   "name": "China Postdoctoral Science Foundation",
+   "ror": "https://ror.org/0426zh255",
+   "ror_name": "China Postdoctoral Science Foundation",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "China Scholarship Council"
+   "name": "China Scholarship Council",
+   "ror": "https://ror.org/04atp4p48",
+   "ror_name": "China Scholarship Council",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

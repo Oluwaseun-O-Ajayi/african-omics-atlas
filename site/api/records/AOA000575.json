@@ -62,7 +62,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Centre de Recherches Médicales de Lambaréné"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -242,16 +246,36 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Deutsches Zentrum für Infektionsforschung"
+   "role": "facility",
+   "name": "Centre de Recherches Médicales de Lambaréné",
+   "ror": "https://ror.org/00rg88503",
+   "ror_name": "Centre de Recherche Médicales de Lambaréné",
+   "ror_country": "GA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "Deutsches Zentrum für Infektionsforschung",
+   "ror": "https://ror.org/028s4q594",
+   "ror_name": "German Center for Infection Research",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Leids Universitair Medisch Centrum"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Leids Universitair Medisch Centrum",
+   "ror": "https://ror.org/05xvt9f17",
+   "ror_name": "Leiden University Medical Center",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

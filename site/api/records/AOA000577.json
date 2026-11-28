@@ -118,7 +118,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Columbia University Irving Medical Center"
+   "name": "Columbia University Irving Medical Center",
+   "ror": "https://ror.org/01esghr10",
+   "ror_name": "Columbia University Irving Medical Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
@@ -130,7 +134,11 @@
   },
   {
    "role": "corresponding_author",
-   "name": "Columbia University Irving Medical Center"
+   "name": "Columbia University Irving Medical Center",
+   "ror": "https://ror.org/01esghr10",
+   "ror_name": "Columbia University Irving Medical Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

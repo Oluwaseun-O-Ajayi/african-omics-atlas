@@ -198,27 +198,51 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Usmanu Danfodiyo University"
+   "name": "Usmanu Danfodiyo University",
+   "ror": "https://ror.org/006er0w72",
+   "ror_name": "Usmanu Danfodiyo University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Usmanu Danfodiyo University"
+   "name": "Usmanu Danfodiyo University",
+   "ror": "https://ror.org/006er0w72",
+   "ror_name": "Usmanu Danfodiyo University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Usmanu Danfodiyo University"
+   "name": "Usmanu Danfodiyo University",
+   "ror": "https://ror.org/006er0w72",
+   "ror_name": "Usmanu Danfodiyo University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Texas Emerging Technology Fund"
+   "name": "Texas Emerging Technology Fund",
+   "ror": "https://ror.org/02yyzvz79",
+   "ror_name": "Texas Emerging Technology Fund",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ahmadu Bello University"
+   "name": "Ahmadu Bello University",
+   "ror": "https://ror.org/019apvn83",
+   "ror_name": "Ahmadu Bello University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fonds National de la Recherche Luxembourg"
+   "name": "Fonds National de la Recherche Luxembourg",
+   "ror": "https://ror.org/039z13y21",
+   "ror_name": "National Research Fund Luxembourg",
+   "ror_country": "LU",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -226,7 +250,11 @@
   },
   {
    "role": "funder",
-   "name": "Tertiary Education Trust Fund"
+   "name": "Tertiary Education Trust Fund",
+   "ror": "https://ror.org/03p8jwd38",
+   "ror_name": "Tertiary Education Trust Fund",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

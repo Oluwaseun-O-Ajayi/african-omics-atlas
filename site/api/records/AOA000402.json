@@ -171,7 +171,11 @@
   },
   {
    "role": "funder",
-   "name": "Poliomyelitis Research Foundation"
+   "name": "Poliomyelitis Research Foundation",
+   "ror": "https://ror.org/02d540t02",
+   "ror_name": "Poliomyelitis Research Foundation",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -187,7 +191,11 @@
   },
   {
    "role": "funder",
-   "name": "Wellcome Centre for Infectious Diseases Research in Africa"
+   "name": "Wellcome Centre for Infectious Diseases Research in Africa",
+   "ror": "https://ror.org/040b19m18",
+   "ror_name": "Wellcome Centre for Infectious Diseases Research in Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

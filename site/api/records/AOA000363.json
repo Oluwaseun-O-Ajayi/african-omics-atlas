@@ -59,7 +59,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Oxford Genomics Centre"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -164,8 +168,16 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Oxford Genomics Centre"
+  },
+  {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -173,15 +185,27 @@
   },
   {
    "role": "funder",
-   "name": "UK Research and Innovation"
+   "name": "UK Research and Innovation",
+   "ror": "https://ror.org/001aqnf71",
+   "ror_name": "UK Research and Innovation",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Cancer Research UK"
+   "name": "Cancer Research UK",
+   "ror": "https://ror.org/054225q67",
+   "ror_name": "Cancer Research UK",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute for Health and Care Research"
+   "name": "National Institute for Health and Care Research",
+   "ror": "https://ror.org/0187kwz08",
+   "ror_name": "National Institute for Health and Care Research",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -201,15 +225,27 @@
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "British Infection Association"
+   "name": "British Infection Association",
+   "ror": "https://ror.org/02bvbqy06",
+   "ror_name": "British Infection Association",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Foreign, Commonwealth and Development Office"
+   "name": "Foreign, Commonwealth and Development Office",
+   "ror": "https://ror.org/037wke960",
+   "ror_name": "Foreign, Commonwealth & Development Office",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -221,15 +257,27 @@
   },
   {
    "role": "funder",
-   "name": "Innovate UK"
+   "name": "Innovate UK",
+   "ror": "https://ror.org/05ar5fy68",
+   "ror_name": "Innovate UK",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center"
+   "name": "Fogarty International Center",
+   "ror": "https://ror.org/02xey9a22",
+   "ror_name": "Fogarty International Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European and Developing Countries Clinical Trials Partnership"
+   "name": "European and Developing Countries Clinical Trials Partnership",
+   "ror": "https://ror.org/031jv9v19",
+   "ror_name": "European & Developing Countries Clinical Trials Partnership",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

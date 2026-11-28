@@ -171,15 +171,27 @@
   },
   {
    "role": "funder",
-   "name": "United States Agency for International Development"
+   "name": "United States Agency for International Development",
+   "ror": "https://ror.org/01n6e6j62",
+   "ror_name": "United States Agency for International Development",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation"
+   "name": "Bill and Melinda Gates Foundation",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of Bern"
+   "name": "University of Bern",
+   "ror": "https://ror.org/02k7v4d05",
+   "ror_name": "University of Bern",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -195,11 +207,19 @@
   },
   {
    "role": "funder",
-   "name": "Consortium of International Agricultural Research Centers"
+   "name": "Consortium of International Agricultural Research Centers",
+   "ror": "https://ror.org/04c4bm785",
+   "ror_name": "CGIAR",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Agricultural Research Service"
+   "name": "Agricultural Research Service",
+   "ror": "https://ror.org/02d2m2044",
+   "ror_name": "Agricultural Research Service",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

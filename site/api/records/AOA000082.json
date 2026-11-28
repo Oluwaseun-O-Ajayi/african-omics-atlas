@@ -164,11 +164,19 @@
   },
   {
    "role": "funder",
-   "name": "Hamilton Health Sciences"
+   "name": "Hamilton Health Sciences",
+   "ror": "https://ror.org/02dqdxm48",
+   "ror_name": "Hamilton Health Sciences",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "McMaster University"
+   "name": "McMaster University",
+   "ror": "https://ror.org/02fa3aq29",
+   "ror_name": "McMaster University",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -184,7 +192,11 @@
   },
   {
    "role": "funder",
-   "name": "Poliomyelitis Research Foundation"
+   "name": "Poliomyelitis Research Foundation",
+   "ror": "https://ror.org/02d540t02",
+   "ror_name": "Poliomyelitis Research Foundation",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

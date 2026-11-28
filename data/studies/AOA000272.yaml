@@ -55,6 +55,10 @@ authorship:
 measurement:
   countries: []
   evidence: not_reviewed
+  facilities:
+  - Scripps Institute
+  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
+    checked by a curator.
 data:
   status: not_reviewed
   evidence: not_reviewed
@@ -77,7 +81,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
     are machine suggestions.
-  last_modified: '2026-11-27'
+  last_modified: '2026-11-28'
 tags:
 - auto-indexed
 assays:

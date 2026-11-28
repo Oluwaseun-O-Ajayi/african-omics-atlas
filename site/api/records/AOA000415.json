@@ -168,7 +168,11 @@
   },
   {
    "role": "funder",
-   "name": "Bundesamt für Landwirtschaft"
+   "name": "Bundesamt für Landwirtschaft",
+   "ror": "https://ror.org/04mk29570",
+   "ror_name": "Federal Office for Agriculture",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -176,7 +180,11 @@
   },
   {
    "role": "funder",
-   "name": "Bundesanstalt für Landwirtschaft und Ernährung"
+   "name": "Bundesanstalt für Landwirtschaft und Ernährung",
+   "ror": "https://ror.org/01526pb12",
+   "ror_name": "Federal Office for Food and Agriculture",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

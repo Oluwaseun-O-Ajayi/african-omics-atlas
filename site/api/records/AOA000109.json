@@ -182,11 +182,19 @@
   },
   {
    "role": "funder",
-   "name": "Junta de Andalucía"
+   "name": "Junta de Andalucía",
+   "ror": "https://ror.org/01jem9c82",
+   "ror_name": "Junta de Andalucía",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Erasmus+"
+   "name": "Erasmus+",
+   "ror": "https://ror.org/01v2m4n16",
+   "ror_name": "Erasmus+",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -59,7 +59,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -160,19 +162,35 @@
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia, Innovación y Universidades"
+   "name": "Ministerio de Ciencia, Innovación y Universidades",
+   "ror": "https://ror.org/05r0vyz12",
+   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universitat de València"
+   "name": "Universitat de València",
+   "ror": "https://ror.org/043nxc105",
+   "ror_name": "Universitat de València",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia e Innovación"
+   "name": "Ministerio de Ciencia e Innovación",
+   "ror": "https://ror.org/05r0vyz12",
+   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -180,7 +198,11 @@
   },
   {
    "role": "funder",
-   "name": "Agencia Estatal de Investigación"
+   "name": "Agencia Estatal de Investigación",
+   "ror": "https://ror.org/003x0zc53",
+   "ror_name": "Agencia Estatal de Investigación",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

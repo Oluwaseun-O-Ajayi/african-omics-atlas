@@ -168,7 +168,11 @@
   },
   {
    "role": "funder",
-   "name": "Hortgro Science"
+   "name": "Hortgro Science",
+   "ror": "https://ror.org/01v7ra871",
+   "ror_name": "Hortgro Science",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

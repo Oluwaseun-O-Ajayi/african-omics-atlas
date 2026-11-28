@@ -59,7 +59,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -169,7 +171,11 @@
   },
   {
    "role": "funder",
-   "name": "Ministry of Education, Culture, Sports, Science and Technology"
+   "name": "Ministry of Education, Culture, Sports, Science and Technology",
+   "ror": "https://ror.org/048rj2z13",
+   "ror_name": "Ministry of Education, Culture, Sports, Science and Technology",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -177,7 +183,11 @@
   },
   {
    "role": "funder",
-   "name": "Japan Science and Technology Agency"
+   "name": "Japan Science and Technology Agency",
+   "ror": "https://ror.org/00097mb19",
+   "ror_name": "Japan Science and Technology Agency",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

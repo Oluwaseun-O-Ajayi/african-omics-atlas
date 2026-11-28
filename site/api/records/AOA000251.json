@@ -159,7 +159,11 @@
   },
   {
    "role": "funder",
-   "name": "Schlumberger Foundation"
+   "name": "Schlumberger Foundation",
+   "ror": "https://ror.org/03kkzdv75",
+   "ror_name": "Clinicians Report Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -167,7 +171,11 @@
   },
   {
    "role": "funder",
-   "name": "Fondation Schlumberger pour l’Education et la Recherche"
+   "name": "Fondation Schlumberger pour l’Education et la Recherche",
+   "ror": "https://ror.org/004pwee45",
+   "ror_name": "Fondation Schlumberger pour l’Education et la Recherche",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

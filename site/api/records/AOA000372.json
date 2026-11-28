@@ -152,7 +152,11 @@
   },
   {
    "role": "funder",
-   "name": "International AIDS Society"
+   "name": "International AIDS Society",
+   "ror": "https://ror.org/00p8ta394",
+   "ror_name": "International AIDS Society",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -75,7 +75,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Scripps Institute"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -191,20 +195,40 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Bill and Melinda Gates Foundation"
+   "role": "facility",
+   "name": "Scripps Institute"
   },
   {
    "role": "funder",
-   "name": "Deutsches Zentrum für Infektionsforschung"
+   "name": "Bill and Melinda Gates Foundation",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft"
+   "name": "Deutsches Zentrum für Infektionsforschung",
+   "ror": "https://ror.org/028s4q594",
+   "ror_name": "German Center for Infection Research",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Rheinische Friedrich-Wilhelms-Universität Bonn"
+   "name": "Deutsche Forschungsgemeinschaft",
+   "ror": "https://ror.org/018mejw64",
+   "ror_name": "Deutsche Forschungsgemeinschaft",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Rheinische Friedrich-Wilhelms-Universität Bonn",
+   "ror": "https://ror.org/041nas322",
+   "ror_name": "University of Bonn",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

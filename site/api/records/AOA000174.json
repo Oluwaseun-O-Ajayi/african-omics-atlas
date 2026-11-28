@@ -146,15 +146,27 @@
   },
   {
    "role": "funder",
-   "name": "Royal Society of Chemistry"
+   "name": "Royal Society of Chemistry",
+   "ror": "https://ror.org/025sbr097",
+   "ror_name": "Royal Society of Chemistry",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universität Wien"
+   "name": "Universität Wien",
+   "ror": "https://ror.org/03prydq77",
+   "ror_name": "University of Vienna",
+   "ror_country": "AT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Medizinische Universität Wien"
+   "name": "Medizinische Universität Wien",
+   "ror": "https://ror.org/05n3x4p02",
+   "ror_name": "Medical University of Vienna",
+   "ror_country": "AT",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

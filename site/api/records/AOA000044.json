@@ -59,7 +59,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "National Institute of Agronomic Research in Tunisia"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -148,6 +152,10 @@
    "ror_name": "National Research Institute of Rural Engineering, Water and Forests",
    "ror_country": "TN",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "National Institute of Agronomic Research in Tunisia"
   }
  ],
  "indicators": {

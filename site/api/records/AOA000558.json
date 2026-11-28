@@ -100,15 +100,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Institut Pasteur du Maroc"
+   "name": "Institut Pasteur du Maroc",
+   "ror": "https://ror.org/04yb4j419",
+   "ror_name": "Institut Pasteur du Maroc",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Institut Pasteur du Maroc"
+   "name": "Institut Pasteur du Maroc",
+   "ror": "https://ror.org/04yb4j419",
+   "ror_name": "Institut Pasteur du Maroc",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Institut Pasteur du Maroc"
+   "name": "Institut Pasteur du Maroc",
+   "ror": "https://ror.org/04yb4j419",
+   "ror_name": "Institut Pasteur du Maroc",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

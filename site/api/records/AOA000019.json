@@ -174,11 +174,19 @@
   },
   {
    "role": "funder",
-   "name": "Alexander von Humboldt-Stiftung"
+   "name": "Alexander von Humboldt-Stiftung",
+   "ror": "https://ror.org/012kf4317",
+   "ror_name": "Alexander von Humboldt Foundation",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Mauritius Research Council"
+   "name": "Mauritius Research Council",
+   "ror": "https://ror.org/012ak5d18",
+   "ror_name": "Mauritius Research Council",
+   "ror_country": "MU",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

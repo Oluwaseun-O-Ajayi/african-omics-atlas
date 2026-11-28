@@ -176,7 +176,11 @@
   },
   {
    "role": "funder",
-   "name": "King Abdullah University of Science and Technology"
+   "name": "King Abdullah University of Science and Technology",
+   "ror": "https://ror.org/01q3tbs38",
+   "ror_name": "King Abdullah University of Science and Technology",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

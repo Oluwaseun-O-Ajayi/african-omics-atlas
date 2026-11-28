@@ -255,7 +255,11 @@
   },
   {
    "role": "funder",
-   "name": "Division of Chemistry"
+   "name": "Division of Chemistry",
+   "ror": "https://ror.org/01ar8dr59",
+   "ror_name": "Division of Chemistry",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

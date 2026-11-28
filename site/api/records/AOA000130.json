@@ -163,15 +163,27 @@
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia e Innovación"
+   "name": "Ministerio de Ciencia e Innovación",
+   "ror": "https://ror.org/05r0vyz12",
+   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Agencia Estatal de Investigación"
+   "name": "Agencia Estatal de Investigación",
+   "ror": "https://ror.org/003x0zc53",
+   "ror_name": "Agencia Estatal de Investigación",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Social Fund"
+   "name": "European Social Fund",
+   "ror": "https://ror.org/048snh465",
+   "ror_name": "Den sociale fond for børn og unge",
+   "ror_country": "DK",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

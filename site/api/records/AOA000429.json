@@ -189,7 +189,11 @@
   },
   {
    "role": "funder",
-   "name": "Euskal Herriko Unibertsitatea"
+   "name": "Euskal Herriko Unibertsitatea",
+   "ror": "https://ror.org/000xsnr85",
+   "ror_name": "University of the Basque Country",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

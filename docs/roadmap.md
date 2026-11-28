@@ -26,6 +26,7 @@ Founded by Oluwaseun O. Ajayi, who directs it. See `NOTICE` and `docs/ownership-
 - Funders of auto-indexed records filled from publisher funding metadata; exports carry funder names, ROR identifiers and the evidence for each.
 - Guide to using the Atlas as a research dataset (`docs/research-use.md`).
 - Homepage loads a slim catalog and fetches search words on first search.
+- Facility names read from article Methods; facilities directory lists African facilities named in studies, with a claim button.
 
 ## Now: before launch
 

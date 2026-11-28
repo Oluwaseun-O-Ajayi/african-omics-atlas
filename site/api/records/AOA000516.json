@@ -200,7 +200,11 @@
   },
   {
    "role": "funder",
-   "name": "Cancer Association of South Africa"
+   "name": "Cancer Association of South Africa",
+   "ror": "https://ror.org/00ppjep56",
+   "ror_name": "Cancer Association of South Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

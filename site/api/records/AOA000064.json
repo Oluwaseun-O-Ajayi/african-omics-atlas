@@ -185,11 +185,19 @@
   },
   {
    "role": "funder",
-   "name": "Directorate for Biological Sciences"
+   "name": "Directorate for Biological Sciences",
+   "ror": "https://ror.org/001xhss06",
+   "ror_name": "Directorate for Biological Sciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Direction Générale de la Recherche Scientifique et du Développement Technologique"
+   "name": "Direction Générale de la Recherche Scientifique et du Développement Technologique",
+   "ror": "https://ror.org/04jpfrv51",
+   "ror_name": "Directorate General for Scientific Research and Technological Development",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

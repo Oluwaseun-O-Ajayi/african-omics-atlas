@@ -156,7 +156,11 @@
   },
   {
    "role": "funder",
-   "name": "Fondation René Touraine"
+   "name": "Fondation René Touraine",
+   "ror": "https://ror.org/037esb296",
+   "ror_name": "Fondation René Touraine",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -130,15 +130,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Maiduguri"
+   "name": "University of Maiduguri",
+   "ror": "https://ror.org/016na8197",
+   "ror_name": "University of Maiduguri",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "University of Maiduguri"
+   "name": "University of Maiduguri",
+   "ror": "https://ror.org/016na8197",
+   "ror_name": "University of Maiduguri",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Tertiary Education Trust Fund"
+   "name": "Tertiary Education Trust Fund",
+   "ror": "https://ror.org/03p8jwd38",
+   "ror_name": "Tertiary Education Trust Fund",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

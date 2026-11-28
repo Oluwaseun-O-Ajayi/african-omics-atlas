@@ -170,7 +170,11 @@
   },
   {
    "role": "funder",
-   "name": "Government of the United Kingdom"
+   "name": "Government of the United Kingdom",
+   "ror": "https://ror.org/05wnh3t63",
+   "ror_name": "Government of the United Kingdom",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

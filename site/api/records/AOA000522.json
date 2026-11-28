@@ -243,35 +243,67 @@
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Government of the United Kingdom"
+   "name": "Government of the United Kingdom",
+   "ror": "https://ror.org/05wnh3t63",
+   "ror_name": "Government of the United Kingdom",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror": "https://ror.org/04pz7b180",
+   "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universitätsklinikum Jena"
+   "name": "Universitätsklinikum Jena",
+   "ror": "https://ror.org/035rzkx15",
+   "ror_name": "Jena University Hospital",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "New Partnership for Africa's Development"
+   "name": "New Partnership for Africa's Development",
+   "ror": "https://ror.org/02wvztg94",
+   "ror_name": "African Union Development Agency-New Partnership for Africa's Development",
+   "ror_country": "ZM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "African Academy of Sciences"
+   "name": "African Academy of Sciences",
+   "ror": "https://ror.org/05px9k635",
+   "ror_name": "African Academy of Sciences",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Center for Sepsis Control and Care"
+   "name": "Center for Sepsis Control and Care",
+   "ror": "https://ror.org/00g364847",
+   "ror_name": "Center for Sepsis Control and Care",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Alliance for Accelerating Excellence in Science in Africa"
+   "name": "Alliance for Accelerating Excellence in Science in Africa",
+   "ror": "https://ror.org/05wn4z044",
+   "ror_name": "Alliance for Accelerating Excellence in Science in Africa",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

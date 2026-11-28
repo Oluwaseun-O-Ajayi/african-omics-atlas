@@ -178,19 +178,35 @@
   },
   {
    "role": "funder",
-   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror": "https://ror.org/04pz7b180",
+   "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of the Western Cape"
+   "name": "University of the Western Cape",
+   "ror": "https://ror.org/00h2vm590",
+   "ror_name": "University of the Western Cape",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch"
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Technische Universität München"
+   "name": "Technische Universität München",
+   "ror": "https://ror.org/02kkvpp62",
+   "ror_name": "Technical University of Munich",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -206,11 +222,19 @@
   },
   {
    "role": "funder",
-   "name": "Directorate for Biological Sciences"
+   "name": "Directorate for Biological Sciences",
+   "ror": "https://ror.org/001xhss06",
+   "ror_name": "Directorate for Biological Sciences",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Faculty of Medicine and Health, University of Sydney"
+   "name": "Faculty of Medicine and Health, University of Sydney",
+   "ror": "https://ror.org/0384j8v12",
+   "ror_name": "The University of Sydney",
+   "ror_country": "AU",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -218,7 +242,11 @@
   },
   {
    "role": "funder",
-   "name": "Division of Cancer Epidemiology and Genetics"
+   "name": "Division of Cancer Epidemiology and Genetics",
+   "ror": "https://ror.org/00vkwep27",
+   "ror_name": "Division of Cancer Epidemiology and Genetics",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -44,7 +44,13 @@
     const rows = V.facilities.filter((f) => (!c || f.country === c) && (!p || f.platforms.includes(p)) && (!s || f.services.includes(s)) && (!a || ((f.access_terms || {})[ag] === at))
       && (!q || JSON.stringify(f).toLowerCase().includes(q.toLowerCase())));
     $("#fcount").textContent = `${rows.length} of ${V.facilities.length} facilities`;
-    $("#flist").innerHTML = rows.length ? rows.map((f) => `<article class="card fac">
+    $("#flist").innerHTML = rows.length ? rows.map((f, i) => f.status === "from_studies" ? `<article class="card fac unconfirmed">
+      <h3>${esc(f.name)}</h3>
+      <p class="sub">${esc(f.institution)}${f.institution ? " · " : ""}${esc(cname(f.country))}</p>
+      ${f.platforms.length ? `<p><strong>Platforms used in Atlas studies:</strong> ${esc(f.platforms.map(pname).join(", "))}</p>` : ""}
+      <p><strong>Atlas studies measured here:</strong> ${f.studies.map((id) => `<a href="s/${esc(id)}.html">${esc(id)}</a>`).join(", ")}</p>
+      <p class="note">Listed from published studies; not yet confirmed by the facility. Instruments, services, access terms and contacts appear once the facility registers.</p>
+      <p><button type="button" class="btn secondary" data-claim="${i}">Claim and complete this entry</button></p></article>` : `<article class="card fac">
       <h3>${esc(f.name)}</h3>
       <p class="sub">${esc(f.institution)} · ${esc(f.city)}, ${esc(cname(f.country))} · ${esc(f.id)}</p>
       <p><strong>Platforms:</strong> ${esc(f.platforms.map((x) => x === "other" ? f.platform_other || "Other" : pname(x)).join(", "))}</p>
@@ -57,6 +63,17 @@
       <p class="note">${f.website ? `<a href="${esc(f.website)}" rel="noopener">Website</a>` : ""}${f.website && f.contact_email ? " · " : ""}${f.contact_email ? `<a href="mailto:${esc(f.contact_email)}">${esc(f.contact_email)}</a>` : ""}
       ${f.status === "verified" ? " · Verified" : " · As declared by the facility"}</p></article>`).join("")
       : `<p class="note">${V.facilities.length ? "No registered facility matches these filters yet. If you run one, register it below." : "No facilities registered yet. Register yours below; it will appear here within minutes of approval by the automatic checks."}</p>`;
+    $("#flist").querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", () => {
+      const f = rows[+b.dataset.claim], form = $("#fform");
+      if (!form) return;
+      [["name", f.name], ["institution", f.institution], ["country", f.country]].forEach(([k, v]) => {
+        const x = form.querySelector(`[name="${k}"]`);
+        if (x && !x.value) { x.value = v; x.dispatchEvent(new Event("input", { bubbles: true })); }
+      });
+      $("#register").scrollIntoView({ behavior: "smooth" });
+      const first = form.querySelector('[name="city"]');
+      if (first) first.focus({ preventScroll: true });
+    }));
   }
   function termsTable(f) {
     const t = f.access_terms || {};

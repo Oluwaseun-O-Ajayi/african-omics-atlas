@@ -65,7 +65,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Wellcome Trust Sanger Institute"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "public_repository",
@@ -177,19 +181,43 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Pwani University"
+   "name": "Pwani University",
+   "ror": "https://ror.org/02952pd71",
+   "ror_name": "Pwani University",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Wellcome Sanger Institute"
+   "name": "Wellcome Sanger Institute",
+   "ror": "https://ror.org/05cy4wa09",
+   "ror_name": "Wellcome Sanger Institute",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Pwani University"
+   "name": "Pwani University",
+   "ror": "https://ror.org/02952pd71",
+   "ror_name": "Pwani University",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "Wellcome Trust Sanger Institute",
+   "ror": "https://ror.org/05cy4wa09",
+   "ror_name": "Wellcome Sanger Institute",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

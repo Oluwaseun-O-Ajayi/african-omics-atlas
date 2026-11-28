@@ -82,6 +82,8 @@ This is the country where the omics instrument that produced the data is located
 - `inferred`: the methods do not name a location, but an author from a core facility or MS/NMR laboratory is the only plausible source of the measurements. The reasoning goes in `measurement.note`. When two or more locations are plausible, do not infer; use `not_stated`.
 - Samples shipped abroad for measurement are recorded under the receiving country.
 - A commercial service provider is recorded under the country of the laboratory that ran the samples, with the company named in `facilities`.
+- For indexed records with open full text, facility names are first taken from the Methods by machine (`run_pipeline.py facilities`) and noted as such in `measurement.note`. This fills `facilities` only; the measurement country is still set by a curator.
+- The facilities directory lists facilities named in studies before they register, when ROR places them in an African country, with only what the studies show. A facility that registers replaces its listed entry.
 
 ### Data
 

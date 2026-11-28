@@ -113,15 +113,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Oxford"
+   "name": "University of Oxford",
+   "ror": "https://ror.org/052gg0110",
+   "ror_name": "University of Oxford",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "MRC Unit the Gambia"
+   "name": "MRC Unit the Gambia",
+   "ror": "https://ror.org/025wfj672",
+   "ror_name": "MRC Unit the Gambia",
+   "ror_country": "GM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of Oxford"
+   "name": "University of Oxford",
+   "ror": "https://ror.org/052gg0110",
+   "ror_name": "University of Oxford",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -129,15 +141,27 @@
   },
   {
    "role": "funder",
-   "name": "American Cancer Society"
+   "name": "American Cancer Society",
+   "ror": "https://ror.org/02e463172",
+   "ror_name": "American Cancer Society",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute for Health and Care Research"
+   "name": "National Institute for Health and Care Research",
+   "ror": "https://ror.org/0187kwz08",
+   "ror_name": "National Institute for Health and Care Research",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -149,7 +173,11 @@
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

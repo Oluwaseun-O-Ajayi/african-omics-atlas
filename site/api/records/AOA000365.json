@@ -173,7 +173,11 @@
   },
   {
    "role": "funder",
-   "name": "National Human Genome Research Institute"
+   "name": "National Human Genome Research Institute",
+   "ror": "https://ror.org/00baak391",
+   "ror_name": "National Human Genome Research Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -181,15 +185,27 @@
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center"
+   "name": "Fogarty International Center",
+   "ror": "https://ror.org/02xey9a22",
+   "ror_name": "Fogarty International Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute of Diabetes and Digestive and Kidney Diseases"
+   "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+   "ror": "https://ror.org/00adh9b73",
+   "ror_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Center for Information Technology"
+   "name": "Center for Information Technology",
+   "ror": "https://ror.org/03jh5a977",
+   "ror_name": "Center for Information Technology",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -172,7 +172,11 @@
   },
   {
    "role": "funder",
-   "name": "Universidade de São Paulo"
+   "name": "Universidade de São Paulo",
+   "ror": "https://ror.org/036rp1748",
+   "ror_name": "Universidade de São Paulo",
+   "ror_country": "BR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

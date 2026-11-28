@@ -165,7 +165,11 @@
   },
   {
    "role": "funder",
-   "name": "Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University"
+   "name": "Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University",
+   "ror": "https://ror.org/05b0cyh02",
+   "ror_name": "Princess Nourah bint Abdulrahman University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

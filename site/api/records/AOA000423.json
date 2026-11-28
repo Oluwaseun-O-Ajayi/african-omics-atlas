@@ -141,11 +141,19 @@
   },
   {
    "role": "funder",
-   "name": "Université de Tunis"
+   "name": "Université de Tunis",
+   "ror": "https://ror.org/02q1spa57",
+   "ror_name": "Tunis University",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Université de Tunis El Manar"
+   "name": "Université de Tunis El Manar",
+   "ror": "https://ror.org/02q1spa57",
+   "ror_name": "Tunis University",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

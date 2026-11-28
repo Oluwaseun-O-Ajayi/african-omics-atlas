@@ -196,11 +196,19 @@
   },
   {
    "role": "funder",
-   "name": "Deutscher Akademischer Austauschdienst"
+   "name": "Deutscher Akademischer Austauschdienst",
+   "ror": "https://ror.org/039djdh30",
+   "ror_name": "German Academic Exchange Service",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universität Bielefeld"
+   "name": "Universität Bielefeld",
+   "ror": "https://ror.org/02hpadn98",
+   "ror_name": "Bielefeld University",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

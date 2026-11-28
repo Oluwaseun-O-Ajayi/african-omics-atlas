@@ -163,23 +163,43 @@
   },
   {
    "role": "funder",
-   "name": "Sumitomo Foundation"
+   "name": "Sumitomo Foundation",
+   "ror": "https://ror.org/01nmpj461",
+   "ror_name": "Sumitomo Foundation",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Environmental Restoration and Conservation Agency"
+   "name": "Environmental Restoration and Conservation Agency",
+   "ror": "https://ror.org/01c9agy38",
+   "ror_name": "Environmental Restoration and Conservation Agency",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ministry of Education, Culture, Sports, Science and Technology"
+   "name": "Ministry of Education, Culture, Sports, Science and Technology",
+   "ror": "https://ror.org/048rj2z13",
+   "ror_name": "Ministry of Education, Culture, Sports, Science and Technology",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Japan Prize Foundation"
+   "name": "Japan Prize Foundation",
+   "ror": "https://ror.org/01z7s7j95",
+   "ror_name": "Japan Prize Foundation",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Japan International Cooperation Agency"
+   "name": "Japan International Cooperation Agency",
+   "ror": "https://ror.org/022es3t03",
+   "ror_name": "Japan International Cooperation Agency",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -191,7 +211,11 @@
   },
   {
    "role": "funder",
-   "name": "Chiba University"
+   "name": "Chiba University",
+   "ror": "https://ror.org/01hjzeq58",
+   "ror_name": "Chiba University",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

@@ -130,7 +130,11 @@
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund"
+   "name": "Thrasher Research Fund",
+   "ror": "https://ror.org/03hnrwx04",
+   "ror_name": "Thrasher Research Fund",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -61,7 +61,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Swedish Metabolomics Centre"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -161,12 +165,20 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Swedish Metabolomics Centre"
+  },
+  {
    "role": "funder",
    "name": "Åke Wiberg Stiftelse"
   },
   {
    "role": "funder",
-   "name": "Jeanssons Stiftelser"
+   "name": "Jeanssons Stiftelser",
+   "ror": "https://ror.org/00r6p8t42",
+   "ror_name": "Jeansson Foundations",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -178,7 +190,11 @@
   },
   {
    "role": "funder",
-   "name": "Vetenskapsrådet"
+   "name": "Vetenskapsrådet",
+   "ror": "https://ror.org/03zttf063",
+   "ror_name": "Swedish Research Council",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

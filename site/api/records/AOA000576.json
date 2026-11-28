@@ -149,7 +149,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Toronto"
+   "name": "University of Toronto",
+   "ror": "https://ror.org/03dbr7087",
+   "ror_name": "University of Toronto",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
@@ -161,7 +165,11 @@
   },
   {
    "role": "corresponding_author",
-   "name": "University of Toronto"
+   "name": "University of Toronto",
+   "ror": "https://ror.org/03dbr7087",
+   "ror_name": "University of Toronto",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -189,19 +197,35 @@
   },
   {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation"
+   "name": "Bill and Melinda Gates Foundation",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund"
+   "name": "Thrasher Research Fund",
+   "ror": "https://ror.org/03hnrwx04",
+   "ror_name": "Thrasher Research Fund",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of Oxford"
+   "name": "University of Oxford",
+   "ror": "https://ror.org/052gg0110",
+   "ror_name": "University of Oxford",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -209,11 +233,19 @@
   },
   {
    "role": "funder",
-   "name": "University of Toronto"
+   "name": "University of Toronto",
+   "ror": "https://ror.org/03dbr7087",
+   "ror_name": "University of Toronto",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universiteit Gent"
+   "name": "Universiteit Gent",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -225,7 +257,11 @@
   },
   {
    "role": "funder",
-   "name": "Canadian Institutes of Health Research"
+   "name": "Canadian Institutes of Health Research",
+   "ror": "https://ror.org/01gavpb45",
+   "ror_name": "Canadian Institutes of Health Research",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

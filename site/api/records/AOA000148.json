@@ -170,7 +170,11 @@
   },
   {
    "role": "funder",
-   "name": "Department of Science and Innovation, South Africa"
+   "name": "Department of Science and Innovation, South Africa",
+   "ror": "https://ror.org/048kh7197",
+   "ror_name": "Department of Science,Technology and Innovation",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

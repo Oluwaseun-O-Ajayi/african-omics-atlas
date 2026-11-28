@@ -200,11 +200,19 @@
   },
   {
    "role": "senior_author",
-   "name": "University of Neuchâtel"
+   "name": "University of Neuchâtel",
+   "ror": "https://ror.org/00vasag41",
+   "ror_name": "University of Neuchâtel",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "University of Neuchâtel"
+   "name": "University of Neuchâtel",
+   "ror": "https://ror.org/00vasag41",
+   "ror_name": "University of Neuchâtel",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -9,6 +9,7 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 - **Automatic indexing:** studies whose only platform is infrared or Raman spectroscopy go to a curator, because spectra do not name analytes and omics scale has to be judged from the methods.
 - **Scope shown:** the homepage and report give the number of African countries and territories represented out of the 55 searched, and say that every publication year is searched.
 - **Facilities directory:** the country and platform filters list every African country and every platform, as the catalog filters do, whether or not a facility is registered yet.
+- **Facilities from studies:** measurement facility names are read from the Methods of open full-text articles; the facilities directory lists African facilities named in studies before they register, marked as not yet confirmed, with a button that starts their registration.
 - **Faster homepage:** the homepage loads a slim copy of each record; the remaining words for search load on first search. Full records are unchanged in study pages, the API and downloads.
 - **Feeds** are titled "newly added studies", since they list studies by the date they entered the Atlas.
 

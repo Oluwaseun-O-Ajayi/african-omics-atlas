@@ -177,27 +177,51 @@
   },
   {
    "role": "funder",
-   "name": "Universidade de Aveiro"
+   "name": "Universidade de Aveiro",
+   "ror": "https://ror.org/00nt41z93",
+   "ror_name": "University of Aveiro",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ministério da Ciência, Tecnologia e Ensino Superior"
+   "name": "Ministério da Ciência, Tecnologia e Ensino Superior",
+   "ror": "https://ror.org/045b9pr88",
+   "ror_name": "Ministry of Science Technology and Higher Education",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Rede de Química e Tecnologia"
+   "name": "Rede de Química e Tecnologia",
+   "ror": "https://ror.org/04j14t006",
+   "ror_name": "Rede de Química e Tecnologia",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Laboratório Associado para a Química Verde"
+   "name": "Laboratório Associado para a Química Verde",
+   "ror": "https://ror.org/047td8p12",
+   "ror_name": "LAQV Requimte",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Centro de Estudos Ambientais e Marinhos, Universidade de Aveiro"
+   "name": "Centro de Estudos Ambientais e Marinhos, Universidade de Aveiro",
+   "ror": "https://ror.org/00nt41z93",
+   "ror_name": "University of Aveiro",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fundação para a Ciência e a Tecnologia"
+   "name": "Fundação para a Ciência e a Tecnologia",
+   "ror": "https://ror.org/00snfqn58",
+   "ror_name": "Fundação para a Ciência e Tecnologia",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

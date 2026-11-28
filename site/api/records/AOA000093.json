@@ -60,7 +60,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Biotecnology Center Lab of the Eduardo Mondlane University"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -157,12 +161,28 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Fundação para a Ciência e a Tecnologia"
+   "role": "facility",
+   "name": "Biotecnology Center Lab of the Eduardo Mondlane University",
+   "ror": "https://ror.org/05n8n9378",
+   "ror_name": "Eduardo Mondlane University",
+   "ror_country": "MZ",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa"
+   "name": "Fundação para a Ciência e a Tecnologia",
+   "ror": "https://ror.org/00snfqn58",
+   "ror_name": "Fundação para a Ciência e Tecnologia",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa",
+   "ror": "https://ror.org/02xankh89",
+   "ror_name": "Universidade Nova de Lisboa",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

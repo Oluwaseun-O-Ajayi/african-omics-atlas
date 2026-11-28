@@ -173,7 +173,11 @@
   },
   {
    "role": "funder",
-   "name": "Academy of Scientific Research and Technology"
+   "name": "Academy of Scientific Research and Technology",
+   "ror": "https://ror.org/02k284p70",
+   "ror_name": "Academy of Scientific Research and Technology",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

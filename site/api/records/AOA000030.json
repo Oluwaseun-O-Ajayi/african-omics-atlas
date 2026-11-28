@@ -164,7 +164,11 @@
   },
   {
    "role": "funder",
-   "name": "Academy of Medical Sciences"
+   "name": "Academy of Medical Sciences",
+   "ror": "https://ror.org/00c489v88",
+   "ror_name": "Academy of Medical Sciences",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -184,11 +188,19 @@
   },
   {
    "role": "funder",
-   "name": "Economic and Social Research Council"
+   "name": "Economic and Social Research Council",
+   "ror": "https://ror.org/03n0ht308",
+   "ror_name": "Economic and Social Research Council",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "DSI-NRF Centre of Excellence in Human Development, University of the Witwatersrand, Johannesburg"
+   "name": "DSI-NRF Centre of Excellence in Human Development, University of the Witwatersrand, Johannesburg",
+   "ror": "https://ror.org/03rp50x72",
+   "ror_name": "University of the Witwatersrand",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

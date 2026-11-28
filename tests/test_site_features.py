@@ -165,3 +165,91 @@ def test_retraction_lists_related_papers_for_a_curator():
             {"id": "AOA000501", "status": "indexed", "authorship": {"first_author": {"name": "Ama Mensah"}},
              "title": "Proteomic profiling of malaria microparticles"}]
     assert retractions.related(recs, ["AOA000476"]) == {"AOA000476": ["AOA000431"]}
+
+
+def test_facility_names_from_methods():
+    from pipeline import facility_text as F
+    assert F.extract("LC-MS analysis was performed at the Proteomics Core Facility, University of Nairobi, Kenya.") == \
+        ["Proteomics Core Facility, University of Nairobi"]
+    assert F.extract("Samples were analysed at the Centre for Proteomic and Genomic Research (CPGR), Cape Town.") == \
+        ["Centre for Proteomic and Genomic Research"]
+    assert F.extract("NMR spectra were recorded in our laboratory on a Bruker 600 MHz spectrometer.") == []
+    assert F.extract("Samples were stored in the laboratory at -80 C.") == []
+    # Seen in the first real run: ethics bodies, reference libraries, statistics units, bare generic names,
+    # and non-measurement sentences are not facilities; accented names are read in full.
+    assert F.extract("The protocol was approved by the Bioethical Committee of the National Research Centre and samples analysed by GC-MS.") == []
+    assert F.extract("Mass spectra were compared with the National Institute of Standards and Technology library.") == []
+    assert F.extract("Statistical analysis of LC-MS data was performed at the Biostatistics Unit.") == []
+    assert F.extract("GC-MS analysis was carried out at the Central Laboratory.") == []
+    assert F.extract("Fungi were identified at the Mycological Center, Assiut University.") == []
+    assert F.extract("Proteins were analysed by LC-MS/MS at the Central Analytical Facility, Stellenbosch University.") == \
+        ["Central Analytical Facility, Stellenbosch University"]
+    assert F.extract("Metabolites were profiled by NMR at the Centre de Recherches Médicales de Lambaréné (CERMEL).") == \
+        ["Centre de Recherches Médicales de Lambaréné"]
+    assert not F.acceptable("Laboratory for Genetic") and F.acceptable("Oncology Center of Black Lion Specialized Teaching Hospital")
+
+
+def test_facility_redo_clears_only_machine_names(tmp_path, monkeypatch):
+    from pipeline import facility_text as F
+    monkeypatch.setattr(lib, "dump_record", lambda r, p: None)
+    machine = {"id": "AOA000001", "measurement": {"facilities": ["Biostatistics Unit"],
+               "note": "Kept. Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."}}
+    curated = {"id": "AOA000002", "measurement": {"facilities": ["Centre for Human Metabolomics"], "note": "Stated in methods."}}
+    assert F.clear_machine_names([machine, curated]) == ["AOA000001"]
+    assert machine["measurement"] == {"facilities": [], "note": "Kept."}
+    assert curated["measurement"]["facilities"] == ["Centre for Human Metabolomics"]
+
+
+def test_directory_lists_african_facilities_from_studies():
+    import facilities as fac
+    org = {"role": "facility", "name": "Proteomics Core Facility, University of Nairobi (Orbitrap)",
+           "ror": "https://ror.org/02y9nww90", "ror_name": "University of Nairobi", "ror_country": "KE"}
+    abroad = {"role": "facility", "name": "Metabolomics Platform of Bordeaux", "ror": "https://ror.org/x", "ror_name": "B", "ror_country": "FR"}
+    recs = [{"id": "AOA000010", "status": "indexed", "platforms": ["LC-MS"], "organisations": [org, abroad]},
+            {"id": "AOA000011", "status": "indexed", "platforms": ["NMR"], "organisations": [dict(org)]},
+            {"id": "AOA000012", "status": "withdrawn", "platforms": ["GC-MS"], "organisations": [dict(org)]}]
+    out = fac.from_studies(recs, [])
+    assert len(out) == 1 and out[0]["country"] == "KEN" and out[0]["status"] == "from_studies"
+    assert out[0]["name"] == "Proteomics Core Facility, University of Nairobi"
+    assert out[0]["studies"] == ["AOA000010", "AOA000011"] and out[0]["platforms"] == ["LC-MS", "NMR"]
+    # A facility that has registered is not listed twice.
+    assert fac.from_studies(recs, [{"name": "Proteomics Core Facility", "country": "KEN"}]) == []
+    assert len(fac.from_studies(recs, [{"name": "Proteomics Core Facility", "country": "GHA"}])) == 1
+
+
+def test_facility_lookup_store_is_read_only(tmp_path, monkeypatch):
+    import sqlite3
+    from pipeline import facility_text as F
+    db = tmp_path / "c.sqlite"
+    con = sqlite3.connect(db)
+    con.execute("CREATE TABLE candidates (doi TEXT, pmcid TEXT)")
+    con.execute("INSERT INTO candidates VALUES ('10.1/a', 'pmc123')")
+    con.commit()
+    st = F._ReadOnly(db)
+    assert F._pmcid({"identifiers": {"doi": "10.1/A"}}, st) == "PMC123"
+    try:
+        st.db.execute("INSERT INTO candidates VALUES ('x', 'y')")
+        assert False, "should be read-only"
+    except sqlite3.OperationalError:
+        pass
+
+
+def test_directory_merges_variants_and_bare_mentions():
+    import facilities as fac
+    nrc = lambda n: {"role": "facility", "name": n, "ror": "https://ror.org/02n85j827", "ror_name": "National Research Centre", "ror_country": "EG"}
+    chm = {"role": "facility", "name": "Centre for Human Metabolomics, North-West University, Potchefstroom",
+           "ror": "https://ror.org/010f1sq29", "ror_name": "North-West University", "ror_country": "ZA"}
+    msu = {"role": "facility", "name": "Mass Spectrometry Unit, University of Cape Town", "ror": "https://ror.org/03p74gp79",
+           "ror_name": "University of Cape Town", "ror_country": "ZA"}
+    recs = [{"id": "AOA000047", "status": "indexed", "organisations": [nrc("Central Laboratories Network, National Research Center")]},
+            {"id": "AOA000385", "status": "indexed", "organisations": [nrc("Central Laboratories Network of the National Research Centre in Cairo"),
+                                                                       nrc("Central Labs Network, National Research Centre")]},
+            {"id": "AOA000002", "status": "verified", "organisations": [chm, msu]},
+            {"id": "AOA000058", "status": "indexed", "measurement": {"facilities": ["Centre for Human Metabolomics"]}},
+            {"id": "AOA000900", "status": "indexed", "measurement": {"facilities": ["Mass Spectrometry Unit"]}}]
+    out = {e["institution"]: e for e in fac.from_studies(recs, [])}
+    assert len(out) == 3
+    assert out["National Research Centre"]["studies"] == ["AOA000047", "AOA000385"]
+    assert out["North-West University"]["studies"] == ["AOA000002", "AOA000058"]
+    # "Mass Spectrometry Unit" alone does not say which unit, so it is not attached to Cape Town's.
+    assert out["University of Cape Town"]["studies"] == ["AOA000002"]

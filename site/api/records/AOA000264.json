@@ -136,27 +136,51 @@
   },
   {
    "role": "funder",
-   "name": "Oak Foundation"
+   "name": "Oak Foundation",
+   "ror": "https://ror.org/006ss0h52",
+   "ror_name": "Oak Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund"
+   "name": "Thrasher Research Fund",
+   "ror": "https://ror.org/03hnrwx04",
+   "ror_name": "Thrasher Research Fund",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust"
+   "name": "Wellcome Trust",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Government of the United Kingdom"
+   "name": "Government of the United Kingdom",
+   "ror": "https://ror.org/05wnh3t63",
+   "ror_name": "Government of the United Kingdom",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute for Health and Care Research"
+   "name": "National Institute for Health and Care Research",
+   "ror": "https://ror.org/0187kwz08",
+   "ror_name": "National Institute for Health and Care Research",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Department of Health and Social Care"
+   "name": "Department of Health and Social Care",
+   "ror": "https://ror.org/03sbpja79",
+   "ror_name": "Department of Health and Social Care",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

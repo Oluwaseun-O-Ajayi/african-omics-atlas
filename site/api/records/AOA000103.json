@@ -161,7 +161,11 @@
   },
   {
    "role": "funder",
-   "name": "Deutscher Akademischer Austauschdienst"
+   "name": "Deutscher Akademischer Austauschdienst",
+   "ror": "https://ror.org/039djdh30",
+   "ror_name": "German Academic Exchange Service",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -169,11 +173,19 @@
   },
   {
    "role": "funder",
-   "name": "National Human Genome Research Institute"
+   "name": "National Human Genome Research Institute",
+   "ror": "https://ror.org/00baak391",
+   "ror_name": "National Human Genome Research Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center"
+   "name": "Fogarty International Center",
+   "ror": "https://ror.org/02xey9a22",
+   "ror_name": "Fogarty International Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

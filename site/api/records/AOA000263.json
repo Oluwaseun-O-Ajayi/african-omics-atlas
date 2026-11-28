@@ -155,7 +155,11 @@
   },
   {
    "role": "funder",
-   "name": "Centre National pour la Recherche Scientifique et Technique"
+   "name": "Centre National pour la Recherche Scientifique et Technique",
+   "ror": "https://ror.org/00675rp98",
+   "ror_name": "Centre National pour la Recherche Scientifique et Technique (CNRST)",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

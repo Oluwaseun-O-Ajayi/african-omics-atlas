@@ -165,7 +165,11 @@
   },
   {
    "role": "funder",
-   "name": "Universiteit van die Vrystaat"
+   "name": "Universiteit van die Vrystaat",
+   "ror": "https://ror.org/009xwd568",
+   "ror_name": "University of the Free State",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

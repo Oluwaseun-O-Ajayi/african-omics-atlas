@@ -165,7 +165,11 @@
   },
   {
    "role": "funder",
-   "name": "European Society of Cardiology"
+   "name": "European Society of Cardiology",
+   "ror": "https://ror.org/02ahe3232",
+   "ror_name": "European Society of Cardiology",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

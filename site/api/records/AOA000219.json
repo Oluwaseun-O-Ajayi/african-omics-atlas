@@ -161,7 +161,11 @@
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch"
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -173,11 +177,19 @@
   },
   {
    "role": "funder",
-   "name": "U.S. Food and Drug Administration"
+   "name": "U.S. Food and Drug Administration",
+   "ror": "https://ror.org/034xvzb47",
+   "ror_name": "United States Food and Drug Administration",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

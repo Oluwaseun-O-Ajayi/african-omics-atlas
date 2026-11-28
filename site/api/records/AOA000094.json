@@ -178,7 +178,11 @@
   },
   {
    "role": "funder",
-   "name": "Grantová Agentura České Republiky"
+   "name": "Grantová Agentura České Republiky",
+   "ror": "https://ror.org/01pv73b02",
+   "ror_name": "Czech Science Foundation",
+   "ror_country": "CZ",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -189,19 +189,35 @@
   },
   {
    "role": "funder",
-   "name": "Deutscher Akademischer Austauschdienst"
+   "name": "Deutscher Akademischer Austauschdienst",
+   "ror": "https://ror.org/039djdh30",
+   "ror_name": "German Academic Exchange Service",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Universität Leipzig"
+   "name": "Universität Leipzig",
+   "ror": "https://ror.org/03s7gtk40",
+   "ror_name": "Leipzig University",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Regional Development Fund"
+   "name": "European Regional Development Fund",
+   "ror": "https://ror.org/01rkhv978",
+   "ror_name": "Development Fund",
+   "ror_country": "NO",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Ústav analytické chemie, Akademie Věd České Republiky"
+   "name": "Ústav analytické chemie, Akademie Věd České Republiky",
+   "ror": "https://ror.org/053avzc18",
+   "ror_name": "Czech Academy of Sciences",
+   "ror_country": "CZ",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

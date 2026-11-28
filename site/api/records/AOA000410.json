@@ -58,7 +58,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Centre for Proteomic and Genomic Research in South Africa"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -180,12 +184,24 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft"
+   "role": "facility",
+   "name": "Centre for Proteomic and Genomic Research in South Africa"
   },
   {
    "role": "funder",
-   "name": "Deutsche Stiftung für Herzforschung"
+   "name": "Deutsche Forschungsgemeinschaft",
+   "ror": "https://ror.org/018mejw64",
+   "ror_name": "Deutsche Forschungsgemeinschaft",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Deutsche Stiftung für Herzforschung",
+   "ror": "https://ror.org/02yjb3a91",
+   "ror_name": "German Heart Research Foundation",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

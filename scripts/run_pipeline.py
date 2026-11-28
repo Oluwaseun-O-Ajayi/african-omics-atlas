@@ -217,6 +217,22 @@ def cmd_funders(a) -> int:
     return 0
 
 
+def cmd_facilities(a) -> int:
+    from pipeline import facility_text
+    from pipeline.http import BudgetExhausted
+    try:
+        res = facility_text.fill(Client(max_age_days=90, timeout=30, attempts=3), facility_text.read_only_store(), max_records=a.max,
+                                 redo=a.redo)
+    except BudgetExhausted as exc:
+        log(str(exc))
+        return 0
+    if res["cleared"]:
+        log(f"Cleared machine-read facility names from {len(res['cleared'])} records to read them again.")
+    log(f"Facilities: {res['candidates']} records name no facility; read the Methods of {res['checked']} with open full text; "
+        f"named a facility in {len(res['filled'])}.")
+    return 0
+
+
 def cmd_link(a) -> int:
     from pipeline import link_datasets as LD
     from pipeline.http import BudgetExhausted
@@ -307,6 +323,10 @@ def main(argv=None) -> int:
     p.set_defaults(fn=cmd_link)
     p = sub.add_parser("retractions", help="flag records whose article has been retracted (OpenAlex)")
     p.set_defaults(fn=cmd_retractions)
+    p = sub.add_parser("facilities", help="name measurement facilities of indexed records from the Methods (Europe PMC full text)")
+    p.add_argument("--max", type=int, default=300, help="most articles to read in this run")
+    p.add_argument("--redo", action="store_true", help="clear names read by machine earlier and read them again")
+    p.set_defaults(fn=cmd_facilities)
     p = sub.add_parser("funders", help="fill funders of unreviewed records from publisher funding metadata (OpenAlex)")
     p.set_defaults(fn=cmd_funders)
     p = sub.add_parser("ror", help="link institution, facility and funder names to ROR identifiers")

@@ -161,7 +161,11 @@
   },
   {
    "role": "funder",
-   "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research"
+   "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research",
+   "ror": "https://ror.org/014ktry78",
+   "ror_name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -173,7 +177,11 @@
   },
   {
    "role": "funder",
-   "name": "Imperial College Healthcare NHS Trust"
+   "name": "Imperial College Healthcare NHS Trust",
+   "ror": "https://ror.org/056ffv270",
+   "ror_name": "Imperial College Healthcare NHS Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -185,7 +193,11 @@
   },
   {
    "role": "funder",
-   "name": "Economic and Social Research Council"
+   "name": "Economic and Social Research Council",
+   "ror": "https://ror.org/03n0ht308",
+   "ror_name": "Economic and Social Research Council",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

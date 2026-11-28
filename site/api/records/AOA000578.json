@@ -67,7 +67,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Biodiscovery Center"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -173,8 +177,16 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Biodiscovery Center"
+  },
+  {
    "role": "funder",
-   "name": "Department of Science and Innovation, South Africa"
+   "name": "Department of Science and Innovation, South Africa",
+   "ror": "https://ror.org/048kh7197",
+   "ror_name": "Department of Science,Technology and Innovation",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

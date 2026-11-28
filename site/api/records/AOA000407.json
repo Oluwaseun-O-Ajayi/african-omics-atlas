@@ -196,7 +196,11 @@
   },
   {
    "role": "funder",
-   "name": "University of Cambridge"
+   "name": "University of Cambridge",
+   "ror": "https://ror.org/013meh722",
+   "ror_name": "University of Cambridge",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

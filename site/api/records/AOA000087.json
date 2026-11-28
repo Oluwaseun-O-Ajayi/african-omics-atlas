@@ -47,7 +47,11 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [
+   "Centre for Human Metabolomics"
+  ],
+  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
  },
  "data": {
   "status": "not_reviewed",
@@ -101,8 +105,16 @@
    "name": "Department of Surgery"
   },
   {
+   "role": "facility",
+   "name": "Centre for Human Metabolomics"
+  },
+  {
    "role": "funder",
-   "name": "University of the Witwatersrand, Johannesburg"
+   "name": "University of the Witwatersrand, Johannesburg",
+   "ror": "https://ror.org/03rp50x72",
+   "ror_name": "University of the Witwatersrand",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

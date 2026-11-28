@@ -61,7 +61,9 @@
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_reviewed",
+  "facilities": [],
+  "note": ""
  },
  "data": {
   "status": "not_reviewed",
@@ -112,7 +114,11 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "University of Bamako"
+   "name": "University of Bamako",
+   "ror": "https://ror.org/02s6w8y22",
+   "ror_name": "University of Bamako",
+   "ror_country": "ML",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
@@ -128,7 +134,11 @@
   },
   {
    "role": "funder",
-   "name": "Hebei North University"
+   "name": "Hebei North University",
+   "ror": "https://ror.org/03hqwnx39",
+   "ror_name": "Hebei North University",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -140,11 +150,19 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center"
+   "name": "Fogarty International Center",
+   "ror": "https://ror.org/02xey9a22",
+   "ror_name": "Fogarty International Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -184,6 +184,72 @@ def link_studies(fac: dict, records: list[dict]) -> list[str]:
     return out
 
 
+SCIENCE_WORDS = {"mass", "spectrometry", "proteomics", "proteomic", "metabolomics", "metabolomic", "genomics", "genomic",
+                 "lipidomics", "sequencing", "analytical", "central", "laboratories", "unit", "centre", "network", "core",
+                 "facility", "facilities", "platform", "research", "national", "regional", "institute", "for", "and", "of",
+                 "the", "biotechnology", "molecular", "biology", "clinical", "medical", "university", "department"}
+
+
+def _distinctive(name: str) -> bool:
+    """True when a facility name says which facility it is, not only what it does
+    ("Centre for Human Metabolomics", not "Mass Spectrometry Unit")."""
+    head = re.split(r",|\s+(?:of the|in)\s+", name)[0]
+    return any(w not in SCIENCE_WORDS for w in re.findall(r"[a-zà-ÿ]+", head.lower()))
+
+
+def from_studies(records: list[dict], registered: list[dict]) -> list[dict]:
+    """Facilities named in published studies that have not registered, for the directory.
+
+    Only facts from the studies are used: the facility name as printed, its institution and country from ROR,
+    the platforms of the linked studies and the studies themselves. A name is listed only when ROR places it
+    in an African country. Contact details, services and access terms stay empty until the facility claims
+    the entry by registering.
+    """
+    from profiles import iso3
+    from pipeline.facility_text import _same
+    africa = lib.african_iso3()
+    taken = [(norm(f.get("name", "")), f.get("country")) for f in registered if norm(f.get("name", ""))]
+    live = [r for r in records if r.get("status") in ("indexed", "verified") and "retracted" not in (r.get("tags") or [])]
+    out: dict[str, dict] = {}
+
+    def add(e, r):
+        e["platforms"] = sorted(set(e["platforms"]) | set(r.get("platforms") or []))
+        e["studies"] = sorted(set(e["studies"]) | {r["id"]})
+
+    # First, facilities that ROR places in Africa. Spelling variants of one facility (Center/Centre,
+    # Labs/Laboratories, with or without the city) become one entry.
+    for r in live:
+        for o in r.get("organisations") or []:
+            if o.get("role") != "facility" or not o.get("ror"):
+                continue
+            country = iso3(o.get("ror_country") or "")
+            if country not in africa:
+                continue
+            name = re.split(r"\s*\(", o["name"])[0].strip(" ,")
+            n = norm(name)
+            if not n or any(c == country and (t in n or n in t) for t, c in taken):
+                continue
+            key = f"{o['ror']}|{_same(name)}"
+            e = out.get(key)
+            if e is None:
+                e = out[key] = {"id": "", "status": "from_studies", "name": name, "institution": o.get("ror_name") or "",
+                                "ror": o["ror"], "country": country, "city": "", "platforms": [], "services": [], "studies": []}
+            elif len(name) > len(e["name"]):
+                e["name"] = name  # keep the fullest form of the name
+            add(e, r)
+    # Then studies that name one of those facilities without its institution ("Centre for Human Metabolomics").
+    by_same = {}
+    for k, e in out.items():
+        if _distinctive(e["name"]):
+            by_same.setdefault(k.split("|", 1)[1], []).append(e)
+    for r in live:
+        for f in (r.get("measurement") or {}).get("facilities") or []:
+            hits = by_same.get(_same(re.split(r"\s*\(", f)[0]))
+            if hits and len(hits) == 1:
+                add(hits[0], r)
+    return sorted(out.values(), key=lambda e: (e["country"], e["name"]))
+
+
 def validate_all(directory: Path | None = None, ledger: Path | None = None) -> list[str]:
     directory, ledger = directory or DIR, ledger or LEDGER
     import jsonschema

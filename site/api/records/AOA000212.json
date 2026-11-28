@@ -145,7 +145,11 @@
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -153,7 +157,11 @@
   },
   {
    "role": "funder",
-   "name": "Danmarks Grundforskningsfond"
+   "name": "Danmarks Grundforskningsfond",
+   "ror": "https://ror.org/00znyv691",
+   "ror_name": "Danish National Research Foundation",
+   "ror_country": "DK",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -161,7 +169,11 @@
   },
   {
    "role": "funder",
-   "name": "Novo Nordisk Fonden"
+   "name": "Novo Nordisk Fonden",
+   "ror": "https://ror.org/04txyc737",
+   "ror_name": "Novo Nordisk Foundation",
+   "ror_country": "DK",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

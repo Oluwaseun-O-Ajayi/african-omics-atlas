@@ -163,11 +163,19 @@
   },
   {
    "role": "funder",
-   "name": "Office of Dietary Supplements"
+   "name": "Office of Dietary Supplements",
+   "ror": "https://ror.org/01wtjyf13",
+   "ror_name": "Office of Dietary Supplements",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "City University of New York"
+   "name": "City University of New York",
+   "ror": "https://ror.org/00453a208",
+   "ror_name": "City University of New York",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -179,7 +187,11 @@
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch"
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -187,7 +199,11 @@
   },
   {
    "role": "funder",
-   "name": "National Center for Complementary and Integrative Health"
+   "name": "National Center for Complementary and Integrative Health",
+   "ror": "https://ror.org/00190t495",
+   "ror_name": "National Center for Complementary and Integrative Health",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

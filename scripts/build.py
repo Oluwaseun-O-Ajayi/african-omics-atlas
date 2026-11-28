@@ -454,9 +454,10 @@ def main() -> int:
     facs = [f for f in fac_mod.load_all() if f.get("status") != "withdrawn"]
     for f in facs:
         f["studies"] = sorted(set(f.get("studies") or []) | set(fac_mod.link_studies(f, records)))
+    seeded = fac_mod.from_studies(site_records, facs)
     with open(SITE_DATA / "facilities.json", "w", encoding="utf-8") as fh:
         json.dump({"generated": dt.date.today().isoformat(), "services": fac_mod.SERVICES, "groups": fac_mod.GROUPS, "terms": fac_mod.TERMS,
-                   "facilities": facs}, fh, ensure_ascii=False)
+                   "facilities": facs + seeded}, fh, ensure_ascii=False)
     write_doc_pages(lib.ROOT / "site" / "docs", config.get("name", "African Omics Atlas"), (config.get("repository_url") or "").rstrip("/"))
 
     write_api(site_records, summary["generated"])

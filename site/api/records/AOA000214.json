@@ -182,19 +182,35 @@
   },
   {
    "role": "funder",
-   "name": "World Health Organization"
+   "name": "World Health Organization",
+   "ror": "https://ror.org/01f80g185",
+   "ror_name": "World Health Organization",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Materials and Energy Research Center"
+   "name": "Materials and Energy Research Center",
+   "ror": "https://ror.org/02p3y5t84",
+   "ror_name": "Materials and Energy Research Center",
+   "ror_country": "IR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Institut Pasteur de Tunis"
+   "name": "Institut Pasteur de Tunis",
+   "ror": "https://ror.org/04pwyer06",
+   "ror_name": "Institut Pasteur de Tunis",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -206,7 +222,11 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases"
+   "name": "National Institute of Allergy and Infectious Diseases",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

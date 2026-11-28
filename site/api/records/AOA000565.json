@@ -106,15 +106,27 @@
   },
   {
    "role": "funder",
-   "name": "European Commission"
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Natural Environment Research Council"
+   "name": "Natural Environment Research Council",
+   "ror": "https://ror.org/02b5d8509",
+   "ror_name": "Natural Environment Research Council",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Research England"
+   "name": "Research England",
+   "ror": "https://ror.org/02wxr8x18",
+   "ror_name": "Research England",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

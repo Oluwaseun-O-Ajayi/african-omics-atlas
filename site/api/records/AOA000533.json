@@ -219,7 +219,11 @@
   },
   {
    "role": "funder",
-   "name": "Fonds National de la Recherche Luxembourg"
+   "name": "Fonds National de la Recherche Luxembourg",
+   "ror": "https://ror.org/039z13y21",
+   "ror_name": "National Research Fund Luxembourg",
+   "ror_country": "LU",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
