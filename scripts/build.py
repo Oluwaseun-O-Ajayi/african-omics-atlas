@@ -397,7 +397,8 @@ def main() -> int:
                           "auto_indexed": sum(1 for r in all_records if "auto-indexed" in (r.get("tags") or [])),
                           "verified": sum(1 for r in records if r["status"] == "verified"),
                           "indexed": sum(1 for r in records if r["status"] == "indexed"),
-                          "countries": len({c for row in rows for c in row["atlas_countries"].split(";") if c})},
+                          "countries": len({c for row in rows for c in row["atlas_countries"].split(";") if c}),
+                          "countries_searched": len(lib.african_iso3())},
                "groups": {},
                "organisations": {grp: [{"ror": k[0], "name": k[1], "country": k[2], "studies": len(v)}
                                        for k, v in sorted(d.items(), key=lambda kv: (-len(kv[1]), kv[0][1]))[:100]]

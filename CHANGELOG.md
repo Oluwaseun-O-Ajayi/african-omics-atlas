@@ -7,6 +7,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 - **Funding definitions:** an article stating that the work received no external funding is shown as "No external funding (stated in article)", counted in the report and left out of the funding share. Funders of auto-indexed records are filled from publisher funding metadata (evidence `structured_metadata`), with funder countries only when every funder's country is known. Exports gain `funders` and `funding_evidence` columns.
 - **Retractions:** indexed and verified records are checked weekly against the OpenAlex retraction flag; retracted articles keep their identifier, are tagged and leave all counts; records by the same authors with overlapping titles are listed for a curator.
 - **Automatic indexing:** studies whose only platform is infrared or Raman spectroscopy go to a curator, because spectra do not name analytes and omics scale has to be judged from the methods.
+- **Scope shown:** the homepage and report give the number of African countries and territories represented out of the 55 searched, and say that every publication year is searched.
+- **Facilities directory:** the country and platform filters list every African country and every platform, as the catalog filters do, whether or not a facility is registered yet.
 - **Faster homepage:** the homepage loads a slim copy of each record; the remaining words for search load on first search. Full records are unchanged in study pages, the API and downloads.
 - **Feeds** are titled "newly added studies", since they list studies by the date they entered the Atlas.
 

@@ -31,8 +31,10 @@ T = {
         "meta": "What the {name} shows about who leads, measures, holds and funds omics research involving Africa. Generated {gen}.",
         "generated": "Generated {gen} from the current records. The figures update as the Atlas grows; cite the release you used.",
         "empty": "The report appears once the Atlas holds studies.",
-        "intro": ("The Atlas holds <strong>{n}</strong> omics studies involving <strong>{nc}</strong> African countries, published {y0} to {y1}. "
-                  "{nv} are verified against the full text by curators; the rest are indexed from bibliographic metadata. Most common: {top}."),
+        "span2": "from {y0} to {y1}", "span1": "in {y0}",
+        "intro": ("The Atlas holds <strong>{n}</strong> omics studies involving <strong>{nc}</strong> of the {nall} African countries and territories it searches. "
+                  "Searches cover every publication year; the studies found so far were published {span}. "
+                  "{nv} are verified against the full text by curators; the rest are indexed from bibliographic metadata. Most common omics types: {top}."),
         "dims": {"leadership": ("Leadership", "were led by African institutions (first and last authors)"),
                  "measurement": ("Measurement", "were measured entirely in Africa"),
                  "data_custody": ("Data custody", "had their data held entirely by African-operated repositories"),
@@ -72,8 +74,10 @@ T = {
         "meta": "Ce que montre l'{name} sur qui dirige, mesure, conserve et finance la recherche omique impliquant l'Afrique. Produit le {gen}.",
         "generated": "Produit le {gen} à partir des fiches actuelles. Les chiffres évoluent avec l'Atlas ; citez la version utilisée.",
         "empty": "Le rapport apparaîtra lorsque l'Atlas contiendra des études.",
-        "intro": ("L'Atlas compte <strong>{n}</strong> études omiques impliquant <strong>{nc}</strong> pays africains, publiées de {y0} à {y1}. "
-                  "{nv} sont vérifiées sur le texte intégral par des curateurs ; les autres sont indexées à partir de métadonnées bibliographiques. Les plus fréquentes : {top}."),
+        "span2": "de {y0} à {y1}", "span1": "en {y0}",
+        "intro": ("L'Atlas compte <strong>{n}</strong> études omiques impliquant <strong>{nc}</strong> des {nall} pays et territoires africains qu'il couvre. "
+                  "La recherche porte sur toutes les années de publication ; les études trouvées à ce jour ont été publiées {span}. "
+                  "{nv} sont vérifiées sur le texte intégral par des curateurs ; les autres sont indexées à partir de métadonnées bibliographiques. Types omiques les plus fréquents : {top}."),
         "dims": {"leadership": ("Direction", "ont été dirigées par des institutions africaines (premier et dernier auteurs)"),
                  "measurement": ("Mesure", "ont été mesurées entièrement en Afrique"),
                  "data_custody": ("Garde des données", "ont leurs données conservées entièrement par des entrepôts gérés en Afrique"),
@@ -229,7 +233,7 @@ def build_report(records: list[dict], summary: dict, config: dict, countries: di
         n_countries = len({c for r in recs for c in r.get("atlas_countries") or []})
         by_omics = Counter(o for r in recs for o in r.get("omics_types") or [])
         top_omics = ", ".join(f"{k} ({N(v)})" for k, v in by_omics.most_common(4))
-        parts.append("<p>" + L["intro"].format(n=N(n), nc=N(n_countries), y0=min(years), y1=max(years), nv=N(n_ver), top=e(top_omics)) + "</p>")
+        parts.append("<p>" + L["intro"].format(n=N(n), nc=N(n_countries), nall=N(len(africa)), span=L["span1" if min(years) == max(years) else "span2"].format(y0=min(years), y1=max(years)), nv=N(n_ver), top=e(top_omics)) + "</p>")
         find = []
         for dim in DIM_KEYS:
             title, phrase = L["dims"][dim]
