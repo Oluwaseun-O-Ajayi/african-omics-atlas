@@ -77,7 +77,12 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "Junta de Andalucía",
+   "Erasmus+"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -117,8 +122,8 @@
   }
  ],
  "completeness": {
-  "percent": 19,
-  "filled": 4,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
@@ -126,7 +131,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Ion polarity",
@@ -175,13 +179,21 @@
    "ror_name": "Universidad de Granada",
    "ror_country": "ES",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Junta de Andalucía"
+  },
+  {
+   "role": "funder",
+   "name": "Erasmus+"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

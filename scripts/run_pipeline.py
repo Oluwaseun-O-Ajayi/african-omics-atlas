@@ -189,6 +189,34 @@ def cmd_ror(a) -> int:
     return 0
 
 
+def cmd_retractions(a) -> int:
+    from pipeline import retractions
+    from pipeline.http import BudgetExhausted
+    try:
+        res = retractions.check(Client(max_age_days=7))
+    except BudgetExhausted as exc:
+        log(str(exc))
+        return 0
+    found = res["retracted"]
+    log(f"Retractions: checked {res['checked']} articles; newly flagged {len(found)}{': ' + ', '.join(found) if found else ''}.")
+    for rid, ids in res.get("review", {}).items():
+        log(f"  For a curator: {', '.join(ids)} share an author and title words with retracted {rid}; check whether they report the same work.")
+    return 0
+
+
+def cmd_funders(a) -> int:
+    from pipeline import funders
+    from pipeline.http import BudgetExhausted
+    try:
+        res = funders.fill(Client(max_age_days=30))
+    except BudgetExhausted as exc:
+        log(str(exc))
+        return 0
+    log(f"Funders: checked {res['checked']} articles; filled {len(res['filled'])} with funders and countries, "
+        f"{len(res['names_only'])} with funder names only (a funder country is missing).")
+    return 0
+
+
 def cmd_link(a) -> int:
     from pipeline import link_datasets as LD
     from pipeline.http import BudgetExhausted
@@ -277,6 +305,10 @@ def main(argv=None) -> int:
     p = sub.add_parser("link", help="tie harvested datasets to the articles that cite them")
     p.add_argument("--max", type=int, default=2000, help="most datasets to check in this run")
     p.set_defaults(fn=cmd_link)
+    p = sub.add_parser("retractions", help="flag records whose article has been retracted (OpenAlex)")
+    p.set_defaults(fn=cmd_retractions)
+    p = sub.add_parser("funders", help="fill funders of unreviewed records from publisher funding metadata (OpenAlex)")
+    p.set_defaults(fn=cmd_funders)
     p = sub.add_parser("ror", help="link institution, facility and funder names to ROR identifiers")
     p.add_argument("--max", type=int, default=500, help="most lookups in this run")
     p.set_defaults(fn=cmd_ror)

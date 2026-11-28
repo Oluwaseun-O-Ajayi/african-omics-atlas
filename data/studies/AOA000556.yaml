@@ -54,8 +54,15 @@ data:
   evidence: inferred
   note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - CRI
+  - NGA
+  funders:
+  - Ahmadu Bello University
+  - Universidad de Costa Rica
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
@@ -63,6 +70,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed
 assays:

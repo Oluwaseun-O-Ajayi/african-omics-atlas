@@ -68,7 +68,13 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "Danmarks Tekniske Universitet",
+   "Wageningen University and Research",
+   "FP7 Food, Agriculture and Fisheries, Biotechnology"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -83,8 +89,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -92,7 +98,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -109,13 +114,25 @@
   {
    "role": "corresponding_author",
    "name": "Technical University of Denmark"
+  },
+  {
+   "role": "funder",
+   "name": "Danmarks Tekniske Universitet"
+  },
+  {
+   "role": "funder",
+   "name": "Wageningen University and Research"
+  },
+  {
+   "role": "funder",
+   "name": "FP7 Food, Agriculture and Fisheries, Biotechnology"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

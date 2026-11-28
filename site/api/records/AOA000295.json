@@ -73,7 +73,12 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "European Commission",
+   "Academy of Scientific Research and Technology"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -100,8 +105,8 @@
   }
  ],
  "completeness": {
-  "percent": 5,
-  "filled": 1,
+  "percent": 10,
+  "filled": 2,
   "total": 21,
   "missing": [
    "Countries where samples were collected",
@@ -110,7 +115,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -163,13 +167,21 @@
    "ror_name": "Center of Plant Systems Biology and Biotechnology",
    "ror_country": "BG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission"
+  },
+  {
+   "role": "funder",
+   "name": "Academy of Scientific Research and Technology"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

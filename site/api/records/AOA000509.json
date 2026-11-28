@@ -61,8 +61,14 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "SAU"
+  ],
+  "funders": [
+   "King Khalid University"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -99,15 +105,14 @@
   }
  ],
  "completeness": {
-  "percent": 31,
-  "filled": 5,
+  "percent": 38,
+  "filled": 6,
   "total": 16,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Library or assay type",
    "Assay 1: Reference genome, database or annotation",
@@ -135,13 +140,17 @@
   {
    "role": "senior_author",
    "name": "Department of Microbiology and Immunology"
+  },
+  {
+   "role": "funder",
+   "name": "King Khalid University"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

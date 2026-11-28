@@ -67,8 +67,24 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "DEU",
+   "GBR",
+   "KEN",
+   "ZAF"
+  ],
+  "funders": [
+   "Wellcome Trust",
+   "Government of the United Kingdom",
+   "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "Universitätsklinikum Jena",
+   "New Partnership for Africa's Development",
+   "African Academy of Sciences",
+   "Center for Sepsis Control and Care",
+   "Alliance for Accelerating Excellence in Science in Africa"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -153,8 +169,8 @@
   }
  ],
  "completeness": {
-  "percent": 29,
-  "filled": 10,
+  "percent": 32,
+  "filled": 11,
   "total": 34,
   "missing": [
    "Study design",
@@ -162,7 +178,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
@@ -225,13 +240,45 @@
    "ror_name": "University of Ghana",
    "ror_country": "GH",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Wellcome Trust"
+  },
+  {
+   "role": "funder",
+   "name": "Government of the United Kingdom"
+  },
+  {
+   "role": "funder",
+   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt"
+  },
+  {
+   "role": "funder",
+   "name": "Universitätsklinikum Jena"
+  },
+  {
+   "role": "funder",
+   "name": "New Partnership for Africa's Development"
+  },
+  {
+   "role": "funder",
+   "name": "African Academy of Sciences"
+  },
+  {
+   "role": "funder",
+   "name": "Center for Sepsis Control and Care"
+  },
+  {
+   "role": "funder",
+   "name": "Alliance for Accelerating Excellence in Science in Africa"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

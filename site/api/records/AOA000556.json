@@ -73,8 +73,16 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "CRI",
+   "NGA"
+  ],
+  "funders": [
+   "Ahmadu Bello University",
+   "Universidad de Costa Rica"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -130,15 +138,14 @@
   }
  ],
  "completeness": {
-  "percent": 32,
-  "filled": 7,
+  "percent": 36,
+  "filled": 8,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -182,13 +189,21 @@
   {
    "role": "corresponding_author",
    "name": "Ahmadu Bello University"
+  },
+  {
+   "role": "funder",
+   "name": "Ahmadu Bello University"
+  },
+  {
+   "role": "funder",
+   "name": "Universidad de Costa Rica"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

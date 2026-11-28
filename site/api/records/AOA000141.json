@@ -67,7 +67,17 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "Ministerio de Ciencia, Innovación y Universidades",
+   "European Commission",
+   "Universitat de València",
+   "Ministerio de Ciencia e Innovación",
+   "Horizon 2020 Framework Programme",
+   "Agencia Estatal de Investigación",
+   "Ministerio de Universidades"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -94,8 +104,8 @@
   }
  ],
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 14,
+  "filled": 3,
   "total": 21,
   "missing": [
    "Study design",
@@ -103,7 +113,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -148,13 +157,41 @@
    "ror_name": "Universidad de Sevilla",
    "ror_country": "ES",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Ministerio de Ciencia, Innovación y Universidades"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission"
+  },
+  {
+   "role": "funder",
+   "name": "Universitat de València"
+  },
+  {
+   "role": "funder",
+   "name": "Ministerio de Ciencia e Innovación"
+  },
+  {
+   "role": "funder",
+   "name": "Horizon 2020 Framework Programme"
+  },
+  {
+   "role": "funder",
+   "name": "Agencia Estatal de Investigación"
+  },
+  {
+   "role": "funder",
+   "name": "Ministerio de Universidades"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

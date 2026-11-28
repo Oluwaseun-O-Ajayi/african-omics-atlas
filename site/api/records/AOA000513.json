@@ -81,8 +81,17 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR",
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "South African Medical Research Council",
+   "Medical Research Council"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -139,15 +148,14 @@
   }
  ],
  "completeness": {
-  "percent": 36,
-  "filled": 8,
+  "percent": 41,
+  "filled": 9,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Ion source",
@@ -212,13 +220,29 @@
    "ror_name": "University of Cape Town",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

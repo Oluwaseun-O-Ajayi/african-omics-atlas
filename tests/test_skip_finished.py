@@ -1,9 +1,13 @@
 """A resumed harvest must skip finished searches before fetching anything."""
+import sys
+from pathlib import Path
 
-from pipeline import sources as S
-from pipeline import terms as T
-from pipeline import link_datasets as L
-from pipeline.http import HttpError
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+from pipeline import sources as S  # noqa: E402
+from pipeline import terms as T  # noqa: E402
+from pipeline import link_datasets as L  # noqa: E402
+from pipeline.http import HttpError  # noqa: E402
 
 
 class CountingClient:

@@ -1,8 +1,10 @@
 record_id,assay,omics_type,platform,instrument_vendor,instrument_model,instrument_cv,separation,ionization,polarity,mass_analyzer,ion_mobility,acquisition,quantification,n_samples,software,evidence
+AOA000476,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000563,1,transcriptomics,sequencing,,,,,,,,,,,,,inferred
 AOA000564,1,transcriptomics,sequencing,,,,,,,,,,,,,inferred
 AOA000566,1,metagenomics,sequencing,,,,,,,,,,,,,inferred
 AOA000577,1,metabolomics,LC-MS,SCIEX,Q TRAP,MS:1000187,,,,,,,,,,inferred
+AOA000586,1,metabolomics,vibrational_spectroscopy,,,,,,,,,,,,,inferred
 AOA000001,1,metabolomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,nmr_reference,200,MetaboAnalyst;R;Python;Cytoscape,stated
 AOA000001,2,lipidomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,,200,,stated
 AOA000002,1,metabolomics,GC-MS,,,,gcxgc,,,tof,,,,80,,stated
@@ -484,7 +486,6 @@ AOA000472,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000473,1,metabolomics,GC-MS,,,,gcxgc,,,,,,,,,inferred
 AOA000474,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000475,1,metabolomics,NMR,,,,,,,,,,,,,inferred
-AOA000476,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000477,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000478,1,metabolomics,LC-MS,,,,,,,,,,,,GNPS,inferred
 AOA000479,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred

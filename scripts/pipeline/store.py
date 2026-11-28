@@ -77,7 +77,11 @@ class Store:
     def __init__(self, path: Path = DB_PATH):
         path.parent.mkdir(parents=True, exist_ok=True)
         self.path = path
-        self.db = sqlite3.connect(path)
+        # Several pipeline steps may run at once (harvest, link, enrich). Wait up to five minutes for another
+        # writer to finish instead of failing, and use write-ahead logging so readers never block writers.
+        self.db = sqlite3.connect(path, timeout=300)
+        self.db.execute("PRAGMA journal_mode=WAL")
+        self.db.execute("PRAGMA busy_timeout=300000")
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
 

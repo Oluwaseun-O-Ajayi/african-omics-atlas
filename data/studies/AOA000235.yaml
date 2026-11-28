@@ -49,8 +49,33 @@ data:
   status: not_reviewed
   evidence: not_reviewed
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - AUS
+  - CAN
+  - CHE
+  - DEU
+  - GBR
+  - JPN
+  - NLD
+  - NOR
+  - RUS
+  - ZAF
+  funders:
+  - Philipps-Universität Marburg
+  - University of Alberta
+  - Imperial College London
+  - Monash University
+  - Universiteit Maastricht
+  - University of Cape Town
+  - Chiba University
+  - Medela
+  - I.M. Sechenov First Moscow State Medical University
+  - Worldwide Universities Network
+  - Canadian Institutes of Health Research
+  - Norwegian Institute of Public Health
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
@@ -58,6 +83,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed
 assays:

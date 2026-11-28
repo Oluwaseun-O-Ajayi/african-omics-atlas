@@ -62,7 +62,13 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "European Commission",
+   "Natural Environment Research Council",
+   "Research England"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -77,15 +83,14 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
+  "percent": 38,
+  "filled": 3,
   "total": 8,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -98,13 +103,25 @@
   {
    "role": "senior_author",
    "name": "AstrobiologyOU"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission"
+  },
+  {
+   "role": "funder",
+   "name": "Natural Environment Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "Research England"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

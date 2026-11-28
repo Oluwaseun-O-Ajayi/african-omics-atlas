@@ -70,7 +70,17 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "Deutsches Zentrum für Infektionsforschung",
+   "European Commission",
+   "Leids Universitair Medisch Centrum",
+   "Bontius Stichting",
+   "Horizon 2020 Framework Programme",
+   "Seventh Framework Programme",
+   "FP7 Research Potential of Convergence Regions"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -156,8 +166,8 @@
   }
  ],
  "completeness": {
-  "percent": 38,
-  "filled": 12,
+  "percent": 41,
+  "filled": 13,
   "total": 32,
   "missing": [
    "Study design",
@@ -165,7 +175,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
@@ -231,13 +240,41 @@
    "ror_name": "Leiden University Medical Center",
    "ror_country": "NL",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Deutsches Zentrum für Infektionsforschung"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission"
+  },
+  {
+   "role": "funder",
+   "name": "Leids Universitair Medisch Centrum"
+  },
+  {
+   "role": "funder",
+   "name": "Bontius Stichting"
+  },
+  {
+   "role": "funder",
+   "name": "Horizon 2020 Framework Programme"
+  },
+  {
+   "role": "funder",
+   "name": "Seventh Framework Programme"
+  },
+  {
+   "role": "funder",
+   "name": "FP7 Research Potential of Convergence Regions"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

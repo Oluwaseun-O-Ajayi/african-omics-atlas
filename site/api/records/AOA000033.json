@@ -67,8 +67,16 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "PAK",
+   "USA"
+  ],
+  "funders": [
+   "University of Karachi",
+   "Directorate for Biological Sciences"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -105,8 +113,8 @@
   }
  ],
  "completeness": {
-  "percent": 6,
-  "filled": 2,
+  "percent": 9,
+  "filled": 3,
   "total": 34,
   "missing": [
    "Study design",
@@ -114,7 +122,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -161,13 +168,21 @@
   {
    "role": "corresponding_author",
    "name": "Université de Yaoundé I"
+  },
+  {
+   "role": "funder",
+   "name": "University of Karachi"
+  },
+  {
+   "role": "funder",
+   "name": "Directorate for Biological Sciences"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

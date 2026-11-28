@@ -67,8 +67,20 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR",
+   "USA"
+  ],
+  "funders": [
+   "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research",
+   "Imperial College London",
+   "Imperial College Healthcare NHS Trust",
+   "National Institutes of Health",
+   "Medical Research Council",
+   "Economic and Social Research Council"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -95,8 +107,8 @@
   }
  ],
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 16,
+  "filled": 3,
   "total": 19,
   "missing": [
    "Study design",
@@ -104,7 +116,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -147,13 +158,41 @@
    "ror_name": "Imperial College London",
    "ror_country": "GB",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research"
+  },
+  {
+   "role": "funder",
+   "name": "Imperial College London",
+   "ror": "https://ror.org/041kmwe10",
+   "ror_name": "Imperial College London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Imperial College Healthcare NHS Trust"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "Economic and Social Research Council"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

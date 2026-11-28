@@ -54,8 +54,31 @@ data:
   status: not_reviewed
   evidence: not_reviewed
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - AUS
+  - CAN
+  - DEU
+  - GBR
+  - USA
+  - ZAF
+  funders:
+  - U.S. Department of Health and Human Services
+  - University of Pittsburgh
+  - University of Alberta
+  - Imperial College London
+  - Bundesministerium für Forschung, Technologie und Raumfahrt
+  - University of the Western Cape
+  - Universiteit Stellenbosch
+  - Technische Universität München
+  - University of South Africa
+  - National Institutes of Health
+  - Directorate for Biological Sciences
+  - Faculty of Medicine and Health, University of Sydney
+  - National Cancer Institute
+  - Division of Cancer Epidemiology and Genetics
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
@@ -63,5 +86,6 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed

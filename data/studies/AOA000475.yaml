@@ -51,8 +51,19 @@ data:
   status: not_reviewed
   evidence: not_reviewed
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - GBR
+  - USA
+  funders:
+  - NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research
+  - Imperial College London
+  - Imperial College Healthcare NHS Trust
+  - National Institutes of Health
+  - Medical Research Council
+  - Economic and Social Research Council
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
@@ -60,6 +71,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed
 assays:

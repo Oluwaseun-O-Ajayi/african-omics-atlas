@@ -64,8 +64,18 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY",
+   "USA"
+  ],
+  "funders": [
+   "Ain Shams University",
+   "Cairo University",
+   "Faculty of Science, Cairo University",
+   "National Cancer Institute"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -80,8 +90,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -89,7 +99,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -118,13 +127,37 @@
    "ror_name": "Desert Research Center",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Ain Shams University",
+   "ror": "https://ror.org/00cb9w016",
+   "ror_name": "Ain Shams University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Faculty of Science, Cairo University"
+  },
+  {
+   "role": "funder",
+   "name": "National Cancer Institute"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

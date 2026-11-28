@@ -65,8 +65,18 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "BLR",
+   "USA",
+   "ZMB"
+  ],
+  "funders": [
+   "Ministry of Education of the Republic of Belarus",
+   "Copperbelt University",
+   "Air University"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -108,8 +118,8 @@
   }
  ],
  "completeness": {
-  "percent": 19,
-  "filled": 4,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
@@ -117,7 +127,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -168,13 +177,29 @@
    "ror_name": "University of the Witwatersrand",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Ministry of Education of the Republic of Belarus"
+  },
+  {
+   "role": "funder",
+   "name": "Copperbelt University",
+   "ror": "https://ror.org/03fgtjr33",
+   "ror_name": "Copperbelt University",
+   "ror_country": "ZM",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Air University"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

@@ -66,8 +66,21 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "USA",
+   "ZAF"
+  ],
+  "funders": [
+   "Office of Dietary Supplements",
+   "City University of New York",
+   "Ohio State University",
+   "National Research Foundation",
+   "Universiteit Stellenbosch",
+   "National Institutes of Health",
+   "National Center for Complementary and Integrative Health"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -94,8 +107,8 @@
   }
  ],
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 14,
+  "filled": 3,
   "total": 21,
   "missing": [
    "Study design",
@@ -103,7 +116,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -148,13 +160,41 @@
    "ror_name": "Rutgers, The State University of New Jersey",
    "ror_country": "US",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Office of Dietary Supplements"
+  },
+  {
+   "role": "funder",
+   "name": "City University of New York"
+  },
+  {
+   "role": "funder",
+   "name": "Ohio State University"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Universiteit Stellenbosch"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "National Center for Complementary and Integrative Health"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

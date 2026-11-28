@@ -54,8 +54,14 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -82,8 +88,8 @@
   }
  ],
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 16,
+  "filled": 3,
   "total": 19,
   "missing": [
    "Study design",
@@ -91,7 +97,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -118,13 +123,17 @@
   {
    "role": "senior_author",
    "name": "Department of Biological Sciences"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "african",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

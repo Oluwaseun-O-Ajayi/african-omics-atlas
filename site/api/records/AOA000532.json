@@ -74,8 +74,17 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "POL",
+   "ZAF"
+  ],
+  "funders": [
+   "Council for Scientific and Industrial Research, South Africa",
+   "University of Pretoria",
+   "Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -184,15 +193,14 @@
   }
  ],
  "completeness": {
-  "percent": 47,
-  "filled": 17,
+  "percent": 50,
+  "filled": 18,
   "total": 36,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Separation before detection",
    "Assay 1: Ion source",
@@ -260,13 +268,29 @@
    "ror_name": "University of Nigeria",
    "ror_country": "NG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Council for Scientific and Industrial Research, South Africa"
+  },
+  {
+   "role": "funder",
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

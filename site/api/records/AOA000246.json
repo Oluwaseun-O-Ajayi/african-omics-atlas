@@ -63,8 +63,16 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "Universiteit Stellenbosch",
+   "University of Cape Town"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -91,8 +99,8 @@
   }
  ],
  "completeness": {
-  "percent": 5,
-  "filled": 1,
+  "percent": 10,
+  "filled": 2,
   "total": 21,
   "missing": [
    "Countries where samples were collected",
@@ -101,7 +109,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -146,13 +153,29 @@
    "ror_name": "University of Cape Town",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Universiteit Stellenbosch"
+  },
+  {
+   "role": "funder",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "african",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

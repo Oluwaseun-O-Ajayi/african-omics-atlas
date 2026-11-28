@@ -74,8 +74,16 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "LUX",
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "Fonds National de la Recherche Luxembourg"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -129,8 +137,8 @@
   }
  ],
  "completeness": {
-  "percent": 32,
-  "filled": 7,
+  "percent": 36,
+  "filled": 8,
   "total": 22,
   "missing": [
    "Study design",
@@ -138,7 +146,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
@@ -205,13 +212,21 @@
    "ror_name": "South African Medical Research Council",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Fonds National de la Recherche Luxembourg"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

@@ -67,8 +67,15 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "Universiteit van die Vrystaat"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -116,8 +123,8 @@
   }
  ],
  "completeness": {
-  "percent": 29,
-  "filled": 6,
+  "percent": 33,
+  "filled": 7,
   "total": 21,
   "missing": [
    "Study design",
@@ -125,7 +132,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
@@ -181,13 +187,21 @@
    "ror_name": "University of the Free State",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Universiteit van die Vrystaat"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "african",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

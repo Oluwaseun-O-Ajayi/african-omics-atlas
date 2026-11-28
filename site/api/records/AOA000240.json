@@ -66,8 +66,16 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "JPN"
+  ],
+  "funders": [
+   "Ministry of Education, Culture, Sports, Science and Technology",
+   "Japan Society for the Promotion of Science",
+   "Japan Science and Technology Agency"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -101,8 +109,8 @@
   }
  ],
  "completeness": {
-  "percent": 13,
-  "filled": 3,
+  "percent": 17,
+  "filled": 4,
   "total": 23,
   "missing": [
    "Study design",
@@ -110,7 +118,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -159,13 +166,25 @@
    "ror_name": "Hokkaido University",
    "ror_country": "JP",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Ministry of Education, Culture, Sports, Science and Technology"
+  },
+  {
+   "role": "funder",
+   "name": "Japan Society for the Promotion of Science"
+  },
+  {
+   "role": "funder",
+   "name": "Japan Science and Technology Agency"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

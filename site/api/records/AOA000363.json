@@ -67,7 +67,25 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "Wellcome Trust",
+   "Francis Crick Institute",
+   "UK Research and Innovation",
+   "Cancer Research UK",
+   "National Institute for Health and Care Research",
+   "University of Southampton",
+   "Imperial College London",
+   "European Commission",
+   "British Infection Association",
+   "Foreign, Commonwealth and Development Office",
+   "National Institutes of Health",
+   "Medical Research Council",
+   "Innovate UK",
+   "Fogarty International Center",
+   "European and Developing Countries Clinical Trials Partnership"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -94,8 +112,8 @@
   }
  ],
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 17,
+  "filled": 3,
   "total": 18,
   "missing": [
    "Study design",
@@ -103,7 +121,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Number of targets measured",
@@ -145,13 +162,81 @@
    "ror_name": "NIHR Southampton Biomedical Research Centre",
    "ror_country": "GB",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Wellcome Trust"
+  },
+  {
+   "role": "funder",
+   "name": "Francis Crick Institute"
+  },
+  {
+   "role": "funder",
+   "name": "UK Research and Innovation"
+  },
+  {
+   "role": "funder",
+   "name": "Cancer Research UK"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute for Health and Care Research"
+  },
+  {
+   "role": "funder",
+   "name": "University of Southampton",
+   "ror": "https://ror.org/01ryk1543",
+   "ror_name": "University of Southampton",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Imperial College London",
+   "ror": "https://ror.org/041kmwe10",
+   "ror_name": "Imperial College London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission"
+  },
+  {
+   "role": "funder",
+   "name": "British Infection Association"
+  },
+  {
+   "role": "funder",
+   "name": "Foreign, Commonwealth and Development Office"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "Medical Research Council"
+  },
+  {
+   "role": "funder",
+   "name": "Innovate UK"
+  },
+  {
+   "role": "funder",
+   "name": "Fogarty International Center"
+  },
+  {
+   "role": "funder",
+   "name": "European and Developing Countries Clinical Trials Partnership"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

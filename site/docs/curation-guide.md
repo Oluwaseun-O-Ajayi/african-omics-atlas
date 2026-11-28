@@ -91,7 +91,9 @@ This is the country where the omics instrument that produced the data is located
 
 ### Funding
 
-Record the countries of every funder named in the funding statement or acknowledgements. International organizations are recorded under the country of their headquarters, and the organization is named in `funders`. A study with no funding statement after full-text review is `not_stated`. A statement that the work received no funding is recorded as `countries: []`, evidence `stated`, note "no external funding"; it counts as African-funded only if the article says the work was supported by an African institution's own resources.
+Record the countries of every funder named in the funding statement or acknowledgements. International organizations are recorded under the country of their headquarters, and the organization is named in `funders`. A study with no funding statement after full-text review is `not_stated`. A statement that the work received no funding is recorded as `countries: []`, evidence `stated`, note "no external funding"; it counts as African-funded only if the article says the work was supported by an African institution's own resources. Otherwise it is shown as "No external funding (stated in article)", counted in the report, and left out of the funding share.
+
+Funding of auto-indexed records is first filled from the publisher's funding metadata (Crossref, via OpenAlex; `run_pipeline.py funders`), with evidence `structured_metadata`. Funder countries are filled only when every listed funder has a known country; otherwise the funders are named without countries and the indicator reads "not stated". Metadata that names no funder leaves the record `not_reviewed`, because publishers often deposit no funding data. A curator who checks the article's funding statement replaces this with evidence `stated`, adding any funder the metadata missed.
 
 ### Organisations (ROR)
 
@@ -140,7 +142,7 @@ The OSI measures where control sits. It does not measure scientific quality, and
 
 ## 5. Corrections and disputes
 
-Authors may ask for any field in a record about their work to be amended, from the record page by email or by opening an issue, with evidence (for example, a methods statement or facility invoice). Corrections are applied within 30 days and noted in `provenance.note`. Removal of a record is possible only if the article itself is retracted; retracted articles are excluded from indicators and kept with a `retracted` tag for transparency.
+Authors may ask for any field in a record about their work to be amended, from the record page by email or by opening an issue, with evidence (for example, a methods statement or facility invoice). Corrections are applied within 30 days and noted in `provenance.note`. Removal of a record is possible only if the article itself is retracted; retracted articles are excluded from indicators and kept with a `retracted` tag for transparency. Every indexed and verified record is checked against the OpenAlex retraction flag each week (`run_pipeline.py retractions`). When an article is retracted, other records with the same first or last author and overlapping titles are listed for a curator. If one reports the same participants or results, its `provenance.note` names the retracted record; it stays in the Atlas unless it is itself retracted.
 
 ## 6. Two-curator rule
 

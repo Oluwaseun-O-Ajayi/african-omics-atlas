@@ -177,7 +177,8 @@ def funding(record: dict, africa: set[str]) -> str:
     if f["evidence"] == "not_stated":
         return "unknown"
     if not f.get("countries"):
-        return "unknown"
+        # The article states the work had no external funding: reported as such, left out of the funding share.
+        return "none" if f["evidence"] == "stated" else "unknown"
     return _share_category(f["countries"], africa, "african", "mixed", "external")
 
 
@@ -185,7 +186,7 @@ DIMENSIONS = {
     "leadership": {"positive": "african_led", "partial": "co_led", "excluded": {"unknown"}},
     "measurement": {"positive": "in_africa", "partial": "partly", "excluded": {"unknown", "not_reviewed", "not_applicable"}},
     "data_custody": {"positive": "in_africa", "partial": "partly", "excluded": {"unknown", "not_reviewed"}},
-    "funding": {"positive": "african", "partial": "mixed", "excluded": {"unknown", "not_reviewed"}},
+    "funding": {"positive": "african", "partial": "mixed", "excluded": {"unknown", "not_reviewed", "none"}},
 }
 
 

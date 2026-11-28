@@ -138,6 +138,7 @@ h2 { font-size: 24px; margin: 0 0 6px; letter-spacing: -0.01em; }
   font: inherit; color: inherit; width: 100%;
 }
 .record:hover { border-color: var(--axis); }
+a.record, a.record:hover { text-decoration: none; }
 .record .title { font-weight: 600; font-size: 15px; }
 .record .meta { color: var(--ink-2); font-size: 13px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }

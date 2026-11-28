@@ -65,8 +65,16 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "BRA",
+   "EGY"
+  ],
+  "funders": [
+   "National Institute of Oceanography and Fisheries",
+   "Universidade de São Paulo"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -98,8 +106,8 @@
   }
  ],
  "completeness": {
-  "percent": 16,
-  "filled": 3,
+  "percent": 21,
+  "filled": 4,
   "total": 19,
   "missing": [
    "Study design",
@@ -107,7 +115,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -154,13 +161,25 @@
    "ror_name": "National Research Centre",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute of Oceanography and Fisheries",
+   "ror": "https://ror.org/052cjbe24",
+   "ror_name": "National Institute of Oceanography and Fisheries",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Universidade de São Paulo"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

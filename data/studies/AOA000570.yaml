@@ -54,7 +54,20 @@ data:
   evidence: not_reviewed
 funding:
   countries: []
-  evidence: not_reviewed
+  funders:
+  - U.S. Department of Health and Human Services
+  - American Cancer Society
+  - Wellcome Trust
+  - National Institute for Health and Care Research
+  - Imperial College London
+  - European Commission
+  - National Institutes of Health
+  - Medical Research Council
+  - National Cancer Institute
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator. At least one funder has no country on record,
+    so no funder countries are given.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
@@ -62,5 +75,6 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed

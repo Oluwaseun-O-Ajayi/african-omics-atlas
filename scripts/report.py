@@ -39,7 +39,7 @@ T = {
                  "funding": ("Funding", "were funded entirely from Africa")},
         "finding": "{pct} of studies {phrase}{extra} ({counts} assessed).", "extra": "; a further {pct} partly",
         "counts2": "{a} and {b} of {n}", "counts1": "{a} of {n}",
-        "abroad_h": "Samples sent abroad.",
+        "unfunded1": "One study states that the work received no external funding; it is left out of the funding share.", "unfunded": "{n} studies state that the work received no external funding; they are left out of the funding share.", "abroad_h": "Samples sent abroad.",
         "abroad": "Of {n} studies on samples collected in Africa with a stated measurement location, {k} ({pct}) were measured wholly or partly outside Africa",
         "most_often": ", most often in {top}", "ethics_h": "Ethics oversight.",
         "ethics": "Of {n} approved studies with a recorded sampling country, {pct} had approval from a committee in a country where samples were collected.",
@@ -80,7 +80,7 @@ T = {
                  "funding": ("Financement", "ont été financées entièrement depuis l'Afrique")},
         "finding": "{pct} des études {phrase}{extra} ({counts} évaluées).", "extra": " ; {pct} en partie",
         "counts2": "{a} et {b} sur {n}", "counts1": "{a} sur {n}",
-        "abroad_h": "Échantillons envoyés à l'étranger.",
+        "unfunded1": "Une étude déclare n'avoir reçu aucun financement externe ; elle n'est pas comptée dans la part du financement.", "unfunded": "{n} études déclarent n'avoir reçu aucun financement externe ; elles ne sont pas comptées dans la part du financement.", "abroad_h": "Échantillons envoyés à l'étranger.",
         "abroad": "Sur {n} études portant sur des échantillons prélevés en Afrique et dont le lieu de mesure est indiqué, {k} ({pct}) ont été mesurées entièrement ou en partie hors d'Afrique",
         "most_often": ", le plus souvent dans les pays suivants : {top}", "ethics_h": "Contrôle éthique.",
         "ethics": "Sur {n} études approuvées dont le pays de prélèvement est renseigné, {pct} ont été approuvées par un comité d'un pays où les échantillons ont été prélevés.",
@@ -238,6 +238,9 @@ def build_report(records: list[dict], summary: dict, config: dict, countries: di
                 extra = L["extra"].format(pct=P(part, assessed)) if part else ""
                 counts = (L["counts2"].format(a=N(pos), b=N(part), n=N(assessed)) if part else L["counts1"].format(a=N(pos), n=N(assessed)))
                 find.append(f"<li><strong>{e(title)}.</strong> " + L["finding"].format(pct=P(pos, assessed), phrase=phrase, extra=extra, counts=counts) + "</li>")
+        unfunded = sum(r["indicators"].get("funding") == "none" for r in recs)
+        if unfunded:
+            find.append("<li>" + (L["unfunded1"] if unfunded == 1 else L["unfunded"].format(n=N(unfunded))) + "</li>")
         abroad = [r for r in recs if any(c in africa for c in r["sample_origin"].get("countries", []))
                   and r["indicators"]["measurement"] in ("abroad", "partly")]
         sampled = [r for r in recs if any(c in africa for c in r["sample_origin"].get("countries", []))

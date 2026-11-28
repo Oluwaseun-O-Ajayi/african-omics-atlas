@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Using the Atlas as a research dataset · African Omics Atlas</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=93ba835197"><script src="../contact.js?v=0485ad97ca" defer></script></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#method">Method</a></li><li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../deposit.html">Deposit</a></li><li><a href="../get-involved.html">Get involved</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><h1>Using the Atlas as a research dataset</h1>
+<p>The Atlas is built so that its records can be analysed, not only browsed: for example, how the source of funding relates to who leads African omics studies, where samples are measured and where data are held, by country and over time. This page describes the files, the variables and the limits that any such analysis has to state.</p>
+<h2>Files</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Unit</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>atlas-studies.csv</code></td>
+<td>One row per study</td>
+<td>Website "Data" section and each release</td>
+</tr>
+<tr>
+<td><code>atlas-assays.csv</code></td>
+<td>One row per assay (method block) within a study</td>
+<td>Same</td>
+</tr>
+<tr>
+<td><code>atlas-studies.json</code></td>
+<td>Full records with derived indicators</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>API (<code>api/</code>)</td>
+<td>One JSON file per study, plus indexes</td>
+<td>Website</td>
+</tr>
+</tbody>
+</table>
+<p>For a published analysis, use the files of a numbered release and cite its Zenodo DOI. The live files change every week, so only a release can be reproduced.</p>
+<h2>Variables for funding questions</h2>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>year</code></td>
+<td>Publication year</td>
+</tr>
+<tr>
+<td><code>atlas_countries</code></td>
+<td>African countries the study is attributed to (sample origin, leadership or measurement)</td>
+</tr>
+<tr>
+<td><code>first_author_country</code>, <code>senior_author_country</code></td>
+<td>Primary affiliation country of the first and last author</td>
+</tr>
+<tr>
+<td><code>funders</code>, <code>funding_countries</code>, <code>funder_rors</code></td>
+<td>Funders named, their countries, and their ROR identifiers where linked</td>
+</tr>
+<tr>
+<td><code>funding_evidence</code></td>
+<td><code>stated</code> (checked against the article), <code>structured_metadata</code> (publisher funding metadata), <code>not_stated</code>, <code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><code>ind_funding</code></td>
+<td><code>african</code>, <code>mixed</code>, <code>external</code>, <code>none</code> (article states no external funding), <code>unknown</code>, <code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><code>ind_leadership</code>, <code>ind_measurement</code>, <code>ind_data_custody</code></td>
+<td>The other three indicators, defined in the curation guide</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>verified</code> (checked by a curator) or <code>indexed</code> (accepted from title, abstract and structured data)</td>
+</tr>
+</tbody>
+</table>
+<p>International funders are recorded under the country of their headquarters (curation guide, Funding).</p>
+<h2>Limits to state in any analysis</h2>
+<ol>
+<li><strong>Coverage.</strong> The Atlas holds the studies it has found. Harvesting relies on OpenAlex, Europe PMC, PubMed and data repositories, which index English-language and international journals better than African and French-language journals. Report results as "studies in the Atlas", and report the Atlas's measured recall (<code>docs/accuracy.md</code>) beside them.</li>
+<li><strong>Missing funding is not absence of funding.</strong> <code>not_reviewed</code> and <code>unknown</code> mean the funding is not known. Only <code>none</code> means the article states there was no external funding. Exclude the first two from shares, or analyse them as a separate group; never treat them as unfunded.</li>
+<li><strong>Metadata funding is incomplete.</strong> Publishers deposit funding metadata for some articles and not others, and sometimes list only some funders. For strict analysis, restrict to <code>funding_evidence = stated</code>, and show how the result changes when <code>structured_metadata</code> is included.</li>
+<li><strong>Indexed and verified records.</strong> Indexed records have a measured error rate (<code>docs/accuracy.md</code>). Report results for verified records alone and for all records.</li>
+<li><strong>No amounts.</strong> Articles rarely state grant amounts, so the Atlas records who funded a study, not how much. Questions about money need grant databases, joined through funder ROR identifiers and award numbers.</li>
+<li><strong>Publication lag.</strong> Funding shows up in articles years after it is awarded. Effects of a programme that started in a given year appear in later publication years.</li>
+<li><strong>Counts are of studies, not of people or quality.</strong> A study count says nothing about the size or importance of a study. The Atlas publishes no scores of researchers or institutions, and its data should not be used to build them.</li>
+</ol>
+<h2>Suggested designs</h2>
+<ul>
+<li>Share of African-led studies by funding category, by country and year, with the denominators shown.</li>
+<li>Whether studies funded from Africa are more often measured and held in Africa than externally funded ones, adjusted for omics type and sample type.</li>
+<li>Changes in a country's indicators before and after a named funding programme, using publication lag and a comparison country.</li>
+</ul>
+<h2>Citing</h2>
+<p>Cite the release DOI (see <code>CITATION.cff</code>) and, where the method matters, the Atlas's database paper once published. Please tell us about publications that use the Atlas, at the address shown at the foot of every page, so they can be listed.</p></div></main>
+<footer class="site-footer"><div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="../docs/privacy.html">Privacy</a>.</div></footer></body></html>

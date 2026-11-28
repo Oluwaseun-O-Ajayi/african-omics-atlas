@@ -55,8 +55,22 @@ data:
   evidence: inferred
   note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - GBR
+  - ITA
+  - ZAF
+  funders:
+  - University of the Witwatersrand, Johannesburg
+  - National Research Foundation
+  - South African Medical Research Council
+  - University of Pretoria
+  - International Centre for Genetic Engineering and Biotechnology
+  - University of Cape Town
+  - Medical Research Council
+  - South African Agency for Science and Technology Advancement
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
@@ -64,6 +78,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed
 assays:

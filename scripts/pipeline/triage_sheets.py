@@ -289,6 +289,7 @@ def inferred_assays(c: dict, omics: list[str], platforms: list[str]) -> list[dic
 
 
 PROTOCOL_TITLE = re.compile(r"\b(?:study|trial|review|research) protocol\b|[:\u2013-]\s*(?:a |the )?protocol\s*$|^protocol for\b", re.I)
+SPECTRA_ONLY = {"vibrational_spectroscopy"}
 MOLECULAR_OMICS = {"proteomics", "metabolomics", "lipidomics", "glycomics", "glycoproteomics", "peptidomics", "metallomics"}
 
 
@@ -337,6 +338,10 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
             hits = {k: len(re.findall(pat, c.get("title") or "", re.I)) for k, pat in oa.ORGANISM_PATTERNS.items()}
             organism = max(hits, key=hits.get) if any(hits.values()) else None
         if not omics or not platforms or organism not in terms["organism_groups"]:
+            continue
+        # Infrared and Raman spectra give a fingerprint without naming analytes, so whether a study is at omics
+        # scale (untargeted, or at least 20 analytes) needs a person to read the methods.
+        if set(platforms) <= SPECTRA_ONLY:
             continue
         cand = {**c, "corresponding_authors": c.get("corresponding") or [],
                 "authors_with_african_affiliation": c.get("african_authors")}

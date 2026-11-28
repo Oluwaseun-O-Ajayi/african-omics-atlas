@@ -74,8 +74,14 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "FRA"
+  ],
+  "funders": [
+   "Les Laboratories Pierre Fabre"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -109,8 +115,8 @@
   }
  ],
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 19,
+  "filled": 4,
   "total": 21,
   "missing": [
    "Study design",
@@ -118,7 +124,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -157,13 +162,17 @@
   {
    "role": "corresponding_author",
    "name": "Université Toulouse III - Paul Sabatier"
+  },
+  {
+   "role": "funder",
+   "name": "Les Laboratories Pierre Fabre"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

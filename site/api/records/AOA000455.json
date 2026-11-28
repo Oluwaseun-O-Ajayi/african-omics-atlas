@@ -67,8 +67,20 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "DEU",
+   "NLD",
+   "ZAF"
+  ],
+  "funders": [
+   "Toegepaste en Technische Wetenschappen, NWO",
+   "National Research Foundation",
+   "German Network for Bioinformatics Infrastructure",
+   "South African Agency for Science and Technology Advancement",
+   "Division of Research Capacity Development"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -83,8 +95,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -92,7 +104,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -121,13 +132,33 @@
    "ror_name": "South African Medical Research Council",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Toegepaste en Technische Wetenschappen, NWO"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "German Network for Bioinformatics Infrastructure"
+  },
+  {
+   "role": "funder",
+   "name": "South African Agency for Science and Technology Advancement"
+  },
+  {
+   "role": "funder",
+   "name": "Division of Research Capacity Development"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

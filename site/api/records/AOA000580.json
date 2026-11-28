@@ -68,8 +68,20 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "CHN",
+   "USA"
+  ],
+  "funders": [
+   "Northwestern University",
+   "Hebei North University",
+   "National Institutes of Health",
+   "National Cancer Institute",
+   "National Institute of Allergy and Infectious Diseases",
+   "Fogarty International Center"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -84,8 +96,8 @@
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -93,7 +105,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -110,13 +121,37 @@
   {
    "role": "corresponding_author",
    "name": "Northwestern University"
+  },
+  {
+   "role": "funder",
+   "name": "Northwestern University"
+  },
+  {
+   "role": "funder",
+   "name": "Hebei North University"
+  },
+  {
+   "role": "funder",
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "National Cancer Institute"
+  },
+  {
+   "role": "funder",
+   "name": "National Institute of Allergy and Infectious Diseases"
+  },
+  {
+   "role": "funder",
+   "name": "Fogarty International Center"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>African Omics Atlas: new studies, South Africa</title>
+  <title>African Omics Atlas: newly added studies, South Africa</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF.xml</id>
   <updated>2026-11-27T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics; Diversity 2025; AOA000584</summary>
+  </entry>
   <entry>
     <title>Analysis of the Differentially Expressed Proteins and Metabolic Pathways of Honeybush (Cyclopia subternata) in Response to Water Deficit Stress</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000583.html</id>
@@ -698,12 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000309.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2022; AOA000309</summary>
-  </entry>
-  <entry>
-    <title>Computational Metabolomics Tools Reveal Metabolic Reconfigurations Underlying the Effects of Biostimulant Seaweed Extracts on Maize Plants under Drought Stress Conditions</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000308.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000308.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2022; AOA000308</summary>
   </entry>
 </feed>

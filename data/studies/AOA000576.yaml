@@ -73,8 +73,26 @@ data:
   status: not_reviewed
   evidence: not_reviewed
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - BEL
+  - CAN
+  - GBR
+  - USA
+  funders:
+  - Bill and Melinda Gates Foundation
+  - Thrasher Research Fund
+  - Wellcome Trust
+  - University of Oxford
+  - Fonds Wetenschappelijk Onderzoek
+  - University of Toronto
+  - Universiteit Gent
+  - Hospital for Sick Children
+  - VLIRUOS
+  - Canadian Institutes of Health Research
+  - Medical Research Council
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: openalex_harvest
   created: '2026-11-27'
@@ -82,5 +100,6 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
     are machine suggestions.
+  last_modified: '2026-11-27'
 tags:
 - auto-indexed

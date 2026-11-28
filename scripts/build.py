@@ -77,6 +77,8 @@ def flat_row(r: dict, ind: dict, countries: list[str]) -> dict:
         "data_status": r["data"]["status"],
         "repositories": ";".join(d["repository"] for d in r["data"].get("deposits") or []),
         "funding_countries": ";".join(r["funding"].get("countries", [])),
+        "funders": ";".join(r["funding"].get("funders") or []),
+        "funding_evidence": r["funding"].get("evidence", ""),
         "ind_leadership": ind["leadership"],
         "ind_measurement": ind["measurement"],
         "ind_data_custody": ind["data_custody"],
@@ -217,7 +219,7 @@ def write_catalog_jsonld(site: Path, config: dict, summary: dict) -> None:
         p.write_text(t2, encoding="utf-8")
 
 
-DOC_PAGES = ["accuracy", "translation", "governance", "contributor-terms", "privacy", "curation-guide", "deposit-guide", "ownership-and-continuity", "critique", "sustainability", "security"]
+DOC_PAGES = ["accuracy", "translation", "governance", "contributor-terms", "privacy", "curation-guide", "deposit-guide", "ownership-and-continuity", "critique", "sustainability", "security", "research-use"]
 
 
 def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
@@ -252,6 +254,67 @@ def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
 {pages.SUB_FOOTER.format(name=_html.escape(name), extra="")}</body></html>
 """
         (out / f"{slug}.html").write_text(page, encoding="utf-8")
+
+
+ASSETS = ("app.js", "deposit.js", "facilities.js", "i18n.js", "contact.js", "styles.css")
+
+
+def stamp_assets(site: Path) -> None:
+    """Add ?v=<content hash> to script and style links, so browsers load the new files after each release
+    instead of an old cached copy that no longer matches the page."""
+    import hashlib
+    import re as _re
+    ver = {a: hashlib.sha256((site / a).read_bytes()).hexdigest()[:10] for a in ASSETS if (site / a).exists()}
+    pat = _re.compile(r'((?:src|href)=")((?:\.\./)?)(' + "|".join(_re.escape(a) for a in ver) + r')(?:\?v=[0-9a-f]*)?"')
+    for page in site.rglob("*.html"):
+        text = page.read_text(encoding="utf-8")
+        new = pat.sub(lambda m: f'{m.group(1)}{m.group(2)}{m.group(3)}?v={ver[m.group(3)]}"', text)
+        if new != text:
+            page.write_text(new, encoding="utf-8")
+
+
+# The homepage loads every record at once, so it gets a slim copy: the fields its filters, charts and
+# catalog use. The record's remaining words go to search.json, which the page fetches only when someone
+# first types a search. Full records stay in the study pages, the API and the downloads.
+CATALOG_KEYS = ("id", "status", "title", "year", "journal", "omics_types", "platforms", "tags", "organism_group",
+                "topic", "study_design", "sample_types", "facets", "indicators", "atlas_countries")
+
+
+def catalog_record(r: dict, countries_meta: dict) -> dict:
+    def person(p):
+        return {k: p[k] for k in ("name", "institution", "countries") if p and p.get(k)} if p else None
+    a = r.get("authorship") or {}
+    m, d, f = r.get("measurement") or {}, r.get("data") or {}, r.get("funding") or {}
+    out = {k: r[k] for k in CATALOG_KEYS if r.get(k) not in (None, [], {}, "")}
+    out["authorship"] = {"first_author": person(a.get("first_author")), "senior_author": person(a.get("senior_author")),
+                         "corresponding_authors": [person(p) for p in a.get("corresponding_authors") or []]}
+    out["organisms"] = [{"name": o["name"]} for o in r.get("organisms") or [] if o.get("name")]
+    out["measurement"] = {"countries": m.get("countries") or [], "facilities": m.get("facilities") or []}
+    out["data"] = {"status": d.get("status"),
+                   "deposits": [{k: x[k] for k in ("repository", "name", "operator_country") if x.get(k)}
+                                for x in d.get("deposits") or []]}
+    out["funding"] = {"countries": f.get("countries") or []}
+    out["organisations"] = [{k: o[k] for k in ("role", "name", "ror", "ror_name") if o.get(k)}
+                            for o in r.get("organisations") or []]
+    if r.get("completeness"):
+        out["completeness"] = {"percent": r["completeness"].get("percent")}
+    words: set[str] = set()
+
+    def walk(v):
+        if isinstance(v, dict):
+            for x in v.values():
+                walk(x)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x)
+        elif v is not None and not isinstance(v, bool):
+            t = str(v)
+            words.update(t.lower().split())
+            if len(t) == 3 and t.isupper() and t in countries_meta:
+                words.update(countries_meta[t]["name"].lower().split())
+    walk({k: v for k, v in r.items() if k not in ("indicators", "completeness")})
+    out["q"] = " ".join(sorted(words))
+    return out
 
 
 def main() -> int:
@@ -350,8 +413,11 @@ def main() -> int:
     SITE_DATA.mkdir(parents=True, exist_ok=True)
     DIST.mkdir(parents=True, exist_ok=True)
     with open(SITE_DATA / "atlas.json", "w", encoding="utf-8") as fh:
-        json.dump({"generated": summary["generated"], "records": site_records}, fh, ensure_ascii=False,
-                  separators=(",", ":"))
+        catalog = [catalog_record(r, countries_meta) for r in site_records]
+        search = {c["id"]: c.pop("q") for c in catalog}
+        json.dump({"generated": summary["generated"], "records": catalog}, fh, ensure_ascii=False, separators=(",", ":"))
+    with open(SITE_DATA / "search.json", "w", encoding="utf-8") as fh:
+        json.dump(search, fh, ensure_ascii=False, separators=(",", ":"))
     with open(SITE_DATA / "summary.json", "w", encoding="utf-8") as fh:
         json.dump(summary, fh, ensure_ascii=False, indent=1)
     with open(SITE_DATA / "countries.json", "w", encoding="utf-8") as fh:
@@ -377,6 +443,7 @@ def main() -> int:
         json.dump(config, fh, ensure_ascii=False)
     if rows:
         shutil.copy(DIST / "atlas-studies.csv", SITE_DATA / "atlas-studies.csv")
+    shutil.copy(DIST / "atlas-studies.json", SITE_DATA / "atlas-studies.json")
     (lib.ROOT / "site" / "docs").mkdir(exist_ok=True)
     shutil.copy(lib.ROOT / "docs" / "curation-guide.md", lib.ROOT / "site" / "docs" / "curation-guide.md")
     absolutize_social(lib.ROOT / "site", (config.get("site_url") or "").rstrip("/"))
@@ -411,6 +478,7 @@ def main() -> int:
     pages.write_feeds(lib.ROOT / "site", site_records, config.get("site_url", ""),
                       config.get("name", "African Omics Atlas"), names, summary["generated"])
 
+    stamp_assets(lib.ROOT / "site")
     t = summary["totals"]
     print(f"Built {t['studies']} studies ({t['verified']} verified, {t['indexed']} indexed) "
           f"across {t['countries']} African countries; {prof['researchers']} researcher profiles, {prof['institutions']} institution pages.")
