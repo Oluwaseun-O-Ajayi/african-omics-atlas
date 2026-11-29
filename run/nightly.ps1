@@ -8,11 +8,13 @@ Set-Location (Join-Path $PSScriptRoot "..")
 New-Item -ItemType Directory -Force candidates\logs | Out-Null
 $log = "candidates\logs\nightly-" + (Get-Date -Format "yyyy-MM-dd") + ".log"
 $py = ".\.venv\Scripts\python.exe"
+$env:PYTHONUNBUFFERED = "1"   # progress lines reach the log as they happen, not in batches
 $year = (Get-Date).Year
 
 function Step([string]$label, [string[]]$arguments) {
     Add-Content $log ("`n=== " + (Get-Date -Format "HH:mm:ss") + " " + $label)
-    & $py scripts/run_pipeline.py @arguments 2>&1 | ForEach-Object { "$_" } | Add-Content $log
+    # One write per line, so the log can be read (Get-Content -Tail) while a step runs.
+    & $py scripts/run_pipeline.py @arguments 2>&1 | ForEach-Object { Add-Content $log "$_" }
     Add-Content $log ("=== exit code " + $LASTEXITCODE)
 }
 
