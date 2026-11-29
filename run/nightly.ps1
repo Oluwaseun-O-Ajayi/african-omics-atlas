@@ -1,14 +1,30 @@
 # Nightly run on Windows, started by Task Scheduler after the OpenAlex daily budget resets.
-# Continues any unfinished harvest searches, links datasets to articles, and scores candidates.
+# Every night: searches the current year again for newly published studies, continues any unfinished
+# older searches, enriches new candidates from full text, links datasets to articles and scores candidates.
+# On Sundays it also runs the weekly checks: retractions, funders from publisher metadata, and ROR.
 # It does not index records: run "auto" yourself, so new records are checked before they are pushed.
 # Log: candidates\logs\nightly-YYYY-MM-DD.log
 Set-Location (Join-Path $PSScriptRoot "..")
 New-Item -ItemType Directory -Force candidates\logs | Out-Null
-Start-Transcript -Path ("candidates\logs\nightly-" + (Get-Date -Format "yyyy-MM-dd") + ".log") -Append | Out-Null
+$log = "candidates\logs\nightly-" + (Get-Date -Format "yyyy-MM-dd") + ".log"
 $py = ".\.venv\Scripts\python.exe"
 $year = (Get-Date).Year
-& $py scripts/run_pipeline.py harvest --from 1900 --to $year
-& $py scripts/run_pipeline.py link --max 2000
-& $py scripts/run_pipeline.py score
-& $py scripts/run_pipeline.py status
-Stop-Transcript | Out-Null
+
+function Step([string]$label, [string[]]$arguments) {
+    Add-Content $log ("`n=== " + (Get-Date -Format "HH:mm:ss") + " " + $label)
+    & $py scripts/run_pipeline.py @arguments 2>&1 | ForEach-Object { "$_" } | Add-Content $log
+    Add-Content $log ("=== exit code " + $LASTEXITCODE)
+}
+
+Step "harvest: current year, searched again" @("harvest", "--from", "$year", "--to", "$year", "--refresh", "--cache-days", "0.5")
+Step "harvest: unfinished older searches" @("harvest", "--from", "1900", "--to", "$year")
+Step "enrich" @("enrich")
+Step "link" @("link", "--max", "2000")
+Step "score" @("score")
+if ((Get-Date).DayOfWeek -eq "Sunday") {
+    Step "retractions" @("retractions")
+    Step "funders" @("funders")
+    Step "ror" @("ror", "--max", "600")
+}
+Step "status" @("status")
+Add-Content $log ("`n=== finished " + (Get-Date -Format "HH:mm:ss"))
