@@ -323,5 +323,9 @@ ul.cols { columns: 3 260px; column-gap: 28px; padding-left: 18px; }
 ul.cols li { break-inside: avoid; margin: 0 0 4px; }
 ul.improve { padding-left: 18px; }
 ul.improve li { margin: 0 0 8px; }
+ul.related { padding-left: 18px; }
+ul.related li { margin: 0 0 8px; }
+.btn-link { background: none; border: 0; padding: 0; font: inherit; color: var(--link, #174a7c); text-decoration: underline; cursor: pointer; }
+.btn-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
 .stat .label { text-wrap: pretty; }

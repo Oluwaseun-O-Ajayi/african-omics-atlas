@@ -155,8 +155,9 @@ def assays_html(r: dict) -> str:
     comp = ""
     if c:
         miss = "".join(f"<li>{e(m)}</li>" for m in c["missing"])
-        comp = (f'<p class="note">Reporting completeness: <strong>{c["percent"]}%</strong> ({c["filled"]} of {c["total"]} checklist items).</p>'
-                + (f"<details><summary>Not yet reported</summary><ul>{miss}</ul></details>" if miss else ""))
+        comp = (f'<p class="note">Method details recorded: <strong>{c["filled"]} of {c["total"]}</strong> checklist items. '
+                f'A missing item may be absent from the article or not yet extracted by the Atlas; authors can add it from this page.</p>'
+                + (f"<details><summary>Details not yet recorded</summary><ul>{miss}</ul></details>" if miss else ""))
     return (f'<h2 style="font-size:18px;margin-top:22px">Methods</h2>{comp}' + "".join(blocks)) if blocks or comp else ""
 
 
@@ -186,11 +187,11 @@ def extra_html(r: dict) -> str:
 
 
 SUB_NAV = ('<nav aria-label="Main"><ul><li><a href="../index.html#explore">Explore</a></li><li><a href="../index.html#catalog">Catalog</a></li>'
-           '<li><a href="../index.html#method">Method</a></li><li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li>'
-           '<li><a href="../deposit.html">Deposit</a></li><li><a href="../index.html#data">Data</a></li>'
+           '<li><a href="../about.html#method">Method</a></li><li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li>'
+           '<li><a href="../deposit.html">Deposit</a></li><li><a href="../about.html#data">Data</a></li>'
            '<li><a href="../get-involved.html">Get involved</a></li></ul></nav>')
 SUB_FOOTER = ('<footer class="site-footer"><div class="wrap">{name}. Founded by Oluwaseun O. Ajayi.{extra} '
-              '<span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="../docs/privacy.html">Privacy</a>.</div></footer>')
+              '<span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\\n\\nPage or record (if any):\\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer>')
 
 
 def _attr(text: str) -> str:
@@ -210,7 +211,7 @@ def improve_html(r: dict, base: str, name: str) -> str:
             "What to confirm, correct or add (for example data accession, facility, funder, sample origin, ethics approval):\n")
     invite = (f'Hello,\n\nYour study "{title}" is listed in the {name}, an open catalog of omics research involving Africa:\n{url}\n\n'
               "Authors can confirm or complete the record from that page.\n\nBest regards,\n")
-    return ('<h2 style="font-size:18px">Improve this record</h2><ul class="improve">'
+    return ('<h2 style="font-size:18px;margin-top:22px">Improve this record</h2><ul class="improve">'
             f'<li data-needs-contact hidden><a href="#" data-mail-subject="Correction: {e(rid)}" data-mail-body="{_attr(corr)}">Suggest a correction or a better category</a>. '
             "Say what should change and where the article shows it. A curator checks every suggestion against the article before the record changes.</li>"
             f'<li data-needs-contact hidden><a href="#" data-mail-subject="Author update: {e(rid)}" data-mail-body="{_attr(auth)}">Are you an author? Confirm or complete this record</a>. '
@@ -219,7 +220,99 @@ def improve_html(r: dict, base: str, name: str) -> str:
             "This opens an email that you address yourself.</li></ul>")
 
 
-def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> str:
+RELATED_MAX = 5
+
+
+def _related_keys(r: dict) -> dict:
+    so = r.get("sample_origin") or {}
+    a = r.get("authorship") or {}
+    return {
+        "topic": (r.get("topic") or "").strip().lower(),
+        "omics": set(r.get("omics_types") or []),
+        "countries": set(so.get("countries") or []) | set((so.get("material_origin") or {}).get("countries") or []),
+        "organisms": {(o.get("name") or "").strip().lower() for o in r.get("organisms") or [] if o.get("name")},
+        "keywords": {k.strip().lower() for k in r.get("keywords") or [] if k.strip()},
+        "institutions": {(a.get(k) or {}).get("institution") for k in ("first_author", "senior_author")} - {None, ""},
+    }
+
+
+def related(records: list[dict]) -> dict:
+    """For each listed record, up to RELATED_MAX others that share its topic, organism, country, omics type,
+    keywords or lead institution, with the reasons shown to the reader. Computed from the records alone:
+    no visitor data is used."""
+    live = [r for r in records if r.get("status") in ("indexed", "verified") and not r.get("embargo")]
+    keys = {r["id"]: _related_keys(r) for r in live}
+    out = {}
+    for r in live:
+        k = keys[r["id"]]
+        scored = []
+        for o in live:
+            if o["id"] == r["id"]:
+                continue
+            ko = keys[o["id"]]
+            score, why = 0, []
+            if k["topic"] and k["topic"] == ko["topic"]:
+                score += 3; why.append(o.get("topic"))
+            org = k["organisms"] & ko["organisms"] - {"homo sapiens"}
+            if org:
+                score += 2; why.append(sorted(org)[0].capitalize())
+            if k["countries"] & ko["countries"]:
+                score += 2; why.append(sorted(k["countries"] & ko["countries"])[0])
+            kw = k["keywords"] & ko["keywords"] - {"africa"}
+            if kw:
+                score += min(len(kw), 3); why.append(sorted(kw)[0])
+            if k["institutions"] & ko["institutions"]:
+                score += 1; why.append("same lead institution")
+            om = k["omics"] & ko["omics"]
+            if om:
+                score += 1; why.append(sorted(om)[0])
+            if score >= 4 and (k["topic"] == ko["topic"] or org or kw):
+                scored.append((-score, -(o.get("year") or 0), o["id"], o, why))
+        scored.sort(key=lambda t: t[:3])
+        out[r["id"]] = [(o, why) for _, _, _, o, why in scored[:RELATED_MAX]]
+    return out
+
+
+def related_html(items: list, countries: dict) -> str:
+    if not items:
+        return ""
+    li = []
+    for o, why in items:
+        reasons = ", ".join(countries.get(w, w) for w in why[:3])
+        li.append(f'<li><a href="{e(o["id"])}.html">{e(o["title"])}</a> <span class="note">({e(o.get("year") or "")}; shared: {e(reasons)})</span></li>')
+    return ('<h2 style="font-size:18px;margin-top:22px">Related studies in the Atlas</h2>'
+            '<p class="note">Chosen from shared topic, organism, sample country, keywords, lead institution and omics type. '
+            'No reading history is used.</p><ul class="related">' + "".join(li) + "</ul>")
+
+
+def share_html(r: dict, base: str, name: str) -> str:
+    url = record_url(base, r["id"]) if base else f'{r["id"]}.html'
+    text = f'{r["title"][:180]} ({r["id"]}, {name})'
+    from urllib.parse import quote
+    return ('<h2 style="font-size:18px;margin-top:22px">Share this record</h2><p class="share">'
+            f'<button type="button" class="btn-link" data-copy="{e(url)}">Copy link</button> · '
+            f'<a href="https://www.linkedin.com/sharing/share-offsite/?url={quote(url, safe="")}" rel="noopener">LinkedIn</a> · '
+            f'<a href="https://bsky.app/intent/compose?text={quote(text + " " + url, safe="")}" rel="noopener">Bluesky</a> · '
+            f'<a href="https://x.com/intent/post?text={quote(text, safe="")}&amp;url={quote(url, safe="")}" rel="noopener">X</a> · '
+            f'<a href="https://wa.me/?text={quote(text + " " + url, safe="")}" rel="noopener">WhatsApp</a></p>'
+            '<p class="note">Plain links: no sharing buttons or scripts from these services are loaded on this page.</p>'
+            + badge_html(r, base))
+
+
+def badge_html(r: dict, base: str) -> str:
+    """Badge that authors and laboratories can put on a website or CV, linking back to the record."""
+    if not base:
+        return ""
+    b = base.rstrip("/")
+    snippet = (f'<a href="{record_url(base, r["id"])}"><img src="{b}/brand/aoa-badge.svg" '
+               f'alt="Listed in the African Omics Atlas: {r["id"]}" width="178" height="20"></a>')
+    return ('<details class="badge-box"><summary>Add a badge to your website or CV</summary>'
+            f'<p><img src="../brand/aoa-badge.svg" alt="" width="178" height="20"></p>'
+            '<p class="note">Copy this code into a web page. The badge links readers to this record.</p>'
+            f'<pre>{e(snippet)}</pre><p><button type="button" class="btn-link" data-copy="{e(snippet)}">Copy code</button></p></details>')
+
+
+def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: list | None = None) -> str:
     ids = r.get("identifiers", {})
     links = []
     if ids.get("doi"):
@@ -309,12 +402,12 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict) -> st
             + (f", last changed {e(prov.get('last_modified'))}" if prov.get("last_modified") else "")
             + (f'. <a href="../api/records/{e(r["id"])}.json">Machine-readable record (JSON)</a>'))
         body = (f'<div class="ownership">{own}</div><dl class="dl">{"".join(rows)}</dl>' + extra_html(r) + assays_html(r) +
-                f'<h2 style="font-size:18px">Cite this record</h2>'
+                f'<h2 style="font-size:18px;margin-top:22px">Cite this record</h2>'
                 f'<p class="note">For a data availability statement:</p><pre>{e(availability_sentence(r, name))}</pre>'
                 f'<p class="note">Reference:</p><pre>{e(citation_text(r, base, name))}</pre>'
                 f'<p class="note">Reuse is free under CC BY 4.0. Cite this record and the original article; '
-                f'for reuse of the Atlas as a whole, cite <a href="../index.html#cite">the Atlas release</a>.</p>'
-                + improve_html(r, base, name))
+                f'for reuse of the Atlas as a whole, cite <a href="../about.html#cite">the Atlas release</a>.</p>'
+                + share_html(r, base, name) + improve_html(r, base, name) + related_html(rel or [], countries))
     canonical = f'<link rel="canonical" href="{e(record_url(base, r["id"]))}">' if base else ""
     ld = json.dumps(jsonld(r, base, name, countries), ensure_ascii=False).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
@@ -342,13 +435,14 @@ def write_pages(site_dir: Path, records: list[dict], base: str, name: str, count
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("AOA*.html"):
         old.unlink()
+    rel = related(records)
     for r in records:
-        (out / f"{r['id']}.html").write_text(page(r, r.get("indicators"), base, name, countries), encoding="utf-8")
+        (out / f"{r['id']}.html").write_text(page(r, r.get("indicators"), base, name, countries, rel.get(r["id"])), encoding="utf-8")
     lines = ["User-agent: *", "Allow: /"]
     if base:
         lines.append(f"Sitemap: {base.rstrip('/')}/sitemap.xml")
         b = base.rstrip("/")
-        urls = [f"{b}/{p}" for p in ("index.html", "report.html", "report.fr.html", "facilities.html", "deposit.html", "get-involved.html")] + \
+        urls = [f"{b}/{p}" for p in ("index.html", "about.html", "report.html", "report.fr.html", "facilities.html", "deposit.html", "get-involved.html")] + \
                [f"{b}/docs/{d}.html" for d in ("curation-guide", "deposit-guide", "accuracy")] + [record_url(base, r["id"]) for r in records] + \
                [f"{b}/{p.relative_to(site_dir).as_posix()}" for d in ("r", "o") for p in sorted((site_dir / d).glob("*.html"))]
         xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

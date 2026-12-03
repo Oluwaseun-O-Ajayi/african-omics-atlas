@@ -1,0 +1,22 @@
+# African Omics Atlas
+
+> Open, curated catalog of omics research involving Africa (proteomics, metabolomics, lipidomics, glycomics, genomics, metagenomics and related fields). For each study it records who led it, where it was measured, where the data are held and who funded it. 594 studies (6 verified against the full text) as of 2026-12-03.
+
+Each study has a permanent identifier of the form AOA000123 and a page at https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/<identifier>.html.
+Records are licensed CC BY 4.0. Cite the record and the original article.
+
+## Data
+- [All records, JSON](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/data/atlas-studies.json)
+- [All records, CSV](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/data/atlas-studies.csv)
+- [API index](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/api/index.json): one JSON file per record at api/records/<identifier>.json
+- [Feed of newly added studies](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/all.xml)
+
+## Rules and method
+- [Method, accuracy, reuse and citation](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/about.html)
+- [Curation guide](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/docs/curation-guide.html): scope and how each field is decided
+- [Accuracy method](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/docs/accuracy.html)
+- [Using the Atlas for research](https://oluwaseun-o-ajayi.github.io/african-omics-atlas/docs/research-use.html)
+
+## Notes for automated readers
+- Each field carries an evidence level. Records with status 'indexed' may contain values extracted automatically and not yet checked; status 'verified' means checked against the full text.
+- Withdrawn records keep their page with the reason; do not treat them as part of the catalog.

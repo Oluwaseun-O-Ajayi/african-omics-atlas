@@ -12,12 +12,12 @@
 <meta property="og:image" content="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/brand/social-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#174a7c">
-<link rel="stylesheet" href="styles.css?v=94830c9746">
+<link rel="stylesheet" href="styles.css?v=4873808f68">
 <!-- catalog-ld: written by scripts/build.py -->
 <script type="application/ld+json" id="catalog-ld">{"@context": "https://schema.org", "@graph": [{"@type": "DataCatalog", "name": "African Omics Atlas", "creator": {"@type": "Person", "name": "Oluwaseun O. Ajayi", "identifier": "https://orcid.org/0000-0003-0040-7217", "sameAs": "https://orcid.org/0000-0003-0040-7217"}, "dataset": {"@id": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/#dataset"}, "license": "https://creativecommons.org/licenses/by/4.0/", "url": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"}, {"@type": "Dataset", "@id": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/#dataset", "name": "African Omics Atlas: catalog of omics studies involving Africa", "description": "Curated catalog of 594 omics studies (proteomics, metabolomics, lipidomics, glycomics, genomics and related fields) involving 36 African countries, recording who leads, measures, holds and funds each study, with ethics approval and benefit-sharing permits where stated. Each study has a permanent AOA identifier.", "creator": {"@type": "Person", "name": "Oluwaseun O. Ajayi", "identifier": "https://orcid.org/0000-0003-0040-7217", "sameAs": "https://orcid.org/0000-0003-0040-7217"}, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "keywords": ["omics", "Africa", "proteomics", "metabolomics", "lipidomics", "glycomics", "genomics", "research equity", "data sovereignty"], "spatialCoverage": {"@type": "Place", "name": "Africa"}, "dateModified": "2026-12-03", "inLanguage": "en", "citation": "African Omics Atlas (founded by Oluwaseun O. Ajayi), release 0.3.0. https://oluwaseun-o-ajayi.github.io/african-omics-atlas", "url": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/data/atlas-studies.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas/api/index.json"}], "version": "0.3.0", "includedInDataCatalog": {"@type": "DataCatalog", "name": "African Omics Atlas"}}]}</script>
 <!-- /catalog-ld -->
 <script src="i18n.js?v=11c57fd5de" defer></script>
-<script src="contact.js?v=0485ad97ca" defer></script>
+<script src="contact.js?v=8c2163bf8d" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -27,11 +27,11 @@
       <ul>
         <li><a href="#explore">Explore</a></li>
         <li><a href="#catalog">Catalog</a></li>
-        <li><a href="#method">Method</a></li>
+        <li><a href="about.html#method">Method</a></li>
         <li><a href="report.html">Report</a></li>
         <li><a href="facilities.html">Facilities</a></li>
         <li><a href="deposit.html">Deposit</a></li>
-        <li><a href="#data">Data</a></li>
+        <li><a href="about.html#data">Data</a></li>
         <li><a href="get-involved.html">Get involved</a></li>
       </ul>
     </nav>
@@ -41,7 +41,7 @@
 <main id="top">
   <div class="wrap">
     <section class="hero" id="overview">
-      <h1>The global reference for African omics science</h1>
+      <h1>The open, citable record of omics research involving Africa</h1>
       <p>An open catalog of omics research on African samples or material, or led from African institutions: proteomics, metabolomics, lipidomics, glycomics, metallomics, genomics, transcriptomics, microbiome and more, on every analytical platform. For every study it records four facts: who led it, where it was measured, where the data are held, and who funded it. It also documents the contribution of African laboratories, research teams and funders to global science.</p>
       <p class="hero-actions"><a class="btn" href="#catalog" data-focus-search>Search the catalog</a> <a class="btn secondary" href="deposit.html">Add your study</a> <a class="btn secondary" href="facilities.html">Find a facility</a></p>
       <p>Every record traces back to the published article. The curation rules are public, so any number on this page can be checked and challenged.</p>
@@ -163,7 +163,7 @@
         <div class="filters">
           <label class="facet"><span>Year from</span><input type="number" id="f-year-from" min="1900" max="2100" inputmode="numeric" placeholder="Any"></label>
           <label class="facet"><span>Year to</span><input type="number" id="f-year-to" min="1900" max="2100" inputmode="numeric" placeholder="Any"></label>
-          <label class="facet"><span>Reporting completeness</span><select id="f-complete"><option value="">Any</option><option value="50">50% or more</option><option value="75">75% or more</option><option value="90">90% or more</option></select></label>
+          <label class="facet"><span>Method details recorded</span><select id="f-complete"><option value="">Any</option><option value="50">50% or more</option><option value="75">75% or more</option><option value="90">90% or more</option></select></label>
         </div>
         <div class="filters" id="facet-filters"></div>
         <button type="button" class="linklike" id="f-reset">Clear all filters</button>
@@ -172,100 +172,29 @@
       <div class="records" id="records"></div>
     </section>
 
-    <section id="method" class="prose" aria-labelledby="method-h">
-      <h2 id="method-h">Method</h2>
-      <p>A study is in scope when it reports omics measurements at omics scale (untargeted profiling, spectroscopic profiling, sequencing, a targeted panel of at least 20 analytes, or a complete profile of one molecular class) on any platform, or a secondary analysis of existing omics data, and at least one of the following holds: samples were collected in an African country; the material is of African origin but was studied elsewhere; or the first, last or corresponding author has a primary affiliation at an African institution. Reviews, conference abstracts, study protocols without results, and preprints without a peer-reviewed version are excluded.</p>
-      <h3>Record status</h3>
-      <p><strong>Indexed</strong> records were accepted as in scope by a curator or by the automatic checks set out in the curation guide, whose accuracy is measured and reported below. Each field carries its evidence level, so values declared by authors or suggested by the pipeline are never presented as checked. <strong>Verified</strong> records have been checked against the full text by a curator and approved by a second.</p>
-      <h3>Ownership indicators</h3>
-      <table class="defs">
-        <thead><tr><th>Dimension</th><th>African</th><th>Partly</th><th>Outside Africa</th></tr></thead>
-        <tbody>
-          <tr><td>Leadership</td><td>First and last authors both at African institutions</td><td>One of them</td><td>Neither</td></tr>
-          <tr><td>Measurement</td><td>All instruments in Africa</td><td>Some</td><td>None</td></tr>
-          <tr><td>Data custody</td><td>All repository deposits run by African institutions</td><td>Some</td><td>Deposited only outside Africa, or not deposited</td></tr>
-          <tr><td>Funding</td><td>All named funders African</td><td>Some</td><td>None</td></tr>
-        </tbody>
-      </table>
-      <h3>Omics Sovereignty Index</h3>
-      <p>For any group of studies, each dimension scores (African + 0.5 × partly African) ÷ studies assessed, leaving out studies where the article does not say or the field is not yet reviewed. The index is the mean of the four scores on a 0 to 100 scale. It is published only once every dimension has at least 10 assessed studies, and always with its denominators.</p>
-      <p>Records have four statuses: <strong>registered</strong> (deposited by authors before publication, not counted in indicators), <strong>indexed</strong>, <strong>verified</strong>, and <strong>withdrawn</strong> (a tombstone). Indexed records are tagged by route of entry: <em>author-submitted</em> through the deposit form, <em>auto-indexed</em> by the harvesting pipeline from structured metadata, or added by a curator.</p>
-      <h3>Ethics and benefit-sharing</h3>
-      <p>Each record states whether an ethics committee approved the study and in which country, the kind of consent, and, for plants, animals, microbes and other non-human material, whether access and benefit-sharing or collection permits were held. The Atlas reports whether approval was given in a country where the samples were collected. These are descriptive fields and are not part of the index.</p>
-      <h3>Accuracy</h3>
-      <p id="accuracy">The accuracy of automatic indexing and the completeness of the harvest are measured on a random sample checked by hand and against independent reference lists, and reported here with 95% confidence intervals. The first measurement is in progress.</p>
-      <p class="note">How it is measured, and how to repeat it: <a href="docs/accuracy.html">accuracy method</a>.</p>
-      <p>The complete rules, including the treatment of commercial service laboratories, dual affiliations and international funders, are set out in the <a href="docs/curation-guide.html" id="guide-link">curation guide</a>.</p>
-    </section>
 
-    <section id="deposit" class="prose" aria-labelledby="deposit-h">
-      <h2 id="deposit-h">Deposit a study and get an AOA ID</h2>
-      <p>Anyone running omics research on African samples, or leading it from an African institution, can deposit a study in about five minutes and receive a permanent identifier, before or after publication.</p>
-      <ol>
-        <li><strong>Complete the deposit form.</strong> Structured questions with examples: what was measured, on which platform, sample origin, measurement location, data location and funding.</li>
-        <li><strong>Automatic checks.</strong> Every answer is validated the moment you submit. A DOI is checked against the published record. If any answer requires revision, the reply lists each item to be amended.</li>
-        <li><strong>Immediate identifier.</strong> The study receives its AOA identifier and a permanent public page. Unpublished studies are marked <em>registered</em>; the Atlas links the DOI automatically when the article appears.</li>
-      </ol>
-      <p>For your manuscript's data availability statement:</p>
-      <pre>Study metadata are registered in the African Omics Atlas under accession AOA000123.</pre>
-      <p><a class="btn" href="deposit.html">Open the deposit form</a></p>
-      <p class="note">AOA identifiers are never reused or renumbered. Withdrawn records retain their page with the reason for withdrawal. Raw data should still be deposited in a domain repository (MetaboLights, PRIDE, GlycoPOST and others); the AOA identifier links those data to where, and by whom, the research was conducted.</p>
-    </section>
 
-    <section id="contribute" class="prose" aria-labelledby="contrib-h">
-      <h2 id="contrib-h">Contribute</h2>
-      <ul>
-        <li><strong>Improve a record.</strong> Every record has links to suggest a correction or a better category, for authors to confirm or complete their own record, and to tell the authors about it. A curator checks each suggestion against the article, and accepted corrections are applied within 30 days.</li>
-        <li><strong>Join the curators or the advisory board.</strong> <a href="get-involved.html">Get involved</a> describes each role, what it involves and how to express interest.</li>
-        <li><strong>Register a facility.</strong> Laboratories and core facilities in Africa can list their instruments, services and terms of access in the <a href="facilities.html">facilities directory</a>, receive a permanent AOAF identifier, and are linked automatically to the Atlas studies measured on their instruments.</li>
-      </ul>
-    </section>
 
-    <section id="data" class="prose" aria-labelledby="data-h">
-      <h2 id="data-h">Data and reuse</h2>
-      <p>All records are open under the Creative Commons Attribution 4.0 licence; the code is under the Apache License 2.0. Releases are versioned, and each public release is archived with a DOI.</p>
-      <p>
-        <a class="btn" href="data/atlas-studies.csv" download>Download CSV</a>
-        <a class="btn secondary" href="data/atlas-studies.json" download>Download JSON</a>
-      </p>
-      <p id="build-info" class="note"></p>
-      <p class="note">Using the Atlas for research, for example on how funding relates to leadership, measurement and data custody: <a href="docs/research-use.html">variables, limits and suggested designs</a>.</p>
-      <p class="note">Newly added studies are also published as feeds: <a href="feeds/all.xml" type="application/atom+xml">all newly added studies</a>, or by country and omics type from the link under the catalog filters.</p>
-      <h3 id="cite">How to cite</h3>
-      <p>Anyone may reuse the Atlas, including commercially, provided the credit below is given (CC BY 4.0).</p>
-      <p class="note">The Atlas as a whole (for example a reanalysis, a figure built from many records, or software that reuses the data):</p>
-      <pre id="cite-atlas">African Omics Atlas (founded by Oluwaseun O. Ajayi).</pre>
-      <p class="note">A single study: use the citation on its record page, which gives its AOA identifier and the original article. In a data availability statement: "Study metadata are available in the African Omics Atlas under accession AOA000000."</p>
-      <p class="note">A facility found in the directory: name it in the acknowledgements with its AOAF identifier, as shown on its card.</p>
-      <p class="note">Map boundaries are from Natural Earth and do not imply any position on disputed territories.</p>
-    </section>
 
-    <section id="sustainability" class="prose" aria-labelledby="sus-h">
-      <h2 id="sus-h">Sustainability</h2>
-      <p>The Atlas is designed for long-term operation with minimal funding requirements, and for reliable use where bandwidth, power supply and budgets are constrained.</p>
-      <ul>
-        <li><strong>Low operating cost.</strong> The website consists of static files. Hosting, deposit processing, validation and archiving run on no-cost services; the only recurring cost is the domain registration.</li>
-        <li><strong>Accessible.</strong> No sign-in, tracking or third-party scripts. Pages function on mobile devices and low-bandwidth connections, and the deposit form retains a draft if the connection is interrupted.</li>
-        <li><strong>Energy-efficient.</strong> Pages are served as pre-built files with no server-side computation per request, minimising energy use per visit.</li>
-        <li><strong>Persistent and portable.</strong> Every release is archived with a DOI, the source code and its history are preserved by Software Heritage, and the Atlas can be migrated to an African host without changing any identifier.</li>
-        <li><strong>Largely automated.</strong> Literature searches, deposit validation, identifier assignment, publication linking, chart generation and site publication run without manual intervention. Human input is required only for record verification and governance decisions.</li>
-        <li><strong>Open.</strong> Records are licensed under CC BY 4.0 and code under Apache 2.0, so the work can be audited, reused and extended with attribution.</li>
-      </ul>
-      <h3>Reach and use</h3>
-      <p class="note">Compiled monthly from public sources and the Atlas records. No visitor is tracked; only aggregate totals are retained.</p>
-      <div class="stats" id="reach"></div>
-      <p>Details: <a href="docs/sustainability.html">sustainability statement</a>, <a href="docs/ownership-and-continuity.html">ownership and continuity</a>, <a href="docs/governance.html">governance and advisory board</a>.</p>
+    <section id="take-part" aria-labelledby="take-h">
+      <h2 id="take-h">Take part</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Add your study</h3><p>Deposit a study in about five minutes and receive a permanent AOA identifier for your data availability statement, before or after publication.</p><p><a href="deposit.html">Open the deposit form</a></p></div>
+        <div class="card"><h3>Improve a record</h3><p>Every record links to a correction form, to a way for its authors to confirm or complete it, and to share links. A curator checks each change against the article.</p><p><a href="#catalog">Find a record</a></p></div>
+        <div class="card"><h3>List your laboratory</h3><p>Laboratories and core facilities in Africa can list their instruments and terms of access, and are linked to the studies measured on their instruments.</p><p><a href="facilities.html">Facilities directory</a></p></div>
+      </div>
+      <p>Curators, advisory board members and translators are also welcome: see <a href="get-involved.html">Get involved</a>. How the Atlas decides what to include, how accurate it is, and how to reuse and cite it: <a href="about.html">Method, data and sustainability</a>.</p>
     </section>
   </div>
 </main>
 
 <footer>
-  <div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="docs/privacy.html">Privacy</a>. Open data (CC BY 4.0), open code (Apache 2.0).</div>
+  <div class="wrap">African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="docs/privacy.html">Privacy</a>. Open data (CC BY 4.0), open code (Apache 2.0).</div>
 </footer>
 
 <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
 
 <script src="vendor/d3.min.js"></script>
-<script src="app.js?v=45fa3ec866"></script>
+<script src="app.js?v=1442d2ae03"></script>
 </body>
 </html>

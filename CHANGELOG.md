@@ -4,6 +4,16 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- The home page is shorter: Method, Data and reuse, and Sustainability move to a new page, about.html, linked from the menu; the Deposit and Contribute sections become one "Take part" section. All menu and citation links point to the new page.
+- Home-page heading: "The open, citable record of omics research involving Africa".
+- Record pages say "Method details recorded: 23 of 31 checklist items" instead of a percentage score, and explain that a missing item may not yet be extracted; the catalog filter is renamed to match.
+- Record pages offer a badge ("Listed in the African Omics Atlas") with code to copy into a website or CV.
+- The build writes llms.txt, a plain guide to the Atlas and its data for AI assistants and search tools.
+- run/author_outreach.py lists corresponding authors of verified (and optionally recent African-led) studies for personal launch emails.
+
+- Record pages list up to five related studies, chosen from shared topic, organism, sample country, keywords, lead institution and omics type (no reading history is used), and offer plain share links (copy, LinkedIn, Bluesky, X, WhatsApp) with no third-party scripts.
+- Every page footer has a Suggestions and feedback link.
+
 - Three extract-profiling records withdrawn on 3 December (AOA000590, AOA000599, AOA000607) are reinstated: they meet the published rule (untargeted, or at least 20 compounds).
 
 - Automatic indexing now needs an omics-scale word in the title (proteomics, metabolomics, metabolite profiling and similar). Titles that only say metabolic or metabolism, natural-product isolation titles and in-silico titles go to a curator instead.

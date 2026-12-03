@@ -256,7 +256,44 @@ def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
         (out / f"{slug}.html").write_text(page, encoding="utf-8")
 
 
-ASSETS = ("app.js", "deposit.js", "facilities.js", "i18n.js", "contact.js", "styles.css")
+ASSETS = ("app.js", "about.js", "deposit.js", "facilities.js", "i18n.js", "contact.js", "styles.css")
+
+
+def write_llms_txt(site: Path, config: dict, summary: dict) -> None:
+    """A plain-text guide for AI assistants and search tools: what the Atlas is and where its data live
+    (the llms.txt convention). Facts only; every number comes from this build."""
+    b = (config.get("site_url") or "").rstrip("/")
+    u = (lambda path: f"{b}/{path}") if b else (lambda path: path)
+    t = summary.get("totals", {})
+    lines = [
+        f"# {config.get('name', 'African Omics Atlas')}",
+        "",
+        f"> Open, curated catalog of omics research involving Africa (proteomics, metabolomics, lipidomics, glycomics, "
+        f"genomics, metagenomics and related fields). For each study it records who led it, where it was measured, "
+        f"where the data are held and who funded it. {t.get('studies', 0)} studies "
+        f"({t.get('verified', 0)} verified against the full text) as of {summary.get('generated', '')}.",
+        "",
+        "Each study has a permanent identifier of the form AOA000123 and a page at " + u("s/") + "<identifier>.html.",
+        "Records are licensed CC BY 4.0. Cite the record and the original article.",
+        "",
+        "## Data",
+        f"- [All records, JSON]({u('data/atlas-studies.json')})",
+        f"- [All records, CSV]({u('data/atlas-studies.csv')})",
+        f"- [API index]({u('api/index.json')}): one JSON file per record at api/records/<identifier>.json",
+        f"- [Feed of newly added studies]({u('feeds/all.xml')})",
+        "",
+        "## Rules and method",
+        f"- [Method, accuracy, reuse and citation]({u('about.html')})",
+        f"- [Curation guide]({u('docs/curation-guide.html')}): scope and how each field is decided",
+        f"- [Accuracy method]({u('docs/accuracy.html')})",
+        f"- [Using the Atlas for research]({u('docs/research-use.html')})",
+        "",
+        "## Notes for automated readers",
+        "- Each field carries an evidence level. Records with status 'indexed' may contain values extracted "
+        "automatically and not yet checked; status 'verified' means checked against the full text.",
+        "- Withdrawn records keep their page with the reason; do not treat them as part of the catalog.",
+    ]
+    (site / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def stamp_assets(site: Path) -> None:
@@ -477,6 +514,7 @@ def main() -> int:
                                    config.get("name", "African Omics Atlas"), names)
     pages.write_pages(lib.ROOT / "site", site_records, config.get("site_url", ""),
                       config.get("name", "African Omics Atlas"), names, summary["generated"])
+    write_llms_txt(lib.ROOT / "site", config, summary)
     pages.write_feeds(lib.ROOT / "site", site_records, config.get("site_url", ""),
                       config.get("name", "African Omics Atlas"), names, summary["generated"])
 

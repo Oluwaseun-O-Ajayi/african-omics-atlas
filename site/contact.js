@@ -32,6 +32,19 @@
     });
   }
 
+  // "Copy link" buttons: copy the address and confirm in the button itself.
+  document.addEventListener("click", (ev) => {
+    const b = ev.target.closest && ev.target.closest("[data-copy]");
+    if (!b) return;
+    const url = b.getAttribute("data-copy");
+    const done = () => { const t = b.textContent; b.textContent = "Copied"; setTimeout(() => { b.textContent = t; }, 2000); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, () => window.prompt("Copy this link:", url));
+    } else {
+      window.prompt("Copy this link:", url);
+    }
+  });
+
   window.aoaContact = apply;
   fetch(cfgUrl).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((cfg) => {
     email = (cfg && cfg.contact_email) || null;

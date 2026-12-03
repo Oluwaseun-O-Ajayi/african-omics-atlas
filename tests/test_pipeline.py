@@ -420,3 +420,16 @@ def test_title_filters_keep_non_omics_out():
     ok = lambda t: bool(TS.OMICS_TITLE.search(t)) and not TS.NOT_OMICS_TITLE.search(t)
     assert all(ok(t) for t in keep)
     assert not any(ok(t) for t in out)
+
+
+def test_related_studies_use_shared_content_only():
+    import pages
+    base = {"status": "indexed", "omics_types": ["metabolomics"], "year": 2024}
+    a = dict(base, id="AOA900001", title="A", topic="Breast cancer", sample_origin={"countries": ["NGA"]})
+    b = dict(base, id="AOA900002", title="B", topic="Breast cancer", sample_origin={"countries": ["NGA"]})
+    c = dict(base, id="AOA900003", title="C", topic="Malaria", sample_origin={"countries": ["KEN"]})
+    w = dict(b, id="AOA900004", status="withdrawn")
+    rel = pages.related([a, b, c, w])
+    assert [o["id"] for o, _ in rel["AOA900001"]] == ["AOA900002"]
+    assert "Nigeria" in pages.related_html(rel["AOA900001"], {"NGA": "Nigeria"})
+    assert rel["AOA900003"] == []
