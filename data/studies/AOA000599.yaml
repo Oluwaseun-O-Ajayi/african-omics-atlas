@@ -1,6 +1,6 @@
 id: AOA000599
 schema_version: '1.3'
-status: withdrawn
+status: indexed
 title: Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites
   by Gas Chromatography-Mass Spectrometry
 year: 2021
@@ -55,8 +55,10 @@ provenance:
   created: '2026-12-02'
   curators:
   - atlas-auto
-  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions.
+  note: 'Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule
+    in the curation guide. Non-targeted GC-HRTOFMS profiling of the strain''s secondary metabolites; meets
+    the untargeted line.'
 tags:
 - auto-indexed
 assays:
@@ -68,8 +70,3 @@ assays:
   software:
   - XCMS
   - ChromaTOF
-withdrawal:
-  date: '2026-12-03'
-  reason: out_of_scope
-  note: GC-MS compound list from one bacterial extract within an antimicrobial study; phytochemical profiling,
-    not a comparison across samples.

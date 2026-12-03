@@ -1,6 +1,6 @@
 id: AOA000590
 schema_version: '1.3'
-status: withdrawn
+status: indexed
 title: Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated
   from Nigerian Piliostigma thonningii for antimicrobial activities
 year: 2024
@@ -50,11 +50,9 @@ provenance:
   created: '2026-12-02'
   curators:
   - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
+  note: 'Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule
+    in the curation guide. GC-MS profile of about 50 compounds from the most active fungal extract; meets
+    the 20-compound line.'
 tags:
 - auto-indexed
-withdrawal:
-  date: '2026-12-03'
-  reason: out_of_scope
-  note: Natural-product screening of one fungal extract; not an omics study.

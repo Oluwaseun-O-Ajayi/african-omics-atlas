@@ -7,11 +7,9 @@ AOA000577,1,metabolomics,LC-MS,SCIEX,Q TRAP,MS:1000187,,,,,,,,,,inferred
 AOA000586,1,metabolomics,vibrational_spectroscopy,,,,,,,,,,,,,inferred
 AOA000595,1,proteomics,microarray,,,,,,,,,,,,,inferred
 AOA000596,1,metabolomics,LC-optical,,,,,,,,,,,,,inferred
-AOA000599,1,metabolomics,GC-MS,,,,,ei,,,,,,,XCMS;ChromaTOF,inferred
 AOA000601,1,metabolomics,LC-MS,SCIEX,4000 QTRAP,MS:1000139,rplc,esi,,,,,,,,inferred
 AOA000603,1,metabolomics,LC-MS,,,,rplc,esi,both_separate,,,dda,,,GNPS,inferred
 AOA000604,1,metabolomics,LC-MS,,,,rplc,esi,positive,,,dda,,,,inferred
-AOA000607,1,metabolomics,GC-MS,,,,,ei,,,,,,,,inferred
 AOA000001,1,metabolomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,nmr_reference,200,MetaboAnalyst;R;Python;Cytoscape,stated
 AOA000001,2,lipidomics,NMR,Bruker,Avance III HD (NMR),,,,,,,,,200,,stated
 AOA000002,1,metabolomics,GC-MS,,,,gcxgc,,,tof,,,,80,,stated
@@ -575,7 +573,9 @@ AOA000587,1,proteomics,microarray,,,,,,,,,,,,,inferred
 AOA000592,1,metabolomics,LC-MS,Varian,OMEGA,MS:1000181,rplc,esi,both_separate,,,,,,MZmine;GNPS;SIRIUS,inferred
 AOA000597,1,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000598,1,metabolomics,GC-MS,,,,,,,,,,,,MetaboAnalyst,inferred
+AOA000599,1,metabolomics,GC-MS,,,,,ei,,,,,,,XCMS;ChromaTOF,inferred
 AOA000602,1,metabolomics,GC-MS,,,,,ei,,,,,,,MetaboAnalyst,inferred
 AOA000605,1,metabolomics,LC-MS,Waters,Synapt G2 HDMS,MS:1001777,rplc,,both_separate,,,,,,MZmine,inferred
+AOA000607,1,metabolomics,GC-MS,,,,,ei,,,,,,,,inferred
 AOA000608,1,metabolomics,LC-MS,,,,rplc,esi;ei,both_separate,,,,,,,inferred
 AOA000608,2,metabolomics,GC-MS,,,,gc,esi;ei,both_separate,,,,,,,inferred

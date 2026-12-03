@@ -60,14 +60,6 @@
    "url": "records/AOA000588.json"
   },
   {
-   "id": "AOA000590",
-   "status": "withdrawn",
-   "title": "Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated from Nigerian Piliostigma thonningii for antimicrobial activities",
-   "year": 2024,
-   "doi": "10.22270/jddt.v14i6.6510",
-   "url": "records/AOA000590.json"
-  },
-  {
    "id": "AOA000591",
    "status": "withdrawn",
    "title": "Immunological and metabolic characteristics of the Omicron variants infection",
@@ -90,14 +82,6 @@
    "year": 2024,
    "doi": "10.54117/jcbr.v4i4.3",
    "url": "records/AOA000596.json"
-  },
-  {
-   "id": "AOA000599",
-   "status": "withdrawn",
-   "title": "Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry",
-   "year": 2021,
-   "doi": "10.3390/life11080787",
-   "url": "records/AOA000599.json"
   },
   {
    "id": "AOA000600",
@@ -130,14 +114,6 @@
    "year": 2024,
    "doi": "10.3390/metabo14030163",
    "url": "records/AOA000604.json"
-  },
-  {
-   "id": "AOA000607",
-   "status": "withdrawn",
-   "title": "Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)",
-   "year": 2026,
-   "doi": "10.1007/s13744-026-01360-3",
-   "url": "records/AOA000607.json"
   },
   {
    "id": "AOA000001",
@@ -4796,6 +4772,14 @@
    "url": "records/AOA000589.json"
   },
   {
+   "id": "AOA000590",
+   "status": "indexed",
+   "title": "Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated from Nigerian Piliostigma thonningii for antimicrobial activities",
+   "year": 2024,
+   "doi": "10.22270/jddt.v14i6.6510",
+   "url": "records/AOA000590.json"
+  },
+  {
    "id": "AOA000592",
    "status": "indexed",
    "title": "Genome reshaping by Helitron transposons in Fusarium oxysporum TR4 affects secondary metabolism but not virulence",
@@ -4836,6 +4820,14 @@
    "url": "records/AOA000598.json"
   },
   {
+   "id": "AOA000599",
+   "status": "indexed",
+   "title": "Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry",
+   "year": 2021,
+   "doi": "10.3390/life11080787",
+   "url": "records/AOA000599.json"
+  },
+  {
    "id": "AOA000602",
    "status": "indexed",
    "title": "Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential",
@@ -4858,6 +4850,14 @@
    "year": 2026,
    "doi": "10.1038/s41598-026-58580-1",
    "url": "records/AOA000606.json"
+  },
+  {
+   "id": "AOA000607",
+   "status": "indexed",
+   "title": "Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)",
+   "year": 2026,
+   "doi": "10.1007/s13744-026-01360-3",
+   "url": "records/AOA000607.json"
   },
   {
    "id": "AOA000608",

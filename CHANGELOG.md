@@ -4,6 +4,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Three extract-profiling records withdrawn on 3 December (AOA000590, AOA000599, AOA000607) are reinstated: they meet the published rule (untargeted, or at least 20 compounds).
+
 - Automatic indexing now needs an omics-scale word in the title (proteomics, metabolomics, metabolite profiling and similar). Titles that only say metabolic or metabolism, natural-product isolation titles and in-silico titles go to a curator instead.
 
 - **Funding definitions:** an article stating that the work received no external funding is shown as "No external funding (stated in article)", counted in the report and left out of the funding share. Funders of auto-indexed records are filled from publisher funding metadata (evidence `structured_metadata`), with funder countries only when every funder's country is known. Exports gain `funders` and `funding_evidence` columns.

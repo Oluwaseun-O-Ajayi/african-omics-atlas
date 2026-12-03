@@ -833,7 +833,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -865,99 +866,6 @@
     "ror_name": "Ain Shams University",
     "ror_country": "EG",
     "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": null,
-  "atlas_countries": [
-   "NGA"
-  ]
- },
- {
-  "id": "AOA000590",
-  "schema_version": "1.3",
-  "status": "withdrawn",
-  "title": "Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated from Nigerian Piliostigma thonningii for antimicrobial activities",
-  "year": 2024,
-  "journal": "Journal of Drug Delivery and Therapeutics",
-  "identifiers": {
-   "doi": "10.22270/jddt.v14i6.6510",
-   "openalex": "W4399714379"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "GC-MS"
-  ],
-  "organism_group": "microbe",
-  "sample_origin": {
-   "countries": [
-    "NGA"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Cyril Ogbiko",
-    "countries": [
-     "NGA"
-    ],
-    "orcid": "0000-0002-4950-5005",
-    "institution": "David Umahi Federal University of Health Sciences Uburu"
-   },
-   "senior_author": {
-    "name": "Festus Basden Okoye",
-    "countries": [
-     "NGA"
-    ],
-    "orcid": "0000-0001-8414-2329",
-    "institution": "Nnamdi Azikiwe University"
-   },
-   "corresponding_authors": [],
-   "author_count": 4,
-   "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-12-02",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "withdrawal": {
-   "date": "2026-12-03",
-   "reason": "out_of_scope",
-   "note": "Natural-product screening of one fungal extract; not an omics study."
-  },
-  "completeness": null,
-  "facets": {},
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "David Umahi Federal University of Health Sciences Uburu"
-   },
-   {
-    "role": "senior_author",
-    "name": "Nnamdi Azikiwe University"
    }
   ],
   "indicators": null,
@@ -1082,7 +990,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -1195,7 +1104,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -1305,7 +1215,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -1344,148 +1255,6 @@
   "indicators": null,
   "atlas_countries": [
    "NGA"
-  ]
- },
- {
-  "id": "AOA000599",
-  "schema_version": "1.3",
-  "status": "withdrawn",
-  "title": "Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry",
-  "year": 2021,
-  "journal": "Life (Basel, Switzerland)",
-  "identifiers": {
-   "doi": "10.3390/life11080787",
-   "pmid": "34440531",
-   "pmcid": "PMC8401408",
-   "openalex": "W3190375683"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "GC-MS"
-  ],
-  "organism_group": "microbe",
-  "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Tshikala Eddie Lulamba",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0001-8974-2163",
-    "institution": "University of Johannesburg"
-   },
-   "senior_author": {
-    "name": "Mahloro Hope Serepa‐Dlamini",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0002-0573-181X",
-    "institution": "University of Johannesburg"
-   },
-   "corresponding_authors": [
-    {
-     "name": "Mahloro Hope Serepa‐Dlamini",
-     "countries": [
-      "ZAF"
-     ],
-     "orcid": "0000-0002-0573-181X",
-     "institution": "University of Johannesburg"
-    }
-   ],
-   "author_count": 3,
-   "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "europepmc_harvest",
-   "created": "2026-12-02",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "GC-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "ei"
-    ],
-    "software": [
-     "XCMS",
-     "ChromaTOF"
-    ]
-   }
-  ],
-  "withdrawal": {
-   "date": "2026-12-03",
-   "reason": "out_of_scope",
-   "note": "GC-MS compound list from one bacterial extract within an antimicrobial study; phytochemical profiling, not a comparison across samples."
-  },
-  "completeness": null,
-  "facets": {
-   "platform": [
-    "GC-MS"
-   ],
-   "ionization": [
-    "ei"
-   ],
-   "software": [
-    "ChromaTOF",
-    "XCMS"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "University of Johannesburg",
-    "ror": "https://ror.org/04z6c2n17",
-    "ror_name": "University of Johannesburg",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "University of Johannesburg",
-    "ror": "https://ror.org/04z6c2n17",
-    "ror_name": "University of Johannesburg",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "corresponding_author",
-    "name": "University of Johannesburg",
-    "ror": "https://ror.org/04z6c2n17",
-    "ror_name": "University of Johannesburg",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": null,
-  "atlas_countries": [
-   "ZAF"
   ]
  },
  {
@@ -1565,7 +1334,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -1676,7 +1446,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -1816,7 +1587,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -1958,7 +1730,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -2030,138 +1803,6 @@
   "indicators": null,
   "atlas_countries": [
    "ZAF"
-  ]
- },
- {
-  "id": "AOA000607",
-  "schema_version": "1.3",
-  "status": "withdrawn",
-  "title": "Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)",
-  "year": 2026,
-  "journal": "Neotropical entomology",
-  "identifiers": {
-   "doi": "10.1007/s13744-026-01360-3",
-   "pmid": "41709027",
-   "pmcid": "PMC12916973",
-   "openalex": "W7130412651"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "GC-MS"
-  ],
-  "organism_group": "microbe",
-  "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Fatmaalzahraa A. Senousy",
-    "countries": [
-     "EGY"
-    ],
-    "institution": "Cairo University"
-   },
-   "senior_author": {
-    "name": "Marwa Abd-Elateef Zayton",
-    "countries": [
-     "EGY"
-    ],
-    "institution": "Cairo University"
-   },
-   "corresponding_authors": [
-    {
-     "name": "Mona Awad",
-     "countries": [
-      "EGY"
-     ],
-     "orcid": "0000-0002-4665-593X",
-     "institution": "Cairo University"
-    }
-   ],
-   "author_count": 6,
-   "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "europepmc_harvest",
-   "created": "2026-12-02",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "GC-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "ei"
-    ]
-   }
-  ],
-  "withdrawal": {
-   "date": "2026-12-03",
-   "reason": "out_of_scope",
-   "note": "Crude-extract GC-MS within a pest-control study; not an omics study."
-  },
-  "completeness": null,
-  "facets": {
-   "platform": [
-    "GC-MS"
-   ],
-   "ionization": [
-    "ei"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Cairo University",
-    "ror": "https://ror.org/03q21mh05",
-    "ror_name": "Cairo University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "Cairo University",
-    "ror": "https://ror.org/03q21mh05",
-    "ror_name": "Cairo University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "corresponding_author",
-    "name": "Cairo University",
-    "ror": "https://ror.org/03q21mh05",
-    "ror_name": "Cairo University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": null,
-  "atlas_countries": [
-   "EGY"
   ]
  },
  {
@@ -106492,7 +106133,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -106632,7 +106274,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -106688,6 +106331,115 @@
   },
   "atlas_countries": [
    "EGY"
+  ]
+ },
+ {
+  "id": "AOA000590",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated from Nigerian Piliostigma thonningii for antimicrobial activities",
+  "year": 2024,
+  "journal": "Journal of Drug Delivery and Therapeutics",
+  "identifiers": {
+   "doi": "10.22270/jddt.v14i6.6510",
+   "openalex": "W4399714379"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Cyril Ogbiko",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0002-4950-5005",
+    "institution": "David Umahi Federal University of Health Sciences Uburu"
+   },
+   "senior_author": {
+    "name": "Festus Basden Okoye",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0001-8414-2329",
+    "institution": "Nnamdi Azikiwe University"
+   },
+   "corresponding_authors": [],
+   "author_count": 4,
+   "authors_with_african_affiliation": 4,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. GC-MS profile of about 50 compounds from the most active fungal extract; meets the 20-compound line.",
+   "last_modified": "2026-12-03"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "completeness": {
+   "percent": 12,
+   "filled": 1,
+   "total": 8,
+   "missing": [
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "At least one assay described"
+   ]
+  },
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "David Umahi Federal University of Health Sciences Uburu"
+   },
+   {
+    "role": "senior_author",
+    "name": "Nnamdi Azikiwe University"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "NGA"
   ]
  },
  {
@@ -106783,7 +106535,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -106956,7 +106709,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -107072,7 +106826,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -107202,7 +106957,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -107354,7 +107110,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -107427,6 +107184,175 @@
     "name": "University of Cape Town",
     "ror": "https://ror.org/03p74gp79",
     "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000599",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry",
+  "year": 2021,
+  "journal": "Life (Basel, Switzerland)",
+  "identifiers": {
+   "doi": "10.3390/life11080787",
+   "pmid": "34440531",
+   "pmcid": "PMC8401408",
+   "openalex": "W3190375683"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Tshikala Eddie Lulamba",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-8974-2163",
+    "institution": "University of Johannesburg"
+   },
+   "senior_author": {
+    "name": "Mahloro Hope Serepa‐Dlamini",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-0573-181X",
+    "institution": "University of Johannesburg"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Mahloro Hope Serepa‐Dlamini",
+     "countries": [
+      "ZAF"
+     ],
+     "orcid": "0000-0002-0573-181X",
+     "institution": "University of Johannesburg"
+    }
+   ],
+   "author_count": 3,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. Non-targeted GC-HRTOFMS profiling of the strain's secondary metabolites; meets the untargeted line.",
+   "last_modified": "2026-12-03"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "ei"
+    ],
+    "software": [
+     "XCMS",
+     "ChromaTOF"
+    ]
+   }
+  ],
+  "completeness": {
+   "percent": 14,
+   "filled": 3,
+   "total": 21,
+   "missing": [
+    "Countries where samples were collected",
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ],
+   "ionization": [
+    "ei"
+   ],
+   "software": [
+    "ChromaTOF",
+    "XCMS"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
    }
@@ -107526,7 +107452,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -107696,7 +107623,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -107892,7 +107820,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"
@@ -107944,6 +107873,166 @@
   },
   "atlas_countries": [
    "DZA"
+  ]
+ },
+ {
+  "id": "AOA000607",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)",
+  "year": 2026,
+  "journal": "Neotropical entomology",
+  "identifiers": {
+   "doi": "10.1007/s13744-026-01360-3",
+   "pmid": "41709027",
+   "pmcid": "PMC12916973",
+   "openalex": "W7130412651"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Fatmaalzahraa A. Senousy",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Cairo University"
+   },
+   "senior_author": {
+    "name": "Marwa Abd-Elateef Zayton",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Cairo University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Mona Awad",
+     "countries": [
+      "EGY"
+     ],
+     "orcid": "0000-0002-4665-593X",
+     "institution": "Cairo University"
+    }
+   ],
+   "author_count": 6,
+   "authors_with_african_affiliation": 6,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary Tables S3 to S5 and the count is still to be confirmed.",
+   "last_modified": "2026-12-03"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "ei"
+    ]
+   }
+  ],
+  "completeness": {
+   "percent": 10,
+   "filled": 2,
+   "total": 21,
+   "missing": [
+    "Countries where samples were collected",
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ],
+   "ionization": [
+    "ei"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "EGY"
   ]
  },
  {
@@ -108019,7 +108108,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
   },
   "tags": [
    "auto-indexed"

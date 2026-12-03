@@ -7,6 +7,13 @@
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
   <entry>
+    <title>Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000599.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000599.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Life (Basel, Switzerland) 2021; AOA000599</summary>
+  </entry>
+  <entry>
     <title>Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html"/>
@@ -698,12 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000281.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Antibiotics 2021; AOA000281</summary>
-  </entry>
-  <entry>
-    <title>Characterizing Marathon-Induced Metabolic Changes Using 1H-NMR Metabolomics</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000280.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000280.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2021; AOA000280</summary>
   </entry>
 </feed>
