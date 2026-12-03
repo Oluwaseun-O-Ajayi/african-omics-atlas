@@ -2,10 +2,73 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metabolomics.xml</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Enhancing anti-inflammatory activity of Eucalyptus camaldulensis by upregulating secondary metabolites using suspension cultures techniques</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000608.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000608.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific reports 2026; AOA000608</summary>
+  </entry>
+  <entry>
+    <title>&lt;i&gt;Washingtonia robusta&lt;/i&gt; H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000605.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000605.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Integrative cancer therapies 2025; AOA000605</summary>
+  </entry>
+  <entry>
+    <title>Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000602.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000602.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society 2023; AOA000602</summary>
+  </entry>
+  <entry>
+    <title>Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in plant science 2019; AOA000598</summary>
+  </entry>
+  <entry>
+    <title>Characterizing the metabolic phenotype of intestinal villus blunting in Zambian children with severe acute malnutrition and persistent diarrhea</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000597.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000597.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; PloS one 2018; AOA000597</summary>
+  </entry>
+  <entry>
+    <title>LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000594.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000594.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Planta Medica 2009; AOA000594</summary>
+  </entry>
+  <entry>
+    <title>Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Cellular and Molecular Biology 2020; AOA000593</summary>
+  </entry>
+  <entry>
+    <title>Genome reshaping by Helitron transposons in Fusarium oxysporum TR4 affects secondary metabolism but not virulence</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000592.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000592.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Nature Communications 2026; AOA000592</summary>
+  </entry>
+  <entry>
+    <title>Metabolites Proﬁling of Pouteria Campechiana (Kunth) Baehni Different Organs Using UPLC-PDA-MS and its Biological Activities</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000589.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000589.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Egyptian Journal of Chemistry 2022; AOA000589</summary>
+  </entry>
   <entry>
     <title>UHPLC–MS/MS Metabolite Fingerprinting and Antimicrobial Mechanisms of Gymnocarpos sclerocephalus (syn. Sclerocephalus arabicus) from the Saharo–Arabian Desert, Libya</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000585.html</id>
@@ -642,68 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000459.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2026; AOA000459</summary>
-  </entry>
-  <entry>
-    <title>A time-resolved metabolomics study of potato cultivar responses to Pseudomonas syringae</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000458.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000458.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in Plant Science 2026; AOA000458</summary>
-  </entry>
-  <entry>
-    <title>Linking Metabolomic Diversity to Pharmacological Potency in Anonidium mannii Leaf Extracts</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Chemistry &amp; Biodiversity 2026; AOA000457</summary>
-  </entry>
-  <entry>
-    <title>Metabolomic Profiling of Medicinal Plant-Based Soft Porridge and Evaluation of Cytotoxicity</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000456.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000456.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2026; AOA000456</summary>
-  </entry>
-  <entry>
-    <title>Comparative Metabolite Profiling of Different Solvent Extracts of Argemone ochroleuca Sweet and Argemone mexicana Linn Shoots and Roots Using Liquid Chromatography–Mass Spectrometry-Based Metabolomics and Molecular Networking</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000454.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000454.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules 2026; AOA000454</summary>
-  </entry>
-  <entry>
-    <title>Metabolomic–Metabolite Profiling: Progressive Insight and Biochemical Pathway in Crude Oil Waste Sludge Co-Composting Bioremediation</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000453.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000453.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2026; AOA000453</summary>
-  </entry>
-  <entry>
-    <title>1H-NMR-Based Metabolomic Study of Tomato Cultivars, Heinz and Roma, Grown on Selected Growth Medium and Deep-Water Hydroponic Culture System</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000452.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000452.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2026; AOA000452</summary>
-  </entry>
-  <entry>
-    <title>Guazuma ulmifolia butanol extract protects against cadmium-induced hepatotoxicity via HO-1/Sirt-1 activation, miRNA–lncRNA modulation, and metabolic reprogramming</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000450.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000450.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; PLoS ONE 2026; AOA000450</summary>
-  </entry>
-  <entry>
-    <title>Chemical composition of Callistemon subulatus essential oils and the protective effects against cyclophosphamide-induced lung toxicity: GC/MS metabolic profiling with in vivo and in silico experimental studies</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000449.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000449.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in Pharmacology 2026; AOA000449</summary>
-  </entry>
-  <entry>
-    <title>LC-QTOF-MS metabolic profiling and anti-MRSA activity of Asparagus officinalis L. spear methanolic extract in a skin infection mouse model</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000448.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000448.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; RSC Advances 2026; AOA000448</summary>
   </entry>
 </feed>

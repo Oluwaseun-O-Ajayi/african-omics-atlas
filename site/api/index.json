@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-12-03",
  "schema": "urn:african-omics-atlas:schema:study:1.3",
- "count": 586,
+ "count": 608,
  "records": [
   {
    "id": "AOA000476",
@@ -50,6 +50,94 @@
    "year": 2026,
    "doi": "10.56919/usci.2653.030",
    "url": "records/AOA000586.json"
+  },
+  {
+   "id": "AOA000588",
+   "status": "withdrawn",
+   "title": "Rare Chlorinated Fungal Metabolite and Alpha-Pyrones from an Endophytic Fungus Nigrospora sp.",
+   "year": 2025,
+   "doi": "10.1021/acsomega.4c09190",
+   "url": "records/AOA000588.json"
+  },
+  {
+   "id": "AOA000590",
+   "status": "withdrawn",
+   "title": "Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated from Nigerian Piliostigma thonningii for antimicrobial activities",
+   "year": 2024,
+   "doi": "10.22270/jddt.v14i6.6510",
+   "url": "records/AOA000590.json"
+  },
+  {
+   "id": "AOA000591",
+   "status": "withdrawn",
+   "title": "Immunological and metabolic characteristics of the Omicron variants infection",
+   "year": 2023,
+   "doi": "10.1038/s41392-022-01265-8",
+   "url": "records/AOA000591.json"
+  },
+  {
+   "id": "AOA000595",
+   "status": "withdrawn",
+   "title": "Association of proteomic signatures and immunophenotyping profiles with subclinical cardiovascular disease characterised by multimodal imaging in South African systemic lupus erythematosus patients",
+   "year": 2023,
+   "doi": "10.1093/eurheartj/ehad655.2782",
+   "url": "records/AOA000595.json"
+  },
+  {
+   "id": "AOA000596",
+   "status": "withdrawn",
+   "title": "Secondary metabolites from the leaves and stem of the Nigerian mangrove plant -Acrostichum aureum possess wound healing and antimicrobial properties",
+   "year": 2024,
+   "doi": "10.54117/jcbr.v4i4.3",
+   "url": "records/AOA000596.json"
+  },
+  {
+   "id": "AOA000599",
+   "status": "withdrawn",
+   "title": "Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry",
+   "year": 2021,
+   "doi": "10.3390/life11080787",
+   "url": "records/AOA000599.json"
+  },
+  {
+   "id": "AOA000600",
+   "status": "withdrawn",
+   "title": "Polyphenol-Rich Extracts of Xylopia and Aframomum Species Show Metabolic Benefits by Lowering Hepatic Lipid Accumulation in Diet-Induced Obese Mice",
+   "year": 2022,
+   "doi": "10.1021/acsomega.2c00050",
+   "url": "records/AOA000600.json"
+  },
+  {
+   "id": "AOA000601",
+   "status": "withdrawn",
+   "title": "One-carbon metabolism in children with marasmus and kwashiorkor",
+   "year": 2022,
+   "doi": "10.1016/j.ebiom.2021.103791",
+   "url": "records/AOA000601.json"
+  },
+  {
+   "id": "AOA000603",
+   "status": "withdrawn",
+   "title": "Distinct metabolite classes in root exudates are indicative for field- or hydroponically-grown cover crops",
+   "year": 2023,
+   "doi": "10.3389/fpls.2023.1122285",
+   "url": "records/AOA000603.json"
+  },
+  {
+   "id": "AOA000604",
+   "status": "withdrawn",
+   "title": "In Silico Analysis of Novel Bacterial Metabolites with Anticancer Activities",
+   "year": 2024,
+   "doi": "10.3390/metabo14030163",
+   "url": "records/AOA000604.json"
+  },
+  {
+   "id": "AOA000607",
+   "status": "withdrawn",
+   "title": "Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)",
+   "year": 2026,
+   "doi": "10.1007/s13744-026-01360-3",
+   "url": "records/AOA000607.json"
   },
   {
    "id": "AOA000001",
@@ -4690,6 +4778,94 @@
    "year": 2026,
    "doi": "10.54361/ajmas.269121",
    "url": "records/AOA000585.json"
+  },
+  {
+   "id": "AOA000587",
+   "status": "indexed",
+   "title": "Application of a Novel Proteomic Microarray Reveals High Exposure to Diarrhoeagenic Escherichia coli among Children in Zambia Participating in a Phase I Clinical Trial",
+   "year": 2024,
+   "doi": "10.3390/microorganisms12030420",
+   "url": "records/AOA000587.json"
+  },
+  {
+   "id": "AOA000589",
+   "status": "indexed",
+   "title": "Metabolites Proﬁling of Pouteria Campechiana (Kunth) Baehni Different Organs Using UPLC-PDA-MS and its Biological Activities",
+   "year": 2022,
+   "doi": "10.21608/ejchem.2022.167475.7065",
+   "url": "records/AOA000589.json"
+  },
+  {
+   "id": "AOA000592",
+   "status": "indexed",
+   "title": "Genome reshaping by Helitron transposons in Fusarium oxysporum TR4 affects secondary metabolism but not virulence",
+   "year": 2026,
+   "doi": "10.1038/s41467-026-72669-1",
+   "url": "records/AOA000592.json"
+  },
+  {
+   "id": "AOA000593",
+   "status": "indexed",
+   "title": "Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis",
+   "year": 2020,
+   "doi": "10.14715/cmb/2020.66.4.14",
+   "url": "records/AOA000593.json"
+  },
+  {
+   "id": "AOA000594",
+   "status": "indexed",
+   "title": "LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf",
+   "year": 2009,
+   "doi": "10.1055/s-0029-1234997",
+   "url": "records/AOA000594.json"
+  },
+  {
+   "id": "AOA000597",
+   "status": "indexed",
+   "title": "Characterizing the metabolic phenotype of intestinal villus blunting in Zambian children with severe acute malnutrition and persistent diarrhea",
+   "year": 2018,
+   "doi": "10.1371/journal.pone.0192092",
+   "url": "records/AOA000597.json"
+  },
+  {
+   "id": "AOA000598",
+   "status": "indexed",
+   "title": "Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues",
+   "year": 2019,
+   "doi": "10.3389/fpls.2019.01396",
+   "url": "records/AOA000598.json"
+  },
+  {
+   "id": "AOA000602",
+   "status": "indexed",
+   "title": "Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential",
+   "year": 2023,
+   "doi": "10.1016/j.jsps.2023.03.012",
+   "url": "records/AOA000602.json"
+  },
+  {
+   "id": "AOA000605",
+   "status": "indexed",
+   "title": "<i>Washingtonia robusta</i> H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition",
+   "year": 2025,
+   "doi": "10.1177/15347354241308858",
+   "url": "records/AOA000605.json"
+  },
+  {
+   "id": "AOA000606",
+   "status": "indexed",
+   "title": "Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary relevance of tick microbiomes in northern Algeria",
+   "year": 2026,
+   "doi": "10.1038/s41598-026-58580-1",
+   "url": "records/AOA000606.json"
+  },
+  {
+   "id": "AOA000608",
+   "status": "indexed",
+   "title": "Enhancing anti-inflammatory activity of Eucalyptus camaldulensis by upregulating secondary metabolites using suspension cultures techniques",
+   "year": 2026,
+   "doi": "10.1038/s41598-025-34963-8",
+   "url": "records/AOA000608.json"
   }
  ]
 }

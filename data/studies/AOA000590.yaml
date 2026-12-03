@@ -1,0 +1,60 @@
+id: AOA000590
+schema_version: '1.3'
+status: withdrawn
+title: Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated
+  from Nigerian Piliostigma thonningii for antimicrobial activities
+year: 2024
+journal: Journal of Drug Delivery and Therapeutics
+identifiers:
+  doi: 10.22270/jddt.v14i6.6510
+  openalex: W4399714379
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - NGA
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Cyril Ogbiko
+    countries:
+    - NGA
+    orcid: 0000-0002-4950-5005
+    institution: David Umahi Federal University of Health Sciences Uburu
+  senior_author:
+    name: Festus Basden Okoye
+    countries:
+    - NGA
+    orcid: 0000-0001-8414-2329
+    institution: Nnamdi Azikiwe University
+  corresponding_authors: []
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-12-02'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+withdrawal:
+  date: '2026-12-03'
+  reason: out_of_scope
+  note: Natural-product screening of one fungal extract; not an omics study.

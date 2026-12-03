@@ -1,0 +1,113 @@
+{
+ "id": "AOA000596",
+ "schema_version": "1.3",
+ "status": "withdrawn",
+ "title": "Secondary metabolites from the leaves and stem of the Nigerian mangrove plant -Acrostichum aureum possess wound healing and antimicrobial properties",
+ "year": 2024,
+ "journal": "Journal of Current Biomedical Research",
+ "identifiers": {
+  "doi": "10.54117/jcbr.v4i4.3",
+  "openalex": "W4408405188"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-optical"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Israel C. Omekara",
+   "countries": [
+    "NGA"
+   ],
+   "institution": "Michael Okpara University of Agriculture"
+  },
+  "senior_author": {
+   "name": "Chukwubuikem Chinaeze Okolo",
+   "countries": [
+    "NGA"
+   ],
+   "institution": "Nnamdi Azikiwe University"
+  },
+  "corresponding_authors": [],
+  "author_count": 2,
+  "authors_with_african_affiliation": 2,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-02",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-optical",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "optical_detection": [
+    {
+     "value": "uv_dad",
+     "label": "UV or diode-array (DAD/PDA)"
+    }
+   ]
+  }
+ ],
+ "withdrawal": {
+  "date": "2026-12-03",
+  "reason": "out_of_scope",
+  "note": "Bioactivity of plant extracts; not an omics study."
+ },
+ "completeness": null,
+ "facets": {
+  "platform": [
+   "LC-optical"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Michael Okpara University of Agriculture"
+  },
+  {
+   "role": "senior_author",
+   "name": "Nnamdi Azikiwe University"
+  }
+ ],
+ "indicators": null,
+ "atlas_countries": [
+  "NGA"
+ ]
+}

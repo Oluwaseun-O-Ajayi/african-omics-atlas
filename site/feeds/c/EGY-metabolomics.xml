@@ -2,10 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Egypt</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metabolomics.xml</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Enhancing anti-inflammatory activity of Eucalyptus camaldulensis by upregulating secondary metabolites using suspension cultures techniques</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000608.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000608.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific reports 2026; AOA000608</summary>
+  </entry>
+  <entry>
+    <title>&lt;i&gt;Washingtonia robusta&lt;/i&gt; H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000605.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000605.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Integrative cancer therapies 2025; AOA000605</summary>
+  </entry>
+  <entry>
+    <title>Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000602.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000602.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society 2023; AOA000602</summary>
+  </entry>
+  <entry>
+    <title>Metabolites Proﬁling of Pouteria Campechiana (Kunth) Baehni Different Organs Using UPLC-PDA-MS and its Biological Activities</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000589.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000589.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Egyptian Journal of Chemistry 2022; AOA000589</summary>
+  </entry>
   <entry>
     <title>Metabolites from chia seed (Salvia Hispanica L.) exert antioxidant effects through activation of the DAF-16 pathway and neuroprotective activity in the Caenorhabditis elegans model of Huntington’s disease</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000582.html</id>
@@ -677,33 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000299.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Mycobiology 2022; AOA000299</summary>
-  </entry>
-  <entry>
-    <title>GC-MS metabolites profiling of anethole-rich oils by different extraction techniques: antioxidant, cytotoxicity and in-silico enzymes inhibitory insights</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000297.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000297.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Journal of Enzyme Inhibition and Medicinal Chemistry 2022; AOA000297</summary>
-  </entry>
-  <entry>
-    <title>Metabolomic Profiling, In Vitro Antimalarial Investigation and In Silico Modeling of the Marine Actinobacterium Strain Rhodococcus sp. UR111 Associated with the Soft Coral Nephthea sp.</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000296.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000296.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Antibiotics 2022; AOA000296</summary>
-  </entry>
-  <entry>
-    <title>A Comparative Study of the Antihypertensive and Cardioprotective Potentials of Hot and Cold Aqueous Extracts of Hibiscus sabdariffa L. in Relation to Their Metabolic Profiles</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000295.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000295.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in Pharmacology 2022; AOA000295</summary>
-  </entry>
-  <entry>
-    <title>Identification of Antibacterial Metabolites from Endophytic Fungus Aspergillus fumigatus, Isolated from Albizia lucidior Leaves (Fabaceae), Utilizing Metabolomic and Molecular Docking Techniques</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000294.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000294.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules 2022; AOA000294</summary>
   </entry>
 </feed>

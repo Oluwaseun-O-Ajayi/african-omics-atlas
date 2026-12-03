@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added proteomics studies, Zambia</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZMB-proteomics.xml</id>
+  <updated>2026-12-03T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZMB-proteomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Application of a Novel Proteomic Microarray Reveals High Exposure to Diarrhoeagenic Escherichia coli among Children in Zambia Participating in a Phase I Clinical Trial</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000587.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000587.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Proteomics; Microorganisms 2024; AOA000587</summary>
+  </entry>
+</feed>

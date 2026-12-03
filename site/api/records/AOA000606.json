@@ -1,0 +1,151 @@
+{
+ "id": "AOA000606",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary relevance of tick microbiomes in northern Algeria",
+ "year": 2026,
+ "journal": "Scientific reports",
+ "identifiers": {
+  "doi": "10.1038/s41598-026-58580-1",
+  "pmid": "42331868",
+  "pmcid": "PMC13575237",
+  "openalex": "W7165567015"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "proteomics"
+ ],
+ "platforms": [
+  "LC-MS",
+  "gel_based"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [
+   "DZA"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Tahar Kernif",
+   "countries": [
+    "DZA",
+    "FRA"
+   ],
+   "orcid": "0000-0001-6585-6705",
+   "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+  },
+  "senior_author": {
+   "name": "Philippe Holzmüller",
+   "countries": [
+    "FRA"
+   ],
+   "orcid": "0000-0002-8919-9081",
+   "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Tahar Kernif",
+    "countries": [
+     "DZA",
+     "FRA"
+    ],
+    "orcid": "0000-0001-6585-6705",
+    "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   {
+    "name": "Denis Séréno",
+    "countries": [
+     "FRA"
+    ],
+    "orcid": "0000-0002-0034-9291",
+    "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   {
+    "name": "Philippe Holzmüller",
+    "countries": [
+     "FRA"
+    ],
+    "orcid": "0000-0002-8919-9081",
+    "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   }
+  ],
+  "author_count": 11,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-12-02",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+  },
+  {
+   "role": "senior_author",
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "DZA"
+ ],
+ "assays": []
+}

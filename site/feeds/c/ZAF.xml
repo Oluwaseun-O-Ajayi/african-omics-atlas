@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, South Africa</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF.xml</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in plant science 2019; AOA000598</summary>
+  </entry>
+  <entry>
+    <title>Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Cellular and Molecular Biology 2020; AOA000593</summary>
+  </entry>
   <entry>
     <title>Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html</id>
@@ -691,19 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000311.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2022; AOA000311</summary>
-  </entry>
-  <entry>
-    <title>Untargeted Metabolomics Profiling of Arabidopsis WT, lbr-2-2 and bak1-4 Mutants Following Treatment with Two LPS Chemotypes</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000310.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000310.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2022; AOA000310</summary>
-  </entry>
-  <entry>
-    <title>Profiling of Volatile Organic Compounds from Four Plant Growth-Promoting Rhizobacteria by SPME–GC–MS: A Metabolomics Study</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000309.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000309.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2022; AOA000309</summary>
   </entry>
 </feed>

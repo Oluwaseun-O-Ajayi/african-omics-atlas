@@ -290,6 +290,16 @@ def inferred_assays(c: dict, omics: list[str], platforms: list[str]) -> list[dic
 
 PROTOCOL_TITLE = re.compile(r"\b(?:study|trial|review|research) protocol\b|[:\u2013-]\s*(?:a |the )?protocol\s*$|^protocol for\b", re.I)
 SPECTRA_ONLY = {"vibrational_spectroscopy"}
+# Words that mark a study at omics scale. "Metabolic" or "metabolism" alone does not: those titles are often
+# physiology, or a targeted panel of a few metabolites, and go to a curator instead.
+OMICS_TITLE = re.compile(r"proteom|metabolom|lipidom|glycom|peptidom|metallom|ionom|"
+                         r"metabolite profil|metabolic profil|metabolite fingerprint|metabolic fingerprint|"
+                         r"metabolite signature|metabolic signature", re.I)
+# Natural-product chemistry (isolating a handful of compounds from one organism) and computer-only studies
+# are not omics data, so they never enter without a person reading them.
+NOT_OMICS_TITLE = re.compile(r"^\s*in[ -]silico\b|\bisolation\b[^.]{0,40}\b(?:characteri[sz]ation|identification|screening)\b|"
+                             r"\bsecondary metabolites? (?:from|of|produced)\b|\bcompounds? (?:isolated|from)\b|"
+                             r"\b(?:new|novel) (?:\w+ ){0,2}(?:compounds?|metabolites?) from\b", re.I)
 MOLECULAR_OMICS = {"proteomics", "metabolomics", "lipidomics", "glycomics", "glycoproteomics", "peptidomics", "metallomics"}
 
 
@@ -319,7 +329,7 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         title = (c.get("title") or "").lower()
         if flags & {"possible_review", "review_type", "repository_or_preprint", "dataset", "no_abstract"}:
             continue
-        if not any(t in title for t in ("proteom", "metabol", "lipidom", "glycom", "peptidom", "metallom", "ionom")):
+        if not OMICS_TITLE.search(title) or NOT_OMICS_TITLE.search(c.get("title") or ""):
             continue
         if not (c.get("doi") and c.get("year") and c.get("first_author") and c.get("senior_author")):
             continue

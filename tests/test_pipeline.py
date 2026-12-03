@@ -408,3 +408,15 @@ def test_link_only_article_needs_its_own_african_connection(sandbox):
     titles = [lib.load_record(lib.STUDIES_DIR / f"{m}.yaml")["title"] for m in made]
     assert not any("mangrove" in t for t in titles)
     assert any("Nigeria" in t for t in titles)
+
+
+def test_title_filters_keep_non_omics_out():
+    keep = ["Untargeted metabolomics of plasma in Nigerian adults", "Serum proteomic profiling of Kenyan children"]
+    out = ["One-carbon metabolism in children with marasmus and kwashiorkor",
+           "Immunological and metabolic characteristics of the Omicron variants infection",
+           "Isolation, characterization, and screening of secondary metabolites from endophytic fungi",
+           "Secondary metabolites from the leaves and stem of the Nigerian mangrove plant",
+           "In Silico Analysis of Novel Bacterial Metabolites"]
+    ok = lambda t: bool(TS.OMICS_TITLE.search(t)) and not TS.NOT_OMICS_TITLE.search(t)
+    assert all(ok(t) for t in keep)
+    assert not any(ok(t) for t in out)

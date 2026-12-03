@@ -1,0 +1,141 @@
+{
+ "id": "AOA000607",
+ "schema_version": "1.3",
+ "status": "withdrawn",
+ "title": "Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)",
+ "year": 2026,
+ "journal": "Neotropical entomology",
+ "identifiers": {
+  "doi": "10.1007/s13744-026-01360-3",
+  "pmid": "41709027",
+  "pmcid": "PMC12916973",
+  "openalex": "W7130412651"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "microbe",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Fatmaalzahraa A. Senousy",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "Cairo University"
+  },
+  "senior_author": {
+   "name": "Marwa Abd-Elateef Zayton",
+   "countries": [
+    "EGY"
+   ],
+   "institution": "Cairo University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Mona Awad",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-4665-593X",
+    "institution": "Cairo University"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-12-02",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "evidence": [
+    {
+     "value": "inferred",
+     "label": "Extracted automatically from the article text; not yet checked"
+    }
+   ],
+   "ionization": [
+    {
+     "value": "ei",
+     "label": "Electron ionization (EI)",
+     "cv": "MS:1000389"
+    }
+   ]
+  }
+ ],
+ "withdrawal": {
+  "date": "2026-12-03",
+  "reason": "out_of_scope",
+  "note": "Crude-extract GC-MS within a pest-control study; not an omics study."
+ },
+ "completeness": null,
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ],
+  "ionization": [
+   "ei"
+  ]
+ },
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": null,
+ "atlas_countries": [
+  "EGY"
+ ]
+}

@@ -747,6 +747,1424 @@
   ]
  },
  {
+  "id": "AOA000588",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Rare Chlorinated Fungal Metabolite and Alpha-Pyrones from an Endophytic Fungus Nigrospora sp.",
+  "year": 2025,
+  "journal": "ACS Omega",
+  "identifiers": {
+   "doi": "10.1021/acsomega.4c09190",
+   "pmid": "39989763",
+   "pmcid": "PMC11840770",
+   "openalex": "W4407087318"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS",
+   "LC-optical",
+   "NMR"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Chika Christiana Abba",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0002-3963-3687",
+    "institution": "Nnamdi Azikiwe University"
+   },
+   "senior_author": {
+    "name": "CJ Eboka",
+    "countries": [
+     "NGA"
+    ],
+    "institution": "Nnamdi Azikiwe University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Peter M. Eze",
+     "countries": [
+      "NGA",
+      "GBR"
+     ],
+     "orcid": "0000-0002-3777-0450",
+     "institution": "Queen's University Belfast"
+    },
+    {
+     "name": "Sherif S. Ebada",
+     "countries": [
+      "EGY"
+     ],
+     "orcid": "0000-0002-2753-0031",
+     "institution": "Ain Shams University"
+    }
+   ],
+   "author_count": 8,
+   "authors_with_african_affiliation": 6,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Natural-product isolation of a few compounds from one fungus; not an omics study."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Nnamdi Azikiwe University"
+   },
+   {
+    "role": "senior_author",
+    "name": "Nnamdi Azikiwe University"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Queen's University Belfast"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Ain Shams University",
+    "ror": "https://ror.org/00cb9w016",
+    "ror_name": "Ain Shams University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "NGA"
+  ]
+ },
+ {
+  "id": "AOA000590",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated from Nigerian Piliostigma thonningii for antimicrobial activities",
+  "year": 2024,
+  "journal": "Journal of Drug Delivery and Therapeutics",
+  "identifiers": {
+   "doi": "10.22270/jddt.v14i6.6510",
+   "openalex": "W4399714379"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Cyril Ogbiko",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0002-4950-5005",
+    "institution": "David Umahi Federal University of Health Sciences Uburu"
+   },
+   "senior_author": {
+    "name": "Festus Basden Okoye",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0001-8414-2329",
+    "institution": "Nnamdi Azikiwe University"
+   },
+   "corresponding_authors": [],
+   "author_count": 4,
+   "authors_with_african_affiliation": 4,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Natural-product screening of one fungal extract; not an omics study."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "David Umahi Federal University of Health Sciences Uburu"
+   },
+   {
+    "role": "senior_author",
+    "name": "Nnamdi Azikiwe University"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "NGA"
+  ]
+ },
+ {
+  "id": "AOA000591",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Immunological and metabolic characteristics of the Omicron variants infection",
+  "year": 2023,
+  "journal": "Signal transduction and targeted therapy",
+  "identifiers": {
+   "doi": "10.1038/s41392-022-01265-8",
+   "pmid": "36681668",
+   "pmcid": "PMC9860238",
+   "openalex": "W4317636924"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics",
+   "peptidomics"
+  ],
+  "platforms": [
+   "IM-MS",
+   "LC-MS"
+  ],
+  "organism_group": "human",
+  "sample_origin": {
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Jiejie Geng",
+    "countries": [
+     "CHN"
+    ],
+    "institution": "Xijing Hospital"
+   },
+   "senior_author": {
+    "name": "Liang Chen",
+    "countries": [
+     "CHN"
+    ],
+    "orcid": "0000-0002-0440-0306",
+    "institution": "Shanghai University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Yingxia Liu",
+     "countries": [
+      "CHN"
+     ],
+     "orcid": "0000-0001-6335-3346",
+     "institution": "Shenzhen Third People’s Hospital"
+    },
+    {
+     "name": "Hongzhou Lu",
+     "countries": [
+      "CHN"
+     ],
+     "orcid": "0000-0003-3590-4790",
+     "institution": "Shenzhen Third People’s Hospital"
+    },
+    {
+     "name": "Ping Zhu",
+     "countries": [
+      "CHN"
+     ],
+     "orcid": "0000-0002-8391-4945",
+     "institution": "Xijing Hospital"
+    },
+    {
+     "name": "Huijie Bian",
+     "countries": [
+      "CHN"
+     ],
+     "orcid": "0000-0003-4690-4622",
+     "institution": "Xijing Hospital"
+    },
+    {
+     "name": "Liang Chen",
+     "countries": [
+      "CHN"
+     ],
+     "orcid": "0000-0002-0440-0306",
+     "institution": "Shanghai University"
+    }
+   ],
+   "author_count": 29,
+   "authors_with_african_affiliation": 0,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "public_repository",
+   "deposits": [
+    {
+     "repository": "PRIDE",
+     "accession": "PXD037955"
+    }
+   ],
+   "evidence": "inferred",
+   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "No African authors or samples; study from China."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Xijing Hospital"
+   },
+   {
+    "role": "senior_author",
+    "name": "Shanghai University"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Shenzhen Third People’s Hospital"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Shenzhen Third People’s Hospital"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Xijing Hospital"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Xijing Hospital"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Shanghai University"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000595",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Association of proteomic signatures and immunophenotyping profiles with subclinical cardiovascular disease characterised by multimodal imaging in South African systemic lupus erythematosus patients",
+  "year": 2023,
+  "journal": "European Heart Journal",
+  "identifiers": {
+   "doi": "10.1093/eurheartj/ehad655.2782",
+   "openalex": "W4388601064"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "proteomics"
+  ],
+  "platforms": [
+   "microarray"
+  ],
+  "organism_group": "human",
+  "sample_origin": {
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Tasnim Bana",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-6520-7879",
+    "institution": "University of Cape Town"
+   },
+   "senior_author": {
+    "name": "Ntobeko Ntusi",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0003-2347-7883",
+    "institution": "University of Cape Town"
+   },
+   "corresponding_authors": [],
+   "author_count": 11,
+   "authors_with_african_affiliation": 11,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "proteomics",
+    "platform": "microarray",
+    "evidence": "inferred"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Conference abstract (ESC Congress supplement); abstracts are outside scope."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "microarray"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000596",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Secondary metabolites from the leaves and stem of the Nigerian mangrove plant -Acrostichum aureum possess wound healing and antimicrobial properties",
+  "year": 2024,
+  "journal": "Journal of Current Biomedical Research",
+  "identifiers": {
+   "doi": "10.54117/jcbr.v4i4.3",
+   "openalex": "W4408405188"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-optical"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Israel C. Omekara",
+    "countries": [
+     "NGA"
+    ],
+    "institution": "Michael Okpara University of Agriculture"
+   },
+   "senior_author": {
+    "name": "Chukwubuikem Chinaeze Okolo",
+    "countries": [
+     "NGA"
+    ],
+    "institution": "Nnamdi Azikiwe University"
+   },
+   "corresponding_authors": [],
+   "author_count": 2,
+   "authors_with_african_affiliation": 2,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-optical",
+    "evidence": "inferred",
+    "optical_detection": [
+     "uv_dad"
+    ]
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Bioactivity of plant extracts; not an omics study."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-optical"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Michael Okpara University of Agriculture"
+   },
+   {
+    "role": "senior_author",
+    "name": "Nnamdi Azikiwe University"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "NGA"
+  ]
+ },
+ {
+  "id": "AOA000599",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry",
+  "year": 2021,
+  "journal": "Life (Basel, Switzerland)",
+  "identifiers": {
+   "doi": "10.3390/life11080787",
+   "pmid": "34440531",
+   "pmcid": "PMC8401408",
+   "openalex": "W3190375683"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Tshikala Eddie Lulamba",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-8974-2163",
+    "institution": "University of Johannesburg"
+   },
+   "senior_author": {
+    "name": "Mahloro Hope Serepa‐Dlamini",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-0573-181X",
+    "institution": "University of Johannesburg"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Mahloro Hope Serepa‐Dlamini",
+     "countries": [
+      "ZAF"
+     ],
+     "orcid": "0000-0002-0573-181X",
+     "institution": "University of Johannesburg"
+    }
+   ],
+   "author_count": 3,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "ei"
+    ],
+    "software": [
+     "XCMS",
+     "ChromaTOF"
+    ]
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "GC-MS compound list from one bacterial extract within an antimicrobial study; phytochemical profiling, not a comparison across samples."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ],
+   "ionization": [
+    "ei"
+   ],
+   "software": [
+    "ChromaTOF",
+    "XCMS"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000600",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Polyphenol-Rich Extracts of Xylopia and Aframomum Species Show Metabolic Benefits by Lowering Hepatic Lipid Accumulation in Diet-Induced Obese Mice",
+  "year": 2022,
+  "journal": "ACS omega",
+  "identifiers": {
+   "doi": "10.1021/acsomega.2c00050",
+   "pmid": "35449947",
+   "pmcid": "PMC9016817",
+   "openalex": "W4220843205"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "lipidomics"
+  ],
+  "platforms": [
+   "LC-optical"
+  ],
+  "organism_group": "animal",
+  "sample_origin": {
+   "countries": [
+    "CMR"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Achille Parfait Atchan Nwakiban",
+    "countries": [
+     "CMR"
+    ],
+    "orcid": "0000-0003-1660-7125",
+    "institution": "Université de Dschang"
+   },
+   "senior_author": {
+    "name": "Uma Venkateswaran Manjappara",
+    "countries": [
+     "IND"
+    ],
+    "orcid": "0000-0002-3209-1205",
+    "institution": "Central Food Technological Research Institute"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Uma Venkateswaran Manjappara",
+     "countries": [
+      "IND"
+     ],
+     "orcid": "0000-0002-3209-1205",
+     "institution": "Central Food Technological Research Institute"
+    }
+   ],
+   "author_count": 10,
+   "authors_with_african_affiliation": 4,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Extract characterization and mouse physiology; no omics dataset."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Université de Dschang",
+    "ror": "https://ror.org/0566t4z20",
+    "ror_name": "Université de Dschang",
+    "ror_country": "CM",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Central Food Technological Research Institute"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Central Food Technological Research Institute"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "CMR"
+  ]
+ },
+ {
+  "id": "AOA000601",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "One-carbon metabolism in children with marasmus and kwashiorkor",
+  "year": 2022,
+  "journal": "EBioMedicine",
+  "identifiers": {
+   "doi": "10.1016/j.ebiom.2021.103791",
+   "pmid": "35030356",
+   "pmcid": "PMC8761690",
+   "openalex": "W4205424335"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "human",
+  "sample_origin": {
+   "countries": [
+    "MWI"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Thaddaeus D. May",
+    "countries": [
+     "USA"
+    ],
+    "orcid": "0000-0003-3575-5000",
+    "institution": "Baylor College of Medicine"
+   },
+   "senior_author": {
+    "name": "Farook Jahoor",
+    "countries": [
+     "USA"
+    ],
+    "institution": "Baylor College of Medicine"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Thaddaeus D. May",
+     "countries": [
+      "USA"
+     ],
+     "orcid": "0000-0003-3575-5000",
+     "institution": "Baylor College of Medicine"
+    }
+   ],
+   "author_count": 13,
+   "authors_with_african_affiliation": 1,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "esi"
+    ],
+    "separation": "rplc",
+    "qc": [
+     "internal_standards"
+    ],
+    "instrument_vendor": "SCIEX",
+    "instrument_model": "4000 QTRAP"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Targeted panel of 16 metabolites, below the 20-analyte scope threshold."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ],
+   "separation": [
+    "rplc"
+   ],
+   "ionization": [
+    "esi"
+   ],
+   "instrument_vendor": [
+    "SCIEX"
+   ],
+   "instrument_model": [
+    "4000 QTRAP"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Baylor College of Medicine"
+   },
+   {
+    "role": "senior_author",
+    "name": "Baylor College of Medicine"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Baylor College of Medicine"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "MWI"
+  ]
+ },
+ {
+  "id": "AOA000603",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Distinct metabolite classes in root exudates are indicative for field- or hydroponically-grown cover crops",
+  "year": 2023,
+  "journal": "Frontiers in plant science",
+  "identifiers": {
+   "doi": "10.3389/fpls.2023.1122285",
+   "pmid": "37089658",
+   "pmcid": "PMC10118039",
+   "openalex": "W4362671738"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Diana Heuermann",
+    "countries": [
+     "DEU"
+    ],
+    "orcid": "0000-0001-8664-0559",
+    "institution": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   },
+   "senior_author": {
+    "name": "Nicolaus von Wirén",
+    "countries": [
+     "DEU"
+    ],
+    "orcid": "0000-0002-4966-425X",
+    "institution": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Nicolaus von Wirén",
+     "countries": [
+      "DEU"
+     ],
+     "orcid": "0000-0002-4966-425X",
+     "institution": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+    }
+   ],
+   "author_count": 6,
+   "authors_with_african_affiliation": 0,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "esi"
+    ],
+    "acquisition": [
+     "dda"
+    ],
+    "separation": "rplc",
+    "polarity": "both_separate",
+    "software": [
+     "GNPS"
+    ]
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "German study; 'Egyptian clover' is a species name, not a sample location."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ],
+   "separation": [
+    "rplc"
+   ],
+   "ionization": [
+    "esi"
+   ],
+   "polarity": [
+    "both_separate"
+   ],
+   "acquisition": [
+    "dda"
+   ],
+   "software": [
+    "GNPS"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   },
+   {
+    "role": "senior_author",
+    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
+  "id": "AOA000604",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "In Silico Analysis of Novel Bacterial Metabolites with Anticancer Activities",
+  "year": 2024,
+  "journal": "Metabolites",
+  "identifiers": {
+   "doi": "10.3390/metabo14030163",
+   "pmid": "38535323",
+   "pmcid": "PMC10972250",
+   "openalex": "W4392745421"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Pfariso Maumela",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-8643-3381",
+    "institution": "University of Johannesburg"
+   },
+   "senior_author": {
+    "name": "Mahloro Hope Serepa‐Dlamini",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-0573-181X",
+    "institution": "University of Johannesburg"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Pfariso Maumela",
+     "countries": [
+      "ZAF"
+     ],
+     "orcid": "0000-0001-8643-3381",
+     "institution": "University of Johannesburg"
+    }
+   ],
+   "author_count": 2,
+   "authors_with_african_affiliation": 2,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "esi"
+    ],
+    "acquisition": [
+     "dda"
+    ],
+    "separation": "rplc",
+    "polarity": "positive"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Computer-based genome mining with a few LC-MS peptides; not an omics dataset."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ],
+   "separation": [
+    "rplc"
+   ],
+   "ionization": [
+    "esi"
+   ],
+   "polarity": [
+    "positive"
+   ],
+   "acquisition": [
+    "dda"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000607",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)",
+  "year": 2026,
+  "journal": "Neotropical entomology",
+  "identifiers": {
+   "doi": "10.1007/s13744-026-01360-3",
+   "pmid": "41709027",
+   "pmcid": "PMC12916973",
+   "openalex": "W7130412651"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Fatmaalzahraa A. Senousy",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Cairo University"
+   },
+   "senior_author": {
+    "name": "Marwa Abd-Elateef Zayton",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Cairo University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Mona Awad",
+     "countries": [
+      "EGY"
+     ],
+     "orcid": "0000-0002-4665-593X",
+     "institution": "Cairo University"
+    }
+   ],
+   "author_count": 6,
+   "authors_with_african_affiliation": 6,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "ei"
+    ]
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-03",
+   "reason": "out_of_scope",
+   "note": "Crude-extract GC-MS within a pest-control study; not an omics study."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ],
+   "ionization": [
+    "ei"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
   "id": "AOA000001",
   "schema_version": "1.2",
   "status": "verified",
@@ -104994,6 +106412,1721 @@
   },
   "atlas_countries": [
    "LBY"
+  ]
+ },
+ {
+  "id": "AOA000587",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Application of a Novel Proteomic Microarray Reveals High Exposure to Diarrhoeagenic Escherichia coli among Children in Zambia Participating in a Phase I Clinical Trial",
+  "year": 2024,
+  "journal": "Microorganisms",
+  "identifiers": {
+   "doi": "10.3390/microorganisms12030420",
+   "pmid": "38543471",
+   "pmcid": "PMC10972023",
+   "openalex": "W4391981160"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "proteomics"
+  ],
+  "platforms": [
+   "microarray"
+  ],
+  "organism_group": "human",
+  "sample_origin": {
+   "countries": [
+    "ZMB"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Kapambwe Mwape",
+    "countries": [
+     "ZMB",
+     "ZAF"
+    ],
+    "orcid": "0000-0003-1418-6347",
+    "institution": "Centre for Infectious Disease Research in Zambia"
+   },
+   "senior_author": {
+    "name": "Roma Chilengi",
+    "countries": [
+     "ZMB"
+    ],
+    "orcid": "0000-0003-0221-9527",
+    "institution": "Centre for Infectious Disease Research in Zambia"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Roma Chilengi",
+     "countries": [
+      "ZMB"
+     ],
+     "orcid": "0000-0003-0221-9527",
+     "institution": "Centre for Infectious Disease Research in Zambia"
+    }
+   ],
+   "author_count": 11,
+   "authors_with_african_affiliation": 9,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "proteomics",
+    "platform": "microarray",
+    "evidence": "inferred"
+   }
+  ],
+  "completeness": {
+   "percent": 10,
+   "filled": 2,
+   "total": 20,
+   "missing": [
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Array type",
+    "Assay 1: Number of targets measured",
+    "Assay 1: Reference genome, database or annotation",
+    "Assay 1: Quantification",
+    "Assay 1: False discovery rate threshold (%)",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Digestion enzyme",
+    "Assay 1: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "microarray"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Centre for Infectious Disease Research in Zambia"
+   },
+   {
+    "role": "senior_author",
+    "name": "Centre for Infectious Disease Research in Zambia"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Centre for Infectious Disease Research in Zambia"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "ZMB"
+  ]
+ },
+ {
+  "id": "AOA000589",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Metabolites Proﬁling of Pouteria Campechiana (Kunth) Baehni Different Organs Using UPLC-PDA-MS and its Biological Activities",
+  "year": 2022,
+  "journal": "Egyptian Journal of Chemistry",
+  "identifiers": {
+   "doi": "10.21608/ejchem.2022.167475.7065",
+   "openalex": "W4311164783"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Rabab Mahrous Abdou",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Cairo University"
+   },
+   "senior_author": {
+    "name": "Aly M. El-Sayed",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Cairo University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Rabab Mahrous Abdou",
+     "countries": [
+      "EGY"
+     ],
+     "institution": "Cairo University"
+    }
+   ],
+   "author_count": 4,
+   "authors_with_african_affiliation": 4,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "completeness": {
+   "percent": 12,
+   "filled": 1,
+   "total": 8,
+   "missing": [
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "At least one assay described"
+   ]
+  },
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
+  "id": "AOA000592",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Genome reshaping by Helitron transposons in Fusarium oxysporum TR4 affects secondary metabolism but not virulence",
+  "year": 2026,
+  "journal": "Nature Communications",
+  "identifiers": {
+   "doi": "10.1038/s41467-026-72669-1",
+   "pmid": "42069706",
+   "pmcid": "PMC13342296",
+   "openalex": "W7159927693"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [
+    "MOZ"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Jelmer Dijkstra",
+    "countries": [
+     "NLD",
+     "CHN"
+    ],
+    "orcid": "0009-0002-6149-0202",
+    "institution": "State Key Laboratory of Rice Biology"
+   },
+   "senior_author": {
+    "name": "Gert H. J. Kema",
+    "countries": [
+     "NLD"
+    ],
+    "orcid": "0000-0002-2732-6911",
+    "institution": "Wageningen University & Research"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Desalegn W. Etalo",
+     "countries": [
+      "NLD"
+     ],
+     "orcid": "0000-0002-8836-5113",
+     "institution": "Wageningen University & Research"
+    },
+    {
+     "name": "Gert H. J. Kema",
+     "countries": [
+      "NLD"
+     ],
+     "orcid": "0000-0002-2732-6911",
+     "institution": "Wageningen University & Research"
+    }
+   ],
+   "author_count": 9,
+   "authors_with_african_affiliation": 0,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "public_repository",
+   "deposits": [
+    {
+     "repository": "SRA",
+     "accession": "PRJNA979975"
+    }
+   ],
+   "evidence": "inferred",
+   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "esi"
+    ],
+    "separation": "rplc",
+    "instrument_vendor": "Varian",
+    "instrument_model": "OMEGA",
+    "polarity": "both_separate",
+    "software": [
+     "MZmine",
+     "GNPS",
+     "SIRIUS"
+    ]
+   }
+  ],
+  "completeness": {
+   "percent": 38,
+   "filled": 8,
+   "total": 21,
+   "missing": [
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ],
+   "separation": [
+    "rplc"
+   ],
+   "ionization": [
+    "esi"
+   ],
+   "polarity": [
+    "both_separate"
+   ],
+   "instrument_vendor": [
+    "Varian"
+   ],
+   "instrument_model": [
+    "OMEGA"
+   ],
+   "software": [
+    "GNPS",
+    "MZmine",
+    "SIRIUS"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "State Key Laboratory of Rice Biology"
+   },
+   {
+    "role": "senior_author",
+    "name": "Wageningen University & Research"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Wageningen University & Research"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Wageningen University & Research"
+   }
+  ],
+  "indicators": {
+   "leadership": "external",
+   "measurement": "not_reviewed",
+   "data_custody": "abroad",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "MOZ"
+  ]
+ },
+ {
+  "id": "AOA000593",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis",
+  "year": 2020,
+  "journal": "Cellular and Molecular Biology",
+  "identifiers": {
+   "doi": "10.14715/cmb/2020.66.4.14",
+   "pmid": "32583775",
+   "openalex": "W3037428544"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Mohale K. Cecilia",
+    "countries": [
+     "ZAF"
+    ],
+    "institution": "University of South Africa"
+   },
+   "senior_author": {
+    "name": "Javad Sharifi‐Rad",
+    "countries": [
+     "IRN"
+    ],
+    "orcid": "0000-0002-7301-8151",
+    "institution": "Shahid Beheshti University of Medical Sciences"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Mohale K. Cecilia",
+     "countries": [
+      "ZAF"
+     ],
+     "institution": "University of South Africa"
+    }
+   ],
+   "author_count": 14,
+   "authors_with_african_affiliation": 5,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "completeness": {
+   "percent": 12,
+   "filled": 1,
+   "total": 8,
+   "missing": [
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "At least one assay described"
+   ]
+  },
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of South Africa",
+    "ror": "https://ror.org/048cwvf49",
+    "ror_name": "University of South Africa",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Shahid Beheshti University of Medical Sciences"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of South Africa",
+    "ror": "https://ror.org/048cwvf49",
+    "ror_name": "University of South Africa",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": {
+   "leadership": "co_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000594",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf",
+  "year": 2009,
+  "journal": "Planta Medica",
+  "identifiers": {
+   "doi": "10.1055/s-0029-1234997",
+   "openalex": "W1981045682"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-optical"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "HA Ali",
+    "countries": [
+     "SDN"
+    ],
+    "institution": "National Centre for Research (Sudan)"
+   },
+   "senior_author": {
+    "name": "Sami Ahmed Khalid",
+    "countries": [
+     "SDN"
+    ],
+    "orcid": "0000-0002-2511-7040",
+    "institution": "University of Science and Technology Omdurman"
+   },
+   "corresponding_authors": [],
+   "author_count": 3,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "completeness": {
+   "percent": 0,
+   "filled": 0,
+   "total": 8,
+   "missing": [
+    "Countries where samples were collected",
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "At least one assay described"
+   ]
+  },
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "National Centre for Research (Sudan)"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Science and Technology Omdurman"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "SDN"
+  ]
+ },
+ {
+  "id": "AOA000597",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Characterizing the metabolic phenotype of intestinal villus blunting in Zambian children with severe acute malnutrition and persistent diarrhea",
+  "year": 2018,
+  "journal": "PloS one",
+  "identifiers": {
+   "doi": "10.1371/journal.pone.0192092",
+   "pmid": "29499047",
+   "pmcid": "PMC5834158",
+   "openalex": "W2792853515"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "NMR"
+  ],
+  "organism_group": "human",
+  "sample_origin": {
+   "countries": [
+    "ZMB"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Marta Farràs",
+    "countries": [
+     "ESP",
+     "GBR"
+    ],
+    "orcid": "0000-0001-9776-3773",
+    "institution": "Centro de Investigación Biomédica en Red"
+   },
+   "senior_author": {
+    "name": "Jonathan Richard Swann",
+    "countries": [
+     "GBR"
+    ],
+    "orcid": "0000-0002-6485-4529",
+    "institution": "Imperial College London"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Marta Farràs",
+     "countries": [
+      "ESP",
+      "GBR"
+     ],
+     "orcid": "0000-0001-9776-3773",
+     "institution": "Centro de Investigación Biomédica en Red"
+    },
+    {
+     "name": "Jonathan Richard Swann",
+     "countries": [
+      "GBR"
+     ],
+     "orcid": "0000-0002-6485-4529",
+     "institution": "Imperial College London"
+    }
+   ],
+   "author_count": 10,
+   "authors_with_african_affiliation": 6,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "NMR",
+    "evidence": "inferred",
+    "nmr_field_mhz": 700
+   }
+  ],
+  "completeness": {
+   "percent": 16,
+   "filled": 3,
+   "total": 19,
+   "missing": [
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Nuclei observed",
+    "Assay 1: NMR experiments",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "NMR"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Centro de Investigación Biomédica en Red"
+   },
+   {
+    "role": "senior_author",
+    "name": "Imperial College London",
+    "ror": "https://ror.org/041kmwe10",
+    "ror_name": "Imperial College London",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Centro de Investigación Biomédica en Red"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Imperial College London",
+    "ror": "https://ror.org/041kmwe10",
+    "ror_name": "Imperial College London",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": {
+   "leadership": "external",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "ZMB"
+  ]
+ },
+ {
+  "id": "AOA000598",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues",
+  "year": 2019,
+  "journal": "Frontiers in plant science",
+  "identifiers": {
+   "doi": "10.3389/fpls.2019.01396",
+   "pmid": "31737017",
+   "pmcid": "PMC6831622",
+   "openalex": "W2982524989"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Astrid Lillie Radermacher",
+    "countries": [
+     "ZAF"
+    ],
+    "institution": "University of Cape Town"
+   },
+   "senior_author": {
+    "name": "Jill Margaret Farrant",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-1450-7967",
+    "institution": "University of Cape Town"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Jill Margaret Farrant",
+     "countries": [
+      "ZAF"
+     ],
+     "orcid": "0000-0002-1450-7967",
+     "institution": "University of Cape Town"
+    }
+   ],
+   "author_count": 3,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "qc": [
+     "internal_standards"
+    ],
+    "software": [
+     "MetaboAnalyst"
+    ]
+   }
+  ],
+  "completeness": {
+   "percent": 14,
+   "filled": 3,
+   "total": 21,
+   "missing": [
+    "Countries where samples were collected",
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Sample preparation in one or two lines"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ],
+   "software": [
+    "MetaboAnalyst"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000602",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential",
+  "year": 2023,
+  "journal": "Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society",
+  "identifiers": {
+   "doi": "10.1016/j.jsps.2023.03.012",
+   "pmid": "37181141",
+   "pmcid": "PMC10172601",
+   "openalex": "W4353094227"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "John Refaat Fahim",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-2425-0819",
+    "institution": "Minia University"
+   },
+   "senior_author": {
+    "name": "Eman Zekry Attia",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0001-6127-7669",
+    "institution": "Minia University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "John Refaat Fahim",
+     "countries": [
+      "EGY"
+     ],
+     "orcid": "0000-0002-2425-0819",
+     "institution": "Minia University"
+    },
+    {
+     "name": "Amr El Zawily",
+     "countries": [
+      "USA",
+      "EGY"
+     ],
+     "orcid": "0000-0002-2447-808X",
+     "institution": "University of Iowa"
+    }
+   ],
+   "author_count": 7,
+   "authors_with_african_affiliation": 5,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "ei"
+    ],
+    "software": [
+     "MetaboAnalyst"
+    ]
+   }
+  ],
+  "completeness": {
+   "percent": 14,
+   "filled": 3,
+   "total": 21,
+   "missing": [
+    "Countries where samples were collected",
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ],
+   "ionization": [
+    "ei"
+   ],
+   "software": [
+    "MetaboAnalyst"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Minia University"
+   },
+   {
+    "role": "senior_author",
+    "name": "Minia University"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Minia University"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of Iowa",
+    "ror": "https://ror.org/036jqmy94",
+    "ror_name": "University of Iowa",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
+  "id": "AOA000605",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "<i>Washingtonia robusta</i> H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition",
+  "year": 2025,
+  "journal": "Integrative cancer therapies",
+  "identifiers": {
+   "doi": "10.1177/15347354241308858",
+   "pmid": "39873161",
+   "pmcid": "PMC11773528",
+   "openalex": "W4406920640"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "animal",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Nabil M. Selim",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0001-6252-000X",
+    "institution": "Cairo University"
+   },
+   "senior_author": {
+    "name": "Hanan A. Fahmy",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0002-9593-9664",
+    "institution": "Egyptian Atomic Energy Authority"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Nabil M. Selim",
+     "countries": [
+      "EGY"
+     ],
+     "orcid": "0000-0001-6252-000X",
+     "institution": "Cairo University"
+    },
+    {
+     "name": "Mai H. Mekkawy",
+     "countries": [
+      "EGY"
+     ],
+     "orcid": "0000-0002-1517-2548",
+     "institution": "Egyptian Atomic Energy Authority"
+    }
+   ],
+   "author_count": 10,
+   "authors_with_african_affiliation": 10,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred",
+    "separation": "rplc",
+    "instrument_vendor": "Waters",
+    "instrument_model": "Synapt G2 HDMS",
+    "polarity": "both_separate",
+    "software": [
+     "MZmine"
+    ]
+   }
+  ],
+  "completeness": {
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
+   "missing": [
+    "Countries where samples were collected",
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Ion source",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ],
+   "separation": [
+    "rplc"
+   ],
+   "polarity": [
+    "both_separate"
+   ],
+   "instrument_vendor": [
+    "Waters"
+   ],
+   "instrument_model": [
+    "Synapt G2 HDMS"
+   ],
+   "software": [
+    "MZmine"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Egyptian Atomic Energy Authority"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Egyptian Atomic Energy Authority"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
+  "id": "AOA000606",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary relevance of tick microbiomes in northern Algeria",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "identifiers": {
+   "doi": "10.1038/s41598-026-58580-1",
+   "pmid": "42331868",
+   "pmcid": "PMC13575237",
+   "openalex": "W7165567015"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "proteomics"
+  ],
+  "platforms": [
+   "LC-MS",
+   "gel_based"
+  ],
+  "organism_group": "animal",
+  "sample_origin": {
+   "countries": [
+    "DZA"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Tahar Kernif",
+    "countries": [
+     "DZA",
+     "FRA"
+    ],
+    "orcid": "0000-0001-6585-6705",
+    "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   "senior_author": {
+    "name": "Philippe Holzmüller",
+    "countries": [
+     "FRA"
+    ],
+    "orcid": "0000-0002-8919-9081",
+    "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Tahar Kernif",
+     "countries": [
+      "DZA",
+      "FRA"
+     ],
+     "orcid": "0000-0001-6585-6705",
+     "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    },
+    {
+     "name": "Denis Séréno",
+     "countries": [
+      "FRA"
+     ],
+     "orcid": "0000-0002-0034-9291",
+     "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    },
+    {
+     "name": "Philippe Holzmüller",
+     "countries": [
+      "FRA"
+     ],
+     "orcid": "0000-0002-8919-9081",
+     "institution": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    }
+   ],
+   "author_count": 11,
+   "authors_with_african_affiliation": 5,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "completeness": {
+   "percent": 12,
+   "filled": 1,
+   "total": 8,
+   "missing": [
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "At least one assay described"
+   ]
+  },
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   {
+    "role": "senior_author",
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   }
+  ],
+  "indicators": {
+   "leadership": "co_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "DZA"
+  ]
+ },
+ {
+  "id": "AOA000608",
+  "schema_version": "1.3",
+  "status": "indexed",
+  "title": "Enhancing anti-inflammatory activity of Eucalyptus camaldulensis by upregulating secondary metabolites using suspension cultures techniques",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "identifiers": {
+   "doi": "10.1038/s41598-025-34963-8",
+   "pmid": "41606073",
+   "pmcid": "PMC12855876",
+   "openalex": "W7125978396"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS",
+   "LC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Mahrous H. Mahrous",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Delta University for Science and Technology"
+   },
+   "senior_author": {
+    "name": "Amr El-Hawiet",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0001-7303-0321",
+    "institution": "Alexandria University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Mahrous H. Mahrous",
+     "countries": [
+      "EGY"
+     ],
+     "institution": "Delta University for Science and Technology"
+    }
+   ],
+   "author_count": 5,
+   "authors_with_african_affiliation": 5,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "esi",
+     "ei"
+    ],
+    "separation": "rplc",
+    "polarity": "both_separate"
+   },
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "esi",
+     "ei"
+    ],
+    "separation": "gc",
+    "polarity": "both_separate"
+   }
+  ],
+  "completeness": {
+   "percent": 21,
+   "filled": 7,
+   "total": 34,
+   "missing": [
+    "Countries where samples were collected",
+    "Study design",
+    "Sample types",
+    "Number of individuals",
+    "Where the instruments were",
+    "Data availability",
+    "Funders",
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control",
+    "Assay 2: How many samples were run in this assay?",
+    "Assay 2: Instrument",
+    "Assay 2: Mass analyzer(s)",
+    "Assay 2: Acquisition mode",
+    "Assay 2: Quantification",
+    "Assay 2: Highest metabolite identification level reported",
+    "Assay 2: Database or library searched",
+    "Assay 2: Software used for processing and identification",
+    "Assay 2: Sample preparation in one or two lines",
+    "Assay 2: Quality control"
+   ]
+  },
+  "facets": {
+   "platform": [
+    "GC-MS",
+    "LC-MS"
+   ],
+   "separation": [
+    "gc",
+    "rplc"
+   ],
+   "ionization": [
+    "ei",
+    "esi"
+   ],
+   "polarity": [
+    "both_separate"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Delta University for Science and Technology"
+   },
+   {
+    "role": "senior_author",
+    "name": "Alexandria University",
+    "ror": "https://ror.org/00mzz1w90",
+    "ror_name": "Alexandria University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Delta University for Science and Technology"
+   }
+  ],
+  "indicators": {
+   "leadership": "african_led",
+   "measurement": "not_reviewed",
+   "data_custody": "not_reviewed",
+   "funding": "not_reviewed",
+   "ethics": "not_reviewed",
+   "benefit_sharing": "not_reviewed"
+  },
+  "atlas_countries": [
+   "EGY"
   ]
  }
 ]

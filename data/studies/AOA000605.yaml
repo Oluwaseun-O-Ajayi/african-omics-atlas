@@ -1,0 +1,76 @@
+id: AOA000605
+schema_version: '1.3'
+status: indexed
+title: <i>Washingtonia robusta</i> H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular
+  Carcinoma Through Ki67 and PARP Inhibition
+year: 2025
+journal: Integrative cancer therapies
+identifiers:
+  doi: 10.1177/15347354241308858
+  pmid: '39873161'
+  pmcid: PMC11773528
+  openalex: W4406920640
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: animal
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Nabil M. Selim
+    countries:
+    - EGY
+    orcid: 0000-0001-6252-000X
+    institution: Cairo University
+  senior_author:
+    name: Hanan A. Fahmy
+    countries:
+    - EGY
+    orcid: 0000-0002-9593-9664
+    institution: Egyptian Atomic Energy Authority
+  corresponding_authors:
+  - name: Nabil M. Selim
+    countries:
+    - EGY
+    orcid: 0000-0001-6252-000X
+    institution: Cairo University
+  - name: Mai H. Mekkawy
+    countries:
+    - EGY
+    orcid: 0000-0002-1517-2548
+    institution: Egyptian Atomic Energy Authority
+  author_count: 10
+  authors_with_african_affiliation: 10
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-12-02'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred
+  separation: rplc
+  instrument_vendor: Waters
+  instrument_model: Synapt G2 HDMS
+  polarity: both_separate
+  software:
+  - MZmine

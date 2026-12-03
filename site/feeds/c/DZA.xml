@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Algeria</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA.xml</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary relevance of tick microbiomes in northern Algeria</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000606.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000606.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Proteomics; Scientific reports 2026; AOA000606</summary>
+  </entry>
   <entry>
     <title>Durum Wheat Stress Tolerance Induced by Endophyte Pantoea agglomerans with Genes Contributing to Plant Functions and Secondary Metabolite Arsenal</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000573.html</id>

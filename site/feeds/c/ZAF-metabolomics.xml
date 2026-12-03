@@ -2,10 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, South Africa</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-metabolomics.xml</id>
-  <updated>2026-11-28T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000598.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in plant science 2019; AOA000598</summary>
+  </entry>
+  <entry>
+    <title>Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Metabolomics; Cellular and Molecular Biology 2020; AOA000593</summary>
+  </entry>
   <entry>
     <title>Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000584.html</id>
@@ -691,19 +705,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000280.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2021; AOA000280</summary>
-  </entry>
-  <entry>
-    <title>Elucidating the Antimycobacterial Mechanism of Action of Ciprofloxacin Using Metabolomics</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000277.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000277.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Microorganisms 2021; AOA000277</summary>
-  </entry>
-  <entry>
-    <title>Metabolomics for Biomarker Discovery: Key Signatory Metabolic Profiles for the Identification and Discrimination of Oat Cultivars</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000275.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000275.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2021; AOA000275</summary>
   </entry>
 </feed>

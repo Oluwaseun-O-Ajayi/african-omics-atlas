@@ -1,0 +1,113 @@
+{
+ "id": "AOA000600",
+ "schema_version": "1.3",
+ "status": "withdrawn",
+ "title": "Polyphenol-Rich Extracts of Xylopia and Aframomum Species Show Metabolic Benefits by Lowering Hepatic Lipid Accumulation in Diet-Induced Obese Mice",
+ "year": 2022,
+ "journal": "ACS omega",
+ "identifiers": {
+  "doi": "10.1021/acsomega.2c00050",
+  "pmid": "35449947",
+  "pmcid": "PMC9016817",
+  "openalex": "W4220843205"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "lipidomics"
+ ],
+ "platforms": [
+  "LC-optical"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [
+   "CMR"
+  ],
+  "evidence": "inferred",
+  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Achille Parfait Atchan Nwakiban",
+   "countries": [
+    "CMR"
+   ],
+   "orcid": "0000-0003-1660-7125",
+   "institution": "Université de Dschang"
+  },
+  "senior_author": {
+   "name": "Uma Venkateswaran Manjappara",
+   "countries": [
+    "IND"
+   ],
+   "orcid": "0000-0002-3209-1205",
+   "institution": "Central Food Technological Research Institute"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Uma Venkateswaran Manjappara",
+    "countries": [
+     "IND"
+    ],
+    "orcid": "0000-0002-3209-1205",
+    "institution": "Central Food Technological Research Institute"
+   }
+  ],
+  "author_count": 10,
+  "authors_with_african_affiliation": 4,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "europepmc_harvest",
+  "created": "2026-12-02",
+  "curators": [
+   "atlas-auto"
+  ],
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions."
+ },
+ "tags": [
+  "auto-indexed"
+ ],
+ "withdrawal": {
+  "date": "2026-12-03",
+  "reason": "out_of_scope",
+  "note": "Extract characterization and mouse physiology; no omics dataset."
+ },
+ "completeness": null,
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Université de Dschang",
+   "ror": "https://ror.org/0566t4z20",
+   "ror_name": "Université de Dschang",
+   "ror_country": "CM",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Central Food Technological Research Institute"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Central Food Technological Research Institute"
+  }
+ ],
+ "indicators": null,
+ "atlas_countries": [
+  "CMR"
+ ],
+ "assays": []
+}

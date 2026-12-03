@@ -1,0 +1,53 @@
+id: AOA000594
+schema_version: '1.3'
+status: indexed
+title: LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum
+  hartmannianum Schweinf
+year: 2009
+journal: Planta Medica
+identifiers:
+  doi: 10.1055/s-0029-1234997
+  openalex: W1981045682
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-optical
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: HA Ali
+    countries:
+    - SDN
+    institution: National Centre for Research (Sudan)
+  senior_author:
+    name: Sami Ahmed Khalid
+    countries:
+    - SDN
+    orcid: 0000-0002-2511-7040
+    institution: University of Science and Technology Omdurman
+  corresponding_authors: []
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-12-02'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed

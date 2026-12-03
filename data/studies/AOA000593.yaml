@@ -1,0 +1,60 @@
+id: AOA000593
+schema_version: '1.3'
+status: indexed
+title: Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite
+  analysis
+year: 2020
+journal: Cellular and Molecular Biology
+identifiers:
+  doi: 10.14715/cmb/2020.66.4.14
+  pmid: '32583775'
+  openalex: W3037428544
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - ZAF
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Mohale K. Cecilia
+    countries:
+    - ZAF
+    institution: University of South Africa
+  senior_author:
+    name: Javad Sharifi‐Rad
+    countries:
+    - IRN
+    orcid: 0000-0002-7301-8151
+    institution: Shahid Beheshti University of Medical Sciences
+  corresponding_authors:
+  - name: Mohale K. Cecilia
+    countries:
+    - ZAF
+    institution: University of South Africa
+  author_count: 14
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2026-12-02'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
