@@ -87,11 +87,19 @@ class Client:
                 body = resp.json() if kind == "json" else resp.text
             self.stats["network"] += 1
             if self.cache:
-                path.parent.mkdir(parents=True, exist_ok=True)
-                tmp = path.with_suffix(".tmp")
-                with gzip.open(tmp, "wt", encoding="utf-8") as fh:
-                    json.dump({"url": url, "fetched": time.time(), "body": body}, fh)
-                tmp.replace(path)
+                # A temporary name unique to this process, and a failed save is skipped: on Windows another
+                # program reading the same cache file can block the rename, and the answer is already in hand.
+                tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+                try:
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    with gzip.open(tmp, "wt", encoding="utf-8") as fh:
+                        json.dump({"url": url, "fetched": time.time(), "body": body}, fh)
+                    tmp.replace(path)
+                except OSError:
+                    try:
+                        tmp.unlink()
+                    except OSError:
+                        pass
             return body
         raise HttpError(f"giving up on {url}: {last_err}")
 

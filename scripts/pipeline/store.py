@@ -118,14 +118,17 @@ class Store:
         """Insert or merge a candidate. Returns (key, created)."""
         now = dt.date.today().isoformat()
         key = self.find(c)
-        created = key is None
-        if created:
+        created = False
+        if key is None:
             als = aliases_of(c)
             if not als:
                 return "", False
             key = als[0]
-            self.db.execute("INSERT INTO candidates (key, state, first_seen, last_seen, sources, queries, flags) "
-                            "VALUES (?, 'new', ?, ?, '[]', '[]', '[]')", (key, now, now))
+            # OR IGNORE: if the row already exists (written by another run, or present without its alias), this
+            # becomes an update of that row instead of a crash.
+            cur = self.db.execute("INSERT OR IGNORE INTO candidates (key, state, first_seen, last_seen, sources, queries, flags) "
+                                  "VALUES (?, 'new', ?, ?, '[]', '[]', '[]')", (key, now, now))
+            created = cur.rowcount == 1
         row = dict(self.db.execute("SELECT * FROM candidates WHERE key=?", (key,)).fetchone())
         updates = {"last_seen": now}
         for col in SCALAR_COLS:

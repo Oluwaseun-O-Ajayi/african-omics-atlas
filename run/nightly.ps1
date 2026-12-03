@@ -7,6 +7,15 @@
 Set-Location (Join-Path $PSScriptRoot "..")
 New-Item -ItemType Directory -Force candidates\logs | Out-Null
 $log = "candidates\logs\nightly-" + (Get-Date -Format "yyyy-MM-dd") + ".log"
+# Only one run at a time: two runs at once fight over the cache and the database. If another run is still
+# going (for example one started by hand), this one notes it in the log and stops.
+$mutex = New-Object System.Threading.Mutex($false, "Global\AOA-nightly")
+$got = $false
+try { $got = $mutex.WaitOne(0) } catch [System.Threading.AbandonedMutexException] { $got = $true }
+if (-not $got) {
+    Add-Content $log ("`n=== " + (Get-Date -Format "HH:mm:ss") + " another run is still in progress; this one stops.")
+    exit 0
+}
 $py = ".\.venv\Scripts\python.exe"
 $env:PYTHONUNBUFFERED = "1"   # progress lines reach the log as they happen, not in batches
 $year = (Get-Date).Year
@@ -30,3 +39,4 @@ if ((Get-Date).DayOfWeek -eq "Sunday") {
 }
 Step "status" @("status")
 Add-Content $log ("`n=== finished " + (Get-Date -Format "HH:mm:ss"))
+$mutex.ReleaseMutex()

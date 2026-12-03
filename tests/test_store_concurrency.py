@@ -34,3 +34,14 @@ def test_second_writer_waits(tmp_path):
     th.join()
     assert time.time() - start >= 0.5
     assert sqlite3.connect(path).execute("SELECT name FROM sqlite_master WHERE name='u'").fetchone()
+
+
+def test_upsert_existing_row_without_alias_does_not_crash(tmp_path):
+    from pipeline.store import Store
+    st = Store(tmp_path / "c.sqlite")
+    c = {"doi": "10.1/x", "title": "A study"}
+    key, created = st.upsert(c, "openalex", "q")
+    assert created
+    st.db.execute("DELETE FROM aliases")  # as after a second run wrote the row but not yet its alias
+    key2, created2 = st.upsert(c, "europepmc", "link:X")
+    assert key2 == key and not created2
