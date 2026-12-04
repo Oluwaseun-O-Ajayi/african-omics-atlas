@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added metagenomics studies, Ghana</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-metagenomics.xml</id>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-metagenomics.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko, a Ghanaian Fermented Cereal Porridge</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Frontiers in Microbiology 2021; AOA000107</summary>
+  </entry>
+</feed>

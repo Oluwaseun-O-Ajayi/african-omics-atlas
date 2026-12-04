@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Nigeria</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -145,13 +145,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000210.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Plant Breeding 2026; AOA000210</summary>
-  </entry>
-  <entry>
-    <title>Metabolites of Endophytic Fungus Isolated from Stevia rebaudiana as Inhibitors of β-lactamase Multidrug Resistant Staphylococcus aureus</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000196.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000196.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Microbiology Research Journal International 2025; AOA000196</summary>
   </entry>
   <entry>
     <title>Metabolite Profile and Ameliorative effects of Xeromphis nilotica on CCL4-induced Chemical Hepatitis. Using the Albino Mouse Model</title>

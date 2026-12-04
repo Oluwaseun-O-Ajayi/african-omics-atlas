@@ -2,17 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Tunisia</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/TUN-metabolomics.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/TUN-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
-  <entry>
-    <title>Research of Pesticide Metabolites in Human Brain Tumor Tissues by Chemometrics-Based Gas Chromatography-Mass Spectrometry Analysis for a Hypothetical Correlation between Pesticide Exposure and Risk Factor of Central Nervous System Tumors</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000568.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000568.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; ACS omega 2023; AOA000568</summary>
-  </entry>
   <entry>
     <title>Untargeted metabolomics analysis of four date palm (Phoenix dactylifera L.) cultivars using MS and NMR</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000484.html</id>
@@ -89,12 +82,5 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000044.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Heliyon 2023; AOA000044</summary>
-  </entry>
-  <entry>
-    <title>Isolation, Characterization and Chemical Synthesis of Large Spectrum Antimicrobial Cyclic Dipeptide (l-leu-l-pro) from Streptomyces misionensis V16R3Y1 Bacteria Extracts. A Novel 1H NMR Metabolomic Approach</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000014.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000014.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Antibiotics 2020; AOA000014</summary>
   </entry>
 </feed>

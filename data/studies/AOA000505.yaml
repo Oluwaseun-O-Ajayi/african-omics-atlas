@@ -1,6 +1,6 @@
 id: AOA000505
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: 'Identifying nontuberculous mycobacteria from a mycobacteria growth indicator tube with nuclear
   magnetic resonance spectroscopy: A laboratory metabolomics analysis case report'
 year: 2025
@@ -52,3 +52,7 @@ provenance:
     are machine suggestions.
 tags:
 - auto-indexed
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Case report of a single isolate; not an omics study.

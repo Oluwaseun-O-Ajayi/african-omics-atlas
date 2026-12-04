@@ -1,6 +1,6 @@
 id: AOA000133
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: 'Multicenter Untargeted Metabolomics Study of Dementia: Investigating Potential Biomarkers and
   Pathways'
 year: 2025
@@ -72,3 +72,7 @@ assays:
   instrument_vendor: SCIEX
   instrument_model: Triple Quad 5500+
   polarity: both_separate
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Conference abstract (Alzheimer's & Dementia supplement); abstracts are outside scope.

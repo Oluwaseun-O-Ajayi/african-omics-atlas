@@ -19,8 +19,9 @@ platforms:
 - NMR
 organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
 authorship:
   first_author:
     name: Catharina M. C. Mels
@@ -74,7 +75,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy
+    check (2026-12-04).
   last_modified: '2026-11-28'
 tags:
 - auto-indexed

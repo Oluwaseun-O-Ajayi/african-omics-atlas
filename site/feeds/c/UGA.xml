@@ -2,17 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Uganda</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/UGA.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/UGA.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
-  <entry>
-    <title>Investigating Metabolic and Molecular Ecological Evolution of Opportunistic Pulmonary Fungal Coinfections: Protocol for a Laboratory-Based Cross-Sectional Study</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000525.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000525.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; JMIR Research Protocols 2023; AOA000525</summary>
-  </entry>
   <entry>
     <title>Physiological and proteomic profiles of Trypanosoma brucei rhodesiense parasite isolated from suramin responsive and non-responsive HAT patients in Busoga, Uganda</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000517.html</id>

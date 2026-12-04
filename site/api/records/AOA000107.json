@@ -13,7 +13,8 @@
  },
  "publication_type": "research_article",
  "omics_types": [
-  "metabolomics"
+  "metabolomics",
+  "metagenomics"
  ],
  "platforms": [
   "NMR"
@@ -91,7 +92,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Omics types: metagenomics added (microbial community sequencing). Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [

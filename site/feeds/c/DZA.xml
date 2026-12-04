@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Algeria</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -33,13 +33,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000507.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Chemical Papers 2026; AOA000507</summary>
-  </entry>
-  <entry>
-    <title>Proteomic and in silico characterization identifies conarachin as a major IgE-reactive peanut allergen</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000429.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000429.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Food and Chemical Toxicology 2026; AOA000429</summary>
   </entry>
   <entry>
     <title>Edaphoclimatic Modulation of Nutritional Quality, Bioactivity, and Metabolomic Profiles of Grass Pea (Lathyrus sativus L.) Seeds</title>

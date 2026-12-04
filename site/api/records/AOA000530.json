@@ -30,8 +30,8 @@
   "first_author": {
    "name": "Alhussin Mohamed Abdelhakeem Megaly",
    "countries": [
-    "EGY",
-    "JPN"
+    "JPN",
+    "EGY"
    ],
    "orcid": "0000-0002-5215-8649",
    "institution": "Al-Azhar University"
@@ -83,7 +83,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [
@@ -155,7 +155,7 @@
   }
  ],
  "indicators": {
-  "leadership": "african_led",
+  "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
   "funding": "african",

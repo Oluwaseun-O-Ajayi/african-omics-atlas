@@ -12,13 +12,15 @@ identifiers:
 publication_type: research_article
 omics_types:
 - metabolomics
+- metagenomics
 platforms:
 - LC-MS
 - NMR
 organism_group: environmental
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
 authorship:
   first_author:
     name: Lufuno Ethel Nemadodzi
@@ -60,8 +62,10 @@ provenance:
   created: '2026-11-26'
   curators:
   - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  note: 'Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy
+    check (2026-12-04). Omics types: metagenomics added (microbial community sequencing). Corrected by
+    the curator from the article during the accuracy check (2026-12-04).'
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

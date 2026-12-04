@@ -1,6 +1,6 @@
 id: AOA000446
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: 'Metabolic profiling and systems biology analysis of Flammulina filiformis Fv19 extract: an integrated
   computational and experimental approach for dual anti-cancer and immunomodulatory therapy'
 year: 2026
@@ -68,3 +68,7 @@ assays:
 - omics_type: metabolomics
   platform: GC-MS
   evidence: inferred
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Six metabolites identified; below the 20-compound line.

@@ -18,7 +18,8 @@ organism_group: human
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
+  - PER
+  evidence: stated
   note: Countries named in the title or abstract; not yet confirmed by a curator.
 authorship:
   first_author:
@@ -80,7 +81,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample countries completed Corrected by the curator from the article during
+    the accuracy check (2026-12-04).
   last_modified: '2026-11-28'
 tags:
 - auto-indexed

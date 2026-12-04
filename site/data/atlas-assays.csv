@@ -1,8 +1,24 @@
 record_id,assay,omics_type,platform,instrument_vendor,instrument_model,instrument_cv,separation,ionization,polarity,mass_analyzer,ion_mobility,acquisition,quantification,n_samples,software,evidence
+AOA000014,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
+AOA000014,2,metabolomics,NMR,,,,,,,,,,,,,inferred
+AOA000032,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000032,2,metabolomics,LC-MS,Thermo Fisher Scientific,TSQ Quantum,MS:1000199,,,,,,,,,,inferred
+AOA000133,1,metabolomics,LC-MS,SCIEX,Triple Quad 5500+,MS:1003457,,esi,both_separate,,,dda,,,,inferred
+AOA000143,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000155,1,metabolomics,LC-MS,,,,rplc,,positive,,,,,,,inferred
+AOA000237,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,Mascot,inferred
+AOA000301,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000429,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000429,2,proteomics,gel_based,,,,,,,,,,,,,inferred
+AOA000446,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000476,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000496,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000497,1,metabolomics,NMR,,,,,,,,,,,,,inferred
+AOA000500,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000563,1,transcriptomics,sequencing,,,,,,,,,,,,,inferred
 AOA000564,1,transcriptomics,sequencing,,,,,,,,,,,,,inferred
 AOA000566,1,metagenomics,sequencing,,,,,,,,,,,,,inferred
+AOA000568,1,metabolomics,GC-MS,Thermo Fisher Scientific,TRITON,MS:1000198,,ei,,,,,,,SIMCA,inferred
 AOA000577,1,metabolomics,LC-MS,SCIEX,Q TRAP,MS:1000187,,,,,,,,,,inferred
 AOA000586,1,metabolomics,vibrational_spectroscopy,,,,,,,,,,,,,inferred
 AOA000595,1,proteomics,microarray,,,,,,,,,,,,,inferred
@@ -28,8 +44,6 @@ AOA000010,1,proteomics,gel_based,,,,,,,,,,,,,inferred
 AOA000012,1,proteomics,MALDI-MS,Bruker Daltonics,ultrafleXtreme,MS:1001544,rplc,maldi,,,,,,,,inferred
 AOA000013,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000013,2,peptidomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
-AOA000014,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
-AOA000014,2,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000015,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000015,2,lipidomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000016,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
@@ -50,8 +64,6 @@ AOA000029,1,metabolomics,LC-MS,,,,,,,,,dia,,,,inferred
 AOA000029,2,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000030,1,proteomics,affinity_proteomics,,,,,,,,,,,,,inferred
 AOA000031,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
-AOA000032,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
-AOA000032,2,metabolomics,LC-MS,Thermo Fisher Scientific,TSQ Quantum,MS:1000199,,,,,,,,,,inferred
 AOA000033,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000033,2,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000034,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
@@ -147,7 +159,6 @@ AOA000127,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000128,1,metabolomics,GC-MS,,,,,esi,,,,,,,,inferred
 AOA000128,2,metabolomics,LC-MS,,,,,esi,,,,,,,,inferred
 AOA000129,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
-AOA000133,1,metabolomics,LC-MS,SCIEX,Triple Quad 5500+,MS:1003457,,esi,both_separate,,,dda,,,,inferred
 AOA000134,1,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000135,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000136,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
@@ -156,7 +167,6 @@ AOA000138,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000139,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000140,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000141,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
-AOA000143,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000144,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000145,1,metabolomics,LC-MS,,,,,esi,,,,,,,,inferred
 AOA000145,2,metabolomics,NMR,,,,,,,,,,,,,inferred
@@ -170,7 +180,6 @@ AOA000152,1,metabolomics,LC-MS,,,,,,,,,,,,MZmine;GNPS;SIRIUS,inferred
 AOA000152,2,metabolomics,GC-MS,,,,,,,,,,,,MZmine;GNPS;SIRIUS,inferred
 AOA000153,1,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000154,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
-AOA000155,1,metabolomics,LC-MS,,,,rplc,,positive,,,,,,,inferred
 AOA000156,1,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000158,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000158,2,metabolomics,NMR,,,,,,,,,,,,,inferred
@@ -235,8 +244,7 @@ AOA000214,2,proteomics,gel_based,,,,,,,,,,,,,inferred
 AOA000215,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000216,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000216,2,proteomics,gel_based,,,,,,,,,,,,,inferred
-AOA000217,1,proteomics,GC-MS,,,,gcxgc,,,,,,,,,inferred
-AOA000217,2,metabolomics,GC-MS,,,,gcxgc,,,,,,,,,inferred
+AOA000217,1,metabolomics,GC-MS,,,,gcxgc,,,,,,,,,inferred
 AOA000218,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000218,2,metabolomics,GC-MS,,,,gcxgc,,,,,,,,,inferred
 AOA000218,3,metabolomics,NMR,,,,,,,,,,,,,inferred
@@ -260,7 +268,6 @@ AOA000233,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000234,1,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000235,1,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000236,1,proteomics,LC-MS,,,,,,,,,,label_free,,,inferred
-AOA000237,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,Mascot,inferred
 AOA000238,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000240,1,glycomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000241,1,proteomics,affinity_proteomics,SomaLogic,SomaScan,,,,,,,,,,,inferred
@@ -320,7 +327,6 @@ AOA000297,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000298,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000298,2,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000299,1,metabolomics,NMR,,,,,,,,,,,,,inferred
-AOA000301,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000302,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000303,1,metabolomics,LC-MS,,,,,esi,both_separate,,,,,,,inferred
 AOA000304,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
@@ -443,8 +449,6 @@ AOA000425,1,proteomics,gel_based,,,,,,,,,,,,,inferred
 AOA000426,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000427,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000428,1,metabolomics,GC-MS,Varian,OMEGA,MS:1000181,,,,,,,,,,inferred
-AOA000429,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
-AOA000429,2,proteomics,gel_based,,,,,,,,,,,,,inferred
 AOA000430,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000431,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000432,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
@@ -463,7 +467,6 @@ AOA000441,1,metabolomics,GC-MS,,,,gc,,,,,,,,,inferred
 AOA000443,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000444,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000445,1,metabolomics,NMR,,,,,,,,,,,,,inferred
-AOA000446,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000447,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000448,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000449,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
@@ -515,11 +518,8 @@ AOA000492,2,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000493,1,metabolomics,NMR,,,,,,,,,,,,MZmine,inferred
 AOA000494,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000495,1,metabolomics,NMR,,,,,,,,,,,,,inferred
-AOA000496,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
-AOA000497,1,metabolomics,NMR,,,,,,,,,,,,,inferred
 AOA000498,1,metabolomics,LC-MS,,,,,esi,,,,,,,,inferred
 AOA000499,1,metabolomics,NMR,,,,,,,,,,,,,inferred
-AOA000500,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000501,1,metabolomics,LC-MS,,,,,esi,,,,,,,,inferred
 AOA000502,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000503,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
@@ -558,7 +558,6 @@ AOA000559,1,proteomics,LC-MS,,,,,nano_esi,,,,,,,,inferred
 AOA000560,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000561,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000562,1,proteomics,LC-MS,,,,rplc,,,,,,label_free,,,inferred
-AOA000568,1,metabolomics,GC-MS,Thermo Fisher Scientific,TRITON,MS:1000198,,ei,,,,,,,SIMCA,inferred
 AOA000571,1,proteomics,LC-MS,Thermo Fisher Scientific,LTQ Orbitrap Velos,MS:1001742,rplc,,,,,,,,MaxQuant,inferred
 AOA000572,1,proteomics,LC-MS,Thermo Fisher Scientific,LTQ Orbitrap Velos,MS:1001742,rplc,nano_esi,positive,,,dda,label_free;spectral_counting,,Xcalibur,inferred
 AOA000573,1,metabolomics,LC-MS,Thermo Fisher Scientific,LTQ Orbitrap,MS:1000449,,,both_separate,,,,,,MZmine;SIMCA;Xcalibur,inferred

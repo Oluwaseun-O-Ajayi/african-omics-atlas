@@ -13,7 +13,6 @@
  },
  "publication_type": "research_article",
  "omics_types": [
-  "metabolomics",
   "proteomics"
  ],
  "platforms": [
@@ -80,7 +79,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Omics types: metabolomics removed (cited as earlier work only). Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [

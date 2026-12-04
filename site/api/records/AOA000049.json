@@ -30,8 +30,8 @@
   "first_author": {
    "name": "Dalia Alsaied Moustafa Ahmed",
    "countries": [
-    "ZAF",
-    "SDN"
+    "SDN",
+    "ZAF"
    ],
    "orcid": "0000-0002-6644-3790",
    "institution": "Al-Neelain University"
@@ -82,7 +82,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [

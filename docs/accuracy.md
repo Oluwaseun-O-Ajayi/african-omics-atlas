@@ -42,3 +42,5 @@ Why 200: at a true precision near 90%, a sample of 200 gives a 95% confidence in
 4. The result gives two figures: the share already in the Atlas, and the share found by the harvest (in the Atlas or awaiting triage). `candidates/sheets/recall_missed.csv` lists each missed study, with the triage state and reason when the harvest saw it but did not index it. Studies the harvest never saw point to search terms or sources to add.
 
 Report recall separately for each reference list; lists differ in what they cover, and pooling them would hide that.
+
+A field that the record leaves empty although the article gives it is marked `missing` in the sheet. It is counted apart from errors and published as a completeness figure, so a gap is never presented as a wrong value. Author countries are judged in the article's order, because the first affiliation decides the leadership indicator.

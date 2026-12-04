@@ -1,7 +1,7 @@
 {
  "id": "AOA000212",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "withdrawn",
  "title": "Palaeoproteomics confirm earliest domesticated sheep in southern Africa ca. 2000 BP",
  "year": 2021,
  "journal": "Scientific reports",
@@ -100,19 +100,12 @@
  "tags": [
   "auto-indexed"
  ],
- "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
-  "missing": [
-   "Study design",
-   "Sample types",
-   "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
-  ]
+ "withdrawal": {
+  "date": "2026-12-04",
+  "reason": "out_of_scope",
+  "note": "ZooMS peptide markers for species identification; not proteome-scale."
  },
+ "completeness": null,
  "facets": {},
  "organisations": [
   {
@@ -184,14 +177,7 @@
    "name": "Seventh Framework Programme"
   }
  ],
- "indicators": {
-  "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
- },
+ "indicators": null,
  "atlas_countries": [
   "ZAF"
  ],

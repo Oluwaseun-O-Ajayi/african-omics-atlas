@@ -24,14 +24,14 @@ authorship:
   first_author:
     name: Ehab M. Moussa
     countries:
-    - SAU
     - GBR
+    - SAU
     institution: Centre for Human Genetics
   senior_author:
     name: Climent Casals‐Pascual
     countries:
-    - ESP
     - GBR
+    - ESP
     orcid: 0000-0002-0867-8954
     institution: Centre for Human Genetics
   corresponding_authors:
@@ -69,7 +69,9 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation order of the first author Corrected by the curator from the article
+    during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator
+    from the article during the accuracy check (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

@@ -21,9 +21,10 @@
  "organism_group": "human",
  "sample_origin": {
   "countries": [
-   "CMR"
+   "CMR",
+   "IND"
   ],
-  "evidence": "inferred",
+  "evidence": "stated",
   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
  },
  "authorship": {
@@ -38,8 +39,8 @@
   "senior_author": {
    "name": "Ujjwal Neogi",
    "countries": [
-    "IND",
-    "SWE"
+    "SWE",
+    "IND"
    ],
    "orcid": "0000-0002-0844-3338",
    "institution": "Manipal Academy of Higher Education"
@@ -91,7 +92,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-28"
  },
  "tags": [

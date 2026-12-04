@@ -22,9 +22,12 @@
  "organism_group": "microbe",
  "sample_origin": {
   "countries": [
-   "TZA"
+   "TZA",
+   "CUW",
+   "MTQ",
+   "TWN"
   ],
-  "evidence": "inferred",
+  "evidence": "stated",
   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
  },
  "authorship": {
@@ -39,8 +42,8 @@
   "senior_author": {
    "name": "Young Hae Choi",
    "countries": [
-    "KOR",
-    "NLD"
+    "NLD",
+    "KOR"
    ],
    "orcid": "0000-0003-1484-1700",
    "institution": "Leiden University"
@@ -87,7 +90,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [

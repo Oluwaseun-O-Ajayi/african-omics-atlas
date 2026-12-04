@@ -330,7 +330,7 @@
  "African repositories used by deposits appear here.": "Les entrepôts africains utilisés par les dépôts apparaissent ici.",
  "African funding": "Financement africain",
  "Stacked bars showing, for each ownership dimension, the share of studies that are African, partly African, outside Africa, or not assessed": "Barres empilées montrant, pour chaque dimension de maîtrise, la part des études africaines, en partie africaines, hors d'Afrique ou non évaluées",
- "Not yet recorded": "Pas encore renseigné",
+ "Not yet recorded": "Pas encore enregistré",
  "No studies match these filters.": "Aucune étude ne correspond à ces filtres.",
  "Approved by one or more ethics or animal-care committees": "Approuvée par un ou plusieurs comités d'éthique ou d'expérimentation animale",
  "Not required (no human participants, no vertebrate animals, or only public data)": "Non requise (pas de participants humains, pas d'animaux vertébrés, ou uniquement des données publiques)",
@@ -848,6 +848,8 @@
  "Copy this code into a web page. The badge links readers to this record.": "Copiez ce code dans une page web. Le badge renvoie les lecteurs vers cette fiche.",
  "Copy code": "Copier le code",
  "Copied": "Copié",
+ "Authors based in Africa": "Auteurs basés en Afrique",
+ "Also affiliated in Africa": "Également affiliés en Afrique",
  "_patterns": [
   [
    "^Data built (\\S+) from revision (\\S+): (\\d+) studies \\((\\d+) verified, (\\d+) indexed\\)\\.$",
@@ -948,6 +950,10 @@
   [
    "^(\\d+) of (\\d+)$",
    "$1 sur $2"
+  ],
+  [
+   "^(\\d+) of (\\d+) \\(main affiliation\\)$",
+   "$1 sur $2 (affiliation principale)"
   ]
  ]
 }

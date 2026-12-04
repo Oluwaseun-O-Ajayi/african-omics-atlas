@@ -23,8 +23,8 @@ authorship:
   first_author:
     name: Ahmed Tawfike
     countries:
-    - EGY
     - GBR
+    - EGY
     orcid: 0000-0003-2061-3093
     institution: University of Strathclyde
   senior_author:
@@ -68,7 +68,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation order of the first author Corrected by the curator from the article
+    during the accuracy check (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

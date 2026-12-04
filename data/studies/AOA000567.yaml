@@ -25,9 +25,9 @@ authorship:
   first_author:
     name: Yéndouban Lamboni
     countries:
+    - BEN
     - DNK
     - NLD
-    - BEN
     institution: International Institute of Tropical Agriculture
   senior_author:
     name: Jens C. Frisvad
@@ -68,7 +68,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation order of the first author Corrected by the curator from the article
+    during the accuracy check (2026-12-04).
   last_modified: '2026-11-28'
 tags:
 - auto-indexed

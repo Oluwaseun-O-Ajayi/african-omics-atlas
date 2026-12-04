@@ -41,8 +41,8 @@
   "senior_author": {
    "name": "Robert Bandsma",
    "countries": [
-    "MWI",
     "CAN",
+    "MWI",
     "KEN"
    ],
    "orcid": "0000-0001-6358-4750",
@@ -126,7 +126,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [
@@ -269,7 +269,7 @@
   }
  ],
  "indicators": {
-  "leadership": "co_led",
+  "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
   "funding": "external",

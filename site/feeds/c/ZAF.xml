@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, South Africa</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -161,25 +161,11 @@
     <summary>Metabolomics; Evidence-based complementary and alternative medicine : eCAM 2014; AOA000508</summary>
   </entry>
   <entry>
-    <title>Identifying nontuberculous mycobacteria from a mycobacteria growth indicator tube with nuclear magnetic resonance spectroscopy: A laboratory metabolomics analysis case report</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000505.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000505.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics, Proteomics; International Journal of Infectious Diseases 2025; AOA000505</summary>
-  </entry>
-  <entry>
     <title>Machine Learning-based Differentiation of Japanese Plum Cultivars Based on Metabolite Profiling</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000502.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000502.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Food Biophysics 2024; AOA000502</summary>
-  </entry>
-  <entry>
-    <title>An untargeted UPLC-MS-based metabolomics approach towards quality control of bush tea (Athrixia phylicoides DC.) from South Africa</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000496.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000496.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Planta Medica 2016; AOA000496</summary>
   </entry>
   <entry>
     <title>Tuberculous meningitis in infants and children: Insights from nuclear magnetic resonance metabolomics</title>
@@ -413,13 +399,6 @@
     <summary>Proteomics; Journal of Proteome Research 2025; AOA000416</summary>
   </entry>
   <entry>
-    <title>The Effect of Exogenously Applied Dicarboxylic Acids (Photon) on the Maize (Zea mays) Metabolite Profile</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000414.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000414.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Chemistry &amp; Biodiversity 2025; AOA000414</summary>
-  </entry>
-  <entry>
     <title>Metabolomic Insights into Cross-Feeding Interactions Between Priestia megaterium PM and Pseudomonas fluorescens NO4: Unveiling Microbial Communication in Plant Growth-Promoting Rhizobacteria</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000413.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000413.html"/>
@@ -641,7 +620,7 @@
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000334.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000334.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics, Proteomics; Plants 2023; AOA000334</summary>
+    <summary>Proteomics; Plants 2023; AOA000334</summary>
   </entry>
   <entry>
     <title>Metabolome profile variations in common bean (Phaseolus vulgaris L.) resistant and susceptible genotypes incited by rust (Uromyces appendiculatus)</title>
@@ -705,5 +684,26 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000312.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2022; AOA000312</summary>
+  </entry>
+  <entry>
+    <title>LC-MS Based Metabolomics Analysis of Potato (Solanum tuberosum L.) Cultivars Irrigated with Quicklime Treated Acid Mine Drainage Water</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000311.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000311.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2022; AOA000311</summary>
+  </entry>
+  <entry>
+    <title>Untargeted Metabolomics Profiling of Arabidopsis WT, lbr-2-2 and bak1-4 Mutants Following Treatment with Two LPS Chemotypes</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000310.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000310.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2022; AOA000310</summary>
+  </entry>
+  <entry>
+    <title>Profiling of Volatile Organic Compounds from Four Plant Growth-Promoting Rhizobacteria by SPME–GC–MS: A Metabolomics Study</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000309.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000309.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2022; AOA000309</summary>
   </entry>
 </feed>

@@ -25,8 +25,8 @@ authorship:
   first_author:
     name: Oliver Robinson
     countries:
-    - ESP
     - GBR
+    - ESP
     orcid: 0000-0002-4735-0468
     institution: Center for Research in Environmental Epidemiology
   senior_author:
@@ -70,7 +70,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation order of the first author Corrected by the curator from the article
+    during the accuracy check (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

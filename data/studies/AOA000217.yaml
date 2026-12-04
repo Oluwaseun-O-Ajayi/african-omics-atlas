@@ -13,7 +13,6 @@ identifiers:
 publication_type: research_article
 omics_types:
 - metabolomics
-- proteomics
 platforms:
 - GC-MS
 organism_group: microbe
@@ -61,16 +60,13 @@ provenance:
   created: '2026-11-26'
   curators:
   - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  note: 'Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions. Omics types: proteomics removed (cited as earlier work only). Corrected by
+    the curator from the article during the accuracy check (2026-12-04).'
   last_modified: '2026-11-27'
 tags:
 - auto-indexed
 assays:
-- omics_type: proteomics
-  platform: GC-MS
-  evidence: inferred
-  separation: gcxgc
 - omics_type: metabolomics
   platform: GC-MS
   evidence: inferred

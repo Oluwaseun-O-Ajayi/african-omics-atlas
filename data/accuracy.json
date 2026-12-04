@@ -1,0 +1,69 @@
+{
+ "precision": {
+  "date": "2026-12-04",
+  "sample_size": 200,
+  "seed": 2026,
+  "fields": {
+   "in_scope": {
+    "label": "The study meets the Atlas scope (omics scale, involves Africa)",
+    "short": "in scope",
+    "correct": 180,
+    "assessed": 200,
+    "rate": 0.9,
+    "ci95": [
+     0.851,
+     0.934
+    ],
+    "missing": 0
+   },
+   "omics_types": {
+    "label": "Omics types are right",
+    "short": "omics types",
+    "correct": 176,
+    "assessed": 180,
+    "rate": 0.978,
+    "ci95": [
+     0.944,
+     0.991
+    ],
+    "missing": 0
+   },
+   "sample_origin": {
+    "label": "Countries where samples were collected are right",
+    "short": "sample origin",
+    "correct": 121,
+    "assessed": 122,
+    "rate": 0.992,
+    "ci95": [
+     0.955,
+     0.999
+    ],
+    "missing": 58
+   },
+   "first_author_country": {
+    "label": "First author's country is right",
+    "short": "first author's country",
+    "correct": 170,
+    "assessed": 180,
+    "rate": 0.944,
+    "ci95": [
+     0.901,
+     0.97
+    ],
+    "missing": 0
+   },
+   "senior_author_country": {
+    "label": "Last author's country is right",
+    "short": "last author's country",
+    "correct": 175,
+    "assessed": 180,
+    "rate": 0.972,
+    "ci95": [
+     0.937,
+     0.988
+    ],
+    "missing": 0
+   }
+  }
+ }
+}

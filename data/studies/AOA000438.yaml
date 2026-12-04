@@ -18,8 +18,9 @@ platforms:
 - LC-MS
 organism_group: microbe
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
 authorship:
   first_author:
     name: Shymaa I. A. Abdel-dayem
@@ -62,7 +63,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy
+    check (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

@@ -1,7 +1,7 @@
 {
  "id": "AOA000237",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "withdrawn",
  "title": "Proteomic Analysis of Differentially-Expressed Proteins in the Liver of Streptozotocin-Induced Diabetic Rats Treated with Parkia biglobosa Protein Isolate",
  "year": 2018,
  "journal": "Molecules",
@@ -108,31 +108,12 @@
    ]
   }
  ],
- "completeness": {
-  "percent": 18,
-  "filled": 4,
-  "total": 22,
-  "missing": [
-   "Countries where samples were collected",
-   "Study design",
-   "Sample types",
-   "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Assay 1: How many samples were run in this assay?",
-   "Assay 1: Instrument",
-   "Assay 1: Separation before detection",
-   "Assay 1: Ion polarity",
-   "Assay 1: Mass analyzer(s)",
-   "Assay 1: Acquisition mode",
-   "Assay 1: Quantification",
-   "Assay 1: False discovery rate threshold (%)",
-   "Assay 1: Database or library searched",
-   "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Digestion enzyme",
-   "Assay 1: Quality control"
-  ]
+ "withdrawal": {
+  "date": "2026-12-04",
+  "reason": "out_of_scope",
+  "note": "Selected one-dimensional gel bands only; not proteome-scale."
  },
+ "completeness": null,
  "facets": {
   "platform": [
    "MALDI-MS"
@@ -190,14 +171,7 @@
    "name": "Medical Research Council"
   }
  ],
- "indicators": {
-  "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
- },
+ "indicators": null,
  "atlas_countries": [
   "ZAF"
  ]

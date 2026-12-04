@@ -352,7 +352,9 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
         size = (r.get("sample_size") or {}).get("detail")
         row("Samples", e((st[:1].upper() + st[1:]) if st else "") + (f". {e(size)}" if size else ""))
         so = r.get("sample_origin") or {}
-        row("Sample origin", e(", ".join(cname(c) for c in so.get("countries", [])) or "Not stated"))
+        checked = r.get("status") == "verified"
+        row("Sample origin", e(", ".join(cname(c) for c in so.get("countries", []))
+                               or ("Not stated in article" if checked else "Not yet recorded")))
         mo = so.get("material_origin")
         if mo:
             row("Material of African origin", e(f'{mo["description"]} (from {", ".join(cname(c) for c in mo["countries"])})'))
@@ -362,13 +364,23 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
             if p:
                 row(label, e(p["name"]) + (f", {e(p.get('institution'))}{ror_link(r, key, p['institution'])}" if p.get("institution") else "")
                     + f" ({e(' / '.join(cname(c) for c in p.get('countries', [])) or 'country unknown')})" + profile_link(p))
+        n_af, n_all = a.get("authors_with_african_affiliation"), a.get("author_count")
+        if isinstance(n_af, int) and isinstance(n_all, int) and n_all:
+            row("Authors based in Africa", f"{n_af} of {n_all} (main affiliation)")
+        africa_set = set(countries)
+        also = [a[k]["name"] for k in ("first_author", "senior_author") if a.get(k)
+                and (a[k].get("countries") or [""])[0] not in africa_set
+                and any(c in africa_set for c in (a[k].get("countries") or [])[1:])]
+        if also:
+            row("Also affiliated in Africa", e(", ".join(dict.fromkeys(also))))
         corr = [p for p in a.get("corresponding_authors") or [] if p.get("name")]
         if corr:
             row("Corresponding", "<br>".join(e(p["name"]) + (f", {e(p['institution'])}" if p.get("institution") else "") + profile_link(p) for p in corr))
         m = r.get("measurement")
         if m:
             row("Measured in", e(", ".join(cname(c) for c in m.get("countries", []))
-                                 or {"not_stated": "Not stated in article", "not_reviewed": "Not yet reviewed"}.get(m["evidence"], m["evidence"].replace("_", " ").capitalize())))
+                                 or {"not_stated": "Not stated in article" if checked else "Not yet recorded",
+                                     "not_reviewed": "Not yet reviewed"}.get(m["evidence"], m["evidence"].replace("_", " ").capitalize())))
             if m.get("facilities"):
                 row("Facilities", "; ".join(e(x) + ror_link(r, "facility", x) for x in m["facilities"]))
         d = r.get("data")

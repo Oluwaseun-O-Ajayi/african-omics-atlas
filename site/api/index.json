@@ -1,8 +1,112 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "schema": "urn:african-omics-atlas:schema:study:1.3",
  "count": 608,
  "records": [
+  {
+   "id": "AOA000014",
+   "status": "withdrawn",
+   "title": "Isolation, Characterization and Chemical Synthesis of Large Spectrum Antimicrobial Cyclic Dipeptide (l-leu-l-pro) from Streptomyces misionensis V16R3Y1 Bacteria Extracts. A Novel 1H NMR Metabolomic Approach",
+   "year": 2020,
+   "doi": "10.3390/antibiotics9050270",
+   "url": "records/AOA000014.json"
+  },
+  {
+   "id": "AOA000032",
+   "status": "withdrawn",
+   "title": "LC-MS metabolomics profiling of Salvia aegyptiaca L. and S. lanigera Poir. with the antimicrobial properties of their extracts",
+   "year": 2023,
+   "doi": "10.1186/s12870-023-04341-5",
+   "url": "records/AOA000032.json"
+  },
+  {
+   "id": "AOA000133",
+   "status": "withdrawn",
+   "title": "Multicenter Untargeted Metabolomics Study of Dementia: Investigating Potential Biomarkers and Pathways",
+   "year": 2025,
+   "doi": "10.1002/alz70856_102823",
+   "url": "records/AOA000133.json"
+  },
+  {
+   "id": "AOA000143",
+   "status": "withdrawn",
+   "title": "The relationship between immune markers and tryptophan–kynurenine metabolites in South African people with HIV",
+   "year": 2025,
+   "doi": "10.1097/qad.0000000000004103",
+   "url": "records/AOA000143.json"
+  },
+  {
+   "id": "AOA000155",
+   "status": "withdrawn",
+   "title": "Variations in metabolomic profiles of populations of the medicinal plant Sutherlandia frutescens in South Africa",
+   "year": 2016,
+   "doi": "10.1055/s-0036-1596225",
+   "url": "records/AOA000155.json"
+  },
+  {
+   "id": "AOA000196",
+   "status": "withdrawn",
+   "title": "Metabolites of Endophytic Fungus Isolated from Stevia rebaudiana as Inhibitors of β-lactamase Multidrug Resistant Staphylococcus aureus",
+   "year": 2025,
+   "doi": "10.9734/mrji/2025/v35i121678",
+   "url": "records/AOA000196.json"
+  },
+  {
+   "id": "AOA000212",
+   "status": "withdrawn",
+   "title": "Palaeoproteomics confirm earliest domesticated sheep in southern Africa ca. 2000 BP",
+   "year": 2021,
+   "doi": "10.1038/s41598-021-85756-8",
+   "url": "records/AOA000212.json"
+  },
+  {
+   "id": "AOA000237",
+   "status": "withdrawn",
+   "title": "Proteomic Analysis of Differentially-Expressed Proteins in the Liver of Streptozotocin-Induced Diabetic Rats Treated with Parkia biglobosa Protein Isolate",
+   "year": 2018,
+   "doi": "10.3390/molecules23020156",
+   "url": "records/AOA000237.json"
+  },
+  {
+   "id": "AOA000273",
+   "status": "withdrawn",
+   "title": "Morphology, Anatomy and Secondary Metabolites Investigations of Premna odorata Blanco and Evaluation of Its Anti-Tuberculosis Activity Using In Vitro and In Silico Studies",
+   "year": 2021,
+   "doi": "10.3390/plants10091953",
+   "url": "records/AOA000273.json"
+  },
+  {
+   "id": "AOA000301",
+   "status": "withdrawn",
+   "title": "Metabolite profiling, antifungal, biofilm formation prevention and disruption of mature biofilm activities of Erythrina senegalensis stem bark extract against Candida albicans and Candida glabrata",
+   "year": 2022,
+   "doi": "10.1371/journal.pone.0278096",
+   "url": "records/AOA000301.json"
+  },
+  {
+   "id": "AOA000414",
+   "status": "withdrawn",
+   "title": "The Effect of Exogenously Applied Dicarboxylic Acids (Photon) on the Maize (Zea mays) Metabolite Profile",
+   "year": 2025,
+   "doi": "10.1002/cbdv.202501243",
+   "url": "records/AOA000414.json"
+  },
+  {
+   "id": "AOA000429",
+   "status": "withdrawn",
+   "title": "Proteomic and in silico characterization identifies conarachin as a major IgE-reactive peanut allergen",
+   "year": 2026,
+   "doi": "10.1016/j.fct.2026.116017",
+   "url": "records/AOA000429.json"
+  },
+  {
+   "id": "AOA000446",
+   "status": "withdrawn",
+   "title": "Metabolic profiling and systems biology analysis of Flammulina filiformis Fv19 extract: an integrated computational and experimental approach for dual anti-cancer and immunomodulatory therapy",
+   "year": 2026,
+   "doi": "10.1186/s12896-026-01152-y",
+   "url": "records/AOA000446.json"
+  },
   {
    "id": "AOA000476",
    "status": "indexed",
@@ -10,6 +114,54 @@
    "year": 2016,
    "doi": "10.1186/s12953-017-0113-5",
    "url": "records/AOA000476.json"
+  },
+  {
+   "id": "AOA000496",
+   "status": "withdrawn",
+   "title": "An untargeted UPLC-MS-based metabolomics approach towards quality control of bush tea (Athrixia phylicoides DC.) from South Africa",
+   "year": 2016,
+   "doi": "10.1055/s-0036-1596292",
+   "url": "records/AOA000496.json"
+  },
+  {
+   "id": "AOA000497",
+   "status": "withdrawn",
+   "title": "PO 8439 EFFECT OF PLASMODIUM FALCIPARUM EXPOSURE ON HUMAN URINARY METABOLOMICS PROFILING",
+   "year": 2019,
+   "doi": "10.1136/bmjgh-2019-edc.97",
+   "url": "records/AOA000497.json"
+  },
+  {
+   "id": "AOA000500",
+   "status": "withdrawn",
+   "title": "Assessment of Proteomic and Molecular Techniques in Isolation of Listeria Monocytogenes in Minced Meat",
+   "year": 2022,
+   "doi": "10.5455/ajvs.19829",
+   "url": "records/AOA000500.json"
+  },
+  {
+   "id": "AOA000505",
+   "status": "withdrawn",
+   "title": "Identifying nontuberculous mycobacteria from a mycobacteria growth indicator tube with nuclear magnetic resonance spectroscopy: A laboratory metabolomics analysis case report",
+   "year": 2025,
+   "doi": "10.1016/j.ijid.2024.107621",
+   "url": "records/AOA000505.json"
+  },
+  {
+   "id": "AOA000525",
+   "status": "withdrawn",
+   "title": "Investigating Metabolic and Molecular Ecological Evolution of Opportunistic Pulmonary Fungal Coinfections: Protocol for a Laboratory-Based Cross-Sectional Study",
+   "year": 2023,
+   "doi": "10.2196/48014",
+   "url": "records/AOA000525.json"
+  },
+  {
+   "id": "AOA000544",
+   "status": "withdrawn",
+   "title": "Genotype × Environment Shapes Fig Seed Oil Metabolic Fingerprinting",
+   "year": 2026,
+   "doi": "10.3390/metabo16020127",
+   "url": "records/AOA000544.json"
   },
   {
    "id": "AOA000563",
@@ -34,6 +186,14 @@
    "year": 2023,
    "doi": "10.1186/s40168-023-01630-x",
    "url": "records/AOA000566.json"
+  },
+  {
+   "id": "AOA000568",
+   "status": "withdrawn",
+   "title": "Research of Pesticide Metabolites in Human Brain Tumor Tissues by Chemometrics-Based Gas Chromatography-Mass Spectrometry Analysis for a Hypothetical Correlation between Pesticide Exposure and Risk Factor of Central Nervous System Tumors",
+   "year": 2023,
+   "doi": "10.1021/acsomega.3c04592",
+   "url": "records/AOA000568.json"
   },
   {
    "id": "AOA000577",
@@ -220,14 +380,6 @@
    "url": "records/AOA000013.json"
   },
   {
-   "id": "AOA000014",
-   "status": "indexed",
-   "title": "Isolation, Characterization and Chemical Synthesis of Large Spectrum Antimicrobial Cyclic Dipeptide (l-leu-l-pro) from Streptomyces misionensis V16R3Y1 Bacteria Extracts. A Novel 1H NMR Metabolomic Approach",
-   "year": 2020,
-   "doi": "10.3390/antibiotics9050270",
-   "url": "records/AOA000014.json"
-  },
-  {
    "id": "AOA000015",
    "status": "indexed",
    "title": "Application of a comprehensive metabolomics approach for the selection of flaxseed varieties with the highest nutritional and medicinal attributes",
@@ -362,14 +514,6 @@
    "year": 2023,
    "doi": "10.3390/molecules28020674",
    "url": "records/AOA000031.json"
-  },
-  {
-   "id": "AOA000032",
-   "status": "indexed",
-   "title": "LC-MS metabolomics profiling of Salvia aegyptiaca L. and S. lanigera Poir. with the antimicrobial properties of their extracts",
-   "year": 2023,
-   "doi": "10.1186/s12870-023-04341-5",
-   "url": "records/AOA000032.json"
   },
   {
    "id": "AOA000033",
@@ -1172,14 +1316,6 @@
    "url": "records/AOA000132.json"
   },
   {
-   "id": "AOA000133",
-   "status": "indexed",
-   "title": "Multicenter Untargeted Metabolomics Study of Dementia: Investigating Potential Biomarkers and Pathways",
-   "year": 2025,
-   "doi": "10.1002/alz70856_102823",
-   "url": "records/AOA000133.json"
-  },
-  {
    "id": "AOA000134",
    "status": "indexed",
    "title": "Exploratory Serum Metabolomic Profiling of Asymptomatic Malaria Children Infected with Plasmodium falciparum in Tanzania",
@@ -1250,14 +1386,6 @@
    "year": 2025,
    "doi": "10.30574/ijsra.2025.16.1.2262",
    "url": "records/AOA000142.json"
-  },
-  {
-   "id": "AOA000143",
-   "status": "indexed",
-   "title": "The relationship between immune markers and tryptophan–kynurenine metabolites in South African people with HIV",
-   "year": 2025,
-   "doi": "10.1097/qad.0000000000004103",
-   "url": "records/AOA000143.json"
   },
   {
    "id": "AOA000144",
@@ -1346,14 +1474,6 @@
    "year": 2015,
    "doi": "10.1055/s-0035-1565805",
    "url": "records/AOA000154.json"
-  },
-  {
-   "id": "AOA000155",
-   "status": "indexed",
-   "title": "Variations in metabolomic profiles of populations of the medicinal plant Sutherlandia frutescens in South Africa",
-   "year": 2016,
-   "doi": "10.1055/s-0036-1596225",
-   "url": "records/AOA000155.json"
   },
   {
    "id": "AOA000156",
@@ -1676,14 +1796,6 @@
    "url": "records/AOA000195.json"
   },
   {
-   "id": "AOA000196",
-   "status": "indexed",
-   "title": "Metabolites of Endophytic Fungus Isolated from Stevia rebaudiana as Inhibitors of β-lactamase Multidrug Resistant Staphylococcus aureus",
-   "year": 2025,
-   "doi": "10.9734/mrji/2025/v35i121678",
-   "url": "records/AOA000196.json"
-  },
-  {
    "id": "AOA000197",
    "status": "indexed",
    "title": "Edaphoclimatic Modulation of Nutritional Quality, Bioactivity, and Metabolomic Profiles of Grass Pea (Lathyrus sativus L.) Seeds",
@@ -1802,14 +1914,6 @@
    "year": 2026,
    "doi": "10.1016/j.sajb.2026.04.048",
    "url": "records/AOA000211.json"
-  },
-  {
-   "id": "AOA000212",
-   "status": "indexed",
-   "title": "Palaeoproteomics confirm earliest domesticated sheep in southern Africa ca. 2000 BP",
-   "year": 2021,
-   "doi": "10.1038/s41598-021-85756-8",
-   "url": "records/AOA000212.json"
   },
   {
    "id": "AOA000213",
@@ -2002,14 +2106,6 @@
    "year": 2018,
    "doi": "10.1186/s12936-018-2487-y",
    "url": "records/AOA000236.json"
-  },
-  {
-   "id": "AOA000237",
-   "status": "indexed",
-   "title": "Proteomic Analysis of Differentially-Expressed Proteins in the Liver of Streptozotocin-Induced Diabetic Rats Treated with Parkia biglobosa Protein Isolate",
-   "year": 2018,
-   "doi": "10.3390/molecules23020156",
-   "url": "records/AOA000237.json"
   },
   {
    "id": "AOA000238",
@@ -2292,14 +2388,6 @@
    "url": "records/AOA000272.json"
   },
   {
-   "id": "AOA000273",
-   "status": "indexed",
-   "title": "Morphology, Anatomy and Secondary Metabolites Investigations of Premna odorata Blanco and Evaluation of Its Anti-Tuberculosis Activity Using In Vitro and In Silico Studies",
-   "year": 2021,
-   "doi": "10.3390/plants10091953",
-   "url": "records/AOA000273.json"
-  },
-  {
    "id": "AOA000274",
    "status": "indexed",
    "title": "NMR-Based Metabolomic Analyses to Identify the Effect of Harvesting Frequencies on the Leaf Metabolite Profile of a Moringa oleifera Cultivar Grown in an Open Hydroponic System",
@@ -2514,14 +2602,6 @@
    "year": 2022,
    "doi": "10.1038/s41598-022-15958-1",
    "url": "records/AOA000300.json"
-  },
-  {
-   "id": "AOA000301",
-   "status": "indexed",
-   "title": "Metabolite profiling, antifungal, biofilm formation prevention and disruption of mature biofilm activities of Erythrina senegalensis stem bark extract against Candida albicans and Candida glabrata",
-   "year": 2022,
-   "doi": "10.1371/journal.pone.0278096",
-   "url": "records/AOA000301.json"
   },
   {
    "id": "AOA000302",
@@ -3420,14 +3500,6 @@
    "url": "records/AOA000413.json"
   },
   {
-   "id": "AOA000414",
-   "status": "indexed",
-   "title": "The Effect of Exogenously Applied Dicarboxylic Acids (Photon) on the Maize (Zea mays) Metabolite Profile",
-   "year": 2025,
-   "doi": "10.1002/cbdv.202501243",
-   "url": "records/AOA000414.json"
-  },
-  {
    "id": "AOA000415",
    "status": "indexed",
    "title": "Untargeted metabolomic analysis of date seed oil (Phoenix dactylifera L.) using UHPLC-ESI-QTOF-MS - evaluation of the geographical origin effect",
@@ -3538,14 +3610,6 @@
    "year": 2026,
    "doi": "10.1038/s41598-026-36474-6",
    "url": "records/AOA000428.json"
-  },
-  {
-   "id": "AOA000429",
-   "status": "indexed",
-   "title": "Proteomic and in silico characterization identifies conarachin as a major IgE-reactive peanut allergen",
-   "year": 2026,
-   "doi": "10.1016/j.fct.2026.116017",
-   "url": "records/AOA000429.json"
   },
   {
    "id": "AOA000430",
@@ -3674,14 +3738,6 @@
    "year": 2026,
    "doi": "10.3390/metabo16080523",
    "url": "records/AOA000445.json"
-  },
-  {
-   "id": "AOA000446",
-   "status": "indexed",
-   "title": "Metabolic profiling and systems biology analysis of Flammulina filiformis Fv19 extract: an integrated computational and experimental approach for dual anti-cancer and immunomodulatory therapy",
-   "year": 2026,
-   "doi": "10.1186/s12896-026-01152-y",
-   "url": "records/AOA000446.json"
   },
   {
    "id": "AOA000447",
@@ -4068,22 +4124,6 @@
    "url": "records/AOA000495.json"
   },
   {
-   "id": "AOA000496",
-   "status": "indexed",
-   "title": "An untargeted UPLC-MS-based metabolomics approach towards quality control of bush tea (Athrixia phylicoides DC.) from South Africa",
-   "year": 2016,
-   "doi": "10.1055/s-0036-1596292",
-   "url": "records/AOA000496.json"
-  },
-  {
-   "id": "AOA000497",
-   "status": "indexed",
-   "title": "PO 8439 EFFECT OF PLASMODIUM FALCIPARUM EXPOSURE ON HUMAN URINARY METABOLOMICS PROFILING",
-   "year": 2019,
-   "doi": "10.1136/bmjgh-2019-edc.97",
-   "url": "records/AOA000497.json"
-  },
-  {
    "id": "AOA000498",
    "status": "indexed",
    "title": "Metabolic profiling of Solanum villosum Mill subsp. miniatum (bernh. ex willd.): Hepatoprotective and antifibrotic activity in a rat model of liver fibrosis",
@@ -4098,14 +4138,6 @@
    "year": 2021,
    "doi": "10.1002/agj2.20846",
    "url": "records/AOA000499.json"
-  },
-  {
-   "id": "AOA000500",
-   "status": "indexed",
-   "title": "Assessment of Proteomic and Molecular Techniques in Isolation of Listeria Monocytogenes in Minced Meat",
-   "year": 2022,
-   "doi": "10.5455/ajvs.19829",
-   "url": "records/AOA000500.json"
   },
   {
    "id": "AOA000501",
@@ -4138,14 +4170,6 @@
    "year": 2025,
    "doi": "10.1080/15569543.2025.2597243",
    "url": "records/AOA000504.json"
-  },
-  {
-   "id": "AOA000505",
-   "status": "indexed",
-   "title": "Identifying nontuberculous mycobacteria from a mycobacteria growth indicator tube with nuclear magnetic resonance spectroscopy: A laboratory metabolomics analysis case report",
-   "year": 2025,
-   "doi": "10.1016/j.ijid.2024.107621",
-   "url": "records/AOA000505.json"
   },
   {
    "id": "AOA000506",
@@ -4300,14 +4324,6 @@
    "url": "records/AOA000524.json"
   },
   {
-   "id": "AOA000525",
-   "status": "indexed",
-   "title": "Investigating Metabolic and Molecular Ecological Evolution of Opportunistic Pulmonary Fungal Coinfections: Protocol for a Laboratory-Based Cross-Sectional Study",
-   "year": 2023,
-   "doi": "10.2196/48014",
-   "url": "records/AOA000525.json"
-  },
-  {
    "id": "AOA000526",
    "status": "indexed",
    "title": "DNA barcoding, micromorphology and metabolic traits of selected Ficus L. (Moraceae) species from Egypt",
@@ -4450,14 +4466,6 @@
    "year": 2025,
    "doi": "10.1002/cbdv.202402695",
    "url": "records/AOA000543.json"
-  },
-  {
-   "id": "AOA000544",
-   "status": "indexed",
-   "title": "Genotype × Environment Shapes Fig Seed Oil Metabolic Fingerprinting",
-   "year": 2026,
-   "doi": "10.3390/metabo16020127",
-   "url": "records/AOA000544.json"
   },
   {
    "id": "AOA000545",
@@ -4618,14 +4626,6 @@
    "year": 2016,
    "doi": "10.1371/journal.pone.0164310",
    "url": "records/AOA000567.json"
-  },
-  {
-   "id": "AOA000568",
-   "status": "indexed",
-   "title": "Research of Pesticide Metabolites in Human Brain Tumor Tissues by Chemometrics-Based Gas Chromatography-Mass Spectrometry Analysis for a Hypothetical Correlation between Pesticide Exposure and Risk Factor of Central Nervous System Tumors",
-   "year": 2023,
-   "doi": "10.1021/acsomega.3c04592",
-   "url": "records/AOA000568.json"
   },
   {
    "id": "AOA000569",

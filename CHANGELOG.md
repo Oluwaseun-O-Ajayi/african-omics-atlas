@@ -4,6 +4,14 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Record pages show how many authors have their main affiliation in Africa, and name a first or last author whose African affiliation is a secondary one. The leadership rule is unchanged (main affiliation of the first and last authors).
+
+- First measured accuracy: 200 randomly chosen auto-indexed records were checked twice against the articles, with every disagreement settled by the curator. Results are published on the Method page with 95% confidence intervals; a field the record leaves empty although the article gives it is counted as missing, apart from errors.
+- Corrections from the check: 20 out-of-scope records withdrawn; sample country added to 58 records; author affiliation order corrected on 13 records (the first affiliation decides leadership); omics types corrected on 4 records.
+- Automatic indexing no longer accepts conference abstracts (recognised by DOI), protocols, case reports, ZooMS or MALDI-TOF identification studies.
+- Record pages say "Not yet recorded" instead of "Not stated" for a field that automatic indexing did not find; "Not stated in article" is kept for checked records.
+- run/scope_scan.py lists indexed records for a person to check (possible scope problems, author order, missing sample country) without changing any record.
+
 - The home page is shorter: Method, Data and reuse, and Sustainability move to a new page, about.html, linked from the menu; the Deposit and Contribute sections become one "Take part" section. All menu and citation links point to the new page.
 - Home-page heading: "The open, citable record of omics research involving Africa".
 - Record pages say "Method details recorded: 23 of 31 checklist items" instead of a percentage score, and explain that a missing item may not yet be extracted; the catalog filter is renamed to match.

@@ -1,6 +1,6 @@
 id: AOA000032
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: LC-MS metabolomics profiling of Salvia aegyptiaca L. and S. lanigera Poir. with the antimicrobial
   properties of their extracts
 year: 2023
@@ -80,3 +80,7 @@ assays:
   evidence: inferred
   instrument_vendor: Thermo Fisher Scientific
   instrument_model: TSQ Quantum
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Targeted LC-MS of 17 and 15 compounds per extract; below the 20-compound line.

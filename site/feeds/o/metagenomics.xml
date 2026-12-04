@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metagenomics studies</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metagenomics.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metagenomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -33,5 +33,19 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000509.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metagenomics; AMB Express 2024; AOA000509</summary>
+  </entry>
+  <entry>
+    <title>NMR-Based Metabolomic Analysis and Microbial Composition of Soil Supporting Burkea africana Growth</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000255.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000255.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Metabolites 2020; AOA000255</summary>
+  </entry>
+  <entry>
+    <title>Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko, a Ghanaian Fermented Cereal Porridge</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Frontiers in Microbiology 2021; AOA000107</summary>
   </entry>
 </feed>

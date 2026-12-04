@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metabolomics.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -161,13 +161,6 @@
     <summary>Metabolomics; Foods 2019; AOA000569</summary>
   </entry>
   <entry>
-    <title>Research of Pesticide Metabolites in Human Brain Tumor Tissues by Chemometrics-Based Gas Chromatography-Mass Spectrometry Analysis for a Hypothetical Correlation between Pesticide Exposure and Risk Factor of Central Nervous System Tumors</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000568.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000568.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; ACS omega 2023; AOA000568</summary>
-  </entry>
-  <entry>
     <title>Diversity in Secondary Metabolites Including Mycotoxins from Strains of Aspergillus Section Nigri Isolated from Raw Cashew Nuts from Benin, West Africa</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000567.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000567.html"/>
@@ -257,13 +250,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000545.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; South Asian Journal of Research in Microbiology 2018; AOA000545</summary>
-  </entry>
-  <entry>
-    <title>Genotype × Environment Shapes Fig Seed Oil Metabolic Fingerprinting</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000544.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000544.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2026; AOA000544</summary>
   </entry>
   <entry>
     <title>Metabolite‐Profiling and DNA‐Fingerprinting of Some Selected Species of Family Zygophyllaceae With Assessment of Their Bioactive Potential</title>
@@ -357,13 +343,6 @@
     <summary>Metabolomics; BMC Plant Biology 2024; AOA000526</summary>
   </entry>
   <entry>
-    <title>Investigating Metabolic and Molecular Ecological Evolution of Opportunistic Pulmonary Fungal Coinfections: Protocol for a Laboratory-Based Cross-Sectional Study</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000525.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000525.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; JMIR Research Protocols 2023; AOA000525</summary>
-  </entry>
-  <entry>
     <title>Phenylalanine metabolism and tetrahydrobiopterin bio-availability in COVID-19 and HIV</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000524.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000524.html"/>
@@ -441,13 +420,6 @@
     <summary>Metabolomics; The Microbe 2025; AOA000506</summary>
   </entry>
   <entry>
-    <title>Identifying nontuberculous mycobacteria from a mycobacteria growth indicator tube with nuclear magnetic resonance spectroscopy: A laboratory metabolomics analysis case report</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000505.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000505.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics, Proteomics; International Journal of Infectious Diseases 2025; AOA000505</summary>
-  </entry>
-  <entry>
     <title>Metabolomic profiling of a dementia cohort in Egypt: a step towards a neuro-exposome model</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000503.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000503.html"/>
@@ -481,20 +453,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000498.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Pharmacognosy Magazine 2019; AOA000498</summary>
-  </entry>
-  <entry>
-    <title>PO 8439 EFFECT OF PLASMODIUM FALCIPARUM EXPOSURE ON HUMAN URINARY METABOLOMICS PROFILING</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000497.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000497.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; BMJ Global Health 2019; AOA000497</summary>
-  </entry>
-  <entry>
-    <title>An untargeted UPLC-MS-based metabolomics approach towards quality control of bush tea (Athrixia phylicoides DC.) from South Africa</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000496.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000496.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Planta Medica 2016; AOA000496</summary>
   </entry>
   <entry>
     <title>Tuberculous meningitis in infants and children: Insights from nuclear magnetic resonance metabolomics</title>
@@ -705,5 +663,47 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000462.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Molecules 2026; AOA000462</summary>
+  </entry>
+  <entry>
+    <title>The functionality of the cysteinyl leukotriene receptor 1 (CysLTR1) in the lung by metabolomics analysis of bronchoalveolar lavage fluid</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000461.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000461.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolomics 2026; AOA000461</summary>
+  </entry>
+  <entry>
+    <title>Targeted metabolomics of organic and amino acids in giraffe milk during mid- to late-lactation</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000460.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000460.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolomics 2026; AOA000460</summary>
+  </entry>
+  <entry>
+    <title>Comparing the Effect of Biochar and Poultry Manure on the Metabolomic Profile of Tomatoes (Solanum lycopersicum L.)</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000459.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000459.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2026; AOA000459</summary>
+  </entry>
+  <entry>
+    <title>A time-resolved metabolomics study of potato cultivar responses to Pseudomonas syringae</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000458.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000458.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in Plant Science 2026; AOA000458</summary>
+  </entry>
+  <entry>
+    <title>Linking Metabolomic Diversity to Pharmacological Potency in Anonidium mannii Leaf Extracts</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Chemistry &amp; Biodiversity 2026; AOA000457</summary>
+  </entry>
+  <entry>
+    <title>Metabolomic Profiling of Medicinal Plant-Based Soft Porridge and Evaluation of Cytotoxicity</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000456.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000456.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2026; AOA000456</summary>
   </entry>
 </feed>

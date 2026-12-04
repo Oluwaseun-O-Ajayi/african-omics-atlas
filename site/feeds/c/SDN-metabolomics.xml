@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Sudan</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/SDN-metabolomics.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/SDN-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -14,10 +14,24 @@
     <summary>Metabolomics; Planta Medica 2009; AOA000594</summary>
   </entry>
   <entry>
+    <title>Metabolome-based profiling of African baobab fruit (Adansonia digitata L.) using a multiplex approach of MS and NMR techniques in relation to its biological activity</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000268.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000268.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; RSC Advances 2021; AOA000268</summary>
+  </entry>
+  <entry>
     <title>Altered amino and fatty acids metabolism in Sudanese prostate cancer patients: insights from metabolic analysis</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000049.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000049.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Journal of Circulating Biomarkers 2024; AOA000049</summary>
+  </entry>
+  <entry>
+    <title>Profiling of Primary Metabolites and Volatile Determinants in Mahlab Cherry (Prunus mahaleb L.) Seeds in the Context of Its Different Varieties and Roasting as Analyzed Using Chemometric Tools</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000018.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000018.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Foods 2021; AOA000018</summary>
   </entry>
 </feed>

@@ -25,8 +25,8 @@ authorship:
   first_author:
     name: Khaled Ahmed Mansour
     countries:
-    - EGY
     - IRQ
+    - EGY
     orcid: 0000-0002-0636-9533
     institution: University of Mashreq
   senior_author:
@@ -64,7 +64,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation order of the first author Corrected by the curator from the article
+    during the accuracy check (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

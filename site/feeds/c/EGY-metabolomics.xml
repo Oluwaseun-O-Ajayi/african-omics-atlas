@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Egypt</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metabolomics.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -236,13 +236,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000447.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; BMC Biotechnology 2026; AOA000447</summary>
-  </entry>
-  <entry>
-    <title>Metabolic profiling and systems biology analysis of Flammulina filiformis Fv19 extract: an integrated computational and experimental approach for dual anti-cancer and immunomodulatory therapy</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000446.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000446.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; BMC Biotechnology 2026; AOA000446</summary>
   </entry>
   <entry>
     <title>Metabolic profiling and microbiological evaluation of Staphylococcus aureus in a poly-microbial system in soft white cheese</title>
@@ -705,5 +698,12 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000300.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Scientific Reports 2022; AOA000300</summary>
+  </entry>
+  <entry>
+    <title>Isolation, Characterization, and Metabolic Profiling of Ceratorhiza hydrophila from the Aquatic Plant Myriophyllum spicatum</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000299.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000299.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Mycobiology 2022; AOA000299</summary>
   </entry>
 </feed>

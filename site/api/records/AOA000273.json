@@ -1,7 +1,7 @@
 {
  "id": "AOA000273",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "withdrawn",
  "title": "Morphology, Anatomy and Secondary Metabolites Investigations of Premna odorata Blanco and Evaluation of Its Anti-Tuberculosis Activity Using In Vitro and In Silico Studies",
  "year": 2021,
  "journal": "Plants",
@@ -94,20 +94,12 @@
  "tags": [
   "auto-indexed"
  ],
- "completeness": {
-  "percent": 12,
-  "filled": 1,
-  "total": 8,
-  "missing": [
-   "Countries where samples were collected",
-   "Study design",
-   "Sample types",
-   "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
-  ]
+ "withdrawal": {
+  "date": "2026-12-04",
+  "reason": "out_of_scope",
+  "note": "Ten compounds by GC-MS; below the 20-compound line."
  },
+ "completeness": null,
  "facets": {},
  "organisations": [
   {
@@ -151,14 +143,7 @@
    "ror_source": "ror_affiliation"
   }
  ],
- "indicators": {
-  "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
- },
+ "indicators": null,
  "atlas_countries": [
   "EGY"
  ],

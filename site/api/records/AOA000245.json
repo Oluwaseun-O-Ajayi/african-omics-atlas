@@ -22,8 +22,10 @@
  ],
  "organism_group": "human",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated"
  },
  "authorship": {
   "first_author": {
@@ -91,7 +93,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-28"
  },
  "tags": [
@@ -130,11 +132,10 @@
   }
  ],
  "completeness": {
-  "percent": 4,
-  "filled": 2,
+  "percent": 7,
+  "filled": 3,
   "total": 45,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",

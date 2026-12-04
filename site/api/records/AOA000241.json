@@ -38,7 +38,9 @@
   },
   "senior_author": {
    "name": "ACS and GC6–74 cohort study groups",
-   "countries": []
+   "countries": [
+    "ZAF"
+   ]
   },
   "corresponding_authors": [
    {
@@ -85,7 +87,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Last author's country Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [
@@ -194,7 +196,7 @@
   }
  ],
  "indicators": {
-  "leadership": "unknown",
+  "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
   "funding": "mixed",

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added proteomics studies, South Africa</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-proteomics.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-proteomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -47,13 +47,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000516.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Proteomics; PLoS ONE 2020; AOA000516</summary>
-  </entry>
-  <entry>
-    <title>Identifying nontuberculous mycobacteria from a mycobacteria growth indicator tube with nuclear magnetic resonance spectroscopy: A laboratory metabolomics analysis case report</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000505.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000505.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics, Proteomics; International Journal of Infectious Diseases 2025; AOA000505</summary>
   </entry>
   <entry>
     <title>Proteomics Using Draft Genomes: A Case Study in Spotted Hyena</title>
@@ -109,7 +102,7 @@
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000334.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000334.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics, Proteomics; Plants 2023; AOA000334</summary>
+    <summary>Proteomics; Plants 2023; AOA000334</summary>
   </entry>
   <entry>
     <title>Urine-HILIC: Automated Sample Preparation for Bottom-Up Urinary Proteome Profiling in Clinical Proteomics</title>
@@ -138,27 +131,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000241.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; PLoS Medicine 2019; AOA000241</summary>
-  </entry>
-  <entry>
-    <title>Proteomic Analysis of Differentially-Expressed Proteins in the Liver of Streptozotocin-Induced Diabetic Rats Treated with Parkia biglobosa Protein Isolate</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000237.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000237.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Molecules 2018; AOA000237</summary>
-  </entry>
-  <entry>
-    <title>An Altered Mycobacterium tuberculosis Metabolome Induced by katG Mutations Resulting in Isoniazid Resistance</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000217.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000217.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics, Proteomics; Antimicrobial Agents and Chemotherapy 2014; AOA000217</summary>
-  </entry>
-  <entry>
-    <title>Palaeoproteomics confirm earliest domesticated sheep in southern Africa ca. 2000 BP</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000212.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000212.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Scientific reports 2021; AOA000212</summary>
   </entry>
   <entry>
     <title>Exploratory proteome profiling in patients with peripartum cardiomyopathy – a biomarker study on the EORP cohort</title>

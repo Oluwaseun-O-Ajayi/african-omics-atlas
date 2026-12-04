@@ -13,7 +13,8 @@ Steps (Terminal or PowerShell, repository folder):
        python scripts/evaluate.py sample --n 200
      This writes candidates/sheets/precision_sample.csv.
   2. Open the sheet in Excel or LibreOffice. For each row, read the article and fill each
-     `ok_` column with yes or no (leave it empty if you cannot tell). Save as CSV.
+     `ok_` column with yes or no (leave it empty if you cannot tell; write "missing" when the record
+     leaves a field empty that the article gives). Save as CSV.
      Two people checking the same rows independently gives the strongest result: give each a copy.
   3. Score it:
        python scripts/evaluate.py score candidates/sheets/precision_sample.csv
@@ -126,8 +127,12 @@ def score_rows(rows: list[dict]) -> dict:
         n = sum(v in ("yes", "no") for v in vals)
         k = sum(v == "yes" for v in vals)
         lo, hi = wilson(k, n)
+        # "missing": the record leaves the field empty although the article gives it. Counted apart from
+        # errors and published as completeness, so a gap is never presented as a wrong value.
+        missing = sum(1 for r in rows if (r.get(f, "") or "").strip().lower() == "missing")
         fields[f[3:]] = {"label": label, "short": SHORT[f], "correct": k, "assessed": n,
-                         "rate": round(k / n, 3) if n else None, "ci95": [round(lo, 3), round(hi, 3)] if n else None}
+                         "rate": round(k / n, 3) if n else None, "ci95": [round(lo, 3), round(hi, 3)] if n else None,
+                         "missing": missing}
     return fields
 
 

@@ -1,7 +1,7 @@
 {
  "id": "AOA000429",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "withdrawn",
  "title": "Proteomic and in silico characterization identifies conarachin as a major IgE-reactive peanut allergen",
  "year": 2026,
  "journal": "Food and Chemical Toxicology",
@@ -113,41 +113,12 @@
    ]
   }
  ],
- "completeness": {
-  "percent": 10,
-  "filled": 3,
-  "total": 31,
-  "missing": [
-   "Study design",
-   "Sample types",
-   "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Assay 1: How many samples were run in this assay?",
-   "Assay 1: Instrument",
-   "Assay 1: Separation before detection",
-   "Assay 1: Ion source",
-   "Assay 1: Ion polarity",
-   "Assay 1: Mass analyzer(s)",
-   "Assay 1: Acquisition mode",
-   "Assay 1: Quantification",
-   "Assay 1: False discovery rate threshold (%)",
-   "Assay 1: Database or library searched",
-   "Assay 1: Software used for processing and identification",
-   "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Digestion enzyme",
-   "Assay 1: Quality control",
-   "Assay 2: How many samples were run in this assay?",
-   "Assay 2: Instrument",
-   "Assay 2: Quantification",
-   "Assay 2: False discovery rate threshold (%)",
-   "Assay 2: Database or library searched",
-   "Assay 2: Software used for processing and identification",
-   "Assay 2: Sample preparation in one or two lines",
-   "Assay 2: Digestion enzyme",
-   "Assay 2: Quality control"
-  ]
+ "withdrawal": {
+  "date": "2026-12-04",
+  "reason": "out_of_scope",
+  "note": "LC-MS/MS of 16 selected 2-DE spots; not proteome-scale."
  },
+ "completeness": null,
  "facets": {
   "platform": [
    "LC-MS",
@@ -196,14 +167,7 @@
    "ror_source": "ror_affiliation"
   }
  ],
- "indicators": {
-  "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
- },
+ "indicators": null,
  "atlas_countries": [
   "DZA"
  ]

@@ -31,7 +31,8 @@ authorship:
     institution: University of Cape Town
   senior_author:
     name: ACS and GC6–74 cohort study groups
-    countries: []
+    countries:
+    - ZAF
   corresponding_authors:
   - name: Thomas J. Scriba
     countries:
@@ -68,7 +69,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Last author's country Corrected by the curator from the article during the
+    accuracy check (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

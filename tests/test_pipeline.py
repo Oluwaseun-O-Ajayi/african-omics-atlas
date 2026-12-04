@@ -433,3 +433,17 @@ def test_related_studies_use_shared_content_only():
     assert [o["id"] for o, _ in rel["AOA900001"]] == ["AOA900002"]
     assert "Nigeria" in pages.related_html(rel["AOA900001"], {"NGA": "Nigeria"})
     assert rel["AOA900003"] == []
+
+
+def test_abstracts_protocols_and_case_reports_never_auto_indexed():
+    assert TS.ABSTRACT_DOI.search("10.1055/s-0036-1596225")
+    assert TS.ABSTRACT_DOI.search("10.1093/eurheartj/ehad655.2782")
+    assert TS.ABSTRACT_DOI.search("10.1002/alz70856_102823")
+    assert TS.ABSTRACT_DOI.search("10.1136/bmjgh-2019-edc.97")
+    assert not TS.ABSTRACT_DOI.search("10.1093/nar/gkab1234")
+    assert not TS.ABSTRACT_DOI.search("10.1371/journal.pone.0234758")
+    for t in ["Investigating Metabolic Evolution of Fungal Coinfections: Protocol for a Laboratory-Based Study",
+              "Identifying nontuberculous mycobacteria with NMR: A laboratory metabolomics analysis case report",
+              "PO 8439 EFFECT OF PLASMODIUM FALCIPARUM EXPOSURE ON HUMAN URINARY METABOLOMICS PROFILING"]:
+        assert TS.NOT_STUDY_TITLE.search(t)
+    assert not TS.NOT_STUDY_TITLE.search("Untargeted metabolomic profiling of type 2 diabetes in Nigerians")

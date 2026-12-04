@@ -1,6 +1,6 @@
 id: AOA000500
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: Assessment of Proteomic and Molecular Techniques in Isolation of Listeria Monocytogenes in Minced
   Meat
 year: 2022
@@ -57,3 +57,7 @@ assays:
   evidence: inferred
   ionization:
   - maldi
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Bacterial identification by MALDI-TOF; not an omics study.

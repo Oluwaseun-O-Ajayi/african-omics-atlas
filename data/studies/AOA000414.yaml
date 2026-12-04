@@ -1,6 +1,6 @@
 id: AOA000414
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: The Effect of Exogenously Applied Dicarboxylic Acids (Photon) on the Maize (Zea mays) Metabolite
   Profile
 year: 2025
@@ -59,3 +59,7 @@ provenance:
     are machine suggestions.
 tags:
 - auto-indexed
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Thirteen metabolites measured; below the 20-analyte line.

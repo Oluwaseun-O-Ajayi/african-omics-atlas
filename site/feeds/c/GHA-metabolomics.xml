@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Ghana</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-metabolomics.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -21,13 +21,6 @@
     <summary>Metabolomics; Food chemistry. Molecular sciences 2022; AOA000482</summary>
   </entry>
   <entry>
-    <title>Metabolite profiling, antifungal, biofilm formation prevention and disruption of mature biofilm activities of Erythrina senegalensis stem bark extract against Candida albicans and Candida glabrata</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000301.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000301.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; PLoS ONE 2022; AOA000301</summary>
-  </entry>
-  <entry>
     <title>GC-MS-based metabolomics, antibacterial and anti-inflammatory investigations to characterize the quality of essential oil obtained from dried Xylopia aethiopica fruits from Ghana and Nigeria</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000247.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000247.html"/>
@@ -39,7 +32,7 @@
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in Microbiology 2021; AOA000107</summary>
+    <summary>Metabolomics, Metagenomics; Frontiers in Microbiology 2021; AOA000107</summary>
   </entry>
   <entry>
     <title>Seed coat metabolite profiling of cowpea (Vigna unguiculata L. Walp.) accessions from Ghana using UPLC-PDA-QTOF-MS and chemometrics</title>

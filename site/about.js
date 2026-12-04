@@ -15,7 +15,8 @@
     const accParts = [];
     if (acc.precision) {
       const f = acc.precision.fields || {};
-      const shown = Object.values(f).filter((v) => v.assessed).map((v) => `${v.short || v.label}: ${pct(v.rate)} (95% CI ${pct(v.ci95[0])} to ${pct(v.ci95[1])}; ${v.correct} of ${v.assessed})`);
+      const shown = Object.values(f).filter((v) => v.assessed).map((v) => `${v.short || v.label}: ${pct(v.rate)} (95% CI ${pct(v.ci95[0])} to ${pct(v.ci95[1])}; ${v.correct} of ${v.assessed})`
+        + (v.missing ? `, and ${v.missing} records left it empty although the article gives it` : ""));
       if (shown.length) accParts.push(`Automatic indexing, checked by hand on ${acc.precision.sample_size} randomly chosen records (${acc.precision.date}): ${shown.join("; ")}.`);
     }
     (acc.recall || []).forEach((r) => accParts.push(`Against ${r.name} (${r.reference_size} studies, ${r.date}): ${pct(r.recall_harvest)} found by the harvest (95% CI ${pct(r.ci95_harvest[0])} to ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} already in the Atlas.`));

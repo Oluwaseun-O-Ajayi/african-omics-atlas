@@ -21,9 +21,11 @@
  "organism_group": "plant",
  "sample_origin": {
   "countries": [
-   "EGY"
+   "EGY",
+   "SDN",
+   "GRC"
   ],
-  "evidence": "inferred",
+  "evidence": "stated",
   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
  },
  "authorship": {
@@ -82,7 +84,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [
@@ -181,6 +183,7 @@
   "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
-  "EGY"
+  "EGY",
+  "SDN"
  ]
 }

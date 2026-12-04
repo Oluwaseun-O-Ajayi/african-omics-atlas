@@ -303,6 +303,14 @@ NOT_OMICS_TITLE = re.compile(r"^\s*in[ -]silico\b|\bisolation\b[^.]{0,40}\b(?:ch
 MOLECULAR_OMICS = {"proteomics", "metabolomics", "lipidomics", "glycomics", "glycoproteomics", "peptidomics", "metallomics"}
 
 
+# Conference abstracts, protocols and case reports are outside scope (curation guide). Abstract supplements
+# are recognised by their DOI pattern, the others by the title; all go to a curator instead.
+ABSTRACT_DOI = re.compile(r"10\.1055/s-\d{4}-\d+|10\.1093/[a-z]+/[a-z]+\d+\.\d+|10\.1002/alz\d+_\d+|"
+                          r"10\.1136/bmjgh-\d{4}-[a-z]+\.\d+", re.I)
+NOT_STUDY_TITLE = re.compile(r"\bprotocol\b|\bcase report\b|\babstracts?\b|^\s*(?:PO|OP|P)\s?\d+\b|\bZooMS\b|"
+                             r"\bMALDI-TOF\b[^.]{0,60}\bidentif", re.I)
+
+
 def auto_include(store, min_score: float = 70, limit: int | None = None) -> list[str]:
     """Index high-confidence candidates without a person, so the Atlas grows on its own.
 
@@ -329,7 +337,8 @@ def auto_include(store, min_score: float = 70, limit: int | None = None) -> list
         title = (c.get("title") or "").lower()
         if flags & {"possible_review", "review_type", "repository_or_preprint", "dataset", "no_abstract"}:
             continue
-        if not OMICS_TITLE.search(title) or NOT_OMICS_TITLE.search(c.get("title") or ""):
+        if (not OMICS_TITLE.search(title) or NOT_OMICS_TITLE.search(c.get("title") or "")
+                or NOT_STUDY_TITLE.search(c.get("title") or "") or ABSTRACT_DOI.search(c.get("doi") or "")):
             continue
         if not (c.get("doi") and c.get("year") and c.get("first_author") and c.get("senior_author")):
             continue
