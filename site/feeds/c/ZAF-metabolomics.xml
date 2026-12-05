@@ -133,13 +133,6 @@
     <summary>Metabolomics; South African Journal of Science 2016; AOA000495</summary>
   </entry>
   <entry>
-    <title>The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species indigenous to southern Africa</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000492.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000492.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Planta Medica 2011; AOA000492</summary>
-  </entry>
-  <entry>
     <title>Dataset on the differential metabolite composition of ripe and green fruit coats of &lt;i&gt;Solanum mauritianum&lt;/i&gt;</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000490.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000490.html"/>
@@ -705,5 +698,12 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000274.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Molecules 2021; AOA000274</summary>
+  </entry>
+  <entry>
+    <title>Concurrent Metabolic Profiling and Quantification of Aromatic Amino Acids and Phytohormones in Solanum lycopersicum Plants Responding to Phytophthora capsici</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000262.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000262.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2020; AOA000262</summary>
   </entry>
 </feed>

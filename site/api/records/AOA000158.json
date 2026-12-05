@@ -29,8 +29,7 @@
   "first_author": {
    "name": "Keletso Cecilia Mohale",
    "countries": [
-    "ZAF",
-    "JAM"
+    "ZAF"
    ],
    "orcid": "0000-0003-2259-6995",
    "institution": "University of South Africa"
@@ -38,8 +37,7 @@
   "senior_author": {
    "name": "Fhatuwani Nixwell Mudau",
    "countries": [
-    "ZAF",
-    "JAM"
+    "ZAF"
    ],
    "orcid": "0000-0003-3623-6421",
    "institution": "University of South Africa"
@@ -73,7 +71,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [

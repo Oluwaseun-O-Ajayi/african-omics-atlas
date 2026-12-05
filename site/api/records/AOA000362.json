@@ -30,8 +30,8 @@
   "first_author": {
    "name": "Ayman Reffai",
    "countries": [
-    "USA",
-    "MAR"
+    "MAR",
+    "USA"
    ],
    "orcid": "0000-0001-5002-4586",
    "institution": "Abdelmalek Essaâdi University"
@@ -85,7 +85,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
   "last_modified": "2026-11-26"
  },
  "tags": [
@@ -184,7 +184,7 @@
   }
  ],
  "indicators": {
-  "leadership": "external",
+  "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
   "funding": "not_reviewed",

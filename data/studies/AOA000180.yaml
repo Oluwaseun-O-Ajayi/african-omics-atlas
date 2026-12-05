@@ -1,6 +1,6 @@
 id: AOA000180
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: Isolation and Characterization of Some Potential Antibacterial Metabolites from Marine Microorganisms
   Collected in Egypt
 year: 2024
@@ -70,3 +70,7 @@ assays:
   evidence: inferred
   ionization:
   - maldi
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Antibacterial screening of one isolate with a few GC-MS identifications; not an omics study.

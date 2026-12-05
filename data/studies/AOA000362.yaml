@@ -24,8 +24,8 @@ authorship:
   first_author:
     name: Ayman Reffai
     countries:
-    - USA
     - MAR
+    - USA
     orcid: 0000-0001-5002-4586
     institution: Abdelmalek Essaâdi University
   senior_author:
@@ -64,7 +64,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation countries of the first author set in the article's order by the
+    curator (2026-12-04).
 tags:
 - auto-indexed
 assays:

@@ -1,7 +1,7 @@
 {
  "id": "AOA000153",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "withdrawn",
  "title": "Metabolomics and dereplication studies of some Egyptian medicinal plants and its associated endophytes",
  "year": 2015,
  "journal": "Planta Medica",
@@ -81,30 +81,12 @@
    ]
   }
  ],
- "completeness": {
-  "percent": 11,
-  "filled": 2,
-  "total": 19,
-  "missing": [
-   "Study design",
-   "Sample types",
-   "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
-   "Assay 1: How many samples were run in this assay?",
-   "Assay 1: Instrument",
-   "Assay 1: Quantification",
-   "Assay 1: Highest metabolite identification level reported",
-   "Assay 1: Database or library searched",
-   "Assay 1: Software used for processing and identification",
-   "Assay 1: Spectrometer frequency (1H, MHz)",
-   "Assay 1: Nuclei observed",
-   "Assay 1: NMR experiments",
-   "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
-  ]
+ "withdrawal": {
+  "date": "2026-12-04",
+  "reason": "out_of_scope",
+  "note": "Conference abstract (Planta Medica congress supplement); abstracts are outside scope."
  },
+ "completeness": null,
  "facets": {
   "platform": [
    "NMR"
@@ -124,14 +106,7 @@
    "name": "Capital University"
   }
  ],
- "indicators": {
-  "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
- },
+ "indicators": null,
  "atlas_countries": [
   "EGY"
  ]

@@ -1,6 +1,6 @@
 id: AOA000154
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: A metabolomics study for the quality control of Black seed oil (Nigella sativa) based on Gas Chromatography-Mass
   Spectrometry
 year: 2015
@@ -59,3 +59,7 @@ assays:
 - omics_type: metabolomics
   platform: GC-MS
   evidence: inferred
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Conference abstract (Planta Medica congress supplement); abstracts are outside scope.

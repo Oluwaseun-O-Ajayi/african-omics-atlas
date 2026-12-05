@@ -1,6 +1,6 @@
 id: AOA000492
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species
   indigenous to southern Africa
 year: 2011
@@ -62,3 +62,7 @@ assays:
 - omics_type: metabolomics
   platform: NMR
   evidence: inferred
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Conference abstract (Planta Medica congress supplement); abstracts are outside scope.

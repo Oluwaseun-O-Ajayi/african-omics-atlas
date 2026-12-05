@@ -31,8 +31,8 @@ authorship:
   senior_author:
     name: Mamoudou Maïga
     countries:
-    - USA
     - MLI
+    - USA
     orcid: 0000-0001-7871-3973
     institution: Northwestern University
   corresponding_authors:
@@ -73,7 +73,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation countries of the last author set in the article's order by the
+    curator (2026-12-04).
   last_modified: '2026-11-28'
 tags:
 - auto-indexed

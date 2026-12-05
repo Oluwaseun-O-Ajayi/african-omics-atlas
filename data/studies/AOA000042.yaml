@@ -26,14 +26,12 @@ authorship:
     countries:
     - MUS
     - ZAF
-    - ITA
     orcid: 0000-0003-2329-7233
     institution: International Centre for Genetic Engineering and Biotechnology
   senior_author:
     name: Georgia Schäfer
     countries:
     - ZAF
-    - ITA
     orcid: 0000-0003-1044-3828
     institution: International Centre for Genetic Engineering and Biotechnology
   corresponding_authors:
@@ -71,7 +69,9 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation countries of the first author set in the article's order by the
+    curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator
+    (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

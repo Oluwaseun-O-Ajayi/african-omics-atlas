@@ -93,7 +93,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -265,7 +265,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -422,7 +422,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -577,7 +577,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -629,6 +629,230 @@
   "indicators": null,
   "atlas_countries": [
    "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000153",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Metabolomics and dereplication studies of some Egyptian medicinal plants and its associated endophytes",
+  "year": 2015,
+  "journal": "Planta Medica",
+  "identifiers": {
+   "doi": "10.1055/s-0035-1565398",
+   "openalex": "W2562681825"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "NMR"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "NF Tawfik",
+    "countries": [
+     "EGY",
+     "GBR"
+    ],
+    "institution": "University of Strathclyde"
+   },
+   "senior_author": {
+    "name": "R Fabduo",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Capital University"
+   },
+   "corresponding_authors": [],
+   "author_count": 4,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-26"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "NMR",
+    "evidence": "inferred"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Conference abstract (Planta Medica congress supplement); abstracts are outside scope."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "NMR"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Strathclyde",
+    "ror": "https://ror.org/00n3w3b69",
+    "ror_name": "University of Strathclyde",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Capital University"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
+  "id": "AOA000154",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "A metabolomics study for the quality control of Black seed oil (Nigella sativa) based on Gas Chromatography-Mass Spectrometry",
+  "year": 2015,
+  "journal": "Planta Medica",
+  "identifiers": {
+   "doi": "10.1055/s-0035-1565805",
+   "openalex": "W2419561543"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "EGY",
+    "ETH",
+    "LBY"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "HA Gad",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Ain Shams University"
+   },
+   "senior_author": {
+    "name": "Sherweit Hamed El-Ahmady",
+    "countries": [
+     "EGY"
+    ],
+    "orcid": "0000-0001-5350-9239",
+    "institution": "Ain Shams University"
+   },
+   "corresponding_authors": [],
+   "author_count": 2,
+   "authors_with_african_affiliation": 2,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-26"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Conference abstract (Planta Medica congress supplement); abstracts are outside scope."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Ain Shams University",
+    "ror": "https://ror.org/00cb9w016",
+    "ror_name": "Ain Shams University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Ain Shams University",
+    "ror": "https://ror.org/00cb9w016",
+    "ror_name": "Ain Shams University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "EGY",
+   "ETH",
+   "LBY"
   ]
  },
  {
@@ -697,7 +921,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -749,6 +973,297 @@
   "indicators": null,
   "atlas_countries": [
    "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000171",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Exploratory proteome profiling in patients with peripartum cardiomyopathy – a biomarker study on the EORP cohort",
+  "year": 2022,
+  "journal": "European Heart Journal",
+  "identifiers": {
+   "doi": "10.1093/eurheartj/ehac544.2515",
+   "openalex": "W4306319532"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "proteomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "human",
+  "sample_origin": {
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Vitaris Kodogo",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-9167-9925",
+    "institution": "University of Cape Town"
+   },
+   "senior_author": {
+    "name": "Karen S Sliwa",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-8272-0911",
+    "institution": "University of Cape Town"
+   },
+   "corresponding_authors": [],
+   "author_count": 15,
+   "authors_with_african_affiliation": 6,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [
+    "FRA",
+    "ZAF"
+   ],
+   "funders": [
+    "European Society of Cardiology",
+    "University of Cape Town"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-27"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "proteomics",
+    "platform": "LC-MS",
+    "evidence": "inferred",
+    "acquisition": [
+     "dia"
+    ],
+    "quantification": [
+     "label_free"
+    ],
+    "fdr_percent": 5.0,
+    "software": [
+     "Spectronaut",
+     "Perseus"
+    ]
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Conference abstract (European Heart Journal congress supplement); the full study is AOA000410."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ],
+   "acquisition": [
+    "dia"
+   ],
+   "quantification": [
+    "label_free"
+   ],
+   "software": [
+    "Perseus",
+    "Spectronaut"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "European Society of Cardiology",
+    "ror": "https://ror.org/02ahe3232",
+    "ror_name": "European Society of Cardiology",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000180",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Isolation and Characterization of Some Potential Antibacterial Metabolites from Marine Microorganisms Collected in Egypt",
+  "year": 2024,
+  "journal": "Egyptian Journal of Microbiology",
+  "identifiers": {
+   "doi": "10.21608/ejm.2024.328584.1263",
+   "openalex": "W4403653340"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS",
+   "MALDI-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Esraa Abd Elhameed",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Al-Azhar University"
+   },
+   "senior_author": {
+    "name": "Aly El Refy",
+    "countries": [
+     "EGY",
+     "IDN",
+     "QAT"
+    ],
+    "institution": "Al-Azhar University"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Esraa Abd Elhameed",
+     "countries": [
+      "EGY"
+     ],
+     "institution": "Al-Azhar University"
+    }
+   ],
+   "author_count": 5,
+   "authors_with_african_affiliation": 5,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-26"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "maldi"
+    ]
+   },
+   {
+    "omics_type": "metabolomics",
+    "platform": "MALDI-MS",
+    "evidence": "inferred",
+    "ionization": [
+     "maldi"
+    ]
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Antibacterial screening of one isolate with a few GC-MS identifications; not an omics study."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "GC-MS",
+    "MALDI-MS"
+   ],
+   "ionization": [
+    "maldi"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Al-Azhar University"
+   },
+   {
+    "role": "senior_author",
+    "name": "Al-Azhar University"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Al-Azhar University"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "EGY"
   ]
  },
  {
@@ -824,7 +1339,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -964,7 +1479,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1134,7 +1649,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1311,7 +1826,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1451,7 +1966,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1588,7 +2103,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1719,7 +2234,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1875,7 +2390,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2069,6 +2584,246 @@
   ]
  },
  {
+  "id": "AOA000492",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species indigenous to southern Africa",
+  "year": 2011,
+  "journal": "Planta Medica",
+  "identifiers": {
+   "doi": "10.1055/s-0031-1282981",
+   "openalex": "W2316224319"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS",
+   "NMR"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Johanna Elizabeth Maree",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-3153-3040",
+    "institution": "Tshwane University of Technology"
+   },
+   "senior_author": {
+    "name": "Simon Gibbons",
+    "countries": [
+     "GBR"
+    ],
+    "orcid": "0000-0003-1587-6809",
+    "institution": "UCL School of Pharmacy"
+   },
+   "corresponding_authors": [],
+   "author_count": 3,
+   "authors_with_african_affiliation": 2,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-26"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred"
+   },
+   {
+    "omics_type": "metabolomics",
+    "platform": "NMR",
+    "evidence": "inferred"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Conference abstract (Planta Medica congress supplement); abstracts are outside scope."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-MS",
+    "NMR"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Tshwane University of Technology",
+    "ror": "https://ror.org/037mrss42",
+    "ror_name": "Tshwane University of Technology",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "UCL School of Pharmacy",
+    "ror": "https://ror.org/01zna6t55",
+    "ror_name": "UCL School of Pharmacy",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000493",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Metabolomics and dereplication strategies in the discovery of natural product derived drugs",
+  "year": 2015,
+  "journal": "Planta Medica",
+  "identifiers": {
+   "doi": "10.1055/s-0035-1565310",
+   "openalex": "W2583093187"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "NMR"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Ahmed Tawfike",
+    "countries": [
+     "EGY",
+     "GBR"
+    ],
+    "orcid": "0000-0003-2061-3093",
+    "institution": "Bangor University"
+   },
+   "senior_author": {
+    "name": "RuAngelie Edrada‐Ebel",
+    "countries": [
+     "GBR"
+    ],
+    "orcid": "0000-0003-2420-1117",
+    "institution": "University of Strathclyde"
+   },
+   "corresponding_authors": [],
+   "author_count": 3,
+   "authors_with_african_affiliation": 2,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-26"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "NMR",
+    "evidence": "inferred",
+    "software": [
+     "MZmine"
+    ]
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Conference abstract (Planta Medica congress supplement); abstracts are outside scope."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "NMR"
+   ],
+   "software": [
+    "MZmine"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Bangor University",
+    "ror": "https://ror.org/006jb1a24",
+    "ror_name": "Bangor University",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Strathclyde",
+    "ror": "https://ror.org/00n3w3b69",
+    "ror_name": "University of Strathclyde",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
   "id": "AOA000496",
   "schema_version": "1.3",
   "status": "withdrawn",
@@ -2131,7 +2886,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2236,7 +2991,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2346,7 +3101,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2454,7 +3209,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2565,7 +3320,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2693,7 +3448,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2734,6 +3489,326 @@
   "indicators": null,
   "atlas_countries": [
    "MAR"
+  ]
+ },
+ {
+  "id": "AOA000545",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Antimicrobial Metabolites Profile and Inhibitory Activity of Streptomyces xinghaiensis-OY62 Isolated from Soil against Indicator Strains",
+  "year": 2018,
+  "journal": "South Asian Journal of Research in Microbiology",
+  "identifiers": {
+   "doi": "10.9734/sajrm/2018/v1i3785",
+   "openalex": "W2980345389"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "GC-MS"
+  ],
+  "organism_group": "microbe",
+  "sample_origin": {
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Olumuyiwa Moses Adeyemo",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0003-1804-1153",
+    "institution": "Modibbo Adama University of Technology"
+   },
+   "senior_author": {
+    "name": "A. A. Onilude",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0001-7687-9945",
+    "institution": "University of Ibadan"
+   },
+   "corresponding_authors": [],
+   "author_count": 2,
+   "authors_with_african_affiliation": 2,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-27",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-27"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "FTIR and GC-MS of a partly purified antimicrobial fraction; not an omics study."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Modibbo Adama University of Technology",
+    "ror": "https://ror.org/015dhe595",
+    "ror_name": "Modibbo Adama University of Technology",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Ibadan",
+    "ror": "https://ror.org/03wx2rr30",
+    "ror_name": "University of Ibadan",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "NGA"
+  ]
+ },
+ {
+  "id": "AOA000549",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Botanical, genetic and secondary metabolites profiling of Citrus reshni hort. ex Tanaka (Cleopatra mandarin) family Rutaceae cultivated in Egypt",
+  "year": 2023,
+  "journal": "Bulletin of Faculty of Pharmacy Cairo University ",
+  "identifiers": {
+   "doi": "10.54634/2090-9101.1037",
+   "openalex": "W4408357228"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Maii M. Nagy",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Egyptian Drug Authority"
+   },
+   "senior_author": {
+    "name": "Taha S. El‐Alfy",
+    "countries": [
+     "EGY"
+    ],
+    "institution": "Cairo University"
+   },
+   "corresponding_authors": [],
+   "author_count": 6,
+   "authors_with_african_affiliation": 6,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-27",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-27"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Fourteen compounds identified in the juice; below the 20-compound line."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Egyptian Drug Authority",
+    "ror": "https://ror.org/02ff43k45",
+    "ror_name": "Egyptian Drug Authority",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "EGY"
+  ]
+ },
+ {
+  "id": "AOA000551",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "SECONDARY METABOLITES PROFILING USING LC-MS AND ANTIOXIDANT ACTIVITY OF ETHANOL EXTRACTS OF THE LEAVES Crassocephalum crepioides",
+  "year": 2023,
+  "journal": "FUDMA Journal of Sciences",
+  "identifiers": {
+   "doi": "10.33003/fjs-2023-0703-1869",
+   "openalex": "W4383681060"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Oluwasesan M. Bello",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0003-1431-7319",
+    "institution": "Federal University Dutsin-Ma"
+   },
+   "senior_author": {
+    "name": "Maryam Hassan Sada",
+    "countries": [
+     "NGA"
+    ],
+    "institution": "Federal University Dutsin-Ma"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Oluwasesan M. Bello",
+     "countries": [
+      "NGA"
+     ],
+     "orcid": "0000-0003-1431-7319",
+     "institution": "Federal University Dutsin-Ma"
+    }
+   ],
+   "author_count": 3,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-27",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-27"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Six compounds identified; below the 20-compound line."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "Federal University Dutsin-Ma",
+    "ror": "https://ror.org/01dj05x81",
+    "ror_name": "Federal University Dutsin-Ma",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "Federal University Dutsin-Ma",
+    "ror": "https://ror.org/01dj05x81",
+    "ror_name": "Federal University Dutsin-Ma",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "Federal University Dutsin-Ma",
+    "ror": "https://ror.org/01dj05x81",
+    "ror_name": "Federal University Dutsin-Ma",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "NGA"
   ]
  },
  {
@@ -3164,7 +4239,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -3778,6 +4853,96 @@
   "indicators": null,
   "atlas_countries": [
    "ZAF"
+  ]
+ },
+ {
+  "id": "AOA000594",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf",
+  "year": 2009,
+  "journal": "Planta Medica",
+  "identifiers": {
+   "doi": "10.1055/s-0029-1234997",
+   "openalex": "W1981045682"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-optical"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "authorship": {
+   "first_author": {
+    "name": "HA Ali",
+    "countries": [
+     "SDN"
+    ],
+    "institution": "National Centre for Research (Sudan)"
+   },
+   "senior_author": {
+    "name": "Sami Ahmed Khalid",
+    "countries": [
+     "SDN"
+    ],
+    "orcid": "0000-0002-2511-7040",
+    "institution": "University of Science and Technology Omdurman"
+   },
+   "corresponding_authors": [],
+   "author_count": 3,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-12-02",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-12-03"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "withdrawal": {
+   "date": "2026-12-04",
+   "reason": "out_of_scope",
+   "note": "Conference abstract (Planta Medica congress supplement); abstracts are outside scope."
+  },
+  "completeness": null,
+  "facets": {},
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "National Centre for Research (Sudan)"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Science and Technology Omdurman"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "SDN"
   ]
  },
  {
@@ -7995,7 +9160,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -12098,8 +13263,7 @@
     "name": "Deeya Jahajeeah",
     "countries": [
      "MUS",
-     "ZAF",
-     "ITA"
+     "ZAF"
     ],
     "orcid": "0000-0003-2329-7233",
     "institution": "International Centre for Genetic Engineering and Biotechnology"
@@ -12107,8 +13271,7 @@
    "senior_author": {
     "name": "Georgia Schäfer",
     "countries": [
-     "ZAF",
-     "ITA"
+     "ZAF"
     ],
     "orcid": "0000-0003-1044-3828",
     "institution": "International Centre for Genetic Engineering and Biotechnology"
@@ -12157,7 +13320,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -13378,7 +14541,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -21953,8 +23116,8 @@
    "first_author": {
     "name": "Mohamed Sebak",
     "countries": [
-     "EGY",
-     "GBR"
+     "GBR",
+     "EGY"
     ],
     "orcid": "0000-0002-9229-2965",
     "institution": "University of Strathclyde"
@@ -22015,7 +23178,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -22103,7 +23266,7 @@
    }
   ],
   "indicators": {
-   "leadership": "co_led",
+   "leadership": "external",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "african",
@@ -22207,7 +23370,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. First author's country Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -23791,7 +24954,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Omics types: metagenomics added (microbial community sequencing). Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -24806,7 +25969,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -25735,8 +26898,8 @@
    "senior_author": {
     "name": "Rania S. Shehata",
     "countries": [
-     "SAU",
-     "EGY"
+     "EGY",
+     "SAU"
     ],
     "orcid": "0009-0005-0001-7341",
     "institution": "Zagazig University"
@@ -25788,7 +26951,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -25886,7 +27049,7 @@
    }
   ],
   "indicators": {
-   "leadership": "co_led",
+   "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "african",
@@ -27489,8 +28652,8 @@
    "first_author": {
     "name": "Naglaa S. Ashmawy",
     "countries": [
-     "ARE",
-     "EGY"
+     "EGY",
+     "ARE"
     ],
     "orcid": "0000-0002-5396-5901",
     "institution": "Ain Shams University"
@@ -27535,7 +28698,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -27606,7 +28769,7 @@
    }
   ],
   "indicators": {
-   "leadership": "co_led",
+   "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "not_reviewed",
@@ -31641,7 +32804,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -31775,282 +32938,6 @@
   },
   "atlas_countries": [
    "UGA"
-  ]
- },
- {
-  "id": "AOA000153",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Metabolomics and dereplication studies of some Egyptian medicinal plants and its associated endophytes",
-  "year": 2015,
-  "journal": "Planta Medica",
-  "identifiers": {
-   "doi": "10.1055/s-0035-1565398",
-   "openalex": "W2562681825"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "NMR"
-  ],
-  "organism_group": "microbe",
-  "sample_origin": {
-   "countries": [
-    "EGY"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "NF Tawfik",
-    "countries": [
-     "EGY",
-     "GBR"
-    ],
-    "institution": "University of Strathclyde"
-   },
-   "senior_author": {
-    "name": "R Fabduo",
-    "countries": [
-     "EGY"
-    ],
-    "institution": "Capital University"
-   },
-   "corresponding_authors": [],
-   "author_count": 4,
-   "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "NMR",
-    "evidence": "inferred"
-   }
-  ],
-  "completeness": {
-   "percent": 11,
-   "filled": 2,
-   "total": 19,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Quantification",
-    "Assay 1: Highest metabolite identification level reported",
-    "Assay 1: Database or library searched",
-    "Assay 1: Software used for processing and identification",
-    "Assay 1: Spectrometer frequency (1H, MHz)",
-    "Assay 1: Nuclei observed",
-    "Assay 1: NMR experiments",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "NMR"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "University of Strathclyde",
-    "ror": "https://ror.org/00n3w3b69",
-    "ror_name": "University of Strathclyde",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "Capital University"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "EGY"
-  ]
- },
- {
-  "id": "AOA000154",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "A metabolomics study for the quality control of Black seed oil (Nigella sativa) based on Gas Chromatography-Mass Spectrometry",
-  "year": 2015,
-  "journal": "Planta Medica",
-  "identifiers": {
-   "doi": "10.1055/s-0035-1565805",
-   "openalex": "W2419561543"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "GC-MS"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [
-    "EGY",
-    "ETH",
-    "LBY"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "HA Gad",
-    "countries": [
-     "EGY"
-    ],
-    "institution": "Ain Shams University"
-   },
-   "senior_author": {
-    "name": "Sherweit Hamed El-Ahmady",
-    "countries": [
-     "EGY"
-    ],
-    "orcid": "0000-0001-5350-9239",
-    "institution": "Ain Shams University"
-   },
-   "corresponding_authors": [],
-   "author_count": 2,
-   "authors_with_african_affiliation": 2,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "GC-MS",
-    "evidence": "inferred"
-   }
-  ],
-  "completeness": {
-   "percent": 10,
-   "filled": 2,
-   "total": 21,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
-    "Assay 1: Quantification",
-    "Assay 1: Highest metabolite identification level reported",
-    "Assay 1: Database or library searched",
-    "Assay 1: Software used for processing and identification",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "GC-MS"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Ain Shams University",
-    "ror": "https://ror.org/00cb9w016",
-    "ror_name": "Ain Shams University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "Ain Shams University",
-    "ror": "https://ror.org/00cb9w016",
-    "ror_name": "Ain Shams University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "EGY",
-   "ETH",
-   "LBY"
   ]
  },
  {
@@ -32402,8 +33289,7 @@
    "first_author": {
     "name": "Keletso Cecilia Mohale",
     "countries": [
-     "ZAF",
-     "JAM"
+     "ZAF"
     ],
     "orcid": "0000-0003-2259-6995",
     "institution": "University of South Africa"
@@ -32411,8 +33297,7 @@
    "senior_author": {
     "name": "Fhatuwani Nixwell Mudau",
     "countries": [
-     "ZAF",
-     "JAM"
+     "ZAF"
     ],
     "orcid": "0000-0003-3623-6421",
     "institution": "University of South Africa"
@@ -32446,7 +33331,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -34459,187 +35344,6 @@
   ]
  },
  {
-  "id": "AOA000171",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Exploratory proteome profiling in patients with peripartum cardiomyopathy – a biomarker study on the EORP cohort",
-  "year": 2022,
-  "journal": "European Heart Journal",
-  "identifiers": {
-   "doi": "10.1093/eurheartj/ehac544.2515",
-   "openalex": "W4306319532"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "proteomics"
-  ],
-  "platforms": [
-   "LC-MS"
-  ],
-  "organism_group": "human",
-  "sample_origin": {
-   "countries": [
-    "ZAF"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Vitaris Kodogo",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0001-9167-9925",
-    "institution": "University of Cape Town"
-   },
-   "senior_author": {
-    "name": "Karen S Sliwa",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0002-8272-0911",
-    "institution": "University of Cape Town"
-   },
-   "corresponding_authors": [],
-   "author_count": 15,
-   "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [
-    "FRA",
-    "ZAF"
-   ],
-   "funders": [
-    "European Society of Cardiology",
-    "University of Cape Town"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "proteomics",
-    "platform": "LC-MS",
-    "evidence": "inferred",
-    "acquisition": [
-     "dia"
-    ],
-    "quantification": [
-     "label_free"
-    ],
-    "fdr_percent": 5.0,
-    "software": [
-     "Spectronaut",
-     "Perseus"
-    ]
-   }
-  ],
-  "completeness": {
-   "percent": 32,
-   "filled": 7,
-   "total": 22,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Database or library searched",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Digestion enzyme",
-    "Assay 1: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "LC-MS"
-   ],
-   "acquisition": [
-    "dia"
-   ],
-   "quantification": [
-    "label_free"
-   ],
-   "software": [
-    "Perseus",
-    "Spectronaut"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "University of Cape Town",
-    "ror": "https://ror.org/03p74gp79",
-    "ror_name": "University of Cape Town",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "University of Cape Town",
-    "ror": "https://ror.org/03p74gp79",
-    "ror_name": "University of Cape Town",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "European Society of Cardiology",
-    "ror": "https://ror.org/02ahe3232",
-    "ror_name": "European Society of Cardiology",
-    "ror_country": "FR",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "University of Cape Town",
-    "ror": "https://ror.org/03p74gp79",
-    "ror_name": "University of Cape Town",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "ZAF"
-  ]
- },
- {
   "id": "AOA000172",
   "schema_version": "1.3",
   "status": "indexed",
@@ -35606,9 +36310,7 @@
    "first_author": {
     "name": "Mahmoud Nazeh",
     "countries": [
-     "EGY",
-     "IDN",
-     "QAT"
+     "EGY"
     ],
     "institution": "Al-Azhar University"
    },
@@ -35652,7 +36354,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -35909,177 +36611,6 @@
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "EGY"
-  ]
- },
- {
-  "id": "AOA000180",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Isolation and Characterization of Some Potential Antibacterial Metabolites from Marine Microorganisms Collected in Egypt",
-  "year": 2024,
-  "journal": "Egyptian Journal of Microbiology",
-  "identifiers": {
-   "doi": "10.21608/ejm.2024.328584.1263",
-   "openalex": "W4403653340"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "GC-MS",
-   "MALDI-MS"
-  ],
-  "organism_group": "microbe",
-  "sample_origin": {
-   "countries": [
-    "EGY"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Esraa Abd Elhameed",
-    "countries": [
-     "EGY"
-    ],
-    "institution": "Al-Azhar University"
-   },
-   "senior_author": {
-    "name": "Aly El Refy",
-    "countries": [
-     "EGY",
-     "IDN",
-     "QAT"
-    ],
-    "institution": "Al-Azhar University"
-   },
-   "corresponding_authors": [
-    {
-     "name": "Esraa Abd Elhameed",
-     "countries": [
-      "EGY"
-     ],
-     "institution": "Al-Azhar University"
-    }
-   ],
-   "author_count": 5,
-   "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "GC-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "maldi"
-    ]
-   },
-   {
-    "omics_type": "metabolomics",
-    "platform": "MALDI-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "maldi"
-    ]
-   }
-  ],
-  "completeness": {
-   "percent": 12,
-   "filled": 4,
-   "total": 34,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
-    "Assay 1: Quantification",
-    "Assay 1: Highest metabolite identification level reported",
-    "Assay 1: Database or library searched",
-    "Assay 1: Software used for processing and identification",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Quality control",
-    "Assay 2: How many samples were run in this assay?",
-    "Assay 2: Instrument",
-    "Assay 2: Separation before detection",
-    "Assay 2: Ion polarity",
-    "Assay 2: Mass analyzer(s)",
-    "Assay 2: Acquisition mode",
-    "Assay 2: Quantification",
-    "Assay 2: Highest metabolite identification level reported",
-    "Assay 2: Database or library searched",
-    "Assay 2: Software used for processing and identification",
-    "Assay 2: Sample preparation in one or two lines",
-    "Assay 2: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "GC-MS",
-    "MALDI-MS"
-   ],
-   "ionization": [
-    "maldi"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Al-Azhar University"
-   },
-   {
-    "role": "senior_author",
-    "name": "Al-Azhar University"
-   },
-   {
-    "role": "corresponding_author",
-    "name": "Al-Azhar University"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -41381,16 +41912,14 @@
    "first_author": {
     "name": "Sayda Kamoun-Essghaier",
     "countries": [
-     "TUN",
-     "FRA"
+     "TUN"
     ],
     "institution": "Centre National de la Recherche Scientifique"
    },
    "senior_author": {
     "name": "Koussay Dellagi",
     "countries": [
-     "TUN",
-     "FRA"
+     "TUN"
     ],
     "orcid": "0000-0001-7920-7490",
     "institution": "Centre National de la Recherche Scientifique"
@@ -41438,7 +41967,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -42004,7 +42533,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Omics types: proteomics removed (cited as earlier work only). Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -42952,7 +43481,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -44012,7 +44541,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -44242,7 +44771,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -45690,7 +46219,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -45878,7 +46407,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -46408,7 +46937,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Last author's country Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -47155,7 +47684,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -47946,7 +48475,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -48429,7 +48958,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -48969,7 +49498,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04). Omics types: metagenomics added (microbial community sequencing). Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -49545,7 +50074,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -50056,7 +50585,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -50232,7 +50761,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -50408,7 +50937,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -50804,7 +51333,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -50999,7 +51528,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -51333,7 +51862,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -51697,7 +52226,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -52289,7 +52818,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -54380,7 +54909,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -54531,7 +55060,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -55478,7 +56007,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -57489,7 +58018,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -57829,7 +58358,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -58027,7 +58556,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -58244,7 +58773,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -58944,7 +59473,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -59113,7 +59642,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -59764,6 +60293,7 @@
     "name": "Kirsty Le Doaré",
     "countries": [
      "GBR",
+     "GMB",
      "UGA"
     ],
     "orcid": "0000-0002-5104-085X",
@@ -59807,7 +60337,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -60153,7 +60683,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -60921,7 +61451,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -61757,7 +62287,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -62471,7 +63001,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -62824,7 +63354,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Omics types: metabolomics removed (cited as earlier work only). Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -63553,7 +64083,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -63722,7 +64252,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -64300,7 +64830,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -65000,7 +65530,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -65191,7 +65721,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -65559,7 +66089,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -67487,7 +68017,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -67660,7 +68190,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -67812,8 +68342,8 @@
    "first_author": {
     "name": "Ayman Reffai",
     "countries": [
-     "USA",
-     "MAR"
+     "MAR",
+     "USA"
     ],
     "orcid": "0000-0001-5002-4586",
     "institution": "Abdelmalek Essaâdi University"
@@ -67867,7 +68397,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -67957,7 +68487,7 @@
    }
   ],
   "indicators": {
-   "leadership": "external",
+   "leadership": "co_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "not_reviewed",
@@ -68069,7 +68599,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -69873,7 +70403,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -72054,7 +72584,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -72965,7 +73495,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -73336,7 +73866,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -73515,7 +74045,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -73849,7 +74379,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -74680,7 +75210,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -74858,7 +75388,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -75356,7 +75886,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -76290,7 +76820,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -80017,7 +80547,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -81299,7 +81829,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -81489,7 +82019,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -81663,7 +82193,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -82215,7 +82745,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -83558,7 +84088,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -84168,8 +84698,8 @@
    "first_author": {
     "name": "David L. Tabb",
     "countries": [
-     "NLD",
-     "ZAF"
+     "ZAF",
+     "NLD"
     ],
     "orcid": "0000-0001-7223-578X",
     "institution": "South African Medical Research Council"
@@ -84227,7 +84757,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -84302,7 +84832,7 @@
    }
   ],
   "indicators": {
-   "leadership": "co_led",
+   "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "mixed",
@@ -84767,7 +85297,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -84957,7 +85487,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -85514,7 +86044,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -86402,7 +86932,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -87803,7 +88333,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -88365,7 +88895,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -88944,7 +89474,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -90341,7 +90871,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -90563,308 +91093,6 @@
   },
   "atlas_countries": [
    "SDN"
-  ]
- },
- {
-  "id": "AOA000492",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species indigenous to southern Africa",
-  "year": 2011,
-  "journal": "Planta Medica",
-  "identifiers": {
-   "doi": "10.1055/s-0031-1282981",
-   "openalex": "W2316224319"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "LC-MS",
-   "NMR"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [
-    "ZAF"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Johanna Elizabeth Maree",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0002-3153-3040",
-    "institution": "Tshwane University of Technology"
-   },
-   "senior_author": {
-    "name": "Simon Gibbons",
-    "countries": [
-     "GBR"
-    ],
-    "orcid": "0000-0003-1587-6809",
-    "institution": "UCL School of Pharmacy"
-   },
-   "corresponding_authors": [],
-   "author_count": 3,
-   "authors_with_african_affiliation": 2,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "LC-MS",
-    "evidence": "inferred"
-   },
-   {
-    "omics_type": "metabolomics",
-    "platform": "NMR",
-    "evidence": "inferred"
-   }
-  ],
-  "completeness": {
-   "percent": 6,
-   "filled": 2,
-   "total": 32,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
-    "Assay 1: Quantification",
-    "Assay 1: Highest metabolite identification level reported",
-    "Assay 1: Database or library searched",
-    "Assay 1: Software used for processing and identification",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Quality control",
-    "Assay 2: How many samples were run in this assay?",
-    "Assay 2: Instrument",
-    "Assay 2: Quantification",
-    "Assay 2: Highest metabolite identification level reported",
-    "Assay 2: Database or library searched",
-    "Assay 2: Software used for processing and identification",
-    "Assay 2: Spectrometer frequency (1H, MHz)",
-    "Assay 2: Nuclei observed",
-    "Assay 2: NMR experiments",
-    "Assay 2: Sample preparation in one or two lines",
-    "Assay 2: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "LC-MS",
-    "NMR"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Tshwane University of Technology",
-    "ror": "https://ror.org/037mrss42",
-    "ror_name": "Tshwane University of Technology",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "UCL School of Pharmacy",
-    "ror": "https://ror.org/01zna6t55",
-    "ror_name": "UCL School of Pharmacy",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "ZAF"
-  ]
- },
- {
-  "id": "AOA000493",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Metabolomics and dereplication strategies in the discovery of natural product derived drugs",
-  "year": 2015,
-  "journal": "Planta Medica",
-  "identifiers": {
-   "doi": "10.1055/s-0035-1565310",
-   "openalex": "W2583093187"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "NMR"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [
-    "EGY"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Ahmed Tawfike",
-    "countries": [
-     "EGY",
-     "GBR"
-    ],
-    "orcid": "0000-0003-2061-3093",
-    "institution": "Bangor University"
-   },
-   "senior_author": {
-    "name": "RuAngelie Edrada‐Ebel",
-    "countries": [
-     "GBR"
-    ],
-    "orcid": "0000-0003-2420-1117",
-    "institution": "University of Strathclyde"
-   },
-   "corresponding_authors": [],
-   "author_count": 3,
-   "authors_with_african_affiliation": 2,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "NMR",
-    "evidence": "inferred",
-    "software": [
-     "MZmine"
-    ]
-   }
-  ],
-  "completeness": {
-   "percent": 16,
-   "filled": 3,
-   "total": 19,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Quantification",
-    "Assay 1: Highest metabolite identification level reported",
-    "Assay 1: Database or library searched",
-    "Assay 1: Spectrometer frequency (1H, MHz)",
-    "Assay 1: Nuclei observed",
-    "Assay 1: NMR experiments",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "NMR"
-   ],
-   "software": [
-    "MZmine"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Bangor University",
-    "ror": "https://ror.org/006jb1a24",
-    "ror_name": "Bangor University",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "University of Strathclyde",
-    "ror": "https://ror.org/00n3w3b69",
-    "ror_name": "University of Strathclyde",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "EGY"
   ]
  },
  {
@@ -92673,7 +92901,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -96757,7 +96985,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -97711,8 +97939,8 @@
    "first_author": {
     "name": "Steve Valdi Djova",
     "countries": [
-     "CMR",
-     "USA"
+     "USA",
+     "CMR"
     ],
     "orcid": "0000-0001-7868-8632",
     "institution": "University of Bamenda"
@@ -97775,7 +98003,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -97891,7 +98119,7 @@
    }
   ],
   "indicators": {
-   "leadership": "african_led",
+   "leadership": "co_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "external",
@@ -99170,7 +99398,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -99365,123 +99593,6 @@
   },
   "atlas_countries": [
    "EGY"
-  ]
- },
- {
-  "id": "AOA000545",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Antimicrobial Metabolites Profile and Inhibitory Activity of Streptomyces xinghaiensis-OY62 Isolated from Soil against Indicator Strains",
-  "year": 2018,
-  "journal": "South Asian Journal of Research in Microbiology",
-  "identifiers": {
-   "doi": "10.9734/sajrm/2018/v1i3785",
-   "openalex": "W2980345389"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "GC-MS"
-  ],
-  "organism_group": "microbe",
-  "sample_origin": {
-   "countries": [
-    "NGA"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Olumuyiwa Moses Adeyemo",
-    "countries": [
-     "NGA"
-    ],
-    "orcid": "0000-0003-1804-1153",
-    "institution": "Modibbo Adama University of Technology"
-   },
-   "senior_author": {
-    "name": "A. A. Onilude",
-    "countries": [
-     "NGA"
-    ],
-    "orcid": "0000-0001-7687-9945",
-    "institution": "University of Ibadan"
-   },
-   "corresponding_authors": [],
-   "author_count": 2,
-   "authors_with_african_affiliation": 2,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-27",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
-   ]
-  },
-  "facets": {},
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Modibbo Adama University of Technology",
-    "ror": "https://ror.org/015dhe595",
-    "ror_name": "Modibbo Adama University of Technology",
-    "ror_country": "NG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "University of Ibadan",
-    "ror": "https://ror.org/03wx2rr30",
-    "ror_name": "University of Ibadan",
-    "ror_country": "NG",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "NGA"
   ]
  },
  {
@@ -99920,121 +100031,6 @@
   ]
  },
  {
-  "id": "AOA000549",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Botanical, genetic and secondary metabolites profiling of Citrus reshni hort. ex Tanaka (Cleopatra mandarin) family Rutaceae cultivated in Egypt",
-  "year": 2023,
-  "journal": "Bulletin of Faculty of Pharmacy Cairo University ",
-  "identifiers": {
-   "doi": "10.54634/2090-9101.1037",
-   "openalex": "W4408357228"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "LC-MS"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [
-    "EGY"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Maii M. Nagy",
-    "countries": [
-     "EGY"
-    ],
-    "institution": "Egyptian Drug Authority"
-   },
-   "senior_author": {
-    "name": "Taha S. El‐Alfy",
-    "countries": [
-     "EGY"
-    ],
-    "institution": "Cairo University"
-   },
-   "corresponding_authors": [],
-   "author_count": 6,
-   "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-27",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
-   ]
-  },
-  "facets": {},
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Egyptian Drug Authority",
-    "ror": "https://ror.org/02ff43k45",
-    "ror_name": "Egyptian Drug Authority",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "Cairo University",
-    "ror": "https://ror.org/03q21mh05",
-    "ror_name": "Cairo University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "EGY"
-  ]
- },
- {
   "id": "AOA000550",
   "schema_version": "1.3",
   "status": "indexed",
@@ -100152,139 +100148,6 @@
     "name": "University of Lagos",
     "ror": "https://ror.org/05rk03822",
     "ror_name": "University of Lagos",
-    "ror_country": "NG",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "NGA"
-  ]
- },
- {
-  "id": "AOA000551",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "SECONDARY METABOLITES PROFILING USING LC-MS AND ANTIOXIDANT ACTIVITY OF ETHANOL EXTRACTS OF THE LEAVES Crassocephalum crepioides",
-  "year": 2023,
-  "journal": "FUDMA Journal of Sciences",
-  "identifiers": {
-   "doi": "10.33003/fjs-2023-0703-1869",
-   "openalex": "W4383681060"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "LC-MS"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [
-    "NGA"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Oluwasesan M. Bello",
-    "countries": [
-     "NGA"
-    ],
-    "orcid": "0000-0003-1431-7319",
-    "institution": "Federal University Dutsin-Ma"
-   },
-   "senior_author": {
-    "name": "Maryam Hassan Sada",
-    "countries": [
-     "NGA"
-    ],
-    "institution": "Federal University Dutsin-Ma"
-   },
-   "corresponding_authors": [
-    {
-     "name": "Oluwasesan M. Bello",
-     "countries": [
-      "NGA"
-     ],
-     "orcid": "0000-0003-1431-7319",
-     "institution": "Federal University Dutsin-Ma"
-    }
-   ],
-   "author_count": 3,
-   "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-27",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
-   ]
-  },
-  "facets": {},
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "Federal University Dutsin-Ma",
-    "ror": "https://ror.org/01dj05x81",
-    "ror_name": "Federal University Dutsin-Ma",
-    "ror_country": "NG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "Federal University Dutsin-Ma",
-    "ror": "https://ror.org/01dj05x81",
-    "ror_name": "Federal University Dutsin-Ma",
-    "ror_country": "NG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "corresponding_author",
-    "name": "Federal University Dutsin-Ma",
-    "ror": "https://ror.org/01dj05x81",
-    "ror_name": "Federal University Dutsin-Ma",
     "ror_country": "NG",
     "ror_source": "ror_affiliation"
    }
@@ -100781,7 +100644,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -102284,7 +102147,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -103632,8 +103495,8 @@
    "first_author": {
     "name": "Madeleine Eunice Betouke Ongwe",
     "countries": [
-     "GAB",
-     "NLD"
+     "NLD",
+     "GAB"
     ],
     "orcid": "0000-0002-4206-1333",
     "institution": "Leiden University Medical Center"
@@ -103693,7 +103556,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-28"
   },
   "tags": [
@@ -103861,7 +103724,7 @@
    }
   ],
   "indicators": {
-   "leadership": "co_led",
+   "leadership": "external",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "unknown",
@@ -104001,7 +103864,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -104640,8 +104503,8 @@
    "senior_author": {
     "name": "Mamoudou Maïga",
     "countries": [
-     "USA",
-     "MLI"
+     "MLI",
+     "USA"
     ],
     "orcid": "0000-0001-7871-3973",
     "institution": "Northwestern University"
@@ -104693,7 +104556,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
    "last_modified": "2026-11-28"
   },
   "tags": [
@@ -104768,7 +104631,7 @@
    }
   ],
   "indicators": {
-   "leadership": "co_led",
+   "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
    "funding": "external",
@@ -106341,112 +106204,6 @@
   },
   "atlas_countries": [
    "ZAF"
-  ]
- },
- {
-  "id": "AOA000594",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf",
-  "year": 2009,
-  "journal": "Planta Medica",
-  "identifiers": {
-   "doi": "10.1055/s-0029-1234997",
-   "openalex": "W1981045682"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "LC-optical"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "authorship": {
-   "first_author": {
-    "name": "HA Ali",
-    "countries": [
-     "SDN"
-    ],
-    "institution": "National Centre for Research (Sudan)"
-   },
-   "senior_author": {
-    "name": "Sami Ahmed Khalid",
-    "countries": [
-     "SDN"
-    ],
-    "orcid": "0000-0002-2511-7040",
-    "institution": "University of Science and Technology Omdurman"
-   },
-   "corresponding_authors": [],
-   "author_count": 3,
-   "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-12-02",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "completeness": {
-   "percent": 0,
-   "filled": 0,
-   "total": 8,
-   "missing": [
-    "Countries where samples were collected",
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
-   ]
-  },
-  "facets": {},
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "National Centre for Research (Sudan)"
-   },
-   {
-    "role": "senior_author",
-    "name": "University of Science and Technology Omdurman"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "SDN"
   ]
  },
  {

@@ -36,12 +36,44 @@
    "url": "records/AOA000143.json"
   },
   {
+   "id": "AOA000153",
+   "status": "withdrawn",
+   "title": "Metabolomics and dereplication studies of some Egyptian medicinal plants and its associated endophytes",
+   "year": 2015,
+   "doi": "10.1055/s-0035-1565398",
+   "url": "records/AOA000153.json"
+  },
+  {
+   "id": "AOA000154",
+   "status": "withdrawn",
+   "title": "A metabolomics study for the quality control of Black seed oil (Nigella sativa) based on Gas Chromatography-Mass Spectrometry",
+   "year": 2015,
+   "doi": "10.1055/s-0035-1565805",
+   "url": "records/AOA000154.json"
+  },
+  {
    "id": "AOA000155",
    "status": "withdrawn",
    "title": "Variations in metabolomic profiles of populations of the medicinal plant Sutherlandia frutescens in South Africa",
    "year": 2016,
    "doi": "10.1055/s-0036-1596225",
    "url": "records/AOA000155.json"
+  },
+  {
+   "id": "AOA000171",
+   "status": "withdrawn",
+   "title": "Exploratory proteome profiling in patients with peripartum cardiomyopathy – a biomarker study on the EORP cohort",
+   "year": 2022,
+   "doi": "10.1093/eurheartj/ehac544.2515",
+   "url": "records/AOA000171.json"
+  },
+  {
+   "id": "AOA000180",
+   "status": "withdrawn",
+   "title": "Isolation and Characterization of Some Potential Antibacterial Metabolites from Marine Microorganisms Collected in Egypt",
+   "year": 2024,
+   "doi": "10.21608/ejm.2024.328584.1263",
+   "url": "records/AOA000180.json"
   },
   {
    "id": "AOA000196",
@@ -116,6 +148,22 @@
    "url": "records/AOA000476.json"
   },
   {
+   "id": "AOA000492",
+   "status": "withdrawn",
+   "title": "The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species indigenous to southern Africa",
+   "year": 2011,
+   "doi": "10.1055/s-0031-1282981",
+   "url": "records/AOA000492.json"
+  },
+  {
+   "id": "AOA000493",
+   "status": "withdrawn",
+   "title": "Metabolomics and dereplication strategies in the discovery of natural product derived drugs",
+   "year": 2015,
+   "doi": "10.1055/s-0035-1565310",
+   "url": "records/AOA000493.json"
+  },
+  {
    "id": "AOA000496",
    "status": "withdrawn",
    "title": "An untargeted UPLC-MS-based metabolomics approach towards quality control of bush tea (Athrixia phylicoides DC.) from South Africa",
@@ -162,6 +210,30 @@
    "year": 2026,
    "doi": "10.3390/metabo16020127",
    "url": "records/AOA000544.json"
+  },
+  {
+   "id": "AOA000545",
+   "status": "withdrawn",
+   "title": "Antimicrobial Metabolites Profile and Inhibitory Activity of Streptomyces xinghaiensis-OY62 Isolated from Soil against Indicator Strains",
+   "year": 2018,
+   "doi": "10.9734/sajrm/2018/v1i3785",
+   "url": "records/AOA000545.json"
+  },
+  {
+   "id": "AOA000549",
+   "status": "withdrawn",
+   "title": "Botanical, genetic and secondary metabolites profiling of Citrus reshni hort. ex Tanaka (Cleopatra mandarin) family Rutaceae cultivated in Egypt",
+   "year": 2023,
+   "doi": "10.54634/2090-9101.1037",
+   "url": "records/AOA000549.json"
+  },
+  {
+   "id": "AOA000551",
+   "status": "withdrawn",
+   "title": "SECONDARY METABOLITES PROFILING USING LC-MS AND ANTIOXIDANT ACTIVITY OF ETHANOL EXTRACTS OF THE LEAVES Crassocephalum crepioides",
+   "year": 2023,
+   "doi": "10.33003/fjs-2023-0703-1869",
+   "url": "records/AOA000551.json"
   },
   {
    "id": "AOA000563",
@@ -226,6 +298,14 @@
    "year": 2023,
    "doi": "10.1038/s41392-022-01265-8",
    "url": "records/AOA000591.json"
+  },
+  {
+   "id": "AOA000594",
+   "status": "withdrawn",
+   "title": "LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf",
+   "year": 2009,
+   "doi": "10.1055/s-0029-1234997",
+   "url": "records/AOA000594.json"
   },
   {
    "id": "AOA000595",
@@ -1460,22 +1540,6 @@
    "url": "records/AOA000152.json"
   },
   {
-   "id": "AOA000153",
-   "status": "indexed",
-   "title": "Metabolomics and dereplication studies of some Egyptian medicinal plants and its associated endophytes",
-   "year": 2015,
-   "doi": "10.1055/s-0035-1565398",
-   "url": "records/AOA000153.json"
-  },
-  {
-   "id": "AOA000154",
-   "status": "indexed",
-   "title": "A metabolomics study for the quality control of Black seed oil (Nigella sativa) based on Gas Chromatography-Mass Spectrometry",
-   "year": 2015,
-   "doi": "10.1055/s-0035-1565805",
-   "url": "records/AOA000154.json"
-  },
-  {
    "id": "AOA000156",
    "status": "indexed",
    "title": "Metabolomic analysis on anti-HIV activity of selected Helichrysum species",
@@ -1596,14 +1660,6 @@
    "url": "records/AOA000170.json"
   },
   {
-   "id": "AOA000171",
-   "status": "indexed",
-   "title": "Exploratory proteome profiling in patients with peripartum cardiomyopathy – a biomarker study on the EORP cohort",
-   "year": 2022,
-   "doi": "10.1093/eurheartj/ehac544.2515",
-   "url": "records/AOA000171.json"
-  },
-  {
    "id": "AOA000172",
    "status": "indexed",
    "title": "Metabolite profiling and potential antioxidant activity of sixteen fennel (Foeniculum vulgare Mill.) populations growing wild in Tunisia",
@@ -1666,14 +1722,6 @@
    "year": 2024,
    "doi": "10.21608/bvmj.2024.287154.1820",
    "url": "records/AOA000179.json"
-  },
-  {
-   "id": "AOA000180",
-   "status": "indexed",
-   "title": "Isolation and Characterization of Some Potential Antibacterial Metabolites from Marine Microorganisms Collected in Egypt",
-   "year": 2024,
-   "doi": "10.21608/ejm.2024.328584.1263",
-   "url": "records/AOA000180.json"
   },
   {
    "id": "AOA000181",
@@ -4092,22 +4140,6 @@
    "url": "records/AOA000491.json"
   },
   {
-   "id": "AOA000492",
-   "status": "indexed",
-   "title": "The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species indigenous to southern Africa",
-   "year": 2011,
-   "doi": "10.1055/s-0031-1282981",
-   "url": "records/AOA000492.json"
-  },
-  {
-   "id": "AOA000493",
-   "status": "indexed",
-   "title": "Metabolomics and dereplication strategies in the discovery of natural product derived drugs",
-   "year": 2015,
-   "doi": "10.1055/s-0035-1565310",
-   "url": "records/AOA000493.json"
-  },
-  {
    "id": "AOA000494",
    "status": "indexed",
    "title": "Extraction and Solubilization Methods Suitable for Proteomic Analysis of Common Bean Seed of Ivory Coast",
@@ -4468,14 +4500,6 @@
    "url": "records/AOA000543.json"
   },
   {
-   "id": "AOA000545",
-   "status": "indexed",
-   "title": "Antimicrobial Metabolites Profile and Inhibitory Activity of Streptomyces xinghaiensis-OY62 Isolated from Soil against Indicator Strains",
-   "year": 2018,
-   "doi": "10.9734/sajrm/2018/v1i3785",
-   "url": "records/AOA000545.json"
-  },
-  {
    "id": "AOA000546",
    "status": "indexed",
    "title": "Molecular Identification, Metabolites profiling, Anti-breast cancer, Anti-colorectal cancer, and antioxidant potentials of Streptomyces zaomyceticus AA1 isolated from a remote bat cave in Egypt",
@@ -4500,28 +4524,12 @@
    "url": "records/AOA000548.json"
   },
   {
-   "id": "AOA000549",
-   "status": "indexed",
-   "title": "Botanical, genetic and secondary metabolites profiling of Citrus reshni hort. ex Tanaka (Cleopatra mandarin) family Rutaceae cultivated in Egypt",
-   "year": 2023,
-   "doi": "10.54634/2090-9101.1037",
-   "url": "records/AOA000549.json"
-  },
-  {
    "id": "AOA000550",
    "status": "indexed",
    "title": "Antibacterial Potential of Endophytic Fungi from Xylopia aethiopica and Metabolites Profiling of Penicillium sp. XAFac2 and Aspergillus sp. XAFac4 by GC-MS",
    "year": 2023,
    "doi": "10.26538/tjnpr/v7i7.37",
    "url": "records/AOA000550.json"
-  },
-  {
-   "id": "AOA000551",
-   "status": "indexed",
-   "title": "SECONDARY METABOLITES PROFILING USING LC-MS AND ANTIOXIDANT ACTIVITY OF ETHANOL EXTRACTS OF THE LEAVES Crassocephalum crepioides",
-   "year": 2023,
-   "doi": "10.33003/fjs-2023-0703-1869",
-   "url": "records/AOA000551.json"
   },
   {
    "id": "AOA000552",
@@ -4794,14 +4802,6 @@
    "year": 2020,
    "doi": "10.14715/cmb/2020.66.4.14",
    "url": "records/AOA000593.json"
-  },
-  {
-   "id": "AOA000594",
-   "status": "indexed",
-   "title": "LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf",
-   "year": 2009,
-   "doi": "10.1055/s-0029-1234997",
-   "url": "records/AOA000594.json"
   },
   {
    "id": "AOA000597",

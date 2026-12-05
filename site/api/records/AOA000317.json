@@ -40,6 +40,7 @@
    "name": "Kirsty Le Doaré",
    "countries": [
     "GBR",
+    "GMB",
     "UGA"
    ],
    "orcid": "0000-0002-5104-085X",
@@ -83,7 +84,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [

@@ -29,8 +29,8 @@ authorship:
   senior_author:
     name: Rania S. Shehata
     countries:
-    - SAU
     - EGY
+    - SAU
     orcid: 0009-0005-0001-7341
     institution: Zagazig University
   corresponding_authors:
@@ -68,7 +68,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation countries of the last author set in the article's order by the
+    curator (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

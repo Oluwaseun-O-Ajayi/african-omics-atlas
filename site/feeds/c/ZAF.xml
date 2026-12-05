@@ -175,13 +175,6 @@
     <summary>Metabolomics; South African Journal of Science 2016; AOA000495</summary>
   </entry>
   <entry>
-    <title>The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species indigenous to southern Africa</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000492.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000492.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Planta Medica 2011; AOA000492</summary>
-  </entry>
-  <entry>
     <title>Dataset on the differential metabolite composition of ripe and green fruit coats of &lt;i&gt;Solanum mauritianum&lt;/i&gt;</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000490.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000490.html"/>
@@ -705,5 +698,12 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000309.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2022; AOA000309</summary>
+  </entry>
+  <entry>
+    <title>Computational Metabolomics Tools Reveal Metabolic Reconfigurations Underlying the Effects of Biostimulant Seaweed Extracts on Maize Plants under Drought Stress Conditions</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000308.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000308.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2022; AOA000308</summary>
   </entry>
 </feed>

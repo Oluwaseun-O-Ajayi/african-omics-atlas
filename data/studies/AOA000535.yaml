@@ -24,8 +24,8 @@ authorship:
   first_author:
     name: Steve Valdi Djova
     countries:
-    - CMR
     - USA
+    - CMR
     orcid: 0000-0001-7868-8632
     institution: University of Bamenda
   senior_author:
@@ -72,7 +72,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation countries of the first author set in the article's order by the
+    curator (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

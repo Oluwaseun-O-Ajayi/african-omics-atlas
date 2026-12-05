@@ -63,13 +63,6 @@
     <summary>Metabolomics; PloS one 2018; AOA000597</summary>
   </entry>
   <entry>
-    <title>LC/PDA/ESI-MS/MS Metabolites profiling, radical scavenging and antimicrobial activities of Combretum hartmannianum Schweinf</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000594.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000594.html"/>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Planta Medica 2009; AOA000594</summary>
-  </entry>
-  <entry>
     <title>Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000593.html"/>
@@ -308,25 +301,11 @@
     <summary>Metabolomics; FUDMA Journal of Sciences 2025; AOA000552</summary>
   </entry>
   <entry>
-    <title>SECONDARY METABOLITES PROFILING USING LC-MS AND ANTIOXIDANT ACTIVITY OF ETHANOL EXTRACTS OF THE LEAVES Crassocephalum crepioides</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000551.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000551.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; FUDMA Journal of Sciences 2023; AOA000551</summary>
-  </entry>
-  <entry>
     <title>Antibacterial Potential of Endophytic Fungi from Xylopia aethiopica and Metabolites Profiling of Penicillium sp. XAFac2 and Aspergillus sp. XAFac4 by GC-MS</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000550.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000550.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; Tropical Journal of Natural Product Research 2023; AOA000550</summary>
-  </entry>
-  <entry>
-    <title>Botanical, genetic and secondary metabolites profiling of Citrus reshni hort. ex Tanaka (Cleopatra mandarin) family Rutaceae cultivated in Egypt</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000549.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000549.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Bulletin of Faculty of Pharmacy Cairo University  2023; AOA000549</summary>
   </entry>
   <entry>
     <title>Metabolites Profiling and In Vitro Biological Characterization of Different Fractions of Cliona sp. Marine Sponge from the Red Sea Egypt</title>
@@ -348,13 +327,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000546.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; Research Journal of Pharmacy and Technology 2020; AOA000546</summary>
-  </entry>
-  <entry>
-    <title>Antimicrobial Metabolites Profile and Inhibitory Activity of Streptomyces xinghaiensis-OY62 Isolated from Soil against Indicator Strains</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000545.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000545.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; South Asian Journal of Research in Microbiology 2018; AOA000545</summary>
   </entry>
   <entry>
     <title>Metabolite‐Profiling and DNA‐Fingerprinting of Some Selected Species of Family Zygophyllaceae With Assessment of Their Bioactive Potential</title>
@@ -672,20 +644,6 @@
     <summary>Proteomics; Food and Nutrition Sciences 2016; AOA000494</summary>
   </entry>
   <entry>
-    <title>Metabolomics and dereplication strategies in the discovery of natural product derived drugs</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000493.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000493.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Planta Medica 2015; AOA000493</summary>
-  </entry>
-  <entry>
-    <title>The use of metabolomics for the discovery of antimicrobial biomarkers from Plectranthus species indigenous to southern Africa</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000492.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000492.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Planta Medica 2011; AOA000492</summary>
-  </entry>
-  <entry>
     <title>Pulmonary Nocardiosis; Similarity to Tuberculosis (A Bacteriological and Proteomics Study)</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000491.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000491.html"/>
@@ -705,5 +663,47 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000489.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolomics : Official journal of the Metabolomic Society 2026; AOA000489</summary>
+  </entry>
+  <entry>
+    <title>An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating plant products and production processes</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000488.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000488.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific reports 2026; AOA000488</summary>
+  </entry>
+  <entry>
+    <title>Metabolomics-constrained modelling reveals dominant oxidative metabolism in the Egyptian fruit bat myocardium</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000487.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000487.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; PloS one 2026; AOA000487</summary>
+  </entry>
+  <entry>
+    <title>Global Proteomic Profiling of Cerebral Malaria-Infected Erythrocytes Reveals a Specific PfEMP1 Expression Pattern</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000486.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000486.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics; Molecular &amp; cellular proteomics : MCP 2026; AOA000486</summary>
+  </entry>
+  <entry>
+    <title>Metabolic Profile of Senegalese Sole (&lt;i&gt;Solea senegalensis&lt;/i&gt;) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000485.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000485.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Molecules (Basel, Switzerland) 2025; AOA000485</summary>
+  </entry>
+  <entry>
+    <title>Untargeted metabolomics analysis of four date palm (Phoenix dactylifera L.) cultivars using MS and NMR</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000484.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000484.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Natural products and bioprospecting 2023; AOA000484</summary>
+  </entry>
+  <entry>
+    <title>NMR-based metabolic profiling and discrimination of wild tropical tunas by species, size category, geographic origin, and on-board storage condition</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000483.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000483.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Food chemistry 2022; AOA000483</summary>
   </entry>
 </feed>

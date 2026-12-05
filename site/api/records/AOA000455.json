@@ -29,8 +29,8 @@
   "first_author": {
    "name": "David L. Tabb",
    "countries": [
-    "NLD",
-    "ZAF"
+    "ZAF",
+    "NLD"
    ],
    "orcid": "0000-0001-7223-578X",
    "institution": "South African Medical Research Council"
@@ -88,7 +88,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [
@@ -163,7 +163,7 @@
   }
  ],
  "indicators": {
-  "leadership": "co_led",
+  "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
   "funding": "mixed",

@@ -1,6 +1,6 @@
 id: AOA000171
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: Exploratory proteome profiling in patients with peripartum cardiomyopathy – a biomarker study on
   the EORP cohort
 year: 2022
@@ -74,3 +74,7 @@ assays:
   software:
   - Spectronaut
   - Perseus
+withdrawal:
+  date: '2026-12-04'
+  reason: out_of_scope
+  note: Conference abstract (European Heart Journal congress supplement); the full study is AOA000410.

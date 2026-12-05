@@ -37,8 +37,8 @@
   "senior_author": {
    "name": "Rania S. Shehata",
    "countries": [
-    "SAU",
-    "EGY"
+    "EGY",
+    "SAU"
    ],
    "orcid": "0009-0005-0001-7341",
    "institution": "Zagazig University"
@@ -90,7 +90,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
   "last_modified": "2026-11-27"
  },
  "tags": [
@@ -193,7 +193,7 @@
   }
  ],
  "indicators": {
-  "leadership": "co_led",
+  "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
   "funding": "african",

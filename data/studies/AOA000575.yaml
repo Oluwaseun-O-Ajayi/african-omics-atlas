@@ -25,8 +25,8 @@ authorship:
   first_author:
     name: Madeleine Eunice Betouke Ongwe
     countries:
-    - GAB
     - NLD
+    - GAB
     orcid: 0000-0002-4206-1333
     institution: Leiden University Medical Center
   senior_author:
@@ -75,7 +75,8 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation countries of the first author set in the article's order by the
+    curator (2026-12-04).
   last_modified: '2026-11-28'
 tags:
 - auto-indexed

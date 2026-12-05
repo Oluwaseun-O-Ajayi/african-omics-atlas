@@ -26,13 +26,11 @@ authorship:
     name: Sayda Kamoun-Essghaier
     countries:
     - TUN
-    - FRA
     institution: Centre National de la Recherche Scientifique
   senior_author:
     name: Koussay Dellagi
     countries:
     - TUN
-    - FRA
     orcid: 0000-0001-7920-7490
     institution: Centre National de la Recherche Scientifique
   corresponding_authors:
@@ -71,7 +69,9 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Affiliation countries of the first author set in the article's order by the
+    curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator
+    (2026-12-04).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed
