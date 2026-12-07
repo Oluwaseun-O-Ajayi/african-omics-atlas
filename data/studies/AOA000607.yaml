@@ -46,8 +46,14 @@ data:
   status: not_reviewed
   evidence: not_reviewed
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  funders:
+  - Cairo University
+  - Science and Technology Development Fund
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's
+    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-12-02'
@@ -57,6 +63,7 @@ provenance:
     are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule
     in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary
     Tables S3 to S5 and the count is still to be confirmed.'
+  last_modified: '2026-12-06'
 tags:
 - auto-indexed
 assays:

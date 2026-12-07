@@ -127,9 +127,7 @@
       { value: t.studies, label: "studies in the Atlas" },
       { value: t.countries, label: t.countries_searched ? `of the ${t.countries_searched} African countries and territories represented` : "African countries represented" },
       { value: t.verified, label: "records verified against full text" },
-      { value: ledShare === null ? "n/a" : fmtPct(ledShare), label: `African-led (first and last author), n = ${lead.assessed}` },
-      share("measurement", ["in_africa", "partly"], "measured fully or partly in Africa"),
-      share("data_custody", ["in_africa", "partly", "abroad"], "with data in a public or controlled repository"),
+      { value: ledShare === null ? "n/a" : fmtPct(ledShare), label: "African-led (first and last author)" },
     ];
     $("#stats").innerHTML = tiles.map((s) => `<div class="stat"><div class="value">${esc(s.value)}</div><div class="label">${esc(s.label)}</div></div>`).join("");
   }
@@ -367,7 +365,7 @@
       [samples.size, "sample types"], [plats.size, "analytical platforms"],
       [(state.facilities || []).length, "facilities in the directory"],
     ];
-    $("#breadth").innerHTML = tiles.map(([v, l]) => `<div class="stat"><div class="value">${v}</div><div class="label">${esc(l)}${l.startsWith("facilities") ? ' · <a href="facilities.html">view</a>' : ""}</div></div>`).join("");
+    if ($("#breadth")) $("#breadth").innerHTML = tiles.map(([v, l]) => `<div class="stat"><div class="value">${v}</div><div class="label">${esc(l)}${l.startsWith("facilities") ? ' · <a href="facilities.html">view</a>' : ""}</div></div>`).join("");
     // One name per organisation: the ROR name when the printed name has been matched, so spellings are counted together.
     const orgName = (r, role, name) => { const o = (r.organisations || []).find((x) => x.role === role && x.name === name && x.ror); return o ? (o.ror_name || name) : name; };
     const facilities = count(R.filter((r) => isAfr(r.measurement && r.measurement.countries)).flatMap((r) => [...new Set((r.measurement.facilities || []).map((f) => orgName(r, "facility", f)))]));
@@ -388,6 +386,7 @@
 
   /* -------------------------------------------------- horizontal bar chart */
   function renderOmics() {
+    if (!$("#omics")) return;
     const counts = Object.keys(OMICS).map((k) => ({ key: k, label: OMICS[k], n: state.records.filter((r) => r.omics_types.includes(k)).length }))
       .filter((d) => d.n > 0).sort((a, b) => b.n - a.n);
     const W = 520, rowH = 30, m = { t: 4, r: 40, b: 4, l: 120 };
@@ -457,8 +456,8 @@
     const ver = (state.summary.groups.status || {}).verified;
     const verText = ver ? ` Verified records only: leadership ${ver.dimensions.leadership.score ?? "n/a"}, measurement ${ver.dimensions.measurement.score ?? "n/a"}, data custody ${ver.dimensions.data_custody.score ?? "n/a"}, funding ${ver.dimensions.funding.score ?? "n/a"} (scores out of 100; n = ${ver.n_studies}).` : "";
     $("#osi-note").textContent = (all.osi_publishable
-      ? `Omics Sovereignty Index for all studies: ${all.osi} out of 100 (assessed studies: ${parts}).`
-      : `The Omics Sovereignty Index is published once every dimension has at least ${minA} assessed studies. Assessed so far: ${parts}.`) + verText;
+      ? `Overall share held in Africa across the four facts: ${all.osi} out of 100 (studies assessed: ${parts}).`
+      : `An overall score across the four facts is shown once each has at least ${minA} assessed studies. Studies assessed so far: ${parts}.`) + verText;
   }
   function segPath(x, y, w, h, r, roundLeft, roundRight) {
     const rl = roundLeft ? Math.min(r, w / 2, h / 2) : 0, rr = roundRight ? Math.min(r, w / 2, h / 2) : 0;
@@ -526,6 +525,39 @@
     }
     return true;
   }
+  /* One short line per study: the four facts in plain words, with a coloured dot for each. */
+  const SHORT = {
+    leadership: { african_led: "African-led", co_led: "co-led", external: "led outside Africa" },
+    measurement: { in_africa: "measured in Africa", partly: "partly measured in Africa", abroad: "measured outside Africa", not_applicable: "computational" },
+    data_custody: { in_africa: "data held in Africa", partly: "data partly held in Africa", abroad: "data held outside Africa", not_deposited: "data not deposited" },
+    funding: { african: "African-funded", mixed: "mixed funding", external: "funded from outside Africa", none: "no external funding" },
+  };
+  function factLine(r) {
+    return DIMENSIONS.map((d) => {
+      const v = r.indicators[d.key], t = (SHORT[d.key] || {})[v];
+      if (!t) return "";
+      const b = BUCKETS.find((x) => x.key === bucketOf(d, v));
+      return `<span class="fact" title="${esc(d.name)}"><span class="dot" style="background:${css(b.cssVar)}"></span>${esc(t)}</span>`;
+    }).filter(Boolean).join("");
+  }
+  function renderRecent() {
+    const el = $("#recent-list");
+    if (!el) return;
+    const latest = [...state.records].sort((a, b) => b.id.localeCompare(a.id)).slice(0, 5);
+    el.innerHTML = latest.map((r) => `<li><a href="s/${r.id}.html">${esc(r.title)}</a><span class="meta">${esc(r.journal || "")} ${r.year} · ${esc(r.atlas_countries.map(cname).join(", "))} · ${esc(r.omics_types.map((o) => OMICS[o]).join(", "))}</span></li>`).join("");
+  }
+  function setupHeroSearch() {
+    const f = $("#hero-search");
+    if (!f) return;
+    f.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const q = $("#q");
+      q.value = $("#hero-q").value;
+      q.dispatchEvent(new Event("input", { bubbles: true }));
+      $("#catalog").scrollIntoView({ behavior: "smooth" });
+      q.focus({ preventScroll: true });
+    });
+  }
   function dotChip(dimKey, value) {
     const dim = DIMENSIONS.find((d) => d.key === dimKey);
     const b = BUCKETS.find((x) => x.key === bucketOf(dim, value));
@@ -556,7 +588,7 @@
       <a class="record" href="s/${r.id}.html">
         <span class="title">${esc(r.title)}</span>
         <span class="meta">${esc(r.journal || "")} ${r.year} · ${esc(r.atlas_countries.map(cname).join(", "))} · ${esc(r.omics_types.map((o) => OMICS[o]).join(", "))} · <span class="badge ${r.status}">${r.status}</span></span>
-        <span class="chips">${DIMENSIONS.map((d) => dotChip(d.key, r.indicators[d.key])).join("")}</span>
+        <span class="facts">${factLine(r)}</span>
       </a>`;
     $("#records").innerHTML = list.length ? list.slice(0, state.shown).map(card).join("")
       + (list.length > state.shown ? `<button type="button" class="btn secondary" id="more-records">Show ${Math.min(50, list.length - state.shown)} more</button>` : "")
@@ -624,6 +656,8 @@
       document.querySelectorAll('input[name="ex-dim"]').forEach((n) => n.addEventListener("change", renderExplore));
       setupFilters();
       renderCatalog();
+      renderRecent();
+      setupHeroSearch();
       const openFromHash = () => { const m = /^#(AOA\d{6})$/.exec(location.hash); if (m) location.replace(`s/${m[1]}.html`); };
       window.addEventListener("hashchange", openFromHash);
       openFromHash();

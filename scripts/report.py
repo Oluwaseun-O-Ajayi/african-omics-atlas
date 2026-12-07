@@ -64,8 +64,7 @@ T = {
         "h_cite": "Cite this report", "cite_suffix": "Report generated {gen}.",
         "buckets": {"pos": "African", "part": "Partly African", "neg": "Outside Africa", "na": "Not stated or not yet reviewed"},
         "bar_title": "{label}: {name} {v} of {n} ({pct})", "col_title": "{y}: {v} studies",
-        "nav": [("index.html#explore", "Explore"), ("index.html#catalog", "Catalog"), ("about.html#method", "Method"), ("report.html", "Report"),
-                ("facilities.html", "Facilities"), ("deposit.html", "Deposit"), ("about.html#data", "Data"), ("get-involved.html", "Get involved")],
+        "nav": [("index.html#catalog", "Catalog"), ("index.html#explore", "Explore"), ("facilities.html", "Facilities"), ("report.html", "Report"), ("about.html", "About"), ("get-involved.html", "Get involved"), ("deposit.html", "Add your study")],
         "switch": ("report.fr.html", "Français", "fr"), "footer": "{name}. Founded by Oluwaseun O. Ajayi.", "privacy": "Privacy",
         "aria_bars": "Shares by category", "aria_cols": "Studies per year",
     },
@@ -106,8 +105,7 @@ T = {
         "h_cite": "Citer ce rapport", "cite_suffix": "Rapport produit le {gen}.",
         "buckets": {"pos": "Africain", "part": "En partie africain", "neg": "Hors d'Afrique", "na": "Non précisé ou pas encore examiné"},
         "bar_title": "{label} : {name} {v} sur {n} ({pct})", "col_title": "{y} : {v} études",
-        "nav": [("index.html#explore", "Explorer"), ("index.html#catalog", "Catalogue"), ("about.html#method", "Méthode"), ("report.fr.html", "Rapport"),
-                ("facilities.html", "Plateformes"), ("deposit.html", "Déposer"), ("about.html#data", "Données"), ("get-involved.html?lang=fr", "Participer")],
+        "nav": [("index.html#catalog", "Catalogue"), ("index.html#explore", "Explorer"), ("facilities.html", "Plateformes"), ("report.fr.html", "Rapport"), ("about.html", "À propos"), ("get-involved.html?lang=fr", "Participer"), ("deposit.html", "Ajouter votre étude")],
         "switch": ("report.html", "English", "en"), "footer": "{name}. Fondé par Oluwaseun O. Ajayi.", "privacy": "Confidentialité",
         "aria_bars": "Parts par catégorie", "aria_cols": "Études par année",
     },
@@ -314,7 +312,7 @@ def build_report(records: list[dict], summary: dict, config: dict, countries: di
         body = "".join(parts)
 
     stage = f" <span>{e(config['stage'])}</span>" if config.get("stage") else ""
-    nav = "\n".join(f'        <li><a href="{h}"' + (' aria-current="page"' if h.startswith("report") else "") + f">{e(t)}</a></li>" for h, t in L["nav"])
+    nav = "\n".join(f'        <li' + (' class="nav-cta"' if h == "deposit.html" else "") + f'><a href="{h}"' + (' aria-current="page"' if h.startswith("report") else "") + f">{e(t)}</a></li>" for h, t in L["nav"])
     sw_href, sw_text, sw_lang = L["switch"]
     redirect = ("<script>try{if((/[?&]lang=fr/.test(location.search)||localStorage.getItem('aoa-lang')==='fr')&&!/[?&]lang=en/.test(location.search))location.replace('report.fr.html')}catch(e){}</script>\n"
                 if lang == "en" else "")

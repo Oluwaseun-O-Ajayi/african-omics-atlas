@@ -4,6 +4,12 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Home page redesigned: a search box and the country map beside the heading; four headline figures instead of six; a "Recently added" list; the catalog directly after them, before the charts. The duplicate omics-type chart and the second row of figures are removed.
+- Outside-Africa values use an earth ochre instead of orange, so international work does not read as a warning (the palette was checked for colour-vision deficiency).
+- Catalog entries show the four facts on one short line.
+- Shorter menu on every page (Catalog, Explore, Facilities, Report, About, Get involved) with "Add your study" as a button; on phones the menu scrolls in one row.
+- Plain wording for the overall ownership score on the home page.
+
 - Record pages show how many authors have their main affiliation in Africa, and name a first or last author whose African affiliation is a secondary one. The leadership rule is unchanged (main affiliation of the first and last authors).
 
 - First measured accuracy: 200 randomly chosen auto-indexed records were checked twice against the articles, with every disagreement settled by the curator. Results are published on the Method page with 95% confidence intervals; a field the record leaves empty although the article gives it is counted as missing, apart from errors.

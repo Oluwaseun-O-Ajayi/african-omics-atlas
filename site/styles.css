@@ -10,7 +10,7 @@
   --accent: #174a7c;
   --pos: #2370cd;      /* ownership: African */
   --part: #84b9f3;     /* ownership: partly African */
-  --neg: #f47230;      /* ownership: outside Africa */
+  --neg: #c0873a;      /* ownership: outside Africa (earth ochre; neutral in tone, validated for colour-vision deficiency) */
   --na: #c9c9c9;       /* not assessed (neutral) */
   --seq-0: #eef2f7;    /* map: no studies */
   --seq-lo: #b6d5f8;
@@ -33,7 +33,7 @@
     --accent: #6aabf1;
     --pos: #338ced;
     --part: #1757ac;
-    --neg: #e76624;
+    --neg: #c8923f;
     --na: #474747;
     --seq-0: #262a30;
     --seq-lo: #1b64be;
@@ -329,3 +329,35 @@ ul.related li { margin: 0 0 8px; }
 .btn-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
 .stat .label { text-wrap: pretty; }
+
+/* Home page: headline beside the map, search first */
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.hero-map .card { margin: 0; }
+.hero-lede { font-size: 18px; }
+.hero-search { display: flex; gap: 8px; margin: 18px 0 12px; max-width: 560px; }
+.hero-search input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--axis); border-radius: var(--radius); background: var(--surface); color: var(--ink); }
+.hero-search input:focus { outline: 2px solid var(--focus); outline-offset: 1px; }
+.hero-trust { font-size: 15px !important; }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 20px; } }
+/* Recently added */
+ul.recent { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+ul.recent li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; }
+ul.recent a { font-weight: 600; text-decoration: none; color: var(--ink); }
+ul.recent a:hover { text-decoration: underline; }
+ul.recent .meta { display: block; color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+/* Catalog: the four facts on one calm line */
+.facts { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--ink-2); }
+.fact { display: inline-flex; align-items: center; gap: 5px; }
+.fact .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+@media (forced-colors: active) { .fact .dot { forced-color-adjust: none; border: 1px solid CanvasText; } }
+/* Menu: one call to action; language switch kept small */
+nav li.nav-cta a { color: #fff; background: var(--accent); padding: 5px 12px; border-radius: var(--radius); font-weight: 600; }
+@media (prefers-color-scheme: dark) { nav li.nav-cta a { color: #0b0b0b; } }
+nav li.nav-cta a:hover { color: #fff; filter: brightness(1.1); }
+#lang-switch { font-size: 13px; border: 1px solid var(--border); padding: 3px 8px; border-radius: var(--radius); }
+@media (max-width: 700px) {
+  .site-header nav ul { flex-wrap: nowrap; overflow-x: auto; gap: 14px; padding-bottom: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .site-header nav ul::-webkit-scrollbar { display: none; }
+  .site-header nav li { flex: none; }
+  .hero-search { flex-direction: row; }
+}

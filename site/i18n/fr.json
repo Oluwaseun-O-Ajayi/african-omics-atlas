@@ -850,6 +850,28 @@
  "Copied": "Copié",
  "Authors based in Africa": "Auteurs basés en Afrique",
  "Also affiliated in Africa": "Également affiliés en Afrique",
+ "About": "À propos",
+ "Search": "Rechercher",
+ "Search the Atlas": "Rechercher dans l'Atlas",
+ "Search a topic, author, ORCID, institution or DOI": "Rechercher un sujet, un auteur, un ORCID, une institution ou un DOI",
+ "Every omics study on African samples, or led from African institutions, recorded with four facts from the published article: who led it, where it was measured, where the data are held and who funded it.": "Chaque étude omique portant sur des échantillons africains, ou dirigée depuis des institutions africaines, avec quatre faits tirés de l'article publié : qui l'a dirigée, où elle a été mesurée, où sont conservées les données et qui l'a financée.",
+ "Every record traces back to its article, and the curation rules are public. Researchers: find your studies by searching your name or ORCID.": "Chaque fiche renvoie à son article, et les règles de curation sont publiques. Chercheurs : retrouvez vos études en cherchant votre nom ou votre ORCID.",
+ "Recently added": "Ajoutées récemment",
+ "African-led (first and last author)": "Dirigées en Afrique (premier et dernier auteurs)",
+ "co-led": "codirigée",
+ "led outside Africa": "dirigée hors d'Afrique",
+ "measured in Africa": "mesurée en Afrique",
+ "partly measured in Africa": "mesurée en partie en Afrique",
+ "measured outside Africa": "mesurée hors d'Afrique",
+ "computational": "computationnelle",
+ "data held in Africa": "données conservées en Afrique",
+ "data partly held in Africa": "données conservées en partie en Afrique",
+ "data held outside Africa": "données conservées hors d'Afrique",
+ "data not deposited": "données non déposées",
+ "mixed funding": "financement mixte",
+ "funded from outside Africa": "financée hors d'Afrique",
+ "no external funding": "sans financement externe",
+ "25 or more": "25 ou plus",
  "_patterns": [
   [
    "^Data built (\\S+) from revision (\\S+): (\\d+) studies \\((\\d+) verified, (\\d+) indexed\\)\\.$",
@@ -878,10 +900,6 @@
   [
    "^All (\\d+) studies\\. Percentages are of all studies, including those not yet assessed\\.$",
    "Les $1 études. Les pourcentages portent sur toutes les études, y compris celles pas encore évaluées."
-  ],
-  [
-   "^The Omics Sovereignty Index is published once every dimension has at least (\\d+) assessed studies\\. Assessed so far: leadership (\\d+), measurement (\\d+), data custody (\\d+), funding (\\d+)\\.(.*)$",
-   "L'indice de souveraineté omique est publié lorsque chaque dimension compte au moins $1 études évaluées. Évaluées à ce jour : direction $2, mesure $3, garde des données $4, financement $5.$6"
   ],
   [
    "^(.*) Verified records only: leadership (\\S+), measurement (\\S+), data custody (\\S+), funding (\\S+) \\(scores out of 100; n = (\\d+)\\)\\.$",
@@ -954,6 +972,14 @@
   [
    "^(\\d+) of (\\d+) \\(main affiliation\\)$",
    "$1 sur $2 (affiliation principale)"
+  ],
+  [
+   "^An overall score across the four facts is shown once each has at least (\\d+) assessed studies\\. Studies assessed so far: leadership (\\d+), measurement (\\d+), data custody (\\d+), funding (\\d+)\\.(.*)$",
+   "Un score global sur les quatre faits est affiché lorsque chacun compte au moins $1 études évaluées. Études évaluées à ce jour : direction $2, mesure $3, garde des données $4, financement $5.$6"
+  ],
+  [
+   "^Overall share held in Africa across the four facts: (\\d+) out of 100 \\(studies assessed: leadership (\\d+), measurement (\\d+), data custody (\\d+), funding (\\d+)\\)\\.(.*)$",
+   "Part globale détenue en Afrique sur les quatre faits : $1 sur 100 (études évaluées : direction $2, mesure $3, garde des données $4, financement $5).$6"
   ]
  ]
 }

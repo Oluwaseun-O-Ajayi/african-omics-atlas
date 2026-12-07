@@ -186,10 +186,9 @@ def extra_html(r: dict) -> str:
     return out
 
 
-SUB_NAV = ('<nav aria-label="Main"><ul><li><a href="../index.html#explore">Explore</a></li><li><a href="../index.html#catalog">Catalog</a></li>'
-           '<li><a href="../about.html#method">Method</a></li><li><a href="../report.html">Report</a></li><li><a href="../facilities.html">Facilities</a></li>'
-           '<li><a href="../deposit.html">Deposit</a></li><li><a href="../about.html#data">Data</a></li>'
-           '<li><a href="../get-involved.html">Get involved</a></li></ul></nav>')
+SUB_NAV = ('<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li>'
+           '<li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li>'
+           '<li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav>')
 SUB_FOOTER = ('<footer class="site-footer"><div class="wrap">{name}. Founded by Oluwaseun O. Ajayi.{extra} '
               '<span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\\n\\nPage or record (if any):\\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer>')
 

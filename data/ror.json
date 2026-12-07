@@ -319,6 +319,12 @@
   "country": "NG",
   "checked": "2026-11-26"
  },
+ "baylor college of medicine": {
+  "ror": "https://ror.org/02pttbw34",
+  "name": "Baylor College of Medicine",
+  "country": "US",
+  "checked": "2026-12-06"
+ },
  "beijing genomics institute": {
   "ror": "https://ror.org/045pn2j94",
   "name": "BGI Group (China)",
@@ -549,6 +555,12 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "central food technological research institute": {
+  "ror": "https://ror.org/01d7fn555",
+  "name": "Central Food Technological Research Institute",
+  "country": "IN",
+  "checked": "2026-12-06"
+ },
  "central laboratories network": {
   "ror": "",
   "checked": "2026-11-28"
@@ -590,6 +602,12 @@
   "name": "Central University of Technology",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "centre de cooperation internationale en recherche agronomique pour le developpement": {
+  "ror": "https://ror.org/05kpkpg04",
+  "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+  "country": "FR",
+  "checked": "2026-12-06"
  },
  "centre de recherche et d enseignement en geosciences de l environnement cerege": {
   "ror": "https://ror.org/01pa4h393",
@@ -633,6 +651,12 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "centre for infectious disease research in zambia": {
+  "ror": "https://ror.org/02vsy6m37",
+  "name": "Centre for Infectious Disease Research in Zambia",
+  "country": "ZM",
+  "checked": "2026-12-06"
+ },
  "centre for proteomic and genomic research in south africa": {
   "ror": "",
   "checked": "2026-11-28"
@@ -660,6 +684,18 @@
   "name": "University of Aveiro",
   "country": "PT",
   "checked": "2026-11-28"
+ },
+ "centro de investigacion biomedica en red": {
+  "ror": "https://ror.org/02g87qh62",
+  "name": "Centro de Investigación Biomédica en Red",
+  "country": "ES",
+  "checked": "2026-12-06"
+ },
+ "centro de investigacion biomedica en red fisiopatologia de la obesidad y nutricion": {
+  "ror": "https://ror.org/02g87qh62",
+  "name": "Centro de Investigación Biomédica en Red",
+  "country": "ES",
+  "checked": "2026-12-06"
  },
  "centro singular de investigacion de galicia": {
   "ror": "https://ror.org/0280bnq76",
@@ -755,6 +791,10 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "comision nacional de investigacion cientifica y tecnologica": {
+  "ror": "",
+  "checked": "2026-12-06"
+ },
  "consejo superior de investigaciones cientificas": {
   "ror": "https://ror.org/02gfc7t72",
   "name": "Consejo Superior de Investigaciones Científicas",
@@ -813,6 +853,12 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "david umahi federal university of health sciences uburu": {
+  "ror": "https://ror.org/02ph9d254",
+  "name": "David Umahi Federal University of Health Sciences Uburu",
+  "country": "NG",
+  "checked": "2026-12-06"
+ },
  "deanship of scientific research imam mohammed ibn saud islamic university": {
   "ror": "",
   "checked": "2026-11-28"
@@ -840,6 +886,12 @@
   "name": "Debre Berhan University",
   "country": "ET",
   "checked": "2026-11-26"
+ },
+ "delta university for science and technology": {
+  "ror": "https://ror.org/0481xaz04",
+  "name": "Delta University for Science and Technology",
+  "country": "EG",
+  "checked": "2026-12-06"
  },
  "departamento administrativo de ciencia tecnologia e innovacion colciencias": {
   "ror": "",
@@ -1052,6 +1104,12 @@
   "name": "Egerton University",
   "country": "KE",
   "checked": "2026-11-27"
+ },
+ "egyptian atomic energy authority": {
+  "ror": "https://ror.org/04hd0yz67",
+  "name": "Egyptian Atomic Energy Authority",
+  "country": "EG",
+  "checked": "2026-12-06"
  },
  "egyptian drug authority": {
   "ror": "https://ror.org/02ff43k45",
@@ -1621,6 +1679,12 @@
   "country": "PL",
   "checked": "2026-11-26"
  },
+ "instituto de salud carlos iii": {
+  "ror": "https://ror.org/00ca2c886",
+  "name": "Instituto de Salud Carlos III",
+  "country": "ES",
+  "checked": "2026-12-06"
+ },
  "instituto de tecnologia quimica e biologica antonio xavier": {
   "ror": "https://ror.org/05qd25g49",
   "name": "Instituto de Tecnologia Química e Biológica António Xavier",
@@ -1853,6 +1917,12 @@
   "country": "DE",
   "checked": "2026-11-28"
  },
+ "leibniz institut fur pflanzengenetik und kulturpflanzenforschung ipk": {
+  "ror": "https://ror.org/02skbsp27",
+  "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+  "country": "DE",
+  "checked": "2026-12-06"
+ },
  "leibniz institute of plant biochemistry": {
   "ror": "https://ror.org/01mzk5576",
   "name": "Leibniz Institute of Plant Biochemistry",
@@ -2009,6 +2079,18 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "michael okpara university of agriculture": {
+  "ror": "https://ror.org/050850526",
+  "name": "Michael Okpara University of Agriculture",
+  "country": "NG",
+  "checked": "2026-12-06"
+ },
+ "minia university": {
+  "ror": "https://ror.org/02hcv4z63",
+  "name": "Minia University",
+  "country": "EG",
+  "checked": "2026-12-06"
+ },
  "ministere de l enseignement superieur de la recherche scientifique et de la formation des cadres": {
   "ror": "",
   "checked": "2026-11-28"
@@ -2156,6 +2238,12 @@
   "name": "National Center for Biotechnology Information",
   "country": "US",
   "checked": "2026-11-28"
+ },
+ "national centre for research sudan": {
+  "ror": "https://ror.org/00kn43d12",
+  "name": "National Centre for Research (Sudan)",
+  "country": "SD",
+  "checked": "2026-12-06"
  },
  "national chemical laboratory": {
   "ror": "https://ror.org/057mn3690",
@@ -2409,6 +2497,12 @@
   "country": "GB",
   "checked": "2026-11-26"
  },
+ "nnamdi azikiwe university": {
+  "ror": "https://ror.org/02r6pfc06",
+  "name": "Nnamdi Azikiwe University",
+  "country": "NG",
+  "checked": "2026-12-06"
+ },
  "noguchi memorial institute of medical research": {
   "ror": "",
   "checked": "2026-11-26"
@@ -2584,6 +2678,18 @@
  "queen mary university of london": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "queen s university belfast": {
+  "ror": "https://ror.org/00hswnk62",
+  "name": "Queen's University Belfast",
+  "country": "GB",
+  "checked": "2026-12-06"
+ },
+ "queensland university of technology": {
+  "ror": "https://ror.org/03pnv4752",
+  "name": "Queensland University of Technology",
+  "country": "AU",
+  "checked": "2026-12-06"
  },
  "radboud universiteit": {
   "ror": "https://ror.org/016xsfp80",
@@ -2773,6 +2879,24 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "shahid beheshti university of medical sciences": {
+  "ror": "https://ror.org/034m2b326",
+  "name": "Shahid Beheshti University of Medical Sciences",
+  "country": "IR",
+  "checked": "2026-12-06"
+ },
+ "shanghai university": {
+  "ror": "https://ror.org/006teas31",
+  "name": "Shanghai University",
+  "country": "CN",
+  "checked": "2026-12-06"
+ },
+ "shenzhen third peoples hospital": {
+  "ror": "https://ror.org/04xfsbk97",
+  "name": "Shenzhen Third People’s Hospital",
+  "country": "CN",
+  "checked": "2026-12-06"
+ },
  "silicon valley community foundation": {
   "ror": "https://ror.org/001ader08",
   "name": "Silicon Valley Community Foundation",
@@ -2831,11 +2955,23 @@
   "country": "US",
   "checked": "2026-11-26"
  },
+ "state key laboratory of rice biology": {
+  "ror": "https://ror.org/05s5qx907",
+  "name": "State Key Laboratory of Rice Biology",
+  "country": "CN",
+  "checked": "2026-12-06"
+ },
  "stellenbosch university": {
   "ror": "https://ror.org/05bk57929",
   "name": "Stellenbosch University",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "stichting dioraphte": {
+  "ror": "https://ror.org/036f91331",
+  "name": "Dioraphte Foundation",
+  "country": "NL",
+  "checked": "2026-12-06"
  },
  "stichting voor de technische wetenschappen": {
   "ror": "",
@@ -3651,6 +3787,12 @@
   "country": "IT",
   "checked": "2026-11-26"
  },
+ "university of science and technology omdurman": {
+  "ror": "https://ror.org/004qjck53",
+  "name": "University of Science and Technology Omdurman",
+  "country": "SD",
+  "checked": "2026-12-06"
+ },
  "university of sfax": {
   "ror": "https://ror.org/04d4sd432",
   "name": "University of Sfax",
@@ -3815,6 +3957,12 @@
   "country": "NL",
   "checked": "2026-11-28"
  },
+ "wageningen university research": {
+  "ror": "https://ror.org/04qw24q55",
+  "name": "Wageningen University & Research",
+  "country": "NL",
+  "checked": "2026-12-06"
+ },
  "water research commission": {
   "ror": "https://ror.org/02qv02186",
   "name": "Water Research Commission",
@@ -3872,6 +4020,12 @@
   "name": "Worldwide Universities Network",
   "country": "GB",
   "checked": "2026-11-28"
+ },
+ "xijing hospital": {
+  "ror": "https://ror.org/05cqe9350",
+  "name": "Xijing Hospital",
+  "country": "CN",
+  "checked": "2026-12-06"
  },
  "xunta de galicia": {
   "ror": "https://ror.org/0181xnw06",
