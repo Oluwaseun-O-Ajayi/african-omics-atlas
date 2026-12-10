@@ -142,15 +142,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Baylor College of Medicine"
+   "name": "Baylor College of Medicine",
+   "ror": "https://ror.org/02pttbw34",
+   "ror_name": "Baylor College of Medicine",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Baylor College of Medicine"
+   "name": "Baylor College of Medicine",
+   "ror": "https://ror.org/02pttbw34",
+   "ror_name": "Baylor College of Medicine",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Baylor College of Medicine"
+   "name": "Baylor College of Medicine",
+   "ror": "https://ror.org/02pttbw34",
+   "ror_name": "Baylor College of Medicine",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

@@ -86,7 +86,13 @@
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "funders": [
+   "Agence Nationale de la Recherche",
+   "Horizon 2020 Framework Programme",
+   "CHIST-ERA"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -95,14 +101,14 @@
    "atlas-auto"
   ],
   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -110,7 +116,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -118,30 +123,66 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror": "https://ror.org/05kpkpg04",
+   "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror": "https://ror.org/05kpkpg04",
+   "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror": "https://ror.org/05kpkpg04",
+   "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror": "https://ror.org/05kpkpg04",
+   "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+   "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror": "https://ror.org/05kpkpg04",
+   "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Agence Nationale de la Recherche",
+   "ror": "https://ror.org/00rbzpz17",
+   "ror_name": "Agence Nationale de la Recherche",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Horizon 2020 Framework Programme"
+  },
+  {
+   "role": "funder",
+   "name": "CHIST-ERA"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "unknown",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

@@ -697,7 +697,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -807,7 +807,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1050,7 +1050,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -1209,7 +1209,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2457,8 +2457,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "GHA"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sunyani Regional Hospital"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -2506,7 +2511,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Article flagged as retracted in OpenAlex on 2026-11-27; left out of counts and indicators.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Article flagged as retracted in OpenAlex on 2026-11-27; left out of counts and indicators. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -2521,11 +2526,10 @@
    }
   ],
   "completeness": {
-   "percent": 9,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 22,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -2651,7 +2655,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -2771,7 +2775,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -3558,7 +3562,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -3658,7 +3662,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -3768,7 +3772,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -4666,15 +4670,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Nnamdi Azikiwe University"
+    "name": "Nnamdi Azikiwe University",
+    "ror": "https://ror.org/02r6pfc06",
+    "ror_name": "Nnamdi Azikiwe University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Nnamdi Azikiwe University"
+    "name": "Nnamdi Azikiwe University",
+    "ror": "https://ror.org/02r6pfc06",
+    "ror_name": "Nnamdi Azikiwe University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Queen's University Belfast"
+    "name": "Queen's University Belfast",
+    "ror": "https://ror.org/00hswnk62",
+    "ror_name": "Queen's University Belfast",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
@@ -4823,31 +4839,59 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Xijing Hospital"
+    "name": "Xijing Hospital",
+    "ror": "https://ror.org/05cqe9350",
+    "ror_name": "Xijing Hospital",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Shanghai University"
+    "name": "Shanghai University",
+    "ror": "https://ror.org/006teas31",
+    "ror_name": "Shanghai University",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Shenzhen Third People’s Hospital"
+    "name": "Shenzhen Third People’s Hospital",
+    "ror": "https://ror.org/04xfsbk97",
+    "ror_name": "Shenzhen Third People’s Hospital",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Shenzhen Third People’s Hospital"
+    "name": "Shenzhen Third People’s Hospital",
+    "ror": "https://ror.org/04xfsbk97",
+    "ror_name": "Shenzhen Third People’s Hospital",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Xijing Hospital"
+    "name": "Xijing Hospital",
+    "ror": "https://ror.org/05cqe9350",
+    "ror_name": "Xijing Hospital",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Xijing Hospital"
+    "name": "Xijing Hospital",
+    "ror": "https://ror.org/05cqe9350",
+    "ror_name": "Xijing Hospital",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Shanghai University"
+    "name": "Shanghai University",
+    "ror": "https://ror.org/006teas31",
+    "ror_name": "Shanghai University",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -4918,7 +4962,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -4933,11 +4977,19 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "National Centre for Research (Sudan)"
+    "name": "National Centre for Research (Sudan)",
+    "ror": "https://ror.org/00kn43d12",
+    "ror_name": "National Centre for Research (Sudan)",
+    "ror_country": "SD",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "University of Science and Technology Omdurman"
+    "name": "University of Science and Technology Omdurman",
+    "ror": "https://ror.org/004qjck53",
+    "ror_name": "University of Science and Technology Omdurman",
+    "ror_country": "SD",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -5152,11 +5204,19 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Michael Okpara University of Agriculture"
+    "name": "Michael Okpara University of Agriculture",
+    "ror": "https://ror.org/050850526",
+    "ror_name": "Michael Okpara University of Agriculture",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Nnamdi Azikiwe University"
+    "name": "Nnamdi Azikiwe University",
+    "ror": "https://ror.org/02r6pfc06",
+    "ror_name": "Nnamdi Azikiwe University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -5265,11 +5325,19 @@
    },
    {
     "role": "senior_author",
-    "name": "Central Food Technological Research Institute"
+    "name": "Central Food Technological Research Institute",
+    "ror": "https://ror.org/01d7fn555",
+    "ror_name": "Central Food Technological Research Institute",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Central Food Technological Research Institute"
+    "name": "Central Food Technological Research Institute",
+    "ror": "https://ror.org/01d7fn555",
+    "ror_name": "Central Food Technological Research Institute",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -5401,15 +5469,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Baylor College of Medicine"
+    "name": "Baylor College of Medicine",
+    "ror": "https://ror.org/02pttbw34",
+    "ror_name": "Baylor College of Medicine",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Baylor College of Medicine"
+    "name": "Baylor College of Medicine",
+    "ror": "https://ror.org/02pttbw34",
+    "ror_name": "Baylor College of Medicine",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Baylor College of Medicine"
+    "name": "Baylor College of Medicine",
+    "ror": "https://ror.org/02pttbw34",
+    "ror_name": "Baylor College of Medicine",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -5547,15 +5627,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+    "ror": "https://ror.org/02skbsp27",
+    "ror_name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+    "ror": "https://ror.org/02skbsp27",
+    "ror_name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+    "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+    "ror": "https://ror.org/02skbsp27",
+    "ror_name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": null,
@@ -13321,7 +13413,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -23179,7 +23271,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -26952,7 +27044,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -28699,7 +28791,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -33332,7 +33424,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -36355,7 +36447,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -41968,7 +42060,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -42650,7 +42742,8 @@
   "organism_group": "plant",
   "sample_origin": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Tobacco cell suspension culture. No sampling country applies."
   },
   "authorship": {
    "first_author": {
@@ -42707,7 +42800,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -43616,8 +43709,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Erythrina lysistemon trees authenticated at Cairo University"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -43678,18 +43776,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -43988,8 +44085,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Arabidopsis grown and sampled in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -44046,7 +44148,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -44060,11 +44162,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -44888,8 +44989,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Urine collected in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -44952,7 +45058,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
@@ -44967,11 +45073,10 @@
    }
   ],
   "completeness": {
-   "percent": 16,
-   "filled": 3,
+   "percent": 21,
+   "filled": 4,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -45301,8 +45406,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Venda region, Limpopo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -45361,7 +45471,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -45386,11 +45496,10 @@
    }
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 4,
+   "percent": 15,
+   "filled": 5,
    "total": 34,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -46517,8 +46626,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Orman Botanic Garden, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -46577,18 +46691,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -47072,8 +47185,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Tomato plants grown in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -47130,7 +47248,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -47144,11 +47262,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -47435,8 +47552,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sorghum and pathogen from ARC, Pretoria"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -47494,7 +47616,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -47508,11 +47630,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -47870,8 +47991,15 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "MWI",
+    "NAM",
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Eight populations from Malawi, Namibia and South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -47934,7 +48062,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
@@ -47948,11 +48076,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -48041,6 +48168,8 @@
    "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
+   "MWI",
+   "NAM",
    "ZAF"
   ]
  },
@@ -48225,8 +48354,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Tomato plants grown in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -48290,7 +48424,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -48304,11 +48438,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -48581,8 +48714,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sorghum grown in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -48633,18 +48771,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 0,
-   "filled": 0,
+   "percent": 12,
+   "filled": 1,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -48715,8 +48852,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Potato cultivars grown in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -48778,7 +48920,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -48792,11 +48934,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -48877,7 +49018,6 @@
    "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
-   "LSO",
    "ZAF"
   ]
  },
@@ -49038,8 +49178,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Near Gamasa, north Nile Delta"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -49119,7 +49264,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -49133,11 +49278,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -49263,8 +49407,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "GHA"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Upper West region, Ghana"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -49323,7 +49472,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -49337,11 +49486,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -49410,7 +49558,7 @@
    "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
-   "ZAF"
+   "GHA"
   ]
  },
  {
@@ -49836,8 +49984,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sorghum cell cultures from seed sourced in Pretoria"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -49894,7 +50047,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -49908,11 +50061,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -50194,8 +50346,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Clearwater Florida region, South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -50245,7 +50402,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -50264,11 +50421,10 @@
    }
   ],
   "completeness": {
-   "percent": 3,
-   "filled": 1,
+   "percent": 6,
+   "filled": 2,
    "total": 32,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -51616,8 +51772,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Mersa Matruh"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -51682,7 +51843,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -51696,11 +51857,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -51993,8 +52153,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Egyptian market (Artemisia judaica); mice from Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -52052,7 +52217,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -52066,11 +52231,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -52946,8 +53110,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Oat cultivars grown in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -52998,18 +53167,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 0,
-   "filled": 0,
+   "percent": 12,
+   "filled": 1,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -53253,7 +53421,8 @@
   "organism_group": "microbe",
   "sample_origin": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Laboratory strain M. tuberculosis H37Rv. No sampling country applies."
   },
   "authorship": {
    "first_author": {
@@ -53304,7 +53473,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -53412,8 +53581,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "MAR"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Tomato seed from Syngenta Morocco, grown in Morocco"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -53471,7 +53645,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -53486,11 +53660,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -53590,8 +53763,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Pretoria National Botanical Garden"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -53651,18 +53829,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -53744,8 +53921,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "GBR"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Druridge Bay Marathon, Northumberland, UK"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -53802,7 +53984,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -53816,11 +53998,10 @@
    }
   ],
   "completeness": {
-   "percent": 11,
-   "filled": 2,
+   "percent": 16,
+   "filled": 3,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -53909,7 +54090,8 @@
   "organism_group": "microbe",
   "sample_origin": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Laboratory strain M. tuberculosis H37Rv. No sampling country applies."
   },
   "authorship": {
    "first_author": {
@@ -53960,7 +54142,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -54477,8 +54659,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "KwaZulu-Natal"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -54534,7 +54721,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -54553,11 +54740,10 @@
    }
   ],
   "completeness": {
-   "percent": 6,
-   "filled": 2,
+   "percent": 9,
+   "filled": 3,
    "total": 32,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -54667,8 +54853,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Tomato plants grown in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -54726,7 +54917,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -54740,11 +54931,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -55170,8 +55360,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "TUN"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Institute Salah-Azaiz, Tunis"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -55230,7 +55425,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -55244,11 +55439,10 @@
    }
   ],
   "completeness": {
-   "percent": 5,
-   "filled": 1,
+   "percent": 11,
+   "filled": 2,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -55341,8 +55535,13 @@
   ],
   "organism_group": "food",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "CRI"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Upala, Costa Rica"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -55409,7 +55608,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -55423,11 +55622,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -55526,8 +55724,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Anshase, Sharqia"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -55601,7 +55804,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -55615,11 +55818,10 @@
    }
   ],
   "completeness": {
-   "percent": 11,
-   "filled": 2,
+   "percent": 16,
+   "filled": 3,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -55732,8 +55934,18 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY",
+    "KEN",
+    "LBN",
+    "MAR",
+    "USA",
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Avocado from Egypt, Kenya, Lebanon, Morocco, South Africa and the USA"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -55799,7 +56011,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -55813,11 +56025,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -55899,7 +56110,9 @@
   },
   "atlas_countries": [
    "EGY",
-   "MAR"
+   "KEN",
+   "MAR",
+   "ZAF"
   ]
  },
  {
@@ -56345,8 +56558,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Zoological garden, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -56405,18 +56623,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -56494,8 +56711,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Faculty of Pharmacy station, Cairo University"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -56560,7 +56782,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -56574,11 +56796,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -57086,8 +57307,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "University of South Africa, Florida campus"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -57142,7 +57368,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -57161,11 +57387,10 @@
    }
   ],
   "completeness": {
-   "percent": 6,
-   "filled": 2,
+   "percent": 9,
+   "filled": 3,
    "total": 32,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -57255,8 +57480,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Helwan, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -57316,7 +57546,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -57331,11 +57561,10 @@
    }
   ],
   "completeness": {
-   "percent": 16,
-   "filled": 3,
+   "percent": 21,
+   "filled": 4,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -57430,8 +57659,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Borg El Arab, Alexandria"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -57488,18 +57722,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -57573,8 +57806,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -57639,7 +57877,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -57653,11 +57891,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -57751,8 +57988,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Mice from VACSERA, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -57817,7 +58059,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -57835,11 +58077,10 @@
    }
   ],
   "completeness": {
-   "percent": 19,
-   "filled": 4,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -58157,8 +58398,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Dekernis, Dakahlia"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -58208,18 +58454,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 0,
-   "filled": 0,
+   "percent": 12,
+   "filled": 1,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -59745,8 +59990,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sasolburg, Free State"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -59797,7 +60047,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -59811,11 +60061,10 @@
    }
   ],
   "completeness": {
-   "percent": 5,
-   "filled": 1,
+   "percent": 10,
+   "filled": 2,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -59902,8 +60151,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Roodeplaat, ARC, Pretoria"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -59962,7 +60216,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -59979,11 +60233,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -60338,7 +60591,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -60427,8 +60680,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Wadi El Gemal National Park, Red Sea"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -60479,7 +60737,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -60503,11 +60761,10 @@
    }
   ],
   "completeness": {
-   "percent": 2,
-   "filled": 1,
+   "percent": 4,
+   "filled": 2,
    "total": 45,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -60801,8 +61058,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Wadi Degla Protectorate, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -60859,7 +61121,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -60873,11 +61135,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -61555,8 +61816,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "MYS"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Retail products, Kuala Lumpur"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -61613,7 +61879,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -61632,11 +61898,10 @@
    }
   ],
   "completeness": {
-   "percent": 6,
-   "filled": 2,
+   "percent": 9,
+   "filled": 3,
    "total": 32,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -61935,8 +62200,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Cultivated in Egypt"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -61987,7 +62257,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -62001,11 +62271,10 @@
    }
   ],
   "completeness": {
-   "percent": 5,
-   "filled": 1,
+   "percent": 10,
+   "filled": 2,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -62393,8 +62662,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Hurghada, Red Sea"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -62462,7 +62736,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -62476,11 +62750,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -63119,8 +63392,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Bean genotypes from ARC Grain Crops, South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -63178,7 +63456,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -63192,11 +63470,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -63454,8 +63731,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Wheat from ARC Small Grain, South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -63513,7 +63795,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -63527,11 +63809,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -64573,8 +64854,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "LSO"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Mohale's Hoek District, Lesotho"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -64635,7 +64921,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -64649,11 +64935,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -64738,7 +65023,7 @@
    "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
-   "ZAF"
+   "LSO"
   ]
  },
  {
@@ -64965,8 +65250,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "SATVI and Desmond Tutu HIV Centre, Cape Town"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -65025,18 +65315,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -65126,8 +65415,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "TUN"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sfax"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -65177,7 +65471,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -65194,11 +65488,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -65835,8 +66128,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Agricultural Research Center, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -65902,7 +66200,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -65917,11 +66215,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -66203,8 +66500,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sharqia (insects and host plant)"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -66265,7 +66567,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
@@ -66279,11 +66581,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -66377,8 +66678,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Cultivated in Egypt"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -66438,18 +66744,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -66519,8 +66824,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "YEM"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Taiz, Yemen"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -66579,18 +66889,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -66672,8 +66981,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "National Center of Vegetable Research, Dokki, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -66736,7 +67050,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -66753,11 +67067,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -66881,8 +67194,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Rats from National Research Centre, Egypt"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -66941,7 +67259,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
@@ -66955,11 +67273,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -67267,8 +67584,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Mazhar Botanic Garden"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -67325,7 +67647,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -67339,11 +67661,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -67617,8 +67938,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Hurghada, Red Sea"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -67684,7 +68010,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -67698,11 +68024,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -68398,7 +68723,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -69210,8 +69535,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "TGO"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "CERSA poultry unit, University of Lome"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -69262,7 +69592,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -69276,11 +69606,10 @@
    }
   ],
   "completeness": {
-   "percent": 5,
-   "filled": 1,
+   "percent": 10,
+   "filled": 2,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -69368,8 +69697,13 @@
   ],
   "organism_group": "food",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Redeemer's University, Ede, Osun State"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -69428,7 +69762,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -69447,11 +69781,10 @@
    }
   ],
   "completeness": {
-   "percent": 3,
-   "filled": 1,
+   "percent": 6,
+   "filled": 2,
    "total": 32,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -69533,8 +69866,7 @@
    "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
-   "NGA",
-   "ZAF"
+   "NGA"
   ]
  },
  {
@@ -69559,8 +69891,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "SATVI and Desmond Tutu HIV Foundation, Cape Town"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -69619,7 +69956,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -69633,11 +69970,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -69743,8 +70079,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Haenersburg and Makapanstad, Limpopo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -69804,7 +70145,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -69818,11 +70159,10 @@
    }
   ],
   "completeness": {
-   "percent": 11,
-   "filled": 2,
+   "percent": 16,
+   "filled": 3,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -70670,8 +71010,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "TUN"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Gut isolate from Tunisian wild medflies"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -70722,7 +71067,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -70736,11 +71081,10 @@
    }
   ],
   "completeness": {
-   "percent": 5,
-   "filled": 1,
+   "percent": 10,
+   "filled": 2,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -71051,8 +71395,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Kobri Elkoba Hospital, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -71108,7 +71457,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -71122,11 +71471,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -71216,8 +71564,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Menoufia"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -71292,7 +71645,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -71306,11 +71659,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -71428,8 +71780,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Orman Botanical Garden, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -71492,7 +71849,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -71506,11 +71863,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -71823,8 +72179,13 @@
   ],
   "organism_group": "food",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Wholesale market, Shibin El-Kom, Menoufia"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -71882,7 +72243,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -71896,11 +72257,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -71998,8 +72358,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Children's Cancer Hospital 57357, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -72056,7 +72421,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -72070,11 +72435,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -72341,8 +72705,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Agricultural Research Center, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -72408,7 +72777,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -72422,11 +72791,10 @@
    }
   ],
   "completeness": {
-   "percent": 11,
-   "filled": 2,
+   "percent": 16,
+   "filled": 3,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -72883,8 +73251,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Mazhar Botanical Garden, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -72953,7 +73326,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -72967,11 +73340,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -74136,8 +74508,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Faculty of Pharmacy station, Cairo University"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -74194,7 +74571,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -74208,11 +74585,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -74672,8 +75048,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Agriculture Research Centre, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -74728,18 +75109,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -74801,8 +75181,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Assiut University farm"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -74860,18 +75245,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -74954,8 +75338,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Alexandria"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -75013,7 +75402,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -75032,11 +75421,10 @@
    }
   ],
   "completeness": {
-   "percent": 6,
-   "filled": 2,
+   "percent": 9,
+   "filled": 3,
    "total": 32,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -75998,8 +76386,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Wheat from ARC Small Grain, South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -76057,7 +76450,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -76071,11 +76464,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -76358,8 +76750,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Walter Sisulu National Botanical Garden, Gauteng"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -76424,7 +76821,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -76438,11 +76835,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -77333,8 +77729,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Aggeneys, Northern Cape"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -77393,7 +77794,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -77407,11 +77808,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -77509,8 +77909,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Tomato grown in South Africa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -77566,7 +77971,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -77580,11 +77985,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -77679,7 +78083,8 @@
   "organism_group": "plant",
   "sample_origin": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Laboratory bacterial cultures. No sampling country applies."
   },
   "authorship": {
    "first_author": {
@@ -77736,7 +78141,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -78045,7 +78450,8 @@
   "organism_group": "microbe",
   "sample_origin": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Cell line and laboratory mycobacterial strains. No sampling country applies."
   },
   "authorship": {
    "first_author": {
@@ -78114,7 +78520,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -78786,7 +79192,8 @@
   "organism_group": "plant",
   "sample_origin": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Laboratory strain from a university collection. No sampling country applies."
   },
   "authorship": {
    "first_author": {
@@ -78844,7 +79251,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -78962,8 +79369,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Masiphumelele and Ocean View, Cape Town"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -79029,7 +79441,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -79043,11 +79455,10 @@
    }
   ],
   "completeness": {
-   "percent": 11,
-   "filled": 2,
+   "percent": 16,
+   "filled": 3,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -79394,8 +79805,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "TUN"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "La Rabta Hospital, Tunis"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -79451,7 +79867,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -79465,11 +79881,10 @@
    }
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 2,
+   "percent": 18,
+   "filled": 3,
    "total": 17,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -79559,8 +79974,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Lentils from Agricultural Research Centre, Cairo University"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -79624,7 +80044,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -79638,11 +80058,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -79740,8 +80159,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Egyptian barley cultivar Giza 132"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -79804,7 +80228,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -79818,11 +80242,10 @@
    }
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 2,
+   "percent": 18,
+   "filled": 3,
    "total": 17,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -79924,8 +80347,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Local market, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -79982,7 +80410,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -79996,11 +80424,10 @@
    }
   ],
   "completeness": {
-   "percent": 9,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 22,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -80091,8 +80518,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "British University in Egypt gardens"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -80159,7 +80591,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -80173,11 +80605,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -80283,8 +80714,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Alexandria and Hurghada landing sites"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -80346,7 +80782,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -80362,11 +80798,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -81216,8 +81651,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Agricultural Research Centre, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -81274,7 +81714,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -81288,11 +81728,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -81390,8 +81829,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Sakha Agricultural Research Station, Kafr El-Sheikh"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -81457,7 +81901,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -81471,11 +81915,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -81582,8 +82025,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Oils from National Research Centre, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -81640,7 +82088,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -81659,11 +82107,10 @@
    }
   ],
   "completeness": {
-   "percent": 6,
-   "filled": 2,
+   "percent": 9,
+   "filled": 3,
    "total": 34,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -82505,8 +82952,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "National Liver Institute and Menoufia University"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -82562,7 +83014,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -82577,11 +83029,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -83009,8 +83460,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ETH"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Moyale, Somali Region"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -83075,7 +83531,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -83089,11 +83545,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -83196,8 +83651,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "AGO"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Condo Benza, Uige Province"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -83258,7 +83718,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -83272,11 +83732,10 @@
    }
   ],
   "completeness": {
-   "percent": 11,
-   "filled": 2,
+   "percent": 16,
+   "filled": 3,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -83363,7 +83822,7 @@
    "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
-   "ZAF"
+   "AGO"
   ]
  },
  {
@@ -83388,8 +83847,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Red Sea coast, Upper Egypt"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -83443,7 +83907,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -83457,11 +83921,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -83551,8 +84014,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Al-Qanatir Al-Khayriyyah, Qalyubia"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -83603,7 +84071,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -83617,11 +84085,10 @@
    }
   ],
   "completeness": {
-   "percent": 5,
-   "filled": 1,
+   "percent": 10,
+   "filled": 2,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -83708,8 +84175,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "El Orman Garden, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -83772,7 +84244,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -83786,11 +84258,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -84371,8 +84842,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Durban, Pretoria and Tembisa, Gauteng"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -84430,18 +84906,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -84523,8 +84998,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Mpumalanga"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -84581,7 +85061,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -84595,11 +85075,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -84758,7 +85237,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -85036,8 +85515,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "NGA"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Ofatedo Village, Ibadan"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -85098,7 +85582,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
@@ -85117,11 +85601,10 @@
    }
   ],
   "completeness": {
-   "percent": 3,
-   "filled": 1,
+   "percent": 6,
+   "filled": 2,
    "total": 34,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -85205,7 +85688,7 @@
    "benefit_sharing": "not_reviewed"
   },
   "atlas_countries": [
-   "ZAF"
+   "NGA"
   ]
  },
  {
@@ -85595,8 +86078,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Amanzi Game Reserve, Free State"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -85655,7 +86143,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -85672,11 +86160,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -86147,8 +86634,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "MAR"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Guenfouda, Jerada Province"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -86217,18 +86709,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -87408,8 +87899,13 @@
   ],
   "organism_group": "human",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Tygerberg Hospital archive"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -87465,7 +87961,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -87480,11 +87976,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -87737,8 +88232,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "University of Venda germplasm"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -87797,7 +88297,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -87811,11 +88311,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -87921,8 +88420,13 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Two Oceans Aquarium, Cape Town"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -87973,7 +88477,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-26"
   },
   "tags": [
@@ -87988,11 +88492,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -88081,8 +88584,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "UKZN Botanical Garden, Pietermaritzburg"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -88148,7 +88656,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -88162,11 +88670,10 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 14,
+   "filled": 3,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -88680,8 +89187,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Springs, Johannesburg"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -88727,7 +89239,7 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-27"
   },
   "tags": [
@@ -88744,11 +89256,10 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -98004,7 +98515,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -100303,8 +100814,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Agricultural Research Center garden, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -100365,18 +100881,17 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
    "last_modified": "2026-11-28"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
@@ -103557,7 +104072,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -104557,7 +105072,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-04"
   },
   "tags": [
    "auto-indexed"
@@ -105566,8 +106081,16 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "NLD",
+    "USA"
+   ],
+   "funders": [
+    "Bill and Melinda Gates Foundation",
+    "European and Developing Countries Clinical Trials Partnership"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -105576,7 +106099,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -105589,8 +106112,8 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 15,
+   "filled": 3,
    "total": 20,
    "missing": [
     "Study design",
@@ -105598,7 +106121,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Array type",
@@ -105621,22 +106143,50 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Centre for Infectious Disease Research in Zambia"
+    "name": "Centre for Infectious Disease Research in Zambia",
+    "ror": "https://ror.org/02vsy6m37",
+    "ror_name": "Centre for Infectious Disease Research in Zambia",
+    "ror_country": "ZM",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Centre for Infectious Disease Research in Zambia"
+    "name": "Centre for Infectious Disease Research in Zambia",
+    "ror": "https://ror.org/02vsy6m37",
+    "ror_name": "Centre for Infectious Disease Research in Zambia",
+    "ror_country": "ZM",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Centre for Infectious Disease Research in Zambia"
+    "name": "Centre for Infectious Disease Research in Zambia",
+    "ror": "https://ror.org/02vsy6m37",
+    "ror_name": "Centre for Infectious Disease Research in Zambia",
+    "ror_country": "ZM",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "European and Developing Countries Clinical Trials Partnership",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "external",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -105865,11 +106415,19 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "David Umahi Federal University of Health Sciences Uburu"
+    "name": "David Umahi Federal University of Health Sciences Uburu",
+    "ror": "https://ror.org/02ph9d254",
+    "ror_name": "David Umahi Federal University of Health Sciences Uburu",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Nnamdi Azikiwe University"
+    "name": "Nnamdi Azikiwe University",
+    "ror": "https://ror.org/02r6pfc06",
+    "ror_name": "Nnamdi Azikiwe University",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -105968,8 +106526,19 @@
    "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "CHN",
+    "NLD",
+    "USA"
+   ],
+   "funders": [
+    "Bill and Melinda Gates Foundation",
+    "China Scholarship Council",
+    "Stichting Dioraphte",
+    "Wageningen University and Research"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -105978,7 +106547,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -106003,15 +106572,14 @@
    }
   ],
   "completeness": {
-   "percent": 38,
-   "filled": 8,
+   "percent": 43,
+   "filled": 9,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
     "Where the instruments were",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Mass analyzer(s)",
     "Assay 1: Acquisition mode",
@@ -106050,26 +106618,74 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "State Key Laboratory of Rice Biology"
+    "name": "State Key Laboratory of Rice Biology",
+    "ror": "https://ror.org/05s5qx907",
+    "ror_name": "State Key Laboratory of Rice Biology",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Wageningen University & Research"
+    "name": "Wageningen University & Research",
+    "ror": "https://ror.org/04qw24q55",
+    "ror_name": "Wageningen University & Research",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Wageningen University & Research"
+    "name": "Wageningen University & Research",
+    "ror": "https://ror.org/04qw24q55",
+    "ror_name": "Wageningen University & Research",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Wageningen University & Research"
+    "name": "Wageningen University & Research",
+    "ror": "https://ror.org/04qw24q55",
+    "ror_name": "Wageningen University & Research",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Bill and Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "China Scholarship Council",
+    "ror": "https://ror.org/04atp4p48",
+    "ror_name": "China Scholarship Council",
+    "ror_country": "CN",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Stichting Dioraphte",
+    "ror": "https://ror.org/036f91331",
+    "ror_name": "Dioraphte Foundation",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Wageningen University and Research",
+    "ror": "https://ror.org/04qw24q55",
+    "ror_name": "Wageningen University & Research",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "external",
    "measurement": "not_reviewed",
    "data_custody": "abroad",
-   "funding": "not_reviewed",
+   "funding": "external",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -106142,8 +106758,14 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "CHL"
+   ],
+   "funders": [
+    "Comisión Nacional de Investigación Científica y Tecnológica"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -106152,14 +106774,14 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
     "Study design",
@@ -106167,7 +106789,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "At least one assay described"
    ]
   },
@@ -106183,7 +106804,11 @@
    },
    {
     "role": "senior_author",
-    "name": "Shahid Beheshti University of Medical Sciences"
+    "name": "Shahid Beheshti University of Medical Sciences",
+    "ror": "https://ror.org/034m2b326",
+    "ror_name": "Shahid Beheshti University of Medical Sciences",
+    "ror_country": "IR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
@@ -106192,13 +106817,17 @@
     "ror_name": "University of South Africa",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Comisión Nacional de Investigación Científica y Tecnológica"
    }
   ],
   "indicators": {
    "leadership": "co_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "external",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -106284,8 +106913,17 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ESP",
+    "GBR"
+   ],
+   "funders": [
+    "Centro de Investigación Biomédica en Red-Fisiopatología de la Obesidad y Nutrición",
+    "Biotechnology and Biological Sciences Research Council",
+    "Instituto de Salud Carlos III"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -106294,7 +106932,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -106308,8 +106946,8 @@
    }
   ],
   "completeness": {
-   "percent": 16,
-   "filled": 3,
+   "percent": 21,
+   "filled": 4,
    "total": 19,
    "missing": [
     "Study design",
@@ -106317,7 +106955,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Quantification",
@@ -106338,7 +106975,11 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Centro de Investigación Biomédica en Red"
+    "name": "Centro de Investigación Biomédica en Red",
+    "ror": "https://ror.org/02g87qh62",
+    "ror_name": "Centro de Investigación Biomédica en Red",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
@@ -106350,7 +106991,11 @@
    },
    {
     "role": "corresponding_author",
-    "name": "Centro de Investigación Biomédica en Red"
+    "name": "Centro de Investigación Biomédica en Red",
+    "ror": "https://ror.org/02g87qh62",
+    "ror_name": "Centro de Investigación Biomédica en Red",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
@@ -106359,13 +107004,37 @@
     "ror_name": "Imperial College London",
     "ror_country": "GB",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Centro de Investigación Biomédica en Red-Fisiopatología de la Obesidad y Nutrición",
+    "ror": "https://ror.org/02g87qh62",
+    "ror_name": "Centro de Investigación Biomédica en Red",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Biotechnology and Biological Sciences Research Council",
+    "ror": "https://ror.org/00cwqg982",
+    "ror_name": "Biotechnology and Biological Sciences Research Council",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Instituto de Salud Carlos III",
+    "ror": "https://ror.org/00ca2c886",
+    "ror_name": "Instituto de Salud Carlos III",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "external",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "external",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -106395,8 +107064,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Buffelskloof Private Nature Reserve, Mpumalanga"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -106437,8 +107111,19 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "AUS",
+    "IND",
+    "ZAF"
+   ],
+   "funders": [
+    "National Research Foundation",
+    "Department of Science and Technology, Ministry of Science and Technology, India",
+    "Queensland University of Technology",
+    "University of Cape Town"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -106446,8 +107131,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -106466,17 +107151,15 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -106522,13 +107205,37 @@
     "ror_name": "University of Cape Town",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "National Research Foundation"
+   },
+   {
+    "role": "funder",
+    "name": "Department of Science and Technology, Ministry of Science and Technology, India"
+   },
+   {
+    "role": "funder",
+    "name": "Queensland University of Technology",
+    "ror": "https://ror.org/03pnv4752",
+    "ror_name": "Queensland University of Technology",
+    "ror_country": "AU",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "University of Cape Town",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "mixed",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -106601,8 +107308,15 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "funders": [
+    "National Research Foundation",
+    "University of Johannesburg"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -106611,7 +107325,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. Non-targeted GC-HRTOFMS profiling of the strain's secondary metabolites; meets the untargeted line.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -106631,8 +107345,8 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
     "Countries where samples were collected",
@@ -106641,7 +107355,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -106691,13 +107404,25 @@
     "ror_name": "University of Johannesburg",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "National Research Foundation"
+   },
+   {
+    "role": "funder",
+    "name": "University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "african",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -106727,8 +107452,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Minia University campus"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -106779,8 +107509,14 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "SAU"
+   ],
+   "funders": [
+    "Umm Al-Qura University"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -106788,8 +107524,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -106808,17 +107544,15 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -106846,15 +107580,27 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Minia University"
+    "name": "Minia University",
+    "ror": "https://ror.org/02hcv4z63",
+    "ror_name": "Minia University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Minia University"
+    "name": "Minia University",
+    "ror": "https://ror.org/02hcv4z63",
+    "ror_name": "Minia University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Minia University"
+    "name": "Minia University",
+    "ror": "https://ror.org/02hcv4z63",
+    "ror_name": "Minia University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
@@ -106863,13 +107609,21 @@
     "ror_name": "University of Iowa",
     "ror_country": "US",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Umm Al-Qura University",
+    "ror": "https://ror.org/01xjqrm90",
+    "ror_name": "Umm al-Qura University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "external",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -106950,8 +107704,15 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "funders": [
+    "Cairo University",
+    "Faculty of Science, Cairo University"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -106960,7 +107721,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -106980,8 +107741,8 @@
    }
   ],
   "completeness": {
-   "percent": 24,
-   "filled": 5,
+   "percent": 29,
+   "filled": 6,
    "total": 21,
    "missing": [
     "Countries where samples were collected",
@@ -106990,7 +107751,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Ion source",
     "Assay 1: Mass analyzer(s)",
@@ -107033,7 +107793,11 @@
    },
    {
     "role": "senior_author",
-    "name": "Egyptian Atomic Energy Authority"
+    "name": "Egyptian Atomic Energy Authority",
+    "ror": "https://ror.org/04hd0yz67",
+    "ror_name": "Egyptian Atomic Energy Authority",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
@@ -107045,14 +107809,34 @@
    },
    {
     "role": "corresponding_author",
-    "name": "Egyptian Atomic Energy Authority"
+    "name": "Egyptian Atomic Energy Authority",
+    "ror": "https://ror.org/04hd0yz67",
+    "ror_name": "Egyptian Atomic Energy Authority",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Faculty of Science, Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "african",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -107148,7 +107932,13 @@
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "funders": [
+    "Agence Nationale de la Recherche",
+    "Horizon 2020 Framework Programme",
+    "CHIST-ERA"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -107157,14 +107947,14 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
+   "percent": 25,
+   "filled": 2,
    "total": 8,
    "missing": [
     "Study design",
@@ -107172,7 +107962,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "At least one assay described"
    ]
   },
@@ -107180,30 +107969,66 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror": "https://ror.org/05kpkpg04",
+    "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
-    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror": "https://ror.org/05kpkpg04",
+    "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror": "https://ror.org/05kpkpg04",
+    "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror": "https://ror.org/05kpkpg04",
+    "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "corresponding_author",
-    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement"
+    "name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror": "https://ror.org/05kpkpg04",
+    "ror_name": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Agence Nationale de la Recherche",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Horizon 2020 Framework Programme"
+   },
+   {
+    "role": "funder",
+    "name": "CHIST-ERA"
    }
   ],
   "indicators": {
    "leadership": "co_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "unknown",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -107233,8 +108058,13 @@
   ],
   "organism_group": "microbe",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Giza Governorate soils"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -107274,8 +108104,15 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "funders": [
+    "Cairo University",
+    "Science and Technology Development Fund"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -107283,8 +108120,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary Tables S3 to S5 and the count is still to be confirmed.",
-   "last_modified": "2026-12-03"
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary Tables S3 to S5 and the count is still to be confirmed. Sample origin read from the article's Methods by the curator (2026-12-10).",
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -107300,17 +108137,15 @@
    }
   ],
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -107357,13 +108192,25 @@
     "ror_name": "Cairo University",
     "ror_country": "EG",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Cairo University",
+    "ror": "https://ror.org/03q21mh05",
+    "ror_name": "Cairo University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Science and Technology Development Fund"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "african",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -107394,8 +108241,13 @@
   ],
   "organism_group": "plant",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Antoniades Garden, Alexandria"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -107435,8 +108287,14 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "EGY"
+   ],
+   "funders": [
+    "Science and Technology Development Fund"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -107444,8 +108302,8 @@
    "curators": [
     "atlas-auto"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-03"
+   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+   "last_modified": "2026-12-07"
   },
   "tags": [
    "auto-indexed"
@@ -107475,17 +108333,15 @@
    }
   ],
   "completeness": {
-   "percent": 21,
-   "filled": 7,
+   "percent": 26,
+   "filled": 9,
    "total": 34,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Mass analyzer(s)",
@@ -107528,7 +108384,11 @@
   "organisations": [
    {
     "role": "first_author",
-    "name": "Delta University for Science and Technology"
+    "name": "Delta University for Science and Technology",
+    "ror": "https://ror.org/0481xaz04",
+    "ror_name": "Delta University for Science and Technology",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "senior_author",
@@ -107540,14 +108400,22 @@
    },
    {
     "role": "corresponding_author",
-    "name": "Delta University for Science and Technology"
+    "name": "Delta University for Science and Technology",
+    "ror": "https://ror.org/0481xaz04",
+    "ror_name": "Delta University for Science and Technology",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Science and Technology Development Fund"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "african",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },

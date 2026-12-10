@@ -18,8 +18,11 @@ platforms:
 - LC-MS
 organism_group: plant
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Antoniades Garden, Alexandria
 authorship:
   first_author:
     name: Mahrous H. Mahrous
@@ -60,7 +63,7 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
   last_modified: '2026-12-06'
 tags:
 - auto-indexed

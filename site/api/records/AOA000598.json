@@ -20,8 +20,13 @@
  ],
  "organism_group": "plant",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Buffelskloof Private Nature Reserve, Mpumalanga"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -62,8 +67,19 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "AUS",
+   "IND",
+   "ZAF"
+  ],
+  "funders": [
+   "National Research Foundation",
+   "Department of Science and Technology, Ministry of Science and Technology, India",
+   "Queensland University of Technology",
+   "University of Cape Town"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -71,8 +87,8 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
@@ -99,17 +115,15 @@
   }
  ],
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -155,13 +169,37 @@
    "ror_name": "University of Cape Town",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "Department of Science and Technology, Ministry of Science and Technology, India"
+  },
+  {
+   "role": "funder",
+   "name": "Queensland University of Technology",
+   "ror": "https://ror.org/03pnv4752",
+   "ror_name": "Queensland University of Technology",
+   "ror_country": "AU",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "mixed",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

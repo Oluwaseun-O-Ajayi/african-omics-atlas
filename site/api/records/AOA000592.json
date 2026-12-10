@@ -82,8 +82,19 @@
   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "CHN",
+   "NLD",
+   "USA"
+  ],
+  "funders": [
+   "Bill and Melinda Gates Foundation",
+   "China Scholarship Council",
+   "Stichting Dioraphte",
+   "Wageningen University and Research"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -92,7 +103,7 @@
    "atlas-auto"
   ],
   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
@@ -139,15 +150,14 @@
   }
  ],
  "completeness": {
-  "percent": 38,
-  "filled": 8,
+  "percent": 43,
+  "filled": 9,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
@@ -186,26 +196,74 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "State Key Laboratory of Rice Biology"
+   "name": "State Key Laboratory of Rice Biology",
+   "ror": "https://ror.org/05s5qx907",
+   "ror_name": "State Key Laboratory of Rice Biology",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Wageningen University & Research"
+   "name": "Wageningen University & Research",
+   "ror": "https://ror.org/04qw24q55",
+   "ror_name": "Wageningen University & Research",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Wageningen University & Research"
+   "name": "Wageningen University & Research",
+   "ror": "https://ror.org/04qw24q55",
+   "ror_name": "Wageningen University & Research",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Wageningen University & Research"
+   "name": "Wageningen University & Research",
+   "ror": "https://ror.org/04qw24q55",
+   "ror_name": "Wageningen University & Research",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Bill and Melinda Gates Foundation",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "China Scholarship Council",
+   "ror": "https://ror.org/04atp4p48",
+   "ror_name": "China Scholarship Council",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Stichting Dioraphte",
+   "ror": "https://ror.org/036f91331",
+   "ror_name": "Dioraphte Foundation",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Wageningen University and Research",
+   "ror": "https://ror.org/04qw24q55",
+   "ror_name": "Wageningen University & Research",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "external",
   "measurement": "not_reviewed",
   "data_custody": "abroad",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

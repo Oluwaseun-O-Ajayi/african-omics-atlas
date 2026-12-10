@@ -18,7 +18,8 @@ platforms:
 organism_group: plant
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Laboratory strain from a university collection. No sampling country applies.
 authorship:
   first_author:
     name: Kamogelo Mmotla
@@ -60,7 +61,7 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
 tags:
 - auto-indexed
 assays:

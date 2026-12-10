@@ -67,8 +67,16 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "NLD",
+   "USA"
+  ],
+  "funders": [
+   "Bill and Melinda Gates Foundation",
+   "European and Developing Countries Clinical Trials Partnership"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -77,7 +85,7 @@
    "atlas-auto"
   ],
   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
@@ -95,8 +103,8 @@
   }
  ],
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 15,
+  "filled": 3,
   "total": 20,
   "missing": [
    "Study design",
@@ -104,7 +112,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Array type",
@@ -127,22 +134,50 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Centre for Infectious Disease Research in Zambia"
+   "name": "Centre for Infectious Disease Research in Zambia",
+   "ror": "https://ror.org/02vsy6m37",
+   "ror_name": "Centre for Infectious Disease Research in Zambia",
+   "ror_country": "ZM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Centre for Infectious Disease Research in Zambia"
+   "name": "Centre for Infectious Disease Research in Zambia",
+   "ror": "https://ror.org/02vsy6m37",
+   "ror_name": "Centre for Infectious Disease Research in Zambia",
+   "ror_country": "ZM",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Centre for Infectious Disease Research in Zambia"
+   "name": "Centre for Infectious Disease Research in Zambia",
+   "ror": "https://ror.org/02vsy6m37",
+   "ror_name": "Centre for Infectious Disease Research in Zambia",
+   "ror_country": "ZM",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Bill and Melinda Gates Foundation",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "European and Developing Countries Clinical Trials Partnership",
+   "ror": "https://ror.org/031jv9v19",
+   "ror_name": "European & Developing Countries Clinical Trials Partnership",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

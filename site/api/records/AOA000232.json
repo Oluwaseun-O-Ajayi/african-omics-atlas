@@ -21,8 +21,13 @@
  ],
  "organism_group": "plant",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Venda region, Limpopo"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -81,7 +86,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
   "last_modified": "2026-11-27"
  },
  "tags": [
@@ -116,11 +121,10 @@
   }
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 4,
+  "percent": 15,
+  "filled": 5,
   "total": 34,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Malawi</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MWI.xml</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MWI.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -19,6 +19,13 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000422.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; American Journal of Clinical Nutrition 2025; AOA000422</summary>
+  </entry>
+  <entry>
+    <title>Metabolomic Profiling of the Desiccation-Tolerant Medicinal Shrub Myrothamnus flabellifolia Indicates Phenolic Variability Across Its Natural Habitat: Implications for Tea and Cosmetics Production</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000246.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000246.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Molecules 2019; AOA000246</summary>
   </entry>
   <entry>
     <title>Extensive alterations of blood metabolites in pediatric cerebral malaria</title>

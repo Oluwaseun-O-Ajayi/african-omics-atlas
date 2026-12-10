@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04",
- "revision": "37b4c56e",
+ "generated": "2026-12-10",
+ "revision": "84ece897",
  "osi_min_assessed": 10,
  "totals": {
   "studies": 564,
@@ -11,7 +11,7 @@
   "auto_indexed": 602,
   "verified": 6,
   "indexed": 558,
-  "countries": 36,
+  "countries": 37,
   "countries_searched": 55
  },
  "groups": {
@@ -51,14 +51,14 @@
       }
      },
      "funding": {
-      "assessed": 406,
-      "score": 63.1,
+      "assessed": 416,
+      "score": 62.6,
       "counts": {
-       "african": 211,
-       "external": 105,
-       "mixed": 90,
-       "not_reviewed": 128,
-       "unknown": 30
+       "african": 215,
+       "external": 110,
+       "mixed": 91,
+       "not_reviewed": 117,
+       "unknown": 31
       }
      }
     },
@@ -67,6 +67,43 @@
    }
   },
   "country": {
+   "AGO": {
+    "n_studies": 1,
+    "dimensions": {
+     "leadership": {
+      "assessed": 1,
+      "score": 100.0,
+      "counts": {
+       "african_led": 1,
+       "co_led": 0
+      }
+     },
+     "measurement": {
+      "assessed": 0,
+      "score": null,
+      "counts": {
+       "not_reviewed": 1
+      }
+     },
+     "data_custody": {
+      "assessed": 0,
+      "score": null,
+      "counts": {
+       "not_reviewed": 1
+      }
+     },
+     "funding": {
+      "assessed": 1,
+      "score": 50.0,
+      "counts": {
+       "african": 0,
+       "mixed": 1
+      }
+     }
+    },
+    "osi": null,
+    "osi_publishable": false
+   },
    "BEN": {
     "n_studies": 5,
     "dimensions": {
@@ -377,7 +414,8 @@
        "african": 0,
        "external": 6,
        "mixed": 1,
-       "not_reviewed": 5
+       "not_reviewed": 4,
+       "unknown": 1
       }
      }
     },
@@ -414,13 +452,13 @@
       }
      },
      "funding": {
-      "assessed": 147,
-      "score": 64.3,
+      "assessed": 151,
+      "score": 64.6,
       "counts": {
-       "african": 84,
-       "external": 42,
+       "african": 87,
+       "external": 43,
        "mixed": 21,
-       "not_reviewed": 44,
+       "not_reviewed": 40,
        "unknown": 6
       }
      }
@@ -510,13 +548,13 @@
     "osi_publishable": false
    },
    "GHA": {
-    "n_studies": 7,
+    "n_studies": 8,
     "dimensions": {
      "leadership": {
-      "assessed": 7,
-      "score": 78.6,
+      "assessed": 8,
+      "score": 81.2,
       "counts": {
-       "african_led": 5,
+       "african_led": 6,
        "co_led": 1,
        "external": 1
       }
@@ -525,7 +563,7 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 7
+       "not_reviewed": 8
       }
      },
      "data_custody": {
@@ -534,15 +572,15 @@
       "counts": {
        "abroad": 1,
        "in_africa": 0,
-       "not_reviewed": 6,
+       "not_reviewed": 7,
        "partly": 0
       }
      },
      "funding": {
-      "assessed": 5,
-      "score": 40.0,
+      "assessed": 6,
+      "score": 50.0,
       "counts": {
-       "african": 1,
+       "african": 2,
        "external": 2,
        "mixed": 2,
        "not_reviewed": 1,
@@ -594,13 +632,13 @@
     "osi_publishable": false
    },
    "KEN": {
-    "n_studies": 6,
+    "n_studies": 7,
     "dimensions": {
      "leadership": {
-      "assessed": 6,
-      "score": 75.0,
+      "assessed": 7,
+      "score": 78.6,
       "counts": {
-       "african_led": 4,
+       "african_led": 5,
        "co_led": 1,
        "external": 1
       }
@@ -609,7 +647,7 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 6
+       "not_reviewed": 7
       }
      },
      "data_custody": {
@@ -618,15 +656,15 @@
       "counts": {
        "abroad": 1,
        "in_africa": 0,
-       "not_reviewed": 5,
+       "not_reviewed": 6,
        "partly": 0
       }
      },
      "funding": {
-      "assessed": 5,
-      "score": 30.0,
+      "assessed": 6,
+      "score": 41.7,
       "counts": {
-       "african": 1,
+       "african": 2,
        "external": 3,
        "mixed": 1,
        "not_reviewed": 1
@@ -821,13 +859,12 @@
       }
      },
      "funding": {
-      "assessed": 2,
+      "assessed": 3,
       "score": 0.0,
       "counts": {
        "african": 0,
-       "external": 2,
+       "external": 3,
        "mixed": 0,
-       "not_reviewed": 1,
        "unknown": 1
       }
      }
@@ -874,13 +911,13 @@
     "osi_publishable": false
    },
    "MWI": {
-    "n_studies": 4,
+    "n_studies": 5,
     "dimensions": {
      "leadership": {
-      "assessed": 4,
-      "score": 12.5,
+      "assessed": 5,
+      "score": 30.0,
       "counts": {
-       "african_led": 0,
+       "african_led": 1,
        "co_led": 1,
        "external": 3
       }
@@ -889,21 +926,21 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 4
+       "not_reviewed": 5
       }
      },
      "data_custody": {
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 4
+       "not_reviewed": 5
       }
      },
      "funding": {
-      "assessed": 4,
-      "score": 0.0,
+      "assessed": 5,
+      "score": 20.0,
       "counts": {
-       "african": 0,
+       "african": 1,
        "external": 4,
        "mixed": 0
       }
@@ -913,13 +950,13 @@
     "osi_publishable": false
    },
    "NAM": {
-    "n_studies": 2,
+    "n_studies": 3,
     "dimensions": {
      "leadership": {
-      "assessed": 2,
+      "assessed": 3,
       "score": 100.0,
       "counts": {
-       "african_led": 2,
+       "african_led": 3,
        "co_led": 0
       }
      },
@@ -927,20 +964,22 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 2
+       "not_reviewed": 3
       }
      },
      "data_custody": {
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 2
+       "not_reviewed": 3
       }
      },
      "funding": {
-      "assessed": 0,
-      "score": null,
+      "assessed": 1,
+      "score": 100.0,
       "counts": {
+       "african": 1,
+       "mixed": 0,
        "not_reviewed": 2
       }
      }
@@ -992,13 +1031,13 @@
     "osi_publishable": false
    },
    "NGA": {
-    "n_studies": 31,
+    "n_studies": 32,
     "dimensions": {
      "leadership": {
-      "assessed": 31,
-      "score": 87.1,
+      "assessed": 32,
+      "score": 87.5,
       "counts": {
-       "african_led": 24,
+       "african_led": 25,
        "co_led": 6,
        "external": 1
       }
@@ -1008,7 +1047,7 @@
       "score": 100.0,
       "counts": {
        "in_africa": 1,
-       "not_reviewed": 29,
+       "not_reviewed": 30,
        "partly": 0,
        "unknown": 1
       }
@@ -1020,7 +1059,7 @@
        "abroad": 4,
        "in_africa": 0,
        "not_deposited": 1,
-       "not_reviewed": 26,
+       "not_reviewed": 27,
        "partly": 0
       }
      },
@@ -1031,7 +1070,7 @@
        "african": 3,
        "external": 7,
        "mixed": 6,
-       "not_reviewed": 14,
+       "not_reviewed": 15,
        "unknown": 1
       }
      }
@@ -1398,13 +1437,13 @@
     "osi_publishable": false
    },
    "ZAF": {
-    "n_studies": 211,
+    "n_studies": 207,
     "dimensions": {
      "leadership": {
-      "assessed": 211,
-      "score": 95.5,
+      "assessed": 207,
+      "score": 95.4,
       "counts": {
-       "african_led": 199,
+       "african_led": 195,
        "co_led": 5,
        "external": 7
       }
@@ -1413,7 +1452,7 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 211
+       "not_reviewed": 207
       }
      },
      "data_custody": {
@@ -1422,18 +1461,18 @@
       "counts": {
        "abroad": 1,
        "in_africa": 0,
-       "not_reviewed": 210,
+       "not_reviewed": 206,
        "partly": 0
       }
      },
      "funding": {
-      "assessed": 174,
-      "score": 80.5,
+      "assessed": 175,
+      "score": 80.3,
       "counts": {
-       "african": 113,
-       "external": 7,
-       "mixed": 54,
-       "not_reviewed": 32,
+       "african": 114,
+       "external": 8,
+       "mixed": 53,
+       "not_reviewed": 27,
        "unknown": 5
       }
      }
@@ -1468,12 +1507,12 @@
       }
      },
      "funding": {
-      "assessed": 1,
-      "score": 50.0,
+      "assessed": 3,
+      "score": 16.7,
       "counts": {
        "african": 0,
-       "mixed": 1,
-       "not_reviewed": 2
+       "external": 2,
+       "mixed": 1
       }
      }
     },
@@ -1644,13 +1683,13 @@
       }
      },
      "funding": {
-      "assessed": 338,
-      "score": 67.0,
+      "assessed": 347,
+      "score": 66.6,
       "counts": {
-       "african": 193,
-       "external": 78,
-       "mixed": 67,
-       "not_reviewed": 114,
+       "african": 197,
+       "external": 82,
+       "mixed": 68,
+       "not_reviewed": 105,
        "unknown": 22
       }
      }
@@ -1773,14 +1812,14 @@
       }
      },
      "funding": {
-      "assessed": 62,
-      "score": 47.6,
+      "assessed": 63,
+      "score": 46.8,
       "counts": {
        "african": 18,
-       "external": 21,
+       "external": 22,
        "mixed": 23,
-       "not_reviewed": 13,
-       "unknown": 7
+       "not_reviewed": 11,
+       "unknown": 8
       }
      }
     },
@@ -1822,14 +1861,14 @@
       }
      },
      "funding": {
-      "assessed": 40,
-      "score": 60.0,
+      "assessed": 41,
+      "score": 61.0,
       "counts": {
-       "african": 19,
+       "african": 20,
        "external": 11,
        "mixed": 10,
-       "not_reviewed": 17,
-       "unknown": 4
+       "not_reviewed": 15,
+       "unknown": 5
       }
      }
     },
@@ -1951,13 +1990,13 @@
       }
      },
      "funding": {
-      "assessed": 108,
-      "score": 49.1,
+      "assessed": 110,
+      "score": 48.2,
       "counts": {
        "african": 38,
-       "external": 40,
+       "external": 42,
        "mixed": 30,
-       "not_reviewed": 15,
+       "not_reviewed": 13,
        "unknown": 11
       }
      }
@@ -1995,13 +2034,13 @@
       }
      },
      "funding": {
-      "assessed": 67,
-      "score": 61.2,
+      "assessed": 70,
+      "score": 61.4,
       "counts": {
-       "african": 35,
-       "external": 20,
+       "african": 37,
+       "external": 21,
        "mixed": 12,
-       "not_reviewed": 36,
+       "not_reviewed": 33,
        "unknown": 6
       }
      }
@@ -2042,13 +2081,13 @@
       }
      },
      "funding": {
-      "assessed": 175,
-      "score": 71.7,
+      "assessed": 179,
+      "score": 70.9,
       "counts": {
-       "african": 108,
-       "external": 32,
-       "mixed": 35,
-       "not_reviewed": 57,
+       "african": 109,
+       "external": 34,
+       "mixed": 36,
+       "not_reviewed": 53,
        "unknown": 7
       }
      }
@@ -2059,13 +2098,13 @@
   },
   "region": {
    "Eastern Africa": {
-    "n_studies": 42,
+    "n_studies": 44,
     "dimensions": {
      "leadership": {
-      "assessed": 42,
-      "score": 51.2,
+      "assessed": 44,
+      "score": 53.4,
       "counts": {
-       "african_led": 18,
+       "african_led": 20,
        "co_led": 7,
        "external": 17
       }
@@ -2074,7 +2113,7 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 42
+       "not_reviewed": 44
       }
      },
      "data_custody": {
@@ -2083,18 +2122,18 @@
       "counts": {
        "abroad": 4,
        "in_africa": 0,
-       "not_reviewed": 38,
+       "not_reviewed": 40,
        "partly": 0
       }
      },
      "funding": {
-      "assessed": 28,
-      "score": 26.8,
+      "assessed": 33,
+      "score": 28.8,
       "counts": {
-       "african": 4,
-       "external": 17,
+       "african": 6,
+       "external": 20,
        "mixed": 7,
-       "not_reviewed": 8,
+       "not_reviewed": 5,
        "unknown": 6
       }
      }
@@ -2103,13 +2142,13 @@
     "osi_publishable": false
    },
    "Middle Africa": {
-    "n_studies": 9,
+    "n_studies": 10,
     "dimensions": {
      "leadership": {
-      "assessed": 9,
-      "score": 44.4,
+      "assessed": 10,
+      "score": 50.0,
       "counts": {
-       "african_led": 3,
+       "african_led": 4,
        "co_led": 2,
        "external": 4
       }
@@ -2118,7 +2157,7 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 9
+       "not_reviewed": 10
       }
      },
      "data_custody": {
@@ -2127,17 +2166,17 @@
       "counts": {
        "abroad": 1,
        "in_africa": 0,
-       "not_reviewed": 8,
+       "not_reviewed": 9,
        "partly": 0
       }
      },
      "funding": {
-      "assessed": 6,
-      "score": 16.7,
+      "assessed": 7,
+      "score": 21.4,
       "counts": {
        "african": 1,
        "external": 5,
-       "mixed": 0,
+       "mixed": 1,
        "not_reviewed": 1,
        "unknown": 2
       }
@@ -2176,14 +2215,14 @@
       }
      },
      "funding": {
-      "assessed": 167,
-      "score": 60.2,
+      "assessed": 171,
+      "score": 60.5,
       "counts": {
-       "african": 89,
-       "external": 55,
+       "african": 92,
+       "external": 56,
        "mixed": 23,
-       "not_reviewed": 69,
-       "unknown": 10
+       "not_reviewed": 64,
+       "unknown": 11
       }
      }
     },
@@ -2191,13 +2230,13 @@
     "osi_publishable": false
    },
    "Southern Africa": {
-    "n_studies": 214,
+    "n_studies": 211,
     "dimensions": {
      "leadership": {
-      "assessed": 214,
-      "score": 95.6,
+      "assessed": 211,
+      "score": 95.5,
       "counts": {
-       "african_led": 202,
+       "african_led": 199,
        "co_led": 5,
        "external": 7
       }
@@ -2206,7 +2245,7 @@
       "assessed": 0,
       "score": null,
       "counts": {
-       "not_reviewed": 214
+       "not_reviewed": 211
       }
      },
      "data_custody": {
@@ -2215,18 +2254,18 @@
       "counts": {
        "abroad": 1,
        "in_africa": 0,
-       "not_reviewed": 213,
+       "not_reviewed": 210,
        "partly": 0
       }
      },
      "funding": {
-      "assessed": 175,
-      "score": 80.0,
+      "assessed": 177,
+      "score": 79.7,
       "counts": {
-       "african": 113,
-       "external": 8,
+       "african": 114,
+       "external": 9,
        "mixed": 54,
-       "not_reviewed": 34,
+       "not_reviewed": 29,
        "unknown": 5
       }
      }
@@ -2235,13 +2274,13 @@
     "osi_publishable": false
    },
    "Western Africa": {
-    "n_studies": 59,
+    "n_studies": 61,
     "dimensions": {
      "leadership": {
-      "assessed": 59,
-      "score": 71.2,
+      "assessed": 61,
+      "score": 72.1,
       "counts": {
-       "african_led": 37,
+       "african_led": 39,
        "co_led": 10,
        "external": 12
       }
@@ -2252,7 +2291,7 @@
       "counts": {
        "abroad": 4,
        "in_africa": 1,
-       "not_reviewed": 53,
+       "not_reviewed": 55,
        "partly": 0,
        "unknown": 1
       }
@@ -2264,18 +2303,18 @@
        "abroad": 9,
        "in_africa": 0,
        "not_deposited": 3,
-       "not_reviewed": 47,
+       "not_reviewed": 49,
        "partly": 0
       }
      },
      "funding": {
-      "assessed": 34,
-      "score": 27.9,
+      "assessed": 35,
+      "score": 30.0,
       "counts": {
-       "african": 5,
+       "african": 6,
        "external": 20,
        "mixed": 9,
-       "not_reviewed": 18,
+       "not_reviewed": 19,
        "unknown": 7
       }
      }
@@ -2315,14 +2354,14 @@
       }
      },
      "funding": {
-      "assessed": 400,
-      "score": 63.6,
+      "assessed": 410,
+      "score": 63.2,
       "counts": {
-       "african": 210,
-       "external": 101,
-       "mixed": 89,
-       "not_reviewed": 128,
-       "unknown": 30
+       "african": 214,
+       "external": 106,
+       "mixed": 90,
+       "not_reviewed": 117,
+       "unknown": 31
       }
      }
     },
@@ -2406,14 +2445,14 @@
       }
      },
      "funding": {
-      "assessed": 400,
-      "score": 63.6,
+      "assessed": 410,
+      "score": 63.2,
       "counts": {
-       "african": 210,
-       "external": 101,
-       "mixed": 89,
-       "not_reviewed": 128,
-       "unknown": 30
+       "african": 214,
+       "external": 106,
+       "mixed": 90,
+       "not_reviewed": 117,
+       "unknown": 31
       }
      }
     },
@@ -2771,13 +2810,13 @@
       }
      },
      "funding": {
-      "assessed": 5,
-      "score": 30.0,
+      "assessed": 6,
+      "score": 25.0,
       "counts": {
        "african": 1,
-       "external": 3,
+       "external": 4,
        "mixed": 1,
-       "not_reviewed": 4
+       "not_reviewed": 3
       }
      }
     },
@@ -2811,13 +2850,13 @@
       }
      },
      "funding": {
-      "assessed": 22,
-      "score": 72.7,
+      "assessed": 23,
+      "score": 71.7,
       "counts": {
        "african": 14,
        "external": 4,
-       "mixed": 4,
-       "not_reviewed": 6
+       "mixed": 5,
+       "not_reviewed": 5
       }
      }
     },
@@ -2851,13 +2890,13 @@
       }
      },
      "funding": {
-      "assessed": 16,
-      "score": 65.6,
+      "assessed": 17,
+      "score": 61.8,
       "counts": {
        "african": 8,
-       "external": 3,
+       "external": 4,
        "mixed": 5,
-       "not_reviewed": 9,
+       "not_reviewed": 8,
        "unknown": 2
       }
      }
@@ -2895,13 +2934,13 @@
       }
      },
      "funding": {
-      "assessed": 38,
-      "score": 57.9,
+      "assessed": 39,
+      "score": 59.0,
       "counts": {
-       "african": 17,
+       "african": 18,
        "external": 11,
        "mixed": 10,
-       "not_reviewed": 15,
+       "not_reviewed": 14,
        "unknown": 3
       }
      }
@@ -2977,13 +3016,13 @@
       }
      },
      "funding": {
-      "assessed": 40,
-      "score": 57.5,
+      "assessed": 41,
+      "score": 56.1,
       "counts": {
        "african": 19,
-       "external": 13,
+       "external": 14,
        "mixed": 8,
-       "not_reviewed": 18,
+       "not_reviewed": 17,
        "unknown": 3
       }
      }
@@ -3021,13 +3060,13 @@
       }
      },
      "funding": {
-      "assessed": 56,
-      "score": 71.4,
+      "assessed": 57,
+      "score": 70.2,
       "counts": {
        "african": 34,
-       "external": 10,
+       "external": 11,
        "mixed": 12,
-       "not_reviewed": 15,
+       "not_reviewed": 14,
        "unknown": 3
       }
      }
@@ -3065,13 +3104,13 @@
       }
      },
      "funding": {
-      "assessed": 75,
-      "score": 64.7,
+      "assessed": 76,
+      "score": 65.1,
       "counts": {
-       "african": 40,
+       "african": 41,
        "external": 18,
        "mixed": 17,
-       "not_reviewed": 20,
+       "not_reviewed": 19,
        "unknown": 6
       }
      }
@@ -3114,14 +3153,14 @@
       }
      },
      "funding": {
-      "assessed": 82,
-      "score": 72.6,
+      "assessed": 85,
+      "score": 72.4,
       "counts": {
-       "african": 52,
-       "external": 15,
+       "african": 54,
+       "external": 16,
        "mixed": 15,
-       "not_reviewed": 24,
-       "unknown": 5
+       "not_reviewed": 20,
+       "unknown": 6
       }
      }
     },
@@ -3246,7 +3285,7 @@
     "ror": "https://ror.org/04z6c2n17",
     "name": "University of Johannesburg",
     "country": "ZA",
-    "studies": 42
+    "studies": 43
    },
    {
     "ror": "https://ror.org/05q60vz69",
@@ -3261,16 +3300,16 @@
     "studies": 23
    },
    {
+    "ror": "https://ror.org/03q21mh05",
+    "name": "Cairo University",
+    "country": "EG",
+    "studies": 21
+   },
+   {
     "ror": "https://ror.org/048cwvf49",
     "name": "University of South Africa",
     "country": "ZA",
     "studies": 20
-   },
-   {
-    "ror": "https://ror.org/03q21mh05",
-    "name": "Cairo University",
-    "country": "EG",
-    "studies": 19
    },
    {
     "ror": "https://ror.org/00k4n6c32",
@@ -3318,7 +3357,7 @@
     "ror": "https://ror.org/03p74gp79",
     "name": "University of Cape Town",
     "country": "ZA",
-    "studies": 12
+    "studies": 13
    },
    {
     "ror": "https://ror.org/00g0p6g84",
@@ -3339,6 +3378,12 @@
     "studies": 9
    },
    {
+    "ror": "https://ror.org/0456r8d26",
+    "name": "Gates Foundation",
+    "country": "US",
+    "studies": 9
+   },
+   {
     "ror": "https://ror.org/02f81g417",
     "name": "King Saud University",
     "country": "SA",
@@ -3351,14 +3396,20 @@
     "studies": 9
    },
    {
-    "ror": "https://ror.org/02xey9a22",
-    "name": "Fogarty International Center",
-    "country": "US",
+    "ror": "https://ror.org/00rbzpz17",
+    "name": "Agence Nationale de la Recherche",
+    "country": "FR",
     "studies": 7
    },
    {
-    "ror": "https://ror.org/0456r8d26",
-    "name": "Gates Foundation",
+    "ror": "https://ror.org/031jv9v19",
+    "name": "European & Developing Countries Clinical Trials Partnership",
+    "country": "NL",
+    "studies": 7
+   },
+   {
+    "ror": "https://ror.org/02xey9a22",
+    "name": "Fogarty International Center",
     "country": "US",
     "studies": 7
    },
@@ -3373,18 +3424,6 @@
     "name": "Tshwane University of Technology",
     "country": "ZA",
     "studies": 7
-   },
-   {
-    "ror": "https://ror.org/00rbzpz17",
-    "name": "Agence Nationale de la Recherche",
-    "country": "FR",
-    "studies": 6
-   },
-   {
-    "ror": "https://ror.org/031jv9v19",
-    "name": "European & Developing Countries Clinical Trials Partnership",
-    "country": "NL",
-    "studies": 6
    },
    {
     "ror": "https://ror.org/041kmwe10",
@@ -3510,6 +3549,12 @@
     "ror": "https://ror.org/05pn4yv70",
     "name": "Beni-Suef University",
     "country": "EG",
+    "studies": 3
+   },
+   {
+    "ror": "https://ror.org/00cwqg982",
+    "name": "Biotechnology and Biological Sciences Research Council",
+    "country": "GB",
     "studies": 3
    },
    {
@@ -3645,12 +3690,6 @@
     "studies": 2
    },
    {
-    "ror": "https://ror.org/00cwqg982",
-    "name": "Biotechnology and Biological Sciences Research Council",
-    "country": "GB",
-    "studies": 2
-   },
-   {
     "ror": "https://ror.org/0066fxv63",
     "name": "British University in Egypt",
     "country": "EG",
@@ -3678,6 +3717,12 @@
     "ror": "https://ror.org/01hjzeq58",
     "name": "Chiba University",
     "country": "JP",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/04atp4p48",
+    "name": "China Scholarship Council",
+    "country": "CN",
     "studies": 2
    },
    {
@@ -3777,6 +3822,12 @@
     "studies": 2
    },
    {
+    "ror": "https://ror.org/01xjqrm90",
+    "name": "Umm al-Qura University",
+    "country": "SA",
+    "studies": 2
+   },
+   {
     "ror": "https://ror.org/02vxcq142",
     "name": "University of Mpumalanga",
     "country": "ZA",
@@ -3786,6 +3837,12 @@
     "ror": "https://ror.org/00h2vm590",
     "name": "University of the Western Cape",
     "country": "ZA",
+    "studies": 2
+   },
+   {
+    "ror": "https://ror.org/04qw24q55",
+    "name": "Wageningen University & Research",
+    "country": "NL",
     "studies": 2
    },
    {
@@ -3822,24 +3879,6 @@
     "ror": "https://ror.org/02e463172",
     "name": "American Cancer Society",
     "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/04jsh2530",
-    "name": "Andrew W. Mellon Foundation",
-    "country": "US",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/01jaj8n65",
-    "name": "Assiut University",
-    "country": "EG",
-    "studies": 1
-   },
-   {
-    "ror": "https://ror.org/00602dv83",
-    "name": "AuDA Foundation",
-    "country": "AU",
     "studies": 1
    }
   ],
@@ -4447,8 +4486,8 @@
   ]
  },
  "ror_linked": {
-  "names": 3129,
-  "linked": 2453
+  "names": 3154,
+  "linked": 2516
  },
  "reach": {
   "deposits": {

@@ -17,8 +17,11 @@ platforms:
 - GC-MS
 organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Rats from National Research Centre, Egypt
 authorship:
   first_author:
     name: Mai O. Kadry
@@ -63,7 +66,7 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
   last_modified: '2026-11-28'
 tags:
 - auto-indexed

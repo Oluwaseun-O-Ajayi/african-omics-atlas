@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Ghana</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA.xml</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -40,6 +40,13 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000431.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; MalariaWorld journal 2026; AOA000431</summary>
+  </entry>
+  <entry>
+    <title>Metabolite Fingerprinting of Kersting&#x27;s Groundnut [Macrotyloma geocarpum (Harms) Maréchal &amp; Baudet] Seeds Using UPLC-qTOF-MS Reveals the Nutraceutical and Antioxidant Potentials of the Orphan Legume</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000254.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000254.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in Nutrition 2020; AOA000254</summary>
   </entry>
   <entry>
     <title>GC-MS-based metabolomics, antibacterial and anti-inflammatory investigations to characterize the quality of essential oil obtained from dried Xylopia aethiopica fruits from Ghana and Nigeria</title>

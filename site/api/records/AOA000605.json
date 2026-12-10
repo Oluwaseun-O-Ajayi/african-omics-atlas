@@ -71,8 +71,15 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "funders": [
+   "Cairo University",
+   "Faculty of Science, Cairo University"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -81,7 +88,7 @@
    "atlas-auto"
   ],
   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
@@ -119,8 +126,8 @@
   }
  ],
  "completeness": {
-  "percent": 24,
-  "filled": 5,
+  "percent": 29,
+  "filled": 6,
   "total": 21,
   "missing": [
    "Countries where samples were collected",
@@ -129,7 +136,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Ion source",
    "Assay 1: Mass analyzer(s)",
@@ -172,7 +178,11 @@
   },
   {
    "role": "senior_author",
-   "name": "Egyptian Atomic Energy Authority"
+   "name": "Egyptian Atomic Energy Authority",
+   "ror": "https://ror.org/04hd0yz67",
+   "ror_name": "Egyptian Atomic Energy Authority",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -184,14 +194,34 @@
   },
   {
    "role": "corresponding_author",
-   "name": "Egyptian Atomic Energy Authority"
+   "name": "Egyptian Atomic Energy Authority",
+   "ror": "https://ror.org/04hd0yz67",
+   "ror_name": "Egyptian Atomic Energy Authority",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Faculty of Science, Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "african",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

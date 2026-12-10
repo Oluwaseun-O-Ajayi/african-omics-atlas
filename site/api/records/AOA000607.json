@@ -20,8 +20,13 @@
  ],
  "organism_group": "microbe",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Giza Governorate soils"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -61,8 +66,15 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "funders": [
+   "Cairo University",
+   "Science and Technology Development Fund"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -70,8 +82,8 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary Tables S3 to S5 and the count is still to be confirmed.",
-  "last_modified": "2026-12-03"
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary Tables S3 to S5 and the count is still to be confirmed. Sample origin read from the article's Methods by the curator (2026-12-10).",
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
@@ -96,17 +108,15 @@
   }
  ],
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 19,
+  "filled": 4,
   "total": 21,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -153,13 +163,25 @@
    "ror_name": "Cairo University",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Cairo University",
+   "ror": "https://ror.org/03q21mh05",
+   "ror_name": "Cairo University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Science and Technology Development Fund"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "african",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

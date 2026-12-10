@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Kenya</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/KEN-metabolomics.xml</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/KEN-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -12,6 +12,13 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics, Proteomics; Science Advances 2022; AOA000576</summary>
+  </entry>
+  <entry>
+    <title>Metabolomics-based profiling of 4 avocado varieties using HPLC–MS/MS and GC/MS and evaluation of their antidiabetic activity</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000291.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000291.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific Reports 2022; AOA000291</summary>
   </entry>
   <entry>
     <title>Comprehensive Metabolomic Profiling of Common Bean (Phaseolus vulgaris L.) Reveals Biomarkers Involved in Viral Disease Detection and Monitoring</title>

@@ -131,31 +131,59 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Xijing Hospital"
+   "name": "Xijing Hospital",
+   "ror": "https://ror.org/05cqe9350",
+   "ror_name": "Xijing Hospital",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Shanghai University"
+   "name": "Shanghai University",
+   "ror": "https://ror.org/006teas31",
+   "ror_name": "Shanghai University",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Shenzhen Third People’s Hospital"
+   "name": "Shenzhen Third People’s Hospital",
+   "ror": "https://ror.org/04xfsbk97",
+   "ror_name": "Shenzhen Third People’s Hospital",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Shenzhen Third People’s Hospital"
+   "name": "Shenzhen Third People’s Hospital",
+   "ror": "https://ror.org/04xfsbk97",
+   "ror_name": "Shenzhen Third People’s Hospital",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Xijing Hospital"
+   "name": "Xijing Hospital",
+   "ror": "https://ror.org/05cqe9350",
+   "ror_name": "Xijing Hospital",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Xijing Hospital"
+   "name": "Xijing Hospital",
+   "ror": "https://ror.org/05cqe9350",
+   "ror_name": "Xijing Hospital",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Shanghai University"
+   "name": "Shanghai University",
+   "ror": "https://ror.org/006teas31",
+   "ror_name": "Shanghai University",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

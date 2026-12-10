@@ -17,7 +17,8 @@ platforms:
 organism_group: microbe
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Cell line and laboratory mycobacterial strains. No sampling country applies.
 authorship:
   first_author:
     name: Seanantha S. Baros‐Steyl
@@ -69,7 +70,7 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

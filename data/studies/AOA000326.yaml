@@ -17,8 +17,11 @@ platforms:
 - LC-MS
 organism_group: plant
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Cultivated in Egypt
 authorship:
   first_author:
     name: Ahmed S. Mohamed
@@ -56,7 +59,7 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
 tags:
 - auto-indexed
 assays:

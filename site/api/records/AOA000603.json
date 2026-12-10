@@ -151,15 +151,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+   "ror": "https://ror.org/02skbsp27",
+   "ror_name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+   "ror": "https://ror.org/02skbsp27",
+   "ror_name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)"
+   "name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+   "ror": "https://ror.org/02skbsp27",
+   "ror_name": "Leibniz-Institut für Pflanzengenetik und Kulturpflanzenforschung (IPK)",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

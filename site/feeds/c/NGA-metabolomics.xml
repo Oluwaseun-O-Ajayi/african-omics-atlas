@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Nigeria</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA-metabolomics.xml</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -40,6 +40,13 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000506.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; The Microbe 2025; AOA000506</summary>
+  </entry>
+  <entry>
+    <title>Linking Metabolomic Diversity to Pharmacological Potency in Anonidium mannii Leaf Extracts</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Chemistry &amp; Biodiversity 2026; AOA000457</summary>
   </entry>
   <entry>
     <title>Metabolomics and in-vitro bioactivities studies of fermented Musa paradisiaca pulp: A potential alpha-amylase inhibitor</title>

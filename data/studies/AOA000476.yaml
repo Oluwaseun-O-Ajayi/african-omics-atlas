@@ -15,8 +15,11 @@ platforms:
 - LC-MS
 organism_group: microbe
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - GHA
+  evidence: stated
+  sites:
+  - Sunyani Regional Hospital
 authorship:
   first_author:
     name: Antwi-Baffour S
@@ -55,7 +58,7 @@ provenance:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
     are machine suggestions. Article flagged as retracted in OpenAlex on 2026-11-27; left out of counts
-    and indicators.
+    and indicators. Sample origin read from the article's Methods by the curator (2026-12-10).
   last_modified: '2026-11-27'
 tags:
 - auto-indexed

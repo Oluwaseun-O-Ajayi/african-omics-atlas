@@ -21,8 +21,13 @@
  ],
  "organism_group": "plant",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Ofatedo Village, Ibadan"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -83,7 +88,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
   "last_modified": "2026-11-28"
  },
  "tags": [
@@ -112,11 +117,10 @@
   }
  ],
  "completeness": {
-  "percent": 3,
-  "filled": 1,
+  "percent": 6,
+  "filled": 2,
   "total": 34,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
@@ -200,6 +204,6 @@
   "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
-  "ZAF"
+  "NGA"
  ]
 }

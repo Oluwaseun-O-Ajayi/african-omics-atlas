@@ -21,8 +21,13 @@
  ],
  "organism_group": "food",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Redeemer's University, Ede, Osun State"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -81,7 +86,7 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
   "last_modified": "2026-11-26"
  },
  "tags": [
@@ -110,11 +115,10 @@
   }
  ],
  "completeness": {
-  "percent": 3,
-  "filled": 1,
+  "percent": 6,
+  "filled": 2,
   "total": 32,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
@@ -196,7 +200,6 @@
   "benefit_sharing": "not_reviewed"
  },
  "atlas_countries": [
-  "NGA",
-  "ZAF"
+  "NGA"
  ]
 }

@@ -101,15 +101,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Nnamdi Azikiwe University"
+   "name": "Nnamdi Azikiwe University",
+   "ror": "https://ror.org/02r6pfc06",
+   "ror_name": "Nnamdi Azikiwe University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Nnamdi Azikiwe University"
+   "name": "Nnamdi Azikiwe University",
+   "ror": "https://ror.org/02r6pfc06",
+   "ror_name": "Nnamdi Azikiwe University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Queen's University Belfast"
+   "name": "Queen's University Belfast",
+   "ror": "https://ror.org/00hswnk62",
+   "ror_name": "Queen's University Belfast",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",

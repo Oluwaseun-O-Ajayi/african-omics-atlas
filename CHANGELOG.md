@@ -4,6 +4,13 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Sample origin filled for 113 records from the Methods of each article (10 December 2026): 107 with the country where samples were collected, grown or recruited, and 6 laboratory strains or cell cultures marked as having no sampling country. Ten records that name only a shop or an imported product are left for a decision from the article.
+- A short line above the home-page heading, and a "Contribute" line in every footer linking to the deposit form, facility registration and curator roles. The home page no longer overflows on narrow phones in French.
+
+- Verification rule (7 December 2026, before public launch): a record is verified when one curator has checked every field against the full text. A second curator's confirmation is recorded as a second check (new optional field provenance.second_check) and shown on the record page. This replaces the requirement of two curators for every verification until the curator team is formed.
+
+- Removed time estimates for depositing a study or registering a facility; the deposit form keeps a draft so it can be finished later. Email and web-address fields in forms now match the others. Reach figures on the Method page appear once they are above zero.
+
 - Home page redesigned: a search box and the country map beside the heading; four headline figures instead of six; a "Recently added" list; the catalog directly after them, before the charts. The duplicate omics-type chart and the second row of figures are removed.
 - Outside-Africa values use an earth ochre instead of orange, so international work does not read as a warning (the palette was checked for colour-vision deficiency).
 - Catalog entries show the four facts on one short line.

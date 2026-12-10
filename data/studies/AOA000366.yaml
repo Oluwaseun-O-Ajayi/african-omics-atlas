@@ -16,8 +16,11 @@ platforms:
 - GC-MS
 organism_group: microbe
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - TGO
+  evidence: stated
+  sites:
+  - CERSA poultry unit, University of Lome
 authorship:
   first_author:
     name: Affo Dermane
@@ -55,7 +58,7 @@ provenance:
   curators:
   - atlas-auto
   note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
 tags:
 - auto-indexed
 assays:

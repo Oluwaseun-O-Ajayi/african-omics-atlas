@@ -100,11 +100,19 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Michael Okpara University of Agriculture"
+   "name": "Michael Okpara University of Agriculture",
+   "ror": "https://ror.org/050850526",
+   "ror_name": "Michael Okpara University of Agriculture",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Nnamdi Azikiwe University"
+   "name": "Nnamdi Azikiwe University",
+   "ror": "https://ror.org/02r6pfc06",
+   "ror_name": "Nnamdi Azikiwe University",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

@@ -204,7 +204,7 @@ legend { font-family: var(--serif); font-size: 20px; font-weight: 600; padding: 
 .field { margin: 14px 0; }
 .field > label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 4px; }
 .help { font-size: 13px; color: var(--ink-2); margin: 0 0 6px; max-width: 72ch; }
-.field input[type=text], .field input[type=number], .field input[type=date], .field select, .field textarea {
+.field input[type=text], .field input[type=email], .field input[type=url], .field input[type=number], .field input[type=date], .field select, .field textarea {
   font: inherit; font-size: 15px; color: var(--ink); background: var(--surface);
   border: 1px solid var(--axis); border-radius: var(--radius); padding: 7px 9px; width: 100%; max-width: 560px; box-sizing: border-box;
 }
@@ -361,3 +361,13 @@ nav li.nav-cta a:hover { color: #fff; filter: brightness(1.1); }
   .site-header nav li { flex: none; }
   .hero-search { flex-direction: row; }
 }
+
+/* tagline above the heading and the footer invitation */
+.hero-kicker { margin: 0 0 10px; font-size: 13px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--accent, var(--ink-2)); }
+.footer-invite { margin: 0 0 12px; color: var(--ink); font-size: 15px; }
+.footer-invite a { font-weight: 600; }
+.footer-invite span { color: var(--ink-2); margin: 0 6px; }
+/* keep the hero and form controls inside narrow screens */
+.hero-grid > * { min-width: 0; }
+.hero-search input { min-width: 0; }
+main input, main select { max-width: 100%; }

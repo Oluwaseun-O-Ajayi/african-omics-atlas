@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, South Africa</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-metabolomics.xml</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -259,13 +259,6 @@
     <summary>Metabolomics; Frontiers in Plant Science 2026; AOA000458</summary>
   </entry>
   <entry>
-    <title>Linking Metabolomic Diversity to Pharmacological Potency in Anonidium mannii Leaf Extracts</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000457.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Chemistry &amp; Biodiversity 2026; AOA000457</summary>
-  </entry>
-  <entry>
     <title>Metabolomic Profiling of Medicinal Plant-Based Soft Porridge and Evaluation of Cytotoxicity</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000456.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000456.html"/>
@@ -292,13 +285,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000452.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2026; AOA000452</summary>
-  </entry>
-  <entry>
-    <title>Comprehensive Profiling of Antioxidant, Antidiabetic, and Cytotoxic Compounds from Morinda lucida Benth Using 1H-NMR- and UHPLC-Q Exactive Orbitrap MS-Based Metabolomics Combined with Molecular Networking and Molecular Docking</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000445.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000445.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolites 2026; AOA000445</summary>
   </entry>
   <entry>
     <title>Uncovering metabolic shifts: an ¹H-NMR study on the dual influence of HIV/TB coinfection and ART</title>
@@ -441,13 +427,6 @@
     <summary>Metabolomics; Metabolomics 2024; AOA000368</summary>
   </entry>
   <entry>
-    <title>Metabolomics and in-vitro bioactivities studies of fermented Musa paradisiaca pulp: A potential alpha-amylase inhibitor</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000367.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000367.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Heliyon 2024; AOA000367</summary>
-  </entry>
-  <entry>
     <title>Molecular Networking-Based Metabolome, In Vitro Antidiabetic and Anti-Inflammatory Effects of Breonadia salicina (Vahl) Hepper &amp; J.R.I. Wood</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000364.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000364.html"/>
@@ -488,13 +467,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000342.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Scientific Reports 2023; AOA000342</summary>
-  </entry>
-  <entry>
-    <title>Cannabis sativa L. modulates altered metabolic pathways involved in key metabolisms in human breast cancer (MCF-7) cells: A metabolomics study</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000341.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000341.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Heliyon 2023; AOA000341</summary>
   </entry>
   <entry>
     <title>Metabolomic Reconfiguration in Primed Barley (Hordeum vulgare) Plants in Response to Pyrenophora teres f. teres Infection</title>
@@ -623,6 +595,13 @@
     <summary>Metabolomics; Molecules 2022; AOA000298</summary>
   </entry>
   <entry>
+    <title>Metabolomics-based profiling of 4 avocado varieties using HPLC–MS/MS and GC/MS and evaluation of their antidiabetic activity</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000291.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000291.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific Reports 2022; AOA000291</summary>
+  </entry>
+  <entry>
     <title>A Global Metabolic Map Defines the Effects of a Si-Based Biostimulant on Tomato Plants under Normal and Saline Conditions</title>
     <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000287.html</id>
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000287.html"/>
@@ -705,5 +684,26 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000262.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2020; AOA000262</summary>
+  </entry>
+  <entry>
+    <title>Metabolic Profiling of PGPR-Treated Tomato Plants Reveal Priming-Related Adaptations of Secondary Metabolites and Aromatic Amino Acids</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000261.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000261.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2020; AOA000261</summary>
+  </entry>
+  <entry>
+    <title>1H-NMR Metabolomics and LC-MS Analysis to Determine Seasonal Variation in a Cosmeceutical Plant Leucosidea sericea</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000259.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000259.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in Pharmacology 2020; AOA000259</summary>
+  </entry>
+  <entry>
+    <title>Adaptive defence-related changes in the metabolome of Sorghum bicolor cells in response to lipopolysaccharides of the pathogen Burkholderia andropogonis</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000257.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000257.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific Reports 2020; AOA000257</summary>
   </entry>
 </feed>

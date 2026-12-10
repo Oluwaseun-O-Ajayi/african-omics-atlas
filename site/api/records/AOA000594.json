@@ -61,7 +61,7 @@
    "atlas-auto"
   ],
   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "last_modified": "2026-12-04"
  },
  "tags": [
   "auto-indexed"
@@ -76,11 +76,19 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "National Centre for Research (Sudan)"
+   "name": "National Centre for Research (Sudan)",
+   "ror": "https://ror.org/00kn43d12",
+   "ror_name": "National Centre for Research (Sudan)",
+   "ror_country": "SD",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "University of Science and Technology Omdurman"
+   "name": "University of Science and Technology Omdurman",
+   "ror": "https://ror.org/004qjck53",
+   "ror_name": "University of Science and Technology Omdurman",
+   "ror_country": "SD",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": null,

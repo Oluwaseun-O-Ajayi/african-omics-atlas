@@ -20,8 +20,13 @@
  ],
  "organism_group": "plant",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Minia University campus"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -72,8 +77,14 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "SAU"
+  ],
+  "funders": [
+   "Umm Al-Qura University"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -81,8 +92,8 @@
   "curators": [
    "atlas-auto"
   ],
-  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
@@ -110,17 +121,15 @@
   }
  ],
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -148,15 +157,27 @@
  "organisations": [
   {
    "role": "first_author",
-   "name": "Minia University"
+   "name": "Minia University",
+   "ror": "https://ror.org/02hcv4z63",
+   "ror_name": "Minia University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "senior_author",
-   "name": "Minia University"
+   "name": "Minia University",
+   "ror": "https://ror.org/02hcv4z63",
+   "ror_name": "Minia University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
-   "name": "Minia University"
+   "name": "Minia University",
+   "ror": "https://ror.org/02hcv4z63",
+   "ror_name": "Minia University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -165,13 +186,21 @@
    "ror_name": "University of Iowa",
    "ror_country": "US",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Umm Al-Qura University",
+   "ror": "https://ror.org/01xjqrm90",
+   "ror_name": "Umm al-Qura University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },

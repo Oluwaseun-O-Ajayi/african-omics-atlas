@@ -29,7 +29,7 @@ PERMIT_TEXT = {"nagoya_ircc": "Internationally recognised certificate of complia
                "material_transfer_agreement": "Material transfer agreement", "other": "Other permit"}
 STATUS_TEXT_EMBARGO = "Registered by its authors and under embargo. Details become public on the embargo date."
 STATUS_TEXT = {
-    "verified": "Verified against the full text by Atlas curators.",
+    "verified": "Verified against the full text by an Atlas curator.",
     "indexed": "Indexed from bibliographic metadata; full-text verification pending.",
     "registered": "Registered by its authors before publication. Details are as declared and will be checked at publication.",
     "withdrawn": "This record has been withdrawn. The identifier is permanent and is never reused.",
@@ -189,7 +189,9 @@ def extra_html(r: dict) -> str:
 SUB_NAV = ('<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li>'
            '<li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li>'
            '<li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav>')
-SUB_FOOTER = ('<footer class="site-footer"><div class="wrap">{name}. Founded by Oluwaseun O. Ajayi.{extra} '
+SUB_FOOTER = ('<footer class="site-footer"><div class="wrap">'
+              '<p class="footer-invite"><strong>Contribute:</strong> <a href="../deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="../facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="../get-involved.html#interest">Join as a curator</a></p> '
+              '{name}. Founded by Oluwaseun O. Ajayi.{extra} '
               '<span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\\n\\nPage or record (if any):\\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer>')
 
 
@@ -411,6 +413,7 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
         prov = r.get("provenance", {})
         row("Record history", f"Created {e(prov.get('created'))}" + (f", last reviewed {e(prov.get('last_reviewed'))}" if prov.get("last_reviewed") else "")
             + (f", last changed {e(prov.get('last_modified'))}" if prov.get("last_modified") else "")
+            + (f"; second check by {e(prov['second_check']['curator'])} on {e(prov['second_check']['date'])}" if prov.get("second_check") else "")
             + (f'. <a href="../api/records/{e(r["id"])}.json">Machine-readable record (JSON)</a>'))
         body = (f'<div class="ownership">{own}</div><dl class="dl">{"".join(rows)}</dl>' + extra_html(r) + assays_html(r) +
                 f'<h2 style="font-size:18px;margin-top:22px">Cite this record</h2>'

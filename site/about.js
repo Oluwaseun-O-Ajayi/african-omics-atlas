@@ -27,10 +27,10 @@
       const R = (state.summary || {}).reach || {};
       const t = state.summary.totals;
       const items = [
-        [t.studies, "studies indexed"], [t.author_deposits, "studies deposited by authors"], [t.distinct_depositors, "distinct depositors"],
+        [t.studies, "studies in the Atlas"], [t.author_deposits, "studies deposited by authors"], [t.distinct_depositors, "distinct depositors"],
         [R.literature_mentions, "articles that mention the Atlas"], [R.repo_visitors_14d, "repository visitors, last 14 days"],
         [R.zenodo_downloads, "downloads of archived releases"], [R.release_downloads, "release file downloads"],
-      ].map(([v, l]) => [v && typeof v === "object" ? v.value : v, l]).filter(([v]) => v !== undefined && v !== null);
+      ].map(([v, l]) => [v && typeof v === "object" ? v.value : v, l]).filter(([v], i) => v !== undefined && v !== null && (i === 0 || Number(v) > 0));  // a count appears once it is above zero
       $("#reach").innerHTML = items.map(([v, l]) => `<div class="stat"><div class="value">${esc(Number(v).toLocaleString())}</div><div class="label">${esc(l)}</div></div>`).join("");
     }
     renderReach();

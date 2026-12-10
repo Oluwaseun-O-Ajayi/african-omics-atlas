@@ -17,8 +17,11 @@ platforms:
 - GC-MS
 organism_group: microbe
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Giza Governorate soils
 authorship:
   first_author:
     name: Fatmaalzahraa A. Senousy
@@ -62,7 +65,8 @@ provenance:
   note: 'Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
     are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule
     in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary
-    Tables S3 to S5 and the count is still to be confirmed.'
+    Tables S3 to S5 and the count is still to be confirmed. Sample origin read from the article''s Methods
+    by the curator (2026-12-10).'
   last_modified: '2026-12-06'
 tags:
 - auto-indexed

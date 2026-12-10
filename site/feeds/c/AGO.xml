@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added studies, Angola</title>
+  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/AGO.xml</id>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/AGO.xml"/>
+  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <entry>
+    <title>Comprehensive Profiling of Antioxidant, Antidiabetic, and Cytotoxic Compounds from Morinda lucida Benth Using 1H-NMR- and UHPLC-Q Exactive Orbitrap MS-Based Metabolomics Combined with Molecular Networking and Molecular Docking</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000445.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000445.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2026; AOA000445</summary>
+  </entry>
+</feed>

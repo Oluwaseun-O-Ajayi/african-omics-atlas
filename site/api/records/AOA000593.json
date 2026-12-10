@@ -63,8 +63,14 @@
   "evidence": "not_reviewed"
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "CHL"
+  ],
+  "funders": [
+   "Comisión Nacional de Investigación Científica y Tecnológica"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's funding statement has not yet been checked by a curator."
  },
  "provenance": {
   "source": "europepmc_harvest",
@@ -73,14 +79,14 @@
    "atlas-auto"
   ],
   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-03"
+  "last_modified": "2026-12-07"
  },
  "tags": [
   "auto-indexed"
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
+  "percent": 25,
+  "filled": 2,
   "total": 8,
   "missing": [
    "Study design",
@@ -88,7 +94,6 @@
    "Number of individuals",
    "Where the instruments were",
    "Data availability",
-   "Funders",
    "At least one assay described"
   ]
  },
@@ -104,7 +109,11 @@
   },
   {
    "role": "senior_author",
-   "name": "Shahid Beheshti University of Medical Sciences"
+   "name": "Shahid Beheshti University of Medical Sciences",
+   "ror": "https://ror.org/034m2b326",
+   "ror_name": "Shahid Beheshti University of Medical Sciences",
+   "ror_country": "IR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -113,13 +122,17 @@
    "ror_name": "University of South Africa",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Comisión Nacional de Investigación Científica y Tecnológica"
   }
  ],
  "indicators": {
   "leadership": "co_led",
   "measurement": "not_reviewed",
   "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
+  "funding": "external",
   "ethics": "not_reviewed",
   "benefit_sharing": "not_reviewed"
  },
