@@ -1,6 +1,6 @@
 id: AOA000511
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Disturbances in the gut microbiota potentially associated with metabolic syndrome among patients
   living with HIV-1 and on antiretroviral therapy at Bafoussam Regional Hospital, Cameroon
 year: 2025
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - CMR
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Bafoussam Regional Hospital
 authorship:
   first_author:
     name: Joël Martial Diesse
@@ -42,34 +43,47 @@ authorship:
     institution: Indian Council of Medical Research
   author_count: 8
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  countries:
+  - IND
+  evidence: stated
+  facilities:
+  - Genotypic Technology Pvt (Illumina HiSeq X Ten); analysis at ICMR-National AIDS Research Institute
 data:
-  status: public_repository
-  deposits:
-  - repository: SRA
-    accession: PRJNA1081185
-  evidence: inferred
-  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - IND
+  evidence: stated
   funders:
-  - Indian Council of Medical Research
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - 'Department of Science and Technology, Government of India: Research Training Fellowship for Developing
+    Country Scientists (DCS/2018/000079)'
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC11909933) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_stated
+  evidence: stated
+  approvals:
+  - body: National Ethics Committee for Human Health Research, Cameroon
+    country: CMR
+    reference: 2017/11/955/CE/CNERSH/SP
+  - body: Institutional Ethics Committee, ICMR-National AIDS Research Institute
+    country: IND
+    reference: NARI/EC/Approval/2019/343
+assays:
+- omics_type: metagenomics
+  platform: sequencing
+  label: 16S rRNA gene sequencing of stool (Illumina HiSeq X Ten)
+  evidence: stated

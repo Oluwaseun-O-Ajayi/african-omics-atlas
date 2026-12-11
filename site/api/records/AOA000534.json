@@ -1,7 +1,7 @@
 {
  "id": "AOA000534",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Integration of metabolomics and chemometrics with in-silico and in-vitro approaches to unravel SARS-Cov-2 inhibitors from South African plants",
  "year": 2025,
  "journal": "PLoS ONE",
@@ -23,8 +23,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Hartbeespoort, North-West Province"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -54,106 +56,96 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo Ultimate 3000 with Q Exactive."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "All relevant data are within the article and supporting files."
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "South African Medical Research Council"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "South African Medical Research Council (MKOLO24/25)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC11940557) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "UPLC-Q Exactive MS of Artemisia afra and A. annua, 225 peaks",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "ionization": [
-    {
-     "value": "esi",
-     "label": "Electrospray (ESI)",
-     "cv": "MS:1000073"
-    }
-   ],
-   "qc": [
-    {
-     "value": "pooled_qc",
-     "label": "Pooled QC samples"
-    }
-   ],
-   "polarity": [
-    {
-     "value": "positive",
-     "label": "Positive",
-     "cv": "MS:1000130"
-    }
-   ],
-   "software": [
-    "MetaboAnalyst"
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "permits_held",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Sefako Makgatho Health Sciences University Research and Ethics Committee",
+    "country": "ZAF",
+    "reference": "SMUREC/S/62/2024:PG"
+   }
+  ],
+  "permits": [
+   {
+    "kind": "research_or_collection_permit",
+    "country": "ZAF",
+    "reference": "CF6-0234"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 33,
-  "filled": 7,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
    "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
-   "Assay 1: Sample preparation in one or two lines"
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "ionization": [
-   "esi"
-  ],
-  "polarity": [
-   "positive"
-  ],
-  "software": [
-   "MetaboAnalyst"
   ]
  },
  "organisations": [
@@ -183,20 +175,16 @@
   },
   {
    "role": "funder",
-   "name": "South African Medical Research Council",
-   "ror": "https://ror.org/05q60vz69",
-   "ror_name": "South African Medical Research Council",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "South African Medical Research Council (MKOLO24/25)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "permits_held"
  },
  "atlas_countries": [
   "ZAF"

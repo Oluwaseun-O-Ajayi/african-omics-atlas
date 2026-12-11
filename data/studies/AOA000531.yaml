@@ -1,6 +1,6 @@
 id: AOA000531
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Targeted metabolomic profiling and antibacterial assessment of extracts from leaves, stems, and
   fruits of Egyptian Parkinsonia aculeata L.
 year: 2025
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Orman Botanical Garden, Dokki, Giza
 authorship:
   first_author:
     name: Asmaa Sayed Abd Elkarim
@@ -41,38 +42,36 @@ authorship:
     institution: National Research Centre
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located. SCIEX Triple Quad 5500+.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Data are in the article; raw files were uploaded to MassIVE but no accession is given.
 funding:
-  countries:
-  - EGY
-  funders:
-  - National Research Centre
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: No funding statement in the article.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC12107345) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  software:
-  - GNPS
+  label: Targeted LC-ESI-MS/MS of leaf, stem and fruit butanol extracts with GNPS networking
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_applicable
+  evidence: stated
+  note: Ornamental tree in a botanical garden; the article states no permit was required.

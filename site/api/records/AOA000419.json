@@ -1,7 +1,7 @@
 {
  "id": "AOA000419",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolic Reprogramming in HIV+ CD4+ T-Cells: Implications for Immune Dysfunction and Therapeutic Targets in M. tuberculosis Co-Infection",
  "year": 2025,
  "journal": "Metabolites",
@@ -18,10 +18,15 @@
  "platforms": [
   "NMR"
  ],
- "organism_group": "microbe",
+ "organism_group": "human",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Gauteng (participants approved through the Gauteng Department of Health)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -58,69 +63,78 @@
   ],
   "author_count": 2,
   "authors_with_african_affiliation": 2,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "Samples were outsourced for NMR; the article does not say where. Bruker Avance III HD 500 MHz."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Included in the article and supplementary material."
  },
  "funding": {
-  "countries": [
-   "ZAF"
-  ],
-  "funders": [
-   "University of Johannesburg"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "countries": [],
+  "evidence": "stated",
+  "note": "No external funding (stated)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC12112849) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H-NMR of CD4+ T-cell responses and plasma (Bruker 500 MHz)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "software": [
-    "MetaboAnalyst"
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Ethics Committee, University of Johannesburg",
+    "country": "ZAF",
+    "reference": "2018-08-06/Bornman; 2023-10-05/Sitole"
+   },
+   {
+    "body": "Gauteng Department of Health",
+    "country": "ZAF",
+    "reference": "2017-01-05"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 16,
-  "filled": 3,
+  "percent": 26,
+  "filled": 5,
   "total": 19,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
    "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
    "Assay 1: Spectrometer frequency (1H, MHz)",
    "Assay 1: Nuclei observed",
    "Assay 1: NMR experiments",
@@ -131,9 +145,6 @@
  "facets": {
   "platform": [
    "NMR"
-  ],
-  "software": [
-   "MetaboAnalyst"
   ]
  },
  "organisations": [
@@ -168,23 +179,15 @@
    "ror_name": "University of Johannesburg",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "University of Johannesburg",
-   "ror": "https://ror.org/04z6c2n17",
-   "ror_name": "University of Johannesburg",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "none",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"

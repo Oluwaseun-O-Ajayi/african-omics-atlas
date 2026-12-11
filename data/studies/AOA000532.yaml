@@ -1,6 +1,6 @@
 id: AOA000532
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Proteome Profiling of Rabies-Infected and Uninfected Dog Brain Tissues, Cerebrospinal Fluids and
   Serum Samples
 year: 2025
@@ -20,8 +20,9 @@ organism_group: animal
 sample_origin:
   countries:
   - NGA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Dog traders and dog meat vendors, Nigeria
 authorship:
   first_author:
     name: Ukamaka U. Eze
@@ -43,68 +44,49 @@ authorship:
     institution: University of Nigeria
   author_count: 10
   authors_with_african_affiliation: 10
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Bruker timsTOF HT with Evosep One; acknowledgements
+    thank ARC-Onderstepoort and CSIR (South Africa) for laboratory support.
 data:
   status: public_repository
+  evidence: stated
   deposits:
   - repository: PRIDE
     accession: PXD070262
-  evidence: inferred
-  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
 funding:
   countries:
-  - POL
-  - ZAF
+  - GBR
+  evidence: stated
   funders:
-  - Council for Scientific and Industrial Research, South Africa
-  - University of Pretoria
-  - Państwowy Instytut Weterynaryjny - Państwowy Instytut Badawczy
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Africa Research Excellence Fund, Research Development Fellowship (AREF-312-EZE-F-C0953)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC12736986) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: proteomics
-  platform: LC-MS
-  evidence: inferred
-  acquisition:
-  - dia
-  quantification:
-  - label_free
-  digestion_enzyme:
-  - trypsin
-  instrument_vendor: Bruker Daltonics
-  instrument_model: timsTOF HT
-  polarity: positive
-  fdr_percent: 1
-  software:
-  - Spectronaut
-- omics_type: proteomics
   platform: IM-MS
-  evidence: inferred
-  acquisition:
-  - dia
-  quantification:
-  - label_free
-  digestion_enzyme:
-  - trypsin
-  instrument_vendor: Bruker Daltonics
-  instrument_model: timsTOF HT
-  polarity: positive
-  fdr_percent: 1
-  software:
-  - Spectronaut
+  label: Brain, CSF and serum proteomics, timsTOF HT
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_stated
+  evidence: stated
+  approvals:
+  - body: Institutional Animal Care and Use Committee, Faculty of Veterinary Medicine, University of Nigeria,
+      Nsukka
+    country: NGA
+    reference: FVM-UNN-IACUC-2023-03100
+  - body: South African National Animal Ethics Committee (Section 20, Animal Diseases Act)
+    country: ZAF
+    reference: 12/11/1/1/8 (6640KL)
+  note: Consent from dog traders and dog meat vendors.
