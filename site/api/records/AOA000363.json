@@ -1,7 +1,7 @@
 {
  "id": "AOA000363",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Integrated plasma proteomics identifies tuberculosis-specific diagnostic biomarkers",
  "year": 2024,
  "journal": "JCI Insight",
@@ -16,16 +16,20 @@
   "proteomics"
  ],
  "platforms": [
+  "LC-MS",
   "affinity_proteomics"
  ],
  "organism_group": "human",
  "sample_origin": {
   "countries": [
-   "ZAF",
-   "PER"
+   "PER",
+   "ZAF"
   ],
   "evidence": "stated",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "sites": [
+   "Ubuntu TB/HIV clinic, Cape Town",
+   "Clinics in Lima, Peru"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -56,90 +60,139 @@
   ],
   "author_count": 17,
   "authors_with_african_affiliation": 1,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Oxford Genomics Centre"
+  "countries": [
+   "GBR"
   ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "stated",
+  "facilities": [
+   "University of Southampton"
+  ],
+  "note": "Samples were approved for transport to the UK for analysis."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD051070"
+   }
+  ]
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "Wellcome Trust",
-   "Francis Crick Institute",
-   "UK Research and Innovation",
-   "Cancer Research UK",
-   "National Institute for Health and Care Research",
-   "University of Southampton",
-   "Imperial College London",
-   "European Commission",
-   "British Infection Association",
-   "Foreign, Commonwealth and Development Office",
-   "National Institutes of Health",
-   "Medical Research Council",
-   "Innovate UK",
-   "Fogarty International Center",
-   "European and Developing Countries Clinical Trials Partnership"
+  "countries": [
+   "GBR"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "UK Medical Research Council and FCDO",
+   "NIHR",
+   "Wellcome Trust",
+   "Academy of Medical Sciences",
+   "British Infection Association",
+   "Innovate UK",
+   "Francis Crick Institute",
+   "Cancer Research UK"
+  ],
+  "note": "Main UK funders listed; the full statement also names programmes in Peru and the EDCTP2 programme."
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC11141874) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
-   "platform": "affinity_proteomics",
+   "platform": "LC-MS",
+   "label": "iTRAQ plasma proteomics (Orbitrap Elite)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "proteomics",
+   "platform": "affinity_proteomics",
+   "label": "Olink Explore proximity extension assay",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "University of Cape Town Human Research Ethics Committee",
+    "country": "ZAF",
+    "reference": "516/2011"
+   },
+   {
+    "body": "Universidad Peruana Cayetano Heredia Institutional Review Board",
+    "country": "PER",
+    "reference": "SIDISI 65314"
+   },
+   {
+    "body": "University of Southampton Ethics and Research Governance",
+    "country": "GBR",
+    "reference": "17758"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 17,
-  "filled": 3,
-  "total": 18,
+  "percent": 16,
+  "filled": 5,
+  "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
-   "Assay 1: Number of targets measured",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
    "Assay 1: Digestion enzyme",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Number of targets measured",
+   "Assay 2: Quantification",
+   "Assay 2: False discovery rate threshold (%)",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Digestion enzyme",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
+   "LC-MS",
    "affinity_proteomics"
   ]
  },
@@ -170,7 +223,19 @@
   },
   {
    "role": "facility",
-   "name": "Oxford Genomics Centre"
+   "name": "University of Southampton",
+   "ror": "https://ror.org/01ryk1543",
+   "ror_name": "University of Southampton",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "UK Medical Research Council and FCDO"
+  },
+  {
+   "role": "funder",
+   "name": "NIHR"
   },
   {
    "role": "funder",
@@ -182,54 +247,10 @@
   },
   {
    "role": "funder",
-   "name": "Francis Crick Institute"
-  },
-  {
-   "role": "funder",
-   "name": "UK Research and Innovation",
-   "ror": "https://ror.org/001aqnf71",
-   "ror_name": "UK Research and Innovation",
+   "name": "Academy of Medical Sciences",
+   "ror": "https://ror.org/00c489v88",
+   "ror_name": "Academy of Medical Sciences",
    "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Cancer Research UK",
-   "ror": "https://ror.org/054225q67",
-   "ror_name": "Cancer Research UK",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute for Health and Care Research",
-   "ror": "https://ror.org/0187kwz08",
-   "ror_name": "National Institute for Health and Care Research",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "University of Southampton",
-   "ror": "https://ror.org/01ryk1543",
-   "ror_name": "University of Southampton",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Imperial College London",
-   "ror": "https://ror.org/041kmwe10",
-   "ror_name": "Imperial College London",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
    "ror_source": "ror_affiliation"
   },
   {
@@ -242,22 +263,6 @@
   },
   {
    "role": "funder",
-   "name": "Foreign, Commonwealth and Development Office",
-   "ror": "https://ror.org/037wke960",
-   "ror_name": "Foreign, Commonwealth & Development Office",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "Medical Research Council"
-  },
-  {
-   "role": "funder",
    "name": "Innovate UK",
    "ror": "https://ror.org/05ar5fy68",
    "ror_name": "Innovate UK",
@@ -266,28 +271,24 @@
   },
   {
    "role": "funder",
-   "name": "Fogarty International Center",
-   "ror": "https://ror.org/02xey9a22",
-   "ror_name": "Fogarty International Center",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Francis Crick Institute"
   },
   {
    "role": "funder",
-   "name": "European and Developing Countries Clinical Trials Partnership",
-   "ror": "https://ror.org/031jv9v19",
-   "ror_name": "European & Developing Countries Clinical Trials Partnership",
-   "ror_country": "NL",
+   "name": "Cancer Research UK",
+   "ror": "https://ror.org/054225q67",
+   "ror_name": "Cancer Research UK",
+   "ror_country": "GB",
    "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "abroad",
+  "data_custody": "abroad",
+  "funding": "external",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"

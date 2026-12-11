@@ -1,7 +1,7 @@
 {
  "id": "AOA000054",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteomic insights into the pathophysiology of hypertension-associated albuminuria: Pilot study in a South African cohort",
  "year": 2024,
  "journal": "Clinical Proteomics",
@@ -23,8 +23,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "African Research on Kidney Disease (ARK) study"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -63,64 +65,73 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 6,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. SCIEX TripleTOF 6600, SWATH."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD046441"
+   }
+  ]
  },
  "funding": {
   "countries": [
    "GBR",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "Newton Fund",
-   "Cancer Association of South Africa",
-   "Medical Research Council"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "South African Medical Research Council",
+   "UK Medical Research Council (Newton Fund)",
+   "GSK Africa Non-Communicable Disease Open Lab (project 074)",
+   "National Health Laboratory Service (South Africa)",
+   "Faculty of Health Sciences Research Incentive Grant, University of the Witwatersrand"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC10893729) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Urinary proteomics, SWATH-MS (SCIEX TripleTOF 6600)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "acquisition": [
-    {
-     "value": "dia",
-     "label": "Data-independent acquisition (DIA, SWATH, MSE)",
-     "cv": "MS:1003215"
-    }
-   ],
-   "software": [
-    "Spectronaut",
-    "Perseus"
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Human Research Ethics Committee (Medical), University of the Witwatersrand",
+    "country": "ZAF",
+    "reference": "M200331"
+   }
+  ]
+ },
  "completeness": {
   "percent": 23,
   "filled": 5,
@@ -129,17 +140,17 @@
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
    "Assay 1: Digestion enzyme",
    "Assay 1: Quality control"
@@ -148,13 +159,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "acquisition": [
-   "dia"
-  ],
-  "software": [
-   "Perseus",
-   "Spectronaut"
   ]
  },
  "organisations": [
@@ -184,28 +188,36 @@
   },
   {
    "role": "funder",
-   "name": "Newton Fund"
-  },
-  {
-   "role": "funder",
-   "name": "Cancer Association of South Africa",
-   "ror": "https://ror.org/00ppjep56",
-   "ror_name": "Cancer Association of South Africa",
+   "name": "South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Medical Research Council"
+   "name": "UK Medical Research Council (Newton Fund)"
+  },
+  {
+   "role": "funder",
+   "name": "GSK Africa Non-Communicable Disease Open Lab (project 074)"
+  },
+  {
+   "role": "funder",
+   "name": "National Health Laboratory Service (South Africa)"
+  },
+  {
+   "role": "funder",
+   "name": "Faculty of Health Sciences Research Incentive Grant, University of the Witwatersrand"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"

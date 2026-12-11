@@ -1,6 +1,6 @@
 id: AOA000319
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Effect of Maturity Stage on Cereal and Leguminous Seeds’ Metabolome as Analyzed Using Gas Chromatography
   Mass-Spectrometry (GC-MS) and Chemometric Tools
 year: 2023
@@ -20,6 +20,8 @@ sample_origin:
   countries:
   - EGY
   evidence: stated
+  sites:
+  - El Qanater El Khayreya agricultural experiment station
 authorship:
   first_author:
     name: Doaa B. Saied
@@ -41,35 +43,36 @@ authorship:
     institution: Cairo University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Shimadzu GC with Thermo SSQ7000 MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement says not applicable.
 funding:
-  countries:
-  - DEU
-  - EGY
-  funders:
-  - Alexander von Humboldt-Stiftung
-  - Cairo University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: stated
+  note: No external funding (stated). The Alexander von Humboldt Foundation is thanked for funding an
+    instrument.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy
-    check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC9960208) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of silylated primary metabolites in mature and immature seeds
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

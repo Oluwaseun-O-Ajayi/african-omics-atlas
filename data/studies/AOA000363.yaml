@@ -1,6 +1,6 @@
 id: AOA000363
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Integrated plasma proteomics identifies tuberculosis-specific diagnostic biomarkers
 year: 2024
 journal: JCI Insight
@@ -13,14 +13,17 @@ publication_type: research_article
 omics_types:
 - proteomics
 platforms:
+- LC-MS
 - affinity_proteomics
 organism_group: human
 sample_origin:
   countries:
-  - ZAF
   - PER
+  - ZAF
   evidence: stated
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  sites:
+  - Ubuntu TB/HIV clinic, Cape Town
+  - Clinics in Lima, Peru
 authorship:
   first_author:
     name: Hannah F. Schiff
@@ -42,51 +45,64 @@ authorship:
     institution: NIHR Southampton Biomedical Research Centre
   author_count: 17
   authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - GBR
+  evidence: stated
   facilities:
-  - Oxford Genomics Centre
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
-data:
-  status: not_reviewed
-  evidence: not_reviewed
-funding:
-  countries: []
-  funders:
-  - Wellcome Trust
-  - Francis Crick Institute
-  - UK Research and Innovation
-  - Cancer Research UK
-  - National Institute for Health and Care Research
   - University of Southampton
-  - Imperial College London
-  - European Commission
+  note: Samples were approved for transport to the UK for analysis.
+data:
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD051070
+funding:
+  countries:
+  - GBR
+  evidence: stated
+  funders:
+  - UK Medical Research Council and FCDO
+  - NIHR
+  - Wellcome Trust
+  - Academy of Medical Sciences
   - British Infection Association
-  - Foreign, Commonwealth and Development Office
-  - National Institutes of Health
-  - Medical Research Council
   - Innovate UK
-  - Fogarty International Center
-  - European and Developing Countries Clinical Trials Partnership
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - Francis Crick Institute
+  - Cancer Research UK
+  note: Main UK funders listed; the full statement also names programmes in Peru and the EDCTP2 programme.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample countries completed Corrected by the curator from the article during
-    the accuracy check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC11141874) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: proteomics
+  platform: LC-MS
+  label: iTRAQ plasma proteomics (Orbitrap Elite)
+  evidence: stated
+- omics_type: proteomics
   platform: affinity_proteomics
-  evidence: inferred
+  label: Olink Explore proximity extension assay
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: University of Cape Town Human Research Ethics Committee
+    country: ZAF
+    reference: 516/2011
+  - body: Universidad Peruana Cayetano Heredia Institutional Review Board
+    country: PER
+    reference: SIDISI 65314
+  - body: University of Southampton Ethics and Research Governance
+    country: GBR
+    reference: '17758'

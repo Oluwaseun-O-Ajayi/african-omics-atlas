@@ -1,6 +1,6 @@
 id: AOA000049
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Altered amino and fatty acids metabolism in Sudanese prostate cancer patients: insights from metabolic
   analysis'
 year: 2024
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - SDN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Four hospitals in Sudan
 authorship:
   first_author:
     name: Dalia Alsaied Moustafa Ahmed
@@ -43,36 +44,43 @@ authorship:
     institution: International Centre for Genetic Engineering and Biotechnology
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Bruker Avance III HD 500 MHz.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available on request; the article says spectra were deposited in MetaboLights but gives no accession.
 funding:
   countries:
   - ITA
+  - TUR
+  evidence: stated
   funders:
-  - International Centre for Genetic Engineering and Biotechnology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - International Centre for Genetic Engineering and Biotechnology (ICGEB)
+  - UN Technology Bank for Least Developed Countries, TWAS and ICGEB fellowships
+  note: ICGEB and TWAS are recorded under Italy (Trieste); the UN Technology Bank under Turkey (Gebze).
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions. Affiliation order of the first author Corrected by the curator from the article
-    during the accuracy check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC11653783) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
-  instrument_vendor: Bruker
-  instrument_model: Avance III HD
-  nmr_field_mhz: 500
+  label: Plasma 1H-NMR (Bruker 500 MHz)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: National Health Research Ethics Committee, Federal Ministry of Health, Sudan
+    country: SDN

@@ -1,6 +1,6 @@
 id: AOA000323
 schema_version: '1.3'
-status: indexed
+status: verified
 title: HR LC-MS/MS metabolomic profiling of Yucca aloifolia fruit and the potential neuroprotective effect
   on rotenone-induced Parkinson’s disease in rats
 year: 2023
@@ -15,11 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - LC-MS
-organism_group: animal
+organism_group: plant
 sample_origin:
   countries:
   - EGY
   evidence: stated
+  sites:
+  - El-Montaza Palace Garden, Alexandria
 authorship:
   first_author:
     name: Dalia E. Ali
@@ -41,30 +43,39 @@ authorship:
     institution: Cairo University
   author_count: 9
   authors_with_african_affiliation: 9
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located. TripleTOF 5600+.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the article and its supporting files.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: No specific funding (stated).
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy
-    check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC9974117) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: HR LC-MS/MS of Yucca aloifolia fruit (TripleTOF 5600+)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: not_applicable
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Research Ethics Committee, Alexandria Faculty of Medicine
+    country: EGY
+    reference: IRB 00012098, FWA 00018699

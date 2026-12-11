@@ -1,6 +1,6 @@
 id: AOA000054
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Proteomic insights into the pathophysiology of hypertension-associated albuminuria: Pilot study
   in a South African cohort'
 year: 2024
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - African Research on Kidney Disease (ARK) study
 authorship:
   first_author:
     name: Melanie A. Govender
@@ -47,40 +48,48 @@ authorship:
     institution: Council for Scientific and Industrial Research
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. SCIEX TripleTOF 6600, SWATH.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD046441
 funding:
   countries:
   - GBR
   - ZAF
+  evidence: stated
   funders:
-  - Newton Fund
-  - Cancer Association of South Africa
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - South African Medical Research Council
+  - UK Medical Research Council (Newton Fund)
+  - GSK Africa Non-Communicable Disease Open Lab (project 074)
+  - National Health Laboratory Service (South Africa)
+  - Faculty of Health Sciences Research Incentive Grant, University of the Witwatersrand
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC10893729) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  acquisition:
-  - dia
-  software:
-  - Spectronaut
-  - Perseus
+  label: Urinary proteomics, SWATH-MS (SCIEX TripleTOF 6600)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Human Research Ethics Committee (Medical), University of the Witwatersrand
+    country: ZAF
+    reference: M200331

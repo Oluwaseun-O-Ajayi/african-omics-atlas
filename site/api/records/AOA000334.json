@@ -1,7 +1,7 @@
 {
  "id": "AOA000334",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteome Analysis of Nicotiana tabacum Cells following Isonitrosoacetophenone Treatment Reveals Defence-Related Responses Associated with Priming",
  "year": 2023,
  "journal": "Plants",
@@ -21,7 +21,8 @@
  "organism_group": "plant",
  "sample_origin": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "Laboratory cell or strain culture; no sampling country applies."
  },
  "authorship": {
   "first_author": {
@@ -51,55 +52,102 @@
   ],
   "author_count": 3,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Centre for Proteomic and Genomic Research (CPGR), Cape Town"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "controlled_access",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "jPOST",
+    "accession": "JPST002055"
+   },
+   {
+    "repository": "PRIDE",
+    "accession": "PXD040325"
+   }
+  ],
+  "note": "jPOST/ProteomeXchange; access details on request from the authors."
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation",
-   "University of Johannesburg",
-   "University of Cape Town"
+   "University of Johannesburg University Research Council (URC.62/2015(1))",
+   "National Research Foundation bursary"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "The funding statement says no external funding; the acknowledgements name these sources."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Omics types: metabolomics removed (cited as earlier work only). Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC10005295) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "label": "iTRAQ nano-LC-MS/MS of tobacco cell suspensions",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
-  "total": 8,
+  "percent": 18,
+  "filled": 4,
+  "total": 22,
   "missing": [
    "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -126,36 +174,27 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "National Research Foundation"
+   "role": "facility",
+   "name": "Centre for Proteomic and Genomic Research (CPGR), Cape Town"
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg",
-   "ror": "https://ror.org/04z6c2n17",
-   "ror_name": "University of Johannesburg",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "University of Johannesburg University Research Council (URC.62/2015(1))"
   },
   {
    "role": "funder",
-   "name": "University of Cape Town",
-   "ror": "https://ror.org/03p74gp79",
-   "ror_name": "University of Cape Town",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "National Research Foundation bursary"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "in_africa",
+  "data_custody": "abroad",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"
- ],
- "assays": []
+ ]
 }

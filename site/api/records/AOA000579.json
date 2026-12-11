@@ -1,7 +1,7 @@
 {
  "id": "AOA000579",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Comparative Label-Based Proteomics of Venoms from Echis ocellatus, Naja nigricollis, and Bitis arietans",
  "year": 2025,
  "journal": "Proteomes",
@@ -24,7 +24,7 @@
    "NGA"
   ],
   "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "note": "Collection site not stated; inferred from the acknowledged venom research centres in Nigeria."
  },
  "authorship": {
   "first_author": {
@@ -55,144 +55,95 @@
   ],
   "author_count": 13,
   "authors_with_african_affiliation": 11,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "iProX",
+    "accession": "IPX0012188001"
+   }
+  ]
  },
  "funding": {
   "countries": [
-   "BRA",
-   "LUX",
-   "NGA",
-   "USA"
+   "NGA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Texas Emerging Technology Fund",
-   "Ahmadu Bello University",
-   "Fonds National de la Recherche Luxembourg",
-   "Secretário de Ciência, Tecnologia e Ensino Superior, Governo do Estado de Parana",
-   "Tertiary Education Trust Fund"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Tertiary Education Trust Fund (TETFund) National Research Fund"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC12286013) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Label-based venom proteomics of three snake species",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "ionization": [
-    {
-     "value": "nano_esi",
-     "label": "Nano-electrospray",
-     "cv": "MS:1000398"
-    }
-   ],
-   "acquisition": [
-    {
-     "value": "dda",
-     "label": "Data-dependent acquisition (DDA)",
-     "cv": "MS:1003221"
-    }
-   ],
-   "quantification": [
-    {
-     "value": "itraq",
-     "label": "iTRAQ",
-     "cv": "MS:1001837"
-    }
-   ],
-   "separation": [
-    {
-     "value": "rplc",
-     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
-    }
-   ],
-   "digestion_enzyme": [
-    {
-     "value": "trypsin",
-     "label": "Trypsin"
-    }
-   ],
-   "instrument_vendor": "Thermo Fisher Scientific",
-   "instrument_model": {
-    "value": "Q Exactive HF",
-    "cv": "MS:1002523"
-   },
-   "fdr_percent": 1.0,
-   "software": [
-    "Mascot"
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "University Research Ethics Committee, Usmanu Danfodiyo University",
+    "country": "NGA",
+    "reference": "UDUS/UREC/2023/049"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 50,
-  "filled": 11,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
    "Assay 1: Quality control"
   ]
  },
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "separation": [
-   "rplc"
-  ],
-  "ionization": [
-   "nano_esi"
-  ],
-  "acquisition": [
-   "dda"
-  ],
-  "quantification": [
-   "itraq"
-  ],
-  "instrument_vendor": [
-   "Thermo Fisher Scientific"
-  ],
-  "digestion_enzyme": [
-   "trypsin"
-  ],
-  "instrument_model": [
-   "Q Exactive HF"
-  ],
-  "software": [
-   "Mascot"
   ]
  },
  "organisations": [
@@ -222,48 +173,16 @@
   },
   {
    "role": "funder",
-   "name": "Texas Emerging Technology Fund",
-   "ror": "https://ror.org/02yyzvz79",
-   "ror_name": "Texas Emerging Technology Fund",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Ahmadu Bello University",
-   "ror": "https://ror.org/019apvn83",
-   "ror_name": "Ahmadu Bello University",
-   "ror_country": "NG",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Fonds National de la Recherche Luxembourg",
-   "ror": "https://ror.org/039z13y21",
-   "ror_name": "National Research Fund Luxembourg",
-   "ror_country": "LU",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Secretário de Ciência, Tecnologia e Ensino Superior, Governo do Estado de Parana"
-  },
-  {
-   "role": "funder",
-   "name": "Tertiary Education Trust Fund",
-   "ror": "https://ror.org/03p8jwd38",
-   "ror_name": "Tertiary Education Trust Fund",
-   "ror_country": "NG",
-   "ror_source": "ror_affiliation"
+   "name": "Tertiary Education Trust Fund (TETFund) National Research Fund"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "abroad",
+  "funding": "african",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "NGA"
