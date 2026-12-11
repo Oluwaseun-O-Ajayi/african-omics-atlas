@@ -19,7 +19,7 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas <span>beta</span></a>
+    <a class="brand" href="index.html"><img src="brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
     <nav aria-label="Main">
       <ul>
         <li><a href="index.html#catalog">Catalog</a></li>
@@ -42,6 +42,7 @@
       <h2 id="method-h">Method</h2>
       <p>A study is in scope when it reports omics measurements at omics scale (untargeted profiling, spectroscopic profiling, sequencing, a targeted panel of at least 20 analytes, or a complete profile of one molecular class) on any platform, or a secondary analysis of existing omics data, and at least one of the following holds: samples were collected in an African country; the material is of African origin but was studied elsewhere; or the first, last or corresponding author has a primary affiliation at an African institution. Reviews, conference abstracts, study protocols without results, and preprints without a peer-reviewed version are excluded.</p>
       <h3>Record status</h3>
+      <p>Records have four statuses: <strong>registered</strong> (deposited by authors before publication, not counted in indicators), <strong>indexed</strong>, <strong>verified</strong>, and <strong>withdrawn</strong> (a tombstone). Indexed records are tagged by route of entry: <em>author-submitted</em> through the deposit form, <em>auto-indexed</em> by the harvesting pipeline from structured metadata, or added by a curator.</p>
       <p><strong>Indexed</strong> records were accepted as in scope by a curator or by the automatic checks set out in the curation guide, whose accuracy is measured and reported below. Each field carries its evidence level, so values declared by authors or suggested by the pipeline are never presented as checked. <strong>Verified</strong> records have been checked field by field against the full text by a curator. A record also shows a second check once another curator has confirmed it.</p>
       <h3>Ownership indicators</h3>
       <table class="defs">
@@ -55,7 +56,6 @@
       </table>
       <h3>Omics Sovereignty Index</h3>
       <p>For any group of studies, each dimension scores (African + 0.5 × partly African) ÷ studies assessed, leaving out studies where the article does not say or the field is not yet reviewed. The index is the mean of the four scores on a 0 to 100 scale. It is published only once every dimension has at least 10 assessed studies, and always with its denominators.</p>
-      <p>Records have four statuses: <strong>registered</strong> (deposited by authors before publication, not counted in indicators), <strong>indexed</strong>, <strong>verified</strong>, and <strong>withdrawn</strong> (a tombstone). Indexed records are tagged by route of entry: <em>author-submitted</em> through the deposit form, <em>auto-indexed</em> by the harvesting pipeline from structured metadata, or added by a curator.</p>
       <h3>Ethics and benefit-sharing</h3>
       <p>Each record states whether an ethics committee approved the study and in which country, the kind of consent, and, for plants, animals, microbes and other non-human material, whether access and benefit-sharing or collection permits were held. The Atlas reports whether approval was given in a country where the samples were collected. These are descriptive fields and are not part of the index.</p>
       <h3>Accuracy</h3>
@@ -77,7 +77,7 @@
       <h3 id="cite">How to cite</h3>
       <p>Anyone may reuse the Atlas, including commercially, provided the credit below is given (CC BY 4.0).</p>
       <p class="note">The Atlas as a whole (for example a reanalysis, a figure built from many records, or software that reuses the data):</p>
-      <pre id="cite-atlas">African Omics Atlas (founded by Oluwaseun O. Ajayi).</pre>
+      <pre id="cite-atlas">Ajayi, O. O. (2026). African Omics Atlas [Data set]. https://africanomicsatlas.org</pre>
       <p class="note">A single study: use the citation on its record page, which gives its AOA identifier and the original article. In a data availability statement: "Study metadata are available in the African Omics Atlas under accession AOA000000."</p>
       <p class="note">A facility found in the directory: name it in the acknowledgements with its AOAF identifier, as shown on its card.</p>
       <p class="note">Map boundaries are from Natural Earth and do not imply any position on disputed territories.</p>
@@ -88,8 +88,8 @@
       <p>The Atlas is designed for long-term operation with minimal funding requirements, and for reliable use where bandwidth, power supply and budgets are constrained.</p>
       <ul>
         <li><strong>Low operating cost.</strong> The website consists of static files. Hosting, deposit processing, validation and archiving run on no-cost services; the only planned recurring cost is a domain name.</li>
-        <li><strong>Accessible.</strong> No sign-in, tracking or third-party scripts. Pages function on mobile devices and low-bandwidth connections, and the deposit form retains a draft if the connection is interrupted.</li>
-        <li><strong>Energy-efficient.</strong> Pages are served as pre-built files with no server-side computation per request, minimising energy use per visit.</li>
+        <li><strong>Accessible.</strong> No sign-in to browse, no tracking and no third-party scripts. Pages work on mobile devices and slow connections, and the deposit form keeps a draft if the connection drops.</li>
+        <li><strong>Energy-efficient.</strong> Pages are pre-built files, so no server computation is needed for each visit.</li>
         <li><strong>Persistent and portable.</strong> Every release is archived with a DOI, the source code and its history are preserved by Software Heritage, and the Atlas can be migrated to an African host without changing any identifier.</li>
         <li><strong>Largely automated.</strong> Literature searches, deposit validation, identifier assignment, publication linking, chart generation and site publication run without manual intervention. Human input is required only for record verification and governance decisions.</li>
         <li><strong>Open.</strong> Records are licensed under CC BY 4.0 and code under Apache 2.0, so the work can be audited, reused and extended with attribution.</li>
@@ -107,6 +107,6 @@
     <p class="footer-invite"><strong>Contribute:</strong> <a href="deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="get-involved.html#interest">Join as a curator</a></p>African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="docs/privacy.html">Privacy</a>. Open data (CC BY 4.0), open code (Apache 2.0).</div>
 </footer>
 
-<script src="about.js?v=6c8dcedd7d"></script>
+<script src="about.js?v=2d10661825"></script>
 </body>
 </html>

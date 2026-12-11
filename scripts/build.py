@@ -472,9 +472,9 @@ def main() -> int:
     config_path = lib.ROOT / "atlas.config.json"
     config = lib.load_json(config_path) if config_path.exists() else {}
     cff = (lib.ROOT / "CITATION.cff").read_text(encoding="utf-8") if (lib.ROOT / "CITATION.cff").exists() else ""
-    for field in ("version", "doi"):
+    for field in ("version", "doi", "date-released"):
         m = re.search(rf'^{field}:\s*"?([^"\n]+)"?\s*$', cff, re.M)
-        pages.RELEASE[field] = m.group(1).strip() if m else ""
+        pages.RELEASE["year" if field == "date-released" else field] = (m.group(1).strip()[:4] if field == "date-released" else m.group(1).strip()) if m else ""
     config["cite"] = {"atlas": pages.atlas_citation(config.get("site_url", ""), config.get("name", "African Omics Atlas")),
                       "version": pages.RELEASE["version"], "doi": pages.RELEASE["doi"]}
     with open(SITE_DATA / "config.json", "w", encoding="utf-8") as fh:

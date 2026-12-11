@@ -33,7 +33,7 @@ Founded by Oluwaseun O. Ajayi, who directs it. See `NOTICE` and `docs/ownership-
 - Finish the OpenAlex harvest, the dataset linking and the review of newly indexed records.
 - Measure and publish accuracy on a hand-checked random sample (`docs/accuracy.md`).
 - Set the contact address, invite the scientific advisory board, complete the French review, generate the embargo keys.
-- Counsel review of the contributor terms.
+- Legal review of the contributor terms, governing law and trademark registration of the name.
 - Make the repository public, set the security settings, remove the beta label, and publish release 1.0.0 with its Zenodo DOI in `CITATION.cff`.
 
 ## Next: make the Atlas the record

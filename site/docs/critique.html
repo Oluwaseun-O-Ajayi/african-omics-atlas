@@ -4,17 +4,17 @@
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
 <nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
 <main><div class="wrap narrow prose doc"><h1>Limitations, critiques and responses</h1>
-<p>Version 0.3.0, 25 November 2026. This document lists the objections a reviewer, editor, funder or sceptical colleague is likely to raise, the answer to each, and the limits that remain. Nothing here is hidden: every rule it refers to is in the public curation guide, schema and code, and every count can be recomputed from the open data.</p>
+<p>Version 1.0.0, 15 December 2026. This document lists the objections a reviewer, editor, funder or sceptical colleague is likely to raise, the answer to each, and the limits that remain. Nothing here is hidden: every rule it refers to is in the public curation guide, schema and code, and every count can be recomputed from the open data.</p>
 <h2>1. Purpose and overlap</h2>
 <p><strong>"This duplicates MetaboLights, PRIDE, GlycoPOST or MassIVE."</strong>
 Those are data repositories: they hold spectra and result files for studies anywhere in the world. The Atlas holds no data files. It is an index of studies involving Africa that links to the repository accessions, adds structured method details, and records who led, measured, holds and funded each study. A study deposited in MetaboLights is listed here with its MTBLS accession; the two complement each other.</p>
 <p><strong>"Africa already has H3ABioNet, the African Genomic Medicine Portal and CSIR's Clinical Multiome Atlas Platform (Clin-MAP)."</strong>
-H3ABioNet and the African Genomic Medicine Portal centre on genomics. Clin-MAP (CSIR, South Africa) is building a clinical multiome data repository (genome, transcriptome, microbiome and proteome). The Atlas accepts every omics type on every analytical platform, for all organisms (human, animal, plant, microbe, food, environment), from the earliest published work, and is the only one of these to record ownership of the research. Its automatic search concentrates on molecular omics, which these resources do not index; sequencing studies enter by deposit, by curator addition, or automatically when the article is confirmed to cite a deposited dataset. Data held in any of these resources can be cited from an Atlas record.</p>
+H3ABioNet and the African Genomic Medicine Portal centre on genomics. Clin-MAP (CSIR, South Africa) is building a clinical multiome data repository (genome, transcriptome, microbiome and proteome). The Atlas accepts every omics type on every analytical platform, for all organisms (human, animal, plant, microbe, food, environment), from the earliest published work, and, unlike these resources, records who led, measured, holds and funded each study. Its automatic search concentrates on molecular omics, which these resources do not index; sequencing studies enter by deposit, by curator addition, or automatically when the article is confirmed to cite a deposited dataset. Data held in any of these resources can be cited from an Atlas record.</p>
 <p><strong>"Who decided this was needed?"</strong>
 The gap is documented in the literature on African omics capacity, and the Atlas makes it measurable. Usage, deposits from groups unknown to the founder, and journal adoption of AOA identifiers are the test, and they are counted automatically at every build (<code>site/data/summary.json</code>).</p>
 <h2>2. The ownership indicators</h2>
 <p><strong>"Affiliation is not leadership."</strong>
-Agreed, and the Atlas does not claim it is. "Leadership" is defined narrowly and openly: the first-listed affiliation of the first and last author, the convention most journals in these fields follow. All author countries are stored, so anyone can apply a different rule to the same open data. Known exceptions (alphabetical author order, consortium authorship, dual appointments) are recorded in notes and listed in the curation guide.</p>
+Agreed, and the Atlas does not claim it is. "Leadership" is defined narrowly and openly: the first-listed affiliation of the first and last author. All author countries are stored, so anyone can apply a different rule to the same open data. Known exceptions (alphabetical author order, consortium authorship, dual appointments) are recorded in notes and listed in the curation guide.</p>
 <p><strong>"'Sovereignty' is a political word."</strong>
 The four dimensions are reported separately and stand on their own: where the first and last authors are based, where the instruments were, which repository holds the data, and who paid. The Omics Sovereignty Index is an optional summary of those four, defined in the curation guide, never published without its denominators, and withheld until each dimension has at least 10 assessed studies.</p>
 <p><strong>"Most articles do not say where samples were measured, so the measurement indicator is guesswork."</strong>
@@ -67,18 +67,18 @@ Some will be. They are filled only when the wording is specific, left empty when
 <p><strong>"A database run by one person will disappear."</strong>
 The design assumes it could, and protects against it:
 - Every copy of the repository holds the complete Atlas and its history.
-- A second copy is pushed to another host automatically.
+- A mirror workflow pushes a second copy to another host once a mirror address is configured.
 - Software Heritage and Zenodo keep archives.
 - Quarterly releases each receive a DOI.
 - The website is plain files that any server can host.
 - The domain is personally owned, so identifiers survive a change of host.
 - A written succession plan is described in <code>docs/ownership-and-continuity.md</code>.</p>
 <p><strong>"The founder could bend the rules."</strong>
-Rules are public, versioned and listed in <code>CHANGELOG.md</code>. Changes to definitions are open for comment for at least 14 days. A curator never verifies a study they co-authored, and every record change needs a second curator. Because the data are CC BY, anyone can recompute every figure.</p>
+Rules are public, versioned and listed in <code>CHANGELOG.md</code>. Changes to definitions are open for comment for at least 14 days. A curator never verifies a study they co-authored, and a verified record shows a second check when another curator confirms it. Because the data are CC BY, anyone can recompute every figure.</p>
 <p><strong>"Why CC BY and not CC0?"</strong>
 CC BY keeps attribution to the Atlas when its data are reused, which protects the credit for the work. Some aggregators prefer CC0; if that becomes a barrier to inclusion, the records (not the name or prefix) can be relicensed in a future release.</p>
 <p><strong>"Is the name or the AOA prefix already taken?"</strong>
-On 25 November 2026 a web search found no other resource called "African Omics Atlas", and the Bioregistry had no prefix <code>aoa</code> registered. Registering the prefix (Bioregistry, identifiers.org) and the domain is a launch task in <code>docs/adoption.md</code>. Trademark registration of the name is a separate legal step for which a lawyer should be consulted.</p>
+On 25 November 2026 a web search found no other resource called "African Omics Atlas", and the Bioregistry had no prefix <code>aoa</code> registered. The domain africanomicsatlas.org was registered on 3 December 2026. Registering the prefix with Bioregistry and identifiers.org follows launch (<code>docs/adoption.md</code>). Trademark registration of the name is a separate legal step for which a lawyer should be consulted.</p>
 <h2>5. Ethics, privacy and security</h2>
 <p><strong>"Does this expose patients or communities?"</strong>
 No participant data are collected or published: records describe studies, not people. Sample origin is recorded at country level, with named hospitals or sites only when the article itself names them.</p>
@@ -148,7 +148,7 @@ Online submission uses a free GitHub account because that gives an automatic, pu
 </tr>
 <tr>
 <td>Author-declared values mixed into headline numbers</td>
-<td>Statistics broken down by source and status; reports use verified records</td>
+<td>Statistics broken down by source and status, with each field showing its evidence level</td>
 </tr>
 <tr>
 <td>No privacy notice</td>

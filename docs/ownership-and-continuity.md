@@ -40,7 +40,7 @@ GitHub could still change its terms, suspend an account, or stop a service. The 
 
 | Risk | What protects the Atlas |
 |---|---|
-| GitHub account suspended or GitHub shuts down | Every clone is a complete copy with full history. Automatic mirror to a second forge (Codeberg or GitLab) and weekly local bundles. |
+| GitHub account suspended or GitHub shuts down | Every clone is a complete copy with full history. A mirror to a second forge (Codeberg or GitLab) once configured (step 3 below), and local git bundles (step 5). |
 | Hosting of the website ends | The site is plain static files built by `python scripts/build.py`. It runs on any web host, object store or a USB stick (`python -m http.server` in `site/`). |
 | Identifiers stop resolving | The domain is owned personally and points wherever the site lives. The ledger `data/ids.csv` is append-only and travels with every copy, so `AOA` IDs keep their meaning. |
 | Long-term loss | Quarterly releases archived by Zenodo (CERN) with a DOI each; source archived by Software Heritage. |

@@ -11,15 +11,25 @@
     if (config.cite && config.cite.atlas) $("#cite-atlas").textContent = config.cite.atlas;
     if (config.repository_url) document.querySelectorAll(".repo-link").forEach((a) => { a.href = config.repository_url; });
     const acc = summary.accuracy || {};
-    const pct = (x) => (100 * x).toFixed(1) + "%";
+    const FR = window.AOA_LANG === "fr";
+    const SHORT_FR = { "in scope": "dans le champ", "omics types": "types omiques", "sample origin": "origine des échantillons",
+      "first author's country": "pays du premier auteur", "last author's country": "pays du dernier auteur" };
+    const pct = (x) => (100 * x).toFixed(1).replace(".", FR ? "," : ".") + (FR ? " %" : "%");
     const accParts = [];
     if (acc.precision) {
       const f = acc.precision.fields || {};
-      const shown = Object.values(f).filter((v) => v.assessed).map((v) => `${v.short || v.label}: ${pct(v.rate)} (95% CI ${pct(v.ci95[0])} to ${pct(v.ci95[1])}; ${v.correct} of ${v.assessed})`
-        + (v.missing ? `, and ${v.missing} records left it empty although the article gives it` : ""));
-      if (shown.length) accParts.push(`Automatic indexing, checked by hand on ${acc.precision.sample_size} randomly chosen records (${acc.precision.date}): ${shown.join("; ")}.`);
+      const shown = Object.values(f).filter((v) => v.assessed).map((v) => FR
+        ? `${SHORT_FR[v.short] || v.short || v.label} : ${pct(v.rate)} (IC à 95 % : ${pct(v.ci95[0])} à ${pct(v.ci95[1])} ; ${v.correct} sur ${v.assessed})`
+          + (v.missing ? `, et ${v.missing} fiches laissaient le champ vide alors que l'article le renseigne` : "")
+        : `${v.short || v.label}: ${pct(v.rate)} (95% CI ${pct(v.ci95[0])} to ${pct(v.ci95[1])}; ${v.correct} of ${v.assessed})`
+          + (v.missing ? `, and ${v.missing} records left it empty although the article gives it` : ""));
+      if (shown.length) accParts.push(FR
+        ? `Indexation automatique, vérifiée à la main sur ${acc.precision.sample_size} fiches tirées au hasard (${acc.precision.date}) : ${shown.join(" ; ")}.`
+        : `Automatic indexing, checked by hand on ${acc.precision.sample_size} randomly chosen records (${acc.precision.date}): ${shown.join("; ")}.`);
     }
-    (acc.recall || []).forEach((r) => accParts.push(`Against ${r.name} (${r.reference_size} studies, ${r.date}): ${pct(r.recall_harvest)} found by the harvest (95% CI ${pct(r.ci95_harvest[0])} to ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} already in the Atlas.`));
+    (acc.recall || []).forEach((r) => accParts.push(FR
+      ? `Par rapport à ${r.name} (${r.reference_size} études, ${r.date}) : ${pct(r.recall_harvest)} trouvées par la collecte (IC à 95 % : ${pct(r.ci95_harvest[0])} à ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} déjà dans l'Atlas.`
+      : `Against ${r.name} (${r.reference_size} studies, ${r.date}): ${pct(r.recall_harvest)} found by the harvest (95% CI ${pct(r.ci95_harvest[0])} to ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} already in the Atlas.`));
     if (accParts.length) $("#accuracy").textContent = accParts.join(" ");
     $("#build-info").textContent = `Data built ${summary.generated} from revision ${summary.revision}: ${summary.totals.studies} studies (${summary.totals.verified} verified, ${summary.totals.indexed} indexed).`;
     const state = { summary };

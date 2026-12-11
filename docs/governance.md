@@ -5,7 +5,7 @@ The Atlas describes African science, so the people who decide how it is curated 
 ## Roles
 
 - **Founder and director (Oluwaseun O. Ajayi).** Founded the Atlas and owns it, its name, the `AOA` prefix, the domain and the archive accounts (see `NOTICE`). Sets direction, merges releases, appoints the steering group and chairs it. The founder credit is permanent and appears on every page, release and citation.
-- **Scientific advisory board (formed at launch; three to five members).** Senior researchers in omics and research governance, the majority at African institutions, invited by the founder. The board advises on scope, curation rules, ethics and partnerships, reviews the annual report and the accuracy measurements, and may raise concerns publicly in the board's own name. It has no ownership of, and no decision rights over, the Atlas, its name, records or identifiers; terms of reference are below.
+- **Scientific advisory board (being formed; three to five members).** Senior researchers in omics and research governance, the majority at African institutions, invited by the founder. The board advises on scope, curation rules, ethics and partnerships, reviews the annual report and the accuracy measurements, and may raise concerns publicly in the board's own name. It has no ownership of, and no decision rights over, the Atlas, its name, records or identifiers; terms of reference are below.
 - **Steering group (formed when the community grows; target five to seven members, majority at African institutions).** Advises on and votes on changes to the curation guide, the schema and the indicators; proposes curators; reviews the annual report. Members serve by invitation of the founder.
 - **Country curators.** Triage candidates and verify records for their country or region, for a one-year term, renewable. A curator never verifies a study they co-authored.
 - **Language reviewers.** Review the French version of the website and the annual report before each release, for a one-year term, renewable.
@@ -13,7 +13,7 @@ The Atlas describes African science, so the people who decide how it is curated 
 
 ## Decisions
 
-- Record additions and corrections: two-curator rule (one edits, another approves).
+- Record additions and corrections: a curator checks each against the article before it is published. Verified records show a second check when another curator confirms them (`docs/curation-guide.md`, section 6).
 - Changes to definitions, scope or indicators: proposed as an issue, open for comment for at least 14 days, approved by a steering group majority with the founder's agreement (before the group exists, by the founder), recorded in `CHANGELOG.md` with a new curation guide version.
 - No funder, sponsor or partner may change a record, an indicator or a definition.
 

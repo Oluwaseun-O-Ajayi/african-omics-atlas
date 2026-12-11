@@ -6,6 +6,8 @@ can paste into a data availability statement. Withdrawn records keep their page 
 """
 from __future__ import annotations
 
+import re
+
 import html
 import json
 from pathlib import Path
@@ -43,29 +45,32 @@ def record_url(base: str, rid: str) -> str:
 
 
 FOUNDER = "Oluwaseun O. Ajayi"
-RELEASE = {"version": "", "doi": ""}  # set by build.py from CITATION.cff
+CREATOR = "Ajayi, O. O."  # creator as cited (DataCite order: family name, initials)
+RELEASE = {"version": "", "doi": "", "year": ""}  # set by build.py from CITATION.cff
 
 
-def release_text() -> str:
-    parts = [f"release {RELEASE['version']}"] if RELEASE.get("version") else []
-    if RELEASE.get("doi"):
-        parts.append(f"doi:{RELEASE['doi']}")
-    return ", ".join(parts)
+def _release_parts():
+    year = RELEASE.get("year") or ""
+    version = f" (Version {RELEASE['version']})" if RELEASE.get("version") else ""
+    return year, version
 
 
 def atlas_citation(base: str, name: str) -> str:
-    """Credit for the Atlas as a whole, as defined in LICENSE-DATA.md."""
-    rel = release_text()
-    return f"{name} (founded by {FOUNDER}){', ' + rel if rel else ''}. {base}".strip()
+    """Citation of the Atlas as a whole, in the DataCite form: Creator (Year). Title (Version) [Data set]. DOI or URL."""
+    year, version = _release_parts()
+    link = f"https://doi.org/{RELEASE['doi']}" if RELEASE.get("doi") else base
+    return f"{CREATOR} ({year or 'n.d.'}). {name}{version} [Data set]. {link}".strip()
 
 
 def citation_text(r: dict, base: str, name: str) -> str:
+    """Citation of one record within the Atlas, followed by the article it describes."""
+    year, version = _release_parts()
     url = record_url(base, r["id"]) if base else ""
-    rel = release_text()
     doi = (r.get("identifiers") or {}).get("doi")
-    article = f" Original article: https://doi.org/{doi}." if doi else ""
-    return (f"{name} (founded by {FOUNDER}). Record {r['id']}: {r['title']}."
-            f"{' ' + rel[0].upper() + rel[1:] + '.' if rel else ''}{article} {url}").strip()
+    article = f" Original article: https://doi.org/{doi}" if doi else ""
+    title = re.sub(r"<[^>]+>", "", r["title"]).strip().rstrip(".")
+    return (f"{CREATOR} ({year or 'n.d.'}). {r['id']}: {title}. In {name}{version} [Data set]. {url}."
+            f"{article}").replace(" .", ".").strip()
 
 
 def availability_sentence(r: dict, name: str) -> str:

@@ -1,6 +1,6 @@
-# Contributor terms (draft for counsel review)
+# Contributor terms
 
-These terms are a working draft prepared for review by counsel before launch. They are written in plain language so that contributors can read them in full. Until counsel approves a final version, the licences in `LICENSE`, `LICENSE-DATA.md` and `NOTICE` govern.
+These terms apply from 15 December 2026. They are written in plain language so that contributors can read them in full, and they sit alongside the licences in `LICENSE`, `LICENSE-DATA.md` and `NOTICE`. Changes are announced in `CHANGELOG.md` and apply to contributions made after the change.
 
 ## Who these terms cover
 
@@ -34,9 +34,3 @@ Curators do not verify studies they co-authored. Advisory board members declare 
 ## 6. No payment and no warranty
 
 Contributions are voluntary and unpaid unless agreed in writing. The Atlas is provided as is; the founder is not liable for decisions made using it.
-
-## Questions for counsel
-
-- Whether a click-through acceptance on the deposit and facility forms (the declarations already ticked) is sufficient under Nigerian law, or whether curators and board members should sign a short agreement.
-- Whether section 3 adequately protects the name, logo and identifier prefixes, and whether the name should be registered as a trademark, in which countries and classes.
-- Whether the terms should name a governing law and forum (for example, the laws of Nigeria).

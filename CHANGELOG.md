@@ -4,6 +4,9 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Citations rewritten in the standard data-citation form: "Ajayi, O. O. (year). African Omics Atlas (Version x.y.z) [Data set]. DOI", with each record cited as part of the release. CITATION.cff updated for release 1.0.0 (15 December 2026) at africanomicsatlas.org.
+- Pre-launch review of the website and public documents: "beta" label removed; home-page summary no longer claims to hold every study; ownership statement clarifies that code and data are openly licensed; contributor terms finalised; governance, limitations and continuity pages brought in line with the one-curator verification rule and the services actually configured; accuracy figures and remaining record-page labels translated into French.
+
 - Verification batch 3 (11 December 2026): thirteen more records checked field by field against the open-access full text.
 
 - Verification batch 2 (11 December 2026): fourteen more records checked field by field against the open-access full text, including AOA000489 carried over from batch 1.

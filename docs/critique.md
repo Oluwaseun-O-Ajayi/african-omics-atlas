@@ -1,6 +1,6 @@
 # Limitations, critiques and responses
 
-Version 0.3.0, 25 November 2026. This document lists the objections a reviewer, editor, funder or sceptical colleague is likely to raise, the answer to each, and the limits that remain. Nothing here is hidden: every rule it refers to is in the public curation guide, schema and code, and every count can be recomputed from the open data.
+Version 1.0.0, 15 December 2026. This document lists the objections a reviewer, editor, funder or sceptical colleague is likely to raise, the answer to each, and the limits that remain. Nothing here is hidden: every rule it refers to is in the public curation guide, schema and code, and every count can be recomputed from the open data.
 
 ## 1. Purpose and overlap
 
@@ -8,7 +8,7 @@ Version 0.3.0, 25 November 2026. This document lists the objections a reviewer, 
 Those are data repositories: they hold spectra and result files for studies anywhere in the world. The Atlas holds no data files. It is an index of studies involving Africa that links to the repository accessions, adds structured method details, and records who led, measured, holds and funded each study. A study deposited in MetaboLights is listed here with its MTBLS accession; the two complement each other.
 
 **"Africa already has H3ABioNet, the African Genomic Medicine Portal and CSIR's Clinical Multiome Atlas Platform (Clin-MAP)."**
-H3ABioNet and the African Genomic Medicine Portal centre on genomics. Clin-MAP (CSIR, South Africa) is building a clinical multiome data repository (genome, transcriptome, microbiome and proteome). The Atlas accepts every omics type on every analytical platform, for all organisms (human, animal, plant, microbe, food, environment), from the earliest published work, and is the only one of these to record ownership of the research. Its automatic search concentrates on molecular omics, which these resources do not index; sequencing studies enter by deposit, by curator addition, or automatically when the article is confirmed to cite a deposited dataset. Data held in any of these resources can be cited from an Atlas record.
+H3ABioNet and the African Genomic Medicine Portal centre on genomics. Clin-MAP (CSIR, South Africa) is building a clinical multiome data repository (genome, transcriptome, microbiome and proteome). The Atlas accepts every omics type on every analytical platform, for all organisms (human, animal, plant, microbe, food, environment), from the earliest published work, and, unlike these resources, records who led, measured, holds and funded each study. Its automatic search concentrates on molecular omics, which these resources do not index; sequencing studies enter by deposit, by curator addition, or automatically when the article is confirmed to cite a deposited dataset. Data held in any of these resources can be cited from an Atlas record.
 
 **"Who decided this was needed?"**
 The gap is documented in the literature on African omics capacity, and the Atlas makes it measurable. Usage, deposits from groups unknown to the founder, and journal adoption of AOA identifiers are the test, and they are counted automatically at every build (`site/data/summary.json`).
@@ -16,7 +16,7 @@ The gap is documented in the literature on African omics capacity, and the Atlas
 ## 2. The ownership indicators
 
 **"Affiliation is not leadership."**
-Agreed, and the Atlas does not claim it is. "Leadership" is defined narrowly and openly: the first-listed affiliation of the first and last author, the convention most journals in these fields follow. All author countries are stored, so anyone can apply a different rule to the same open data. Known exceptions (alphabetical author order, consortium authorship, dual appointments) are recorded in notes and listed in the curation guide.
+Agreed, and the Atlas does not claim it is. "Leadership" is defined narrowly and openly: the first-listed affiliation of the first and last author. All author countries are stored, so anyone can apply a different rule to the same open data. Known exceptions (alphabetical author order, consortium authorship, dual appointments) are recorded in notes and listed in the curation guide.
 
 **"'Sovereignty' is a political word."**
 The four dimensions are reported separately and stand on their own: where the first and last authors are based, where the instruments were, which repository holds the data, and who paid. The Omics Sovereignty Index is an optional summary of those four, defined in the curation guide, never published without its denominators, and withheld until each dimension has at least 10 assessed studies.
@@ -61,7 +61,7 @@ Some will be. They are filled only when the wording is specific, left empty when
 **"A database run by one person will disappear."**
 The design assumes it could, and protects against it:
 - Every copy of the repository holds the complete Atlas and its history.
-- A second copy is pushed to another host automatically.
+- A mirror workflow pushes a second copy to another host once a mirror address is configured.
 - Software Heritage and Zenodo keep archives.
 - Quarterly releases each receive a DOI.
 - The website is plain files that any server can host.
@@ -69,13 +69,13 @@ The design assumes it could, and protects against it:
 - A written succession plan is described in `docs/ownership-and-continuity.md`.
 
 **"The founder could bend the rules."**
-Rules are public, versioned and listed in `CHANGELOG.md`. Changes to definitions are open for comment for at least 14 days. A curator never verifies a study they co-authored, and every record change needs a second curator. Because the data are CC BY, anyone can recompute every figure.
+Rules are public, versioned and listed in `CHANGELOG.md`. Changes to definitions are open for comment for at least 14 days. A curator never verifies a study they co-authored, and a verified record shows a second check when another curator confirms it. Because the data are CC BY, anyone can recompute every figure.
 
 **"Why CC BY and not CC0?"**
 CC BY keeps attribution to the Atlas when its data are reused, which protects the credit for the work. Some aggregators prefer CC0; if that becomes a barrier to inclusion, the records (not the name or prefix) can be relicensed in a future release.
 
 **"Is the name or the AOA prefix already taken?"**
-On 25 November 2026 a web search found no other resource called "African Omics Atlas", and the Bioregistry had no prefix `aoa` registered. Registering the prefix (Bioregistry, identifiers.org) and the domain is a launch task in `docs/adoption.md`. Trademark registration of the name is a separate legal step for which a lawyer should be consulted.
+On 25 November 2026 a web search found no other resource called "African Omics Atlas", and the Bioregistry had no prefix `aoa` registered. The domain africanomicsatlas.org was registered on 3 December 2026. Registering the prefix with Bioregistry and identifiers.org follows launch (`docs/adoption.md`). Trademark registration of the name is a separate legal step for which a lawyer should be consulted.
 
 ## 5. Ethics, privacy and security
 
@@ -123,7 +123,7 @@ Online submission uses a free GitHub account because that gives an automatic, pu
 | Long, unchecked issue form | Website deposit form with live checks, drafts and load-to-edit |
 | Embargo required being invited to a private repository | Browser encryption: anyone can submit an embargoed deposit publicly without exposing it |
 | No defence against bulk spam deposits | Daily limit per ORCID iD and per GitHub account |
-| Author-declared values mixed into headline numbers | Statistics broken down by source and status; reports use verified records |
+| Author-declared values mixed into headline numbers | Statistics broken down by source and status, with each field showing its evidence level |
 | No privacy notice | `docs/privacy.md`, linked from every page and the deposit form |
 | No place for information the questions do not cover | Keywords, free "additional information" and related outputs (preprint, protocol, code, thesis, website) on every deposit, shown and searchable |
 | Local analytical capacity invisible to researchers | Facilities directory with self-registration, AOAF identifiers and automatic links to studies |

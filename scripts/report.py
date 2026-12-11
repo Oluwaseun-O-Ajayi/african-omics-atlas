@@ -34,7 +34,7 @@ T = {
         "span2": "from {y0} to {y1}", "span1": "in {y0}",
         "intro": ("The Atlas holds <strong>{n}</strong> omics studies involving <strong>{nc}</strong> of the {nall} African countries and territories it searches. "
                   "Searches cover every publication year; the studies found so far were published {span}. "
-                  "{nv} are verified against the full text by curators; the rest are indexed from bibliographic metadata. Most common omics types: {top}."),
+                  "{nv} are verified against the full text by a curator; the rest are indexed from bibliographic metadata and automatic checks. Most common omics types: {top}."),
         "dims": {"leadership": ("Leadership", "were led by African institutions (first and last authors)"),
                  "measurement": ("Measurement", "were measured entirely in Africa"),
                  "data_custody": ("Data custody", "had their data held entirely by African-operated repositories"),
@@ -76,7 +76,7 @@ T = {
         "span2": "de {y0} à {y1}", "span1": "en {y0}",
         "intro": ("L'Atlas compte <strong>{n}</strong> études omiques impliquant <strong>{nc}</strong> des {nall} pays et territoires africains qu'il couvre. "
                   "La recherche porte sur toutes les années de publication ; les études trouvées à ce jour ont été publiées {span}. "
-                  "{nv} sont vérifiées sur le texte intégral par des curateurs ; les autres sont indexées à partir de métadonnées bibliographiques. Types omiques les plus fréquents : {top}."),
+                  "{nv} sont vérifiées sur le texte intégral par un curateur ; les autres sont indexées à partir de métadonnées bibliographiques et de contrôles automatiques. Types omiques les plus fréquents : {top}."),
         "dims": {"leadership": ("Direction", "ont été dirigées par des institutions africaines (premier et dernier auteurs)"),
                  "measurement": ("Mesure", "ont été mesurées entièrement en Afrique"),
                  "data_custody": ("Garde des données", "ont leurs données conservées entièrement par des entrepôts gérés en Afrique"),
@@ -338,7 +338,7 @@ def build_report(records: list[dict], summary: dict, config: dict, countries: di
 <h1>{e(L['title'])}</h1>
 <p class="note">{e(L['generated'].format(gen=gen))}</p>
 {body}
-<h2>{e(L['h_cite'])}</h2><pre>{e(cite)} {e(L['cite_suffix'].format(gen=gen))}</pre>
+<h2>{e(L['h_cite'])}</h2><pre>{e(cite)}. {e(L["cite_suffix"].format(gen=gen))}</pre>
 </main>
 <footer class="site-footer">
   <div class="wrap">{e(L['footer'].format(name=name))} <a href="docs/privacy.html">{e(L['privacy'])}</a>.</div>

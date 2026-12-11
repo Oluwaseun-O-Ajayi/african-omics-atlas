@@ -24,8 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import atlas_lib as lib  # noqa: E402
 
-SIZE = 15          # records exported per batch
-MAX_TRIES = 60     # records looked up per run at most
+SIZE = 40          # records exported per batch
+MAX_TRIES = 120     # records looked up per run at most
 cfg = json.loads((ROOT / "atlas.config.json").read_text(encoding="utf-8"))
 UA = {"User-Agent": f"AfricanOmicsAtlas-review (mailto:{cfg.get('contact_email') or 'africanomicsatlas@gmail.com'})"}
 WANT = re.compile(r"method|material|experiment|procedure|data availab|availability|funding|acknowledg|ethic|"
