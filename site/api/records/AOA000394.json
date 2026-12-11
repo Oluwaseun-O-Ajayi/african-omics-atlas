@@ -1,7 +1,7 @@
 {
  "id": "AOA000394",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Amaranthus spinosus Linn. Extract as an Innovative Strategy to Regulate Biomarkers for Ovarian Hyperthecosis via Circular RNA (hsa‐circ‐0001577): Evidence From Biochemical, Metabolomics, Histological, and Phytochemical Profiling",
  "year": 2025,
  "journal": "Food Science & Nutrition",
@@ -23,7 +23,10 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "El Menoufia Governorate, Nile Delta"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -62,52 +65,87 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 8,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. UHPLC-ESI-Orbitrap-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Data are contained within the article."
  },
  "funding": {
-  "countries": [
-   "DEU"
-  ],
-  "funders": [
-   "Leibniz-Gemeinschaft"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "countries": [],
+  "evidence": "not_stated",
+  "note": "Only open-access publication support is named (Leibniz Universitat Hannover Open Access Fund; Projekt DEAL)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC12091212) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Animal Care and Use Committee, National Research Centre",
+    "country": "EGY",
+    "reference": "04481223"
+   }
+  ]
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "UHPLC-ESI-Orbitrap-MS of the ethanol extract",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -140,26 +178,17 @@
    "ror_name": "National Research Centre",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Leibniz-Gemeinschaft",
-   "ror": "https://ror.org/01n6r0e97",
-   "ror_name": "Leibniz Association",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "unknown",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

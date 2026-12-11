@@ -1,6 +1,6 @@
 id: AOA000379
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic profile of dromedary camel follicular fluid during the breeding and non-breeding seasons
 year: 2025
 journal: Scientific Reports
@@ -16,8 +16,11 @@ platforms:
 - GC-MS
 organism_group: animal
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Ovaries from slaughtered camels; study at the National Research Centre
 authorship:
   first_author:
     name: Ahmed Sabry S. Abdoon
@@ -44,33 +47,42 @@ authorship:
     institution: National Research Centre
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo GC with TurboMass MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available on request from the first author.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - National Research Centre
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Centre (Egypt), project 13050416
+  note: Open-access fee paid through STDF with the Egyptian Knowledge Bank (not counted as research funding).
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC11909251) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of follicular fluid, breeding and non-breeding seasons
+  evidence: stated
+ethics:
+  approval: approved
+  consent: not_applicable
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Institutional Animal Care and Use Committee, National Research Centre
+    country: EGY
+    reference: 13050416-3

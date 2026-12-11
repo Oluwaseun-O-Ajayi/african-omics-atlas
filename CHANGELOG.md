@@ -4,6 +4,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Verification batch 2 (11 December 2026): fourteen more records checked field by field against the open-access full text, including AOA000489 carried over from batch 1.
+
 - Funding rule: support named only for open-access publication is noted but not counted as research funding (curation guide, Funding). Applied first in verification batch 1.
 - Verification batch 1 (10 December 2026): twenty records checked field by field against the open-access full text. Each is set to verified once its authorship is confirmed from the article's author list; organism group corrected for eight.
 

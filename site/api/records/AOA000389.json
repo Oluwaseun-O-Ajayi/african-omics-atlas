@@ -1,7 +1,7 @@
 {
  "id": "AOA000389",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Phyto-Mediated Zinc Oxide Nanoparticles from Raphanus sativus (L.): Metabolomic Insights, Gastroprotective Potential, and Docking-Supported Evidence",
  "year": 2025,
  "journal": "Life",
@@ -23,7 +23,10 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Agricultural Research Center, Cairo; rats from the National Research Centre, Giza"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -60,52 +63,91 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 8,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Sciex Exion LC with MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
    "SAU"
   ],
+  "evidence": "stated",
   "funders": [
-   "King Khalid University"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC12653370) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Research Ethics Committee for Experimental and Clinical Studies, Faculty of Pharmacy, Cairo University",
+    "country": "EGY",
+    "reference": "MP (3741)"
+   }
+  ]
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "LC-MS/MS of Raphanus sativus root extract with GNPS molecular networking",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -141,23 +183,18 @@
   },
   {
    "role": "funder",
-   "name": "King Khalid University",
-   "ror": "https://ror.org/052kwzs30",
-   "ror_name": "King Khalid University",
-   "ror_country": "SA",
-   "ror_source": "ror_affiliation"
+   "name": "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

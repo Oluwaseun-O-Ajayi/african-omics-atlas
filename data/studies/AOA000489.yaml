@@ -1,6 +1,6 @@
 id: AOA000489
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic basis of post-infectious sequelae after Ebola virus disease
 year: 2026
 journal: 'Metabolomics : Official journal of the Metabolomic Society'
@@ -13,12 +13,13 @@ omics_types:
 - metabolomics
 platforms:
 - LC-MS
-organism_group: microbe
+organism_group: human
 sample_origin:
   countries:
   - SLE
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Ebola survivor cohort and household contacts, Sierra Leone
 authorship:
   first_author:
     name: Sanford AC
@@ -33,37 +34,52 @@ authorship:
   corresponding_authors: []
   author_count: 11
   authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - USA
+  evidence: stated
+  facilities:
+  - Gigantest Inc., Baltimore
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: Figshare
+    accession: figshare.com/s/f0ddc51a4317441602a6
+  - repository: Figshare
+    accession: figshare.com/s/d3cd6da06139166ae9ec
+  note: Two Figshare share links are given in the article.
 funding:
   countries:
   - USA
+  evidence: stated
   funders:
-  - National Institutes of Health
-  - National Institute on Aging
-  - National Heart, Lung, and Blood Institute
-  - National Institute of Allergy and Infectious Diseases
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Institutes of Health (1R01AI123535, 1R01AI175698, 1R01AG082899, R38HL155774)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC13653831) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - MetaboAnalyst
+  label: Untargeted plasma LC-MS/MS, positive and negative
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Tulane University Institutional Review Board
+    country: USA
+    reference: '701226'
+  - body: Sierra Leone Ethics and Scientific Review Committee
+    country: SLE
+    reference: 021/11/2024
+  note: Written consent from adults; parent or guardian consent and assent for children.

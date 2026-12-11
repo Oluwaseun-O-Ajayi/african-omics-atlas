@@ -2,9 +2,12 @@
 Methods, data availability, funding, acknowledgements and ethics text (open-access full text from Europe PMC).
 Reads only; changes no record.
 
-    python run/export_for_verification.py --batch 1
-Writes candidates/verify/batch_1/<ID>.txt (one per record with open full text) and
-candidates/verify/batch_1.zip to attach. Records without open full text are listed in skipped.txt.
+    python run/export_for_verification.py
+Takes the next 15 indexed records that have open full text (accuracy-sample records first, then the rest,
+newest first) and writes candidates/verify/batch_N/<ID>.txt and candidates/verify/batch_N.zip to attach,
+numbering batches automatically. Records confirmed to have no open full text are kept in
+candidates/verify/no_full_text.csv and not tried again; a lookup that fails (Europe PMC busy) is retried
+next time.
 """
 import json
 import re
@@ -21,8 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import atlas_lib as lib  # noqa: E402
 
-SIZE = 25
-batch = int(sys.argv[sys.argv.index("--batch") + 1]) if "--batch" in sys.argv else 1
+SIZE = 15          # records exported per batch
+MAX_TRIES = 60     # records looked up per run at most
 cfg = json.loads((ROOT / "atlas.config.json").read_text(encoding="utf-8"))
 UA = {"User-Agent": f"AfricanOmicsAtlas-review (mailto:{cfg.get('contact_email') or 'africanomicsatlas@gmail.com'})"}
 WANT = re.compile(r"method|material|experiment|procedure|data availab|availability|funding|acknowledg|ethic|"
@@ -30,14 +33,16 @@ WANT = re.compile(r"method|material|experiment|procedure|data availab|availabili
 
 
 def get(url, as_json=True):
-    for attempt in range(3):
+    """Return the response, or None if Europe PMC could not be reached (it refuses bursts: wait longer each time)."""
+    for wait in (0, 5, 15, 30):
+        time.sleep(wait)
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
                 body = r.read().decode("utf-8", "replace")
                 return json.loads(body) if as_json else body
         except Exception:  # noqa: BLE001
-            time.sleep(3 * (attempt + 1))
-    return {} if as_json else ""
+            continue
+    return None
 
 
 def text_of(el):
@@ -71,36 +76,63 @@ def sections(xml):
     return "\n\n".join(out)
 
 
+VDIR = ROOT / "candidates" / "verify"
+VDIR.mkdir(parents=True, exist_ok=True)
+NOFT = VDIR / "no_full_text.csv"
+no_ft = set(NOFT.read_text(encoding="utf-8").split()) if NOFT.exists() else set()
+
 sample = ROOT / "candidates" / "sheets" / "precision_sample_reconciled.csv"
-checked = [r["id"] for r in csv.DictReader(open(sample, encoding="utf-8-sig")) if r["ok_in_scope"] == "yes"]
+first = set()
+if sample.exists():
+    first = {r["id"] for r in csv.DictReader(open(sample, encoding="utf-8-sig")) if r["ok_in_scope"] == "yes"}
 paths = {p.stem: p for p in lib.STUDIES_DIR.glob("AOA*.yaml")}
-recs = {i: lib.load_record(paths[i]) for i in checked if i in paths}
-order = sorted((i for i in recs if recs[i].get("status") == "indexed"), key=lambda i: (-(recs[i].get("year") or 0), i))
-part = order[(batch - 1) * SIZE: batch * SIZE]
-outdir = ROOT / "candidates" / "verify" / f"batch_{batch}"
+recs = {i: lib.load_record(p) for i, p in paths.items()}
+order = sorted((i for i in recs if recs[i].get("status") == "indexed" and i not in no_ft),
+               key=lambda i: (i not in first, -(recs[i].get("year") or 0), i))
+batch = 1 + max([int(m.group(1)) for f in VDIR.glob("batch_*.zip") if (m := re.match(r"batch_(\d+)\.zip$", f.name))] or [0])
+outdir = VDIR / f"batch_{batch}"
 outdir.mkdir(parents=True, exist_ok=True)
-skipped = []
-for n, rid in enumerate(part, 1):
-    doi = (recs[rid].get("identifiers") or {}).get("doi") or ""
-    res = {}
-    if doi:
-        d = get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?query="
-                + urllib.parse.quote(f'DOI:"{doi}"') + "&resultType=core&format=json")
-        res = ((d.get("resultList") or {}).get("result") or [{}])[0]
-    if not (res.get("pmcid") and res.get("isOpenAccess") == "Y"):
-        skipped.append(f"{rid}\thttps://doi.org/{doi}\tno open full text in Europe PMC")
-        print(f"{n}/{len(part)} {rid} skipped (no open full text)", flush=True)
+done, failed, newly_no = [], [], []
+for rid in order[:MAX_TRIES]:
+    if len(done) >= SIZE:
+        break
+    ids = recs[rid].get("identifiers") or {}
+    doi, pmcid = ids.get("doi") or "", ids.get("pmcid") or ""
+    d = get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?query="
+            + urllib.parse.quote(f'PMCID:{pmcid}' if pmcid else f'DOI:"{doi}"') + "&resultType=core&format=json")
+    time.sleep(2)
+    if d is None:
+        failed.append(rid)
+        print(f"{rid} lookup failed (Europe PMC busy); will retry next run", flush=True)
         continue
-    time.sleep(1)
-    body = sections(get(f"https://www.ebi.ac.uk/europepmc/webservices/rest/{res['pmcid']}/fullTextXML", False))
+    res = ((d.get("resultList") or {}).get("result") or [{}])[0]
+    if not (res.get("pmcid") and res.get("isOpenAccess") == "Y"):
+        newly_no.append(rid)
+        print(f"{rid} no open full text", flush=True)
+        continue
+    xml = get(f"https://www.ebi.ac.uk/europepmc/webservices/rest/{res['pmcid']}/fullTextXML", False)
+    time.sleep(2)
+    body = sections(xml) if xml else ""
+    if not body:
+        failed.append(rid)
+        print(f"{rid} full text not read; will retry next run", flush=True)
+        continue
     (outdir / f"{rid}.txt").write_text(
         f"# {rid}  https://doi.org/{doi}  {res['pmcid']}\n\n# RECORD NOW\n{paths[rid].read_text(encoding='utf-8')}\n\n"
         f"# ARTICLE SECTIONS\n{body}\n", encoding="utf-8")
-    print(f"{n}/{len(part)} {rid} exported", flush=True)
-    time.sleep(1)
-(outdir / "skipped.txt").write_text("\n".join(skipped) + "\n", encoding="utf-8")
-zpath = outdir.parent / f"batch_{batch}.zip"
+    done.append(rid)
+    print(f"{len(done)}/{SIZE} {rid} exported", flush=True)
+
+if newly_no:
+    with open(NOFT, "a", encoding="utf-8") as f:
+        f.write("".join(f"{i}\n" for i in newly_no))
+if not done:
+    outdir.rmdir()
+    print(f"Nothing exported ({len(failed)} lookups failed, {len(newly_no)} without open full text). Run again in a few minutes.")
+    sys.exit(1)
+zpath = VDIR / f"batch_{batch}.zip"
 with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(outdir.iterdir()):
         z.write(f, f.name)
-print(f"{len(part) - len(skipped)} exported, {len(skipped)} without open full text. Attach {zpath.relative_to(ROOT)}")
+print(f"\n{len(done)} exported; {len(newly_no)} have no open full text; {len(failed)} lookups failed (retried next run).")
+print(f"Attach {zpath.relative_to(ROOT)}")

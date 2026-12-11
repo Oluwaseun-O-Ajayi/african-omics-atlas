@@ -1,7 +1,7 @@
 {
  "id": "AOA000379",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomic profile of dromedary camel follicular fluid during the breeding and non-breeding seasons",
  "year": 2025,
  "journal": "Scientific Reports",
@@ -20,8 +20,13 @@
  ],
  "organism_group": "animal",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Ovaries from slaughtered camels; study at the National Research Centre"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -60,62 +65,72 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 6,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo GC with TurboMass MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Available on request from the first author."
  },
  "funding": {
   "countries": [
    "EGY"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Centre",
-   "Science and Technology Development Fund"
+   "National Research Centre (Egypt), project 13050416"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "Open-access fee paid through STDF with the Egyptian Knowledge Bank (not counted as research funding)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC11909251) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "GC-MS of follicular fluid, breeding and non-breeding seasons",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Institutional Animal Care and Use Committee, National Research Centre",
+    "country": "EGY",
+    "reference": "13050416-3"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -171,24 +186,16 @@
   },
   {
    "role": "funder",
-   "name": "National Research Centre",
-   "ror": "https://ror.org/02n85j827",
-   "ror_name": "National Research Centre",
-   "ror_country": "EG",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Science and Technology Development Fund"
+   "name": "National Research Centre (Egypt), project 13050416"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "EGY"

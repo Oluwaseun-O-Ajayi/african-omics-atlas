@@ -1,7 +1,7 @@
 {
  "id": "AOA000392",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Screening of Red Sea- and Mediterranean Sea-derived Actinomycetes for Antimicrobial and Antitumor activities: LC-ESI-HRMS-based Metabolomics Study",
  "year": 2025,
  "journal": "Microbial Cell Factories",
@@ -16,6 +16,7 @@
   "metabolomics"
  ],
  "platforms": [
+  "LC-MS",
   "NMR"
  ],
  "organism_group": "microbe",
@@ -23,7 +24,10 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Hurghada, Sharm El Sheikh, Marina and Alexandria (sediment, water and plants)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -52,53 +56,115 @@
   ],
   "author_count": 8,
   "authors_with_african_affiliation": 6,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo Q Exactive and Bruker Avance III 400 MHz."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "The statement says no datasets were generated or analysed, although LC-MS and NMR data were acquired."
  },
  "funding": {
   "countries": [
    "EGY"
   ],
+  "evidence": "stated",
   "funders": [
-   "Beni-Suef University",
-   "Science and Technology Development Fund"
+   "Beni-Suef University (project YR4-BSU2112)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "Open-access fee paid through STDF with the Egyptian Knowledge Bank (not counted as research funding)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC12175458) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Ethics Committee, Faculty of Pharmacy, Beni-Suef University",
+    "country": "EGY",
+    "reference": "REC-H-PhBSU-24002"
+   }
+  ]
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "Untargeted LC-HRMS of actinomycete extracts (Q Exactive)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "NMR",
+   "label": "1H-NMR fingerprinting of extracts (Bruker 400 MHz)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 16,
+  "filled": 5,
+  "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Spectrometer frequency (1H, MHz)",
+   "Assay 2: Nuclei observed",
+   "Assay 2: NMR experiments",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS",
+   "NMR"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -126,27 +192,18 @@
   },
   {
    "role": "funder",
-   "name": "Beni-Suef University",
-   "ror": "https://ror.org/05pn4yv70",
-   "ror_name": "Beni-Suef University",
-   "ror_country": "EG",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Science and Technology Development Fund"
+   "name": "Beni-Suef University (project YR4-BSU2112)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

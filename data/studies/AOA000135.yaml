@@ -1,6 +1,6 @@
 id: AOA000135
 schema_version: '1.3'
-status: indexed
+status: verified
 title: A comprehensive metabolomic study of three Egyptian Salsola species revealed their potential anti-inflammatory
   activity
 year: 2025
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Al-Amaya Zawyt Abdelkader and Burg Al-Arab
 authorship:
   first_author:
     name: Abdelrhman Zakaria
@@ -41,33 +42,36 @@ authorship:
     institution: Alexandria University
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Shimadzu LCMS-8045.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Science and Technology Development Fund
-  - Alexandria University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: Alexandria University appears only beside the open-access statement. Open-access fee paid through
+    STDF with the Egyptian Knowledge Bank (not counted as research funding).
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC11814127) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UHPLC-MS/MS profiling of shoots and roots of three Salsola species (Shimadzu LCMS-8045)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
