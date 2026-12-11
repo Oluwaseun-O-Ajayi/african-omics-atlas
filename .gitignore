@@ -13,3 +13,4 @@ logs/
 private/
 *.pem
 aoa-keys/
+candidates/verify/

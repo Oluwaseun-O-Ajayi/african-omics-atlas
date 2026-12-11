@@ -874,9 +874,9 @@
  "Check candidate studies for your country or region, verify records against the full text, and give a second check to records other curators have verified. No curator verifies a study they co-authored.": "Examiner les études candidates de votre pays ou région, vérifier les fiches sur le texte intégral et effectuer la seconde vérification des fiches vérifiées par d'autres curateurs. Aucun curateur ne vérifie une étude qu'il a coécrite.",
  "Second check": "Seconde vérification",
  "Verified against the full text by an Atlas curator.": "Vérifiée sur le texte intégral par un curateur de l'Atlas.",
- "Africa's omics research, counted and credited.": "La recherche omique africaine, recensée et reconnue.",
  "Join as a curator": "Devenir curateur ou curatrice",
  "Contribute:": "Contribuer :",
+ "The open, global reference for omics research involving Africa": "La référence mondiale ouverte de la recherche omique liée à l'Afrique",
  "_patterns": [
   [
    "^Data built (\\S+) from revision (\\S+): (\\d+) studies \\((\\d+) verified, (\\d+) indexed\\)\\.$",

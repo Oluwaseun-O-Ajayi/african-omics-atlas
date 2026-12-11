@@ -1,7 +1,7 @@
 {
  "id": "AOA000088",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Exploring the female genital tract mycobiome in young South African women using metaproteomics",
  "year": 2025,
  "journal": "Microbiome",
@@ -22,8 +22,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Cape Town (Women's Initiative in Sexual Health study)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -44,16 +46,23 @@
   },
   "corresponding_authors": [],
   "author_count": 17,
-  "authors_with_african_affiliation": 16,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 17,
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "LC-MS/MS on a Q Exactive with nano-UPLC as previously described in the authors' earlier work; this article does not say where."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD046053"
+   }
+  ]
  },
  "funding": {
   "countries": [
@@ -62,45 +71,83 @@
    "USA",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
    "Carnegie Corporation of New York",
-   "National Research Foundation",
+   "National Research Foundation (South Africa)",
    "South African Medical Research Council",
-   "Poliomyelitis Research Foundation",
-   "Department of Science and Technology, Republic of South Africa",
-   "National Health and Medical Research Council",
-   "National Institute of Allergy and Infectious Diseases",
-   "European and Developing Countries Clinical Trials Partnership"
+   "Department of Science and Technology (South Africa)",
+   "European and Developing Countries Clinical Trials Partnership (SP.2011.41304.038)",
+   "National Health and Medical Research Council (Australia)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "EDCTP is recorded under the Netherlands, where the EDCTP Association is based."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 90.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC11921665) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Human Research Ethics Committee, University of Cape Town",
+    "country": "ZAF",
+    "reference": "267/2013; 121/2020"
+   }
+  ],
+  "note": "Written consent from participants over 18; assent and parental consent for younger participants."
+ },
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "label": "Vaginal swab metaproteomics, nano-LC-MS/MS (Q Exactive)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 23,
+  "filled": 5,
+  "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -120,7 +167,7 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation"
+   "name": "National Research Foundation (South Africa)"
   },
   {
    "role": "funder",
@@ -132,51 +179,26 @@
   },
   {
    "role": "funder",
-   "name": "Poliomyelitis Research Foundation",
-   "ror": "https://ror.org/02d540t02",
-   "ror_name": "Poliomyelitis Research Foundation",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "Department of Science and Technology (South Africa)"
   },
   {
    "role": "funder",
-   "name": "Department of Science and Technology, Republic of South Africa"
+   "name": "European and Developing Countries Clinical Trials Partnership (SP.2011.41304.038)"
   },
   {
    "role": "funder",
-   "name": "National Health and Medical Research Council",
-   "ror": "https://ror.org/011kf5r70",
-   "ror_name": "National Health and Medical Research Council",
-   "ror_country": "AU",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "European and Developing Countries Clinical Trials Partnership",
-   "ror": "https://ror.org/031jv9v19",
-   "ror_name": "European & Developing Countries Clinical Trials Partnership",
-   "ror_country": "NL",
-   "ror_source": "ror_affiliation"
+   "name": "National Health and Medical Research Council (Australia)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"
- ],
- "assays": []
+ ]
 }

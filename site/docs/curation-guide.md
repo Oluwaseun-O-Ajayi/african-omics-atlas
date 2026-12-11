@@ -39,7 +39,7 @@ When a preprint is later published, index the peer-reviewed version only.
 |---|---|---|
 | `registered` | Authors deposit before publication through the deposit form. Details are as declared. An embargoed registration shows only its ID and dates until the embargo ends. | No |
 | `indexed` | In scope and published (or a public dataset). Arrives by author deposit (tag `author-submitted`), by the pipeline's automatic rules (tag `auto-indexed`), or by curator triage. | Yes |
-| `verified` | A curator has checked every field against the full text; a second curator approved. | Yes |
+| `verified` | A curator has checked every field against the full text. A second check by another curator is recorded on the record when it is done. | Yes |
 | `withdrawn` | Duplicate, out of scope, retracted, merged or abandoned registration. | No |
 
 Registered records move to `indexed` automatically when the pipeline finds the published article (near-identical title, a registered author among the article's authors, publication after registration), or when the depositor replies with the DOI.
@@ -93,7 +93,7 @@ This is the country where the omics instrument that produced the data is located
 
 ### Funding
 
-Record the countries of every funder named in the funding statement or acknowledgements. International organizations are recorded under the country of their headquarters, and the organization is named in `funders`. A study with no funding statement after full-text review is `not_stated`. A statement that the work received no funding is recorded as `countries: []`, evidence `stated`, note "no external funding"; it counts as African-funded only if the article says the work was supported by an African institution's own resources. Otherwise it is shown as "No external funding (stated in article)", counted in the report, and left out of the funding share.
+Record the countries of every funder named in the funding statement or acknowledgements. International organizations are recorded under the country of their headquarters, and the organization is named in `funders`. A study with no funding statement after full-text review is `not_stated`. Support named only for open-access publication (an article processing charge paid by a university, a consortium or a national agreement) is not research funding: it is written in the note and not counted; if nothing else is named, funding is `not_stated`. A statement that the work received no funding is recorded as `countries: []`, evidence `stated`, note "no external funding"; it counts as African-funded only if the article says the work was supported by an African institution's own resources. Otherwise it is shown as "No external funding (stated in article)", counted in the report, and left out of the funding share.
 
 Funding of auto-indexed records is first filled from the publisher's funding metadata (Crossref, via OpenAlex; `run_pipeline.py funders`), with evidence `structured_metadata`. Funder countries are filled only when every listed funder has a known country; otherwise the funders are named without countries and the indicator reads "not stated". Metadata that names no funder leaves the record `not_reviewed`, because publishers often deposit no funding data. A curator who checks the article's funding statement replaces this with evidence `stated`, adding any funder the metadata missed.
 
@@ -146,9 +146,11 @@ The OSI measures where control sits. It does not measure scientific quality, and
 
 Authors may ask for any field in a record about their work to be amended, from the record page by email or by opening an issue, with evidence (for example, a methods statement or facility invoice). Corrections are applied within 30 days and noted in `provenance.note`. Removal of a record is possible only if the article itself is retracted; retracted articles are excluded from indicators and kept with a `retracted` tag for transparency. Every indexed and verified record is checked against the OpenAlex retraction flag each week (`run_pipeline.py retractions`). When an article is retracted, other records with the same first or last author and overlapping titles are listed for a curator. If one reports the same participants or results, its `provenance.note` names the retracted record; it stays in the Atlas unless it is itself retracted.
 
-## 6. Two-curator rule
+## 6. Verification and the second check
 
-Changing a record from `indexed` to `verified` needs one curator to edit it and a second to approve the pull request. A curator does not verify records for studies on which they are an author.
+A curator changes a record from `indexed` to `verified` after checking every field against the full text, and is named in the record's history with the date. When a second curator confirms the record, the second check is recorded with their name and date and shown on the record page. Records with a second check are counted separately in the accuracy report. A curator does not verify, or give a second check to, a study on which they are an author.
+
+Until the curator team is formed, records are verified by one curator (the founder). This rule took effect on 7 December 2026, before the public launch, and replaced the earlier requirement of a second curator for every verification.
 
 ## 7. Author-declared and machine-suggested values
 

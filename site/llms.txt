@@ -1,6 +1,6 @@
 # African Omics Atlas
 
-> Open, curated catalog of omics research involving Africa (proteomics, metabolomics, lipidomics, glycomics, genomics, metagenomics and related fields). For each study it records who led it, where it was measured, where the data are held and who funded it. 564 studies (6 verified against the full text) as of 2026-12-10.
+> Open, curated catalog of omics research involving Africa (proteomics, metabolomics, lipidomics, glycomics, genomics, metagenomics and related fields). For each study it records who led it, where it was measured, where the data are held and who funded it. 564 studies (24 verified against the full text) as of 2026-12-11.
 
 Each study has a permanent identifier of the form AOA000123 and a page at https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/<identifier>.html.
 Records are licensed CC BY 4.0. Cite the record and the original article.

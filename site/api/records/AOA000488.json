@@ -1,7 +1,7 @@
 {
  "id": "AOA000488",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating plant products and production processes",
  "year": 2026,
  "journal": "Scientific reports",
@@ -17,13 +17,25 @@
  "platforms": [
   "GC-MS"
  ],
- "organism_group": "human",
+ "organism_group": "plant",
  "sample_origin": {
   "countries": [
-   "EGY"
+   "DEU",
+   "FRA",
+   "MAR"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "University of Jena collection (canopic jars)",
+   "Pierrefeu-du-Var arboretum (resin)",
+   "Azrou (tar)"
+  ],
+  "material_origin": {
+   "countries": [
+    "EGY"
+   ],
+   "description": "Embalming residues from two ancient Egyptian canopic jars held in the University of Jena collection."
+  }
  },
  "authorship": {
   "first_author": {
@@ -44,65 +56,70 @@
   "corresponding_authors": [],
   "author_count": 16,
   "authors_with_african_affiliation": 0,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent 8890/5977B GC-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "Figshare",
+    "accession": "10.6084/m9.figshare.30665321"
+   }
+  ]
  },
  "funding": {
   "countries": [
-   "DEU",
-   "FRA"
+   "DEU"
   ],
+  "evidence": "stated",
   "funders": [
-   "Aix-Marseille Université",
-   "Agence Nationale de la Recherche",
-   "Max-Planck-Gesellschaft",
-   "Centre National de la Recherche Scientifique",
-   "Avignon Université"
+   "Max Planck Institute for Geoanthropology"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "Open access through Projekt DEAL."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC13144440) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "GC-MS of archaeological and reference cedar samples (Agilent 8890/5977B)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -138,46 +155,18 @@
   },
   {
    "role": "funder",
-   "name": "Aix-Marseille Université",
-   "ror": "https://ror.org/035xkbk20",
-   "ror_name": "Aix-Marseille Université",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Agence Nationale de la Recherche",
-   "ror": "https://ror.org/00rbzpz17",
-   "ror_name": "Agence Nationale de la Recherche",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Max-Planck-Gesellschaft"
-  },
-  {
-   "role": "funder",
-   "name": "Centre National de la Recherche Scientifique",
-   "ror": "https://ror.org/02feahw73",
-   "ror_name": "Centre National de la Recherche Scientifique",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Avignon Université"
+   "name": "Max Planck Institute for Geoanthropology"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
-  "EGY"
+  "MAR"
  ]
 }

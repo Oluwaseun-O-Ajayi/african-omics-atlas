@@ -1,7 +1,7 @@
 {
  "id": "AOA000451",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Rebamipide Reprograms Hepatic Networks to Prevent and Reverse Metabolic-Dysfunction-Associated Steatotic Liver Disease: Multi-Omics Insights and Histological Validation",
  "year": 2026,
  "journal": "Pharmaceuticals",
@@ -23,7 +23,10 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Rats housed at Port Said University"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -56,67 +59,71 @@
   ],
   "author_count": 8,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Sciex TripleTOF 5600+."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Included in the article and supplementary material."
  },
  "funding": {
   "countries": [
    "SAU"
   ],
+  "evidence": "stated",
   "funders": [
-   "Al-Imam Muhammad Ibn Saud Islamic University"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Deanship of Scientific Research, Imam Mohammad Ibn Saud Islamic University (IMSIU-DDRSP2601)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC13119257) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Rat liver proteomics, nano-LC-MS/MS (Sciex TripleTOF 5600+)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "quantification": [
-    {
-     "value": "label_free",
-     "label": "Label-free (proteomics)",
-     "cv": "MS:1001834"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Research Ethics Committee for Experimental and Clinical Studies, Faculty of Science, Port Said University",
+    "country": "EGY",
+    "reference": "PSU.Sci22"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -124,6 +131,7 @@
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
@@ -135,9 +143,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "quantification": [
-   "label_free"
   ]
  },
  "organisations": [
@@ -167,20 +172,16 @@
   },
   {
    "role": "funder",
-   "name": "Al-Imam Muhammad Ibn Saud Islamic University",
-   "ror": "https://ror.org/05gxjyb39",
-   "ror_name": "Imam Mohammad ibn Saud Islamic University",
-   "ror_country": "SA",
-   "ror_source": "ror_affiliation"
+   "name": "Deanship of Scientific Research, Imam Mohammad Ibn Saud Islamic University (IMSIU-DDRSP2601)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "EGY"

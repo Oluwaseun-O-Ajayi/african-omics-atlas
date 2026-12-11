@@ -1,6 +1,6 @@
 id: AOA000488
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating
   plant products and production processes'
 year: 2026
@@ -14,12 +14,22 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
-organism_group: human
+organism_group: plant
 sample_origin:
   countries:
-  - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  - DEU
+  - FRA
+  - MAR
+  evidence: stated
+  sites:
+  - University of Jena collection (canopic jars)
+  - Pierrefeu-du-Var arboretum (resin)
+  - Azrou (tar)
+  material_origin:
+    countries:
+    - EGY
+    description: Embalming residues from two ancient Egyptian canopic jars held in the University of Jena
+      collection.
 authorship:
   first_author:
     name: Huber B
@@ -35,37 +45,40 @@ authorship:
   corresponding_authors: []
   author_count: 16
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 8890/5977B GC-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: Figshare
+    accession: 10.6084/m9.figshare.30665321
 funding:
   countries:
   - DEU
-  - FRA
+  evidence: stated
   funders:
-  - Aix-Marseille Université
-  - Agence Nationale de la Recherche
-  - Max-Planck-Gesellschaft
-  - Centre National de la Recherche Scientifique
-  - Avignon Université
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Max Planck Institute for Geoanthropology
+  note: Open access through Projekt DEAL.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC13144440) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of archaeological and reference cedar samples (Agilent 8890/5977B)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

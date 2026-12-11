@@ -1,6 +1,6 @@
 id: AOA000068
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Untargeted Metabolomics Reveals Seasonal and Tissue‐Specific Metabolic Shifts in Holothuria cinerascens
 year: 2025
 journal: Chemistry & Biodiversity
@@ -19,8 +19,9 @@ organism_group: food
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Park Rynie, KwaZulu-Natal (rocky intertidal)
 authorship:
   first_author:
     name: Cassandra Upton
@@ -42,29 +43,42 @@ authorship:
     institution: University of KwaZulu-Natal
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Council for Scientific and Industrial Research (CSIR), Pretoria
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Data are in the Supporting Information.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: No funding statement; acknowledgements thank CSIR for instrument access.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC12860522) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H-NMR of body wall, gonad and gut tissue (Varian 600 MHz)
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-QTOF-MS, ESI negative (Waters SYNAPT XS)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  note: Ethics clearance not required for sea cucumbers under the UKZN Animal Research Ethics Committee;
+    collection followed DFFE and UKZN recommendations.

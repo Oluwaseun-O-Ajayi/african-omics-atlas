@@ -4,8 +4,11 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Funding rule: support named only for open-access publication is noted but not counted as research funding (curation guide, Funding). Applied first in verification batch 1.
+- Verification batch 1 (10 December 2026): twenty records checked field by field against the open-access full text. Each is set to verified once its authorship is confirmed from the article's author list; organism group corrected for eight.
+
 - Sample origin filled for 113 records from the Methods of each article (10 December 2026): 107 with the country where samples were collected, grown or recruited, and 6 laboratory strains or cell cultures marked as having no sampling country. Ten records that name only a shop or an imported product are left for a decision from the article.
-- A short line above the home-page heading, and a "Contribute" line in every footer linking to the deposit form, facility registration and curator roles. The home page no longer overflows on narrow phones in French.
+- Home-page heading now reads "The open, global reference for omics research involving Africa". A "Contribute" line in every footer linking to the deposit form, facility registration and curator roles. The home page no longer overflows on narrow phones in French.
 
 - Verification rule (7 December 2026, before public launch): a record is verified when one curator has checked every field against the full text. A second curator's confirmation is recorded as a second check (new optional field provenance.second_check) and shown on the record page. This replaces the requirement of two curators for every verification until the curator team is formed.
 

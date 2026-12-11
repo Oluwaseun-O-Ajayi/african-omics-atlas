@@ -1,6 +1,6 @@
 id: AOA000430
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparative metabolomic and physiological analysis uncovers distinct drought tolerance mechanisms
   in four rice cultivars
 year: 2026
@@ -19,7 +19,11 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
+  - SAU
   evidence: stated
+  sites:
+  - Rice Research Department, Sakha, Kafr El-Sheikh (three cultivars); KAUST (one cultivar)
+  note: Seedlings grown in a growth chamber; location of the chamber not stated.
 authorship:
   first_author:
     name: Nagy S. Radwan
@@ -46,34 +50,37 @@ authorship:
     institution: Alexandria University
   author_count: 5
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Raw GC-MS files are in the supplementary material. The MetaboLights link in the article is a submission
+    ID, not a public accession.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Science and Technology Development Fund
-  - Alexandria University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: The funding statement names only open-access publication support (STDF with the Egyptian Knowledge
+    Bank); no research funder is named.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy
-    check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC13009496) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: Leaf and root GC-MS profiling (114 and 97 metabolites)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

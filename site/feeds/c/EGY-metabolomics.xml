@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Egypt</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metabolomics.xml</id>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY-metabolomics.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -173,13 +173,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000498.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Pharmacognosy Magazine 2019; AOA000498</summary>
-  </entry>
-  <entry>
-    <title>An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating plant products and production processes</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000488.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000488.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Scientific reports 2026; AOA000488</summary>
   </entry>
   <entry>
     <title>Metabolomics-constrained modelling reveals dominant oxidative metabolism in the Egyptian fruit bat myocardium</title>
@@ -705,5 +698,12 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000296.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Antibiotics 2022; AOA000296</summary>
+  </entry>
+  <entry>
+    <title>A Comparative Study of the Antihypertensive and Cardioprotective Potentials of Hot and Cold Aqueous Extracts of Hibiscus sabdariffa L. in Relation to Their Metabolic Profiles</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000295.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000295.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Frontiers in Pharmacology 2022; AOA000295</summary>
   </entry>
 </feed>

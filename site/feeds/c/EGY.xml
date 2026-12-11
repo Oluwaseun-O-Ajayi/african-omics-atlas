@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Egypt</title>
   <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY.xml</id>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/EGY.xml"/>
   <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
@@ -194,13 +194,6 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000498.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Pharmacognosy Magazine 2019; AOA000498</summary>
-  </entry>
-  <entry>
-    <title>An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating plant products and production processes</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000488.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000488.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Scientific reports 2026; AOA000488</summary>
   </entry>
   <entry>
     <title>Metabolomics-constrained modelling reveals dominant oxidative metabolism in the Egyptian fruit bat myocardium</title>
@@ -705,5 +698,12 @@
     <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000320.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Plants 2023; AOA000320</summary>
+  </entry>
+  <entry>
+    <title>Effect of Maturity Stage on Cereal and Leguminous Seeds’ Metabolome as Analyzed Using Gas Chromatography Mass-Spectrometry (GC-MS) and Chemometric Tools</title>
+    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000319.html</id>
+    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000319.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2023; AOA000319</summary>
   </entry>
 </feed>

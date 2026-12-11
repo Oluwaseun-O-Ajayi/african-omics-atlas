@@ -1,6 +1,6 @@
 id: AOA000076
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Constitutive Metabolomic Profiles Linked to Seasonal Climate Niche Adaptation and Resilience to
   Black Rot in Cabbage
 year: 2026
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Plant growth room; seed from Sakata Seed Southern Africa
 authorship:
   first_author:
     name: Refiloe M. M. Motsatsi
@@ -41,33 +42,40 @@ authorship:
     institution: University of Johannesburg
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Shimadzu South Africa (LCMS-9030 qTOF)
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on reasonable request.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - University of Johannesburg
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (South Africa), Thuthuka grant TTK2404507217709
+  - University of Johannesburg and NRF scholarships
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC13725247) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Untargeted UHPLC-qTOF-MS, ESI positive and negative (Shimadzu LCMS-9030)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_applicable
+  evidence: stated

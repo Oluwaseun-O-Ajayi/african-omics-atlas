@@ -1,7 +1,7 @@
 {
  "id": "AOA000076",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Constitutive Metabolomic Profiles Linked to Seasonal Climate Niche Adaptation and Resilience to Black Rot in Cabbage",
  "year": 2026,
  "journal": "Plant Cell & Environment",
@@ -23,8 +23,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Plant growth room; seed from Sakata Seed Southern Africa"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -54,61 +56,69 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Shimadzu South Africa (LCMS-9030 qTOF)"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Available from the corresponding author on reasonable request."
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation",
-   "University of Johannesburg"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Research Foundation (South Africa), Thuthuka grant TTK2404507217709",
+   "University of Johannesburg and NRF scholarships"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC13725247) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Untargeted UHPLC-qTOF-MS, ESI positive and negative (Shimadzu LCMS-9030)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -155,25 +165,25 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "National Research Foundation"
+   "role": "facility",
+   "name": "Shimadzu South Africa (LCMS-9030 qTOF)"
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg",
-   "ror": "https://ror.org/04z6c2n17",
-   "ror_name": "University of Johannesburg",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "National Research Foundation (South Africa), Thuthuka grant TTK2404507217709"
+  },
+  {
+   "role": "funder",
+   "name": "University of Johannesburg and NRF scholarships"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "in_africa",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"
