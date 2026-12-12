@@ -4,6 +4,9 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Verification batch 7 (12 December 2026): fourteen more records checked field by field against the open-access full text.
+- Website address moved to https://africanomicsatlas.org.
+
 - Verification batch 5 (11 December 2026): twenty more records checked field by field against the open-access full text. The export now includes every back-matter statement (funding, ethics, data), so records held for missing statements are re-exported in full.
 
 - Verification batch 4 (11 December 2026): thirty-six more records checked field by field against the open-access full text; four held for statements not in the exported text.

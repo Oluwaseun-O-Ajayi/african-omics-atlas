@@ -997,7 +997,7 @@
   },
   {
    "id": "AOA000083",
-   "status": "indexed",
+   "status": "verified",
    "title": "The LC-QTOF-MS/MS analysis data of detected metabolites from the crude extract of Datura stramonium leaves",
    "year": 2019,
    "doi": "10.1016/j.dib.2019.104094",
@@ -2149,7 +2149,7 @@
   },
   {
    "id": "AOA000236",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic profiling of the plasma of Gambian children with cerebral malaria",
    "year": 2018,
    "doi": "10.1186/s12936-018-2487-y",
@@ -2173,7 +2173,7 @@
   },
   {
    "id": "AOA000240",
-   "status": "indexed",
+   "status": "verified",
    "title": "Exploring serum and immunoglobulin G N-glycome as diagnostic biomarkers for early detection of breast cancer in Ethiopian women",
    "year": 2019,
    "doi": "10.1186/s12885-019-5817-8",
@@ -2245,7 +2245,7 @@
   },
   {
    "id": "AOA000249",
-   "status": "indexed",
+   "status": "verified",
    "title": "Cytotoxic activity of crude extracts from Datura stramonium’s fungal endophytes against A549 lung carcinoma and UMG87 glioblastoma cell lines and LC-QTOF-MS/MS based metabolite profiling",
    "year": 2019,
    "doi": "10.1186/s12906-019-2752-9",
@@ -2309,7 +2309,7 @@
   },
   {
    "id": "AOA000257",
-   "status": "indexed",
+   "status": "verified",
    "title": "Adaptive defence-related changes in the metabolome of Sorghum bicolor cells in response to lipopolysaccharides of the pathogen Burkholderia andropogonis",
    "year": 2020,
    "doi": "10.1038/s41598-020-64186-y",
@@ -2341,7 +2341,7 @@
   },
   {
    "id": "AOA000261",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic Profiling of PGPR-Treated Tomato Plants Reveal Priming-Related Adaptations of Secondary Metabolites and Aromatic Amino Acids",
    "year": 2020,
    "doi": "10.3390/metabo10050210",
@@ -2349,7 +2349,7 @@
   },
   {
    "id": "AOA000262",
-   "status": "indexed",
+   "status": "verified",
    "title": "Concurrent Metabolic Profiling and Quantification of Aromatic Amino Acids and Phytohormones in Solanum lycopersicum Plants Responding to Phytophthora capsici",
    "year": 2020,
    "doi": "10.3390/metabo10110466",
@@ -2373,7 +2373,7 @@
   },
   {
    "id": "AOA000265",
-   "status": "indexed",
+   "status": "verified",
    "title": "Nuclear Magnetic Resonance Metabolomics Approach for the Analysis of Major Legume Sprouts Coupled to Chemometrics",
    "year": 2021,
    "doi": "10.3390/molecules26030761",
@@ -2437,7 +2437,7 @@
   },
   {
    "id": "AOA000274",
-   "status": "indexed",
+   "status": "verified",
    "title": "NMR-Based Metabolomic Analyses to Identify the Effect of Harvesting Frequencies on the Leaf Metabolite Profile of a Moringa oleifera Cultivar Grown in an Open Hydroponic System",
    "year": 2021,
    "doi": "10.3390/molecules26082298",
@@ -2685,7 +2685,7 @@
   },
   {
    "id": "AOA000306",
-   "status": "indexed",
+   "status": "verified",
    "title": "Antioxidant, Antimicrobial, and Metabolomic Characterization of Blanched Pomegranate Peel Extracts: Effect of Cultivar",
    "year": 2022,
    "doi": "10.3390/molecules27092979",
@@ -2733,7 +2733,7 @@
   },
   {
    "id": "AOA000312",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparative Metabolite Profiling of Wheat Cultivars (Triticum aestivum) Reveals Signatory Markers for Resistance and Susceptibility to Stripe Rust and Aluminium (Al3+) Toxicity",
    "year": 2022,
    "doi": "10.3390/metabo12020098",
@@ -4293,7 +4293,7 @@
   },
   {
    "id": "AOA000517",
-   "status": "indexed",
+   "status": "verified",
    "title": "Physiological and proteomic profiles of Trypanosoma brucei rhodesiense parasite isolated from suramin responsive and non-responsive HAT patients in Busoga, Uganda",
    "year": 2021,
    "doi": "10.1016/j.ijpddr.2021.02.001",
@@ -4653,7 +4653,7 @@
   },
   {
    "id": "AOA000571",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic analysis of extracellular vesicles from a Plasmodium falciparum Kenyan clinical isolate defines a core parasite secretome",
    "year": 2017,
    "doi": "10.12688/wellcomeopenres.11910.2",

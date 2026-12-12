@@ -1,7 +1,7 @@
 {
  "id": "AOA000083",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "The LC-QTOF-MS/MS analysis data of detected metabolites from the crude extract of Datura stramonium leaves",
  "year": 2019,
  "journal": "Data in brief",
@@ -22,8 +22,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Johannesburg"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -43,62 +45,65 @@
   "corresponding_authors": [],
   "author_count": 4,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. LC-QTOF-MS/MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Data article; the dataset is in the article and its supplementary file."
  },
  "funding": {
   "countries": [
-   "IND",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation",
-   "Department of Science and Technology, Ministry of Science and Technology, India"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Research Foundation Thuthuka (TTK150713125714; TTK150612119319)",
+   "Department of Science and Technology, AWARE project"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC6582187) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-12"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "LC-QTOF-MS/MS of Datura stramonium leaf extract, positive mode",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -130,20 +135,20 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation"
+   "name": "National Research Foundation Thuthuka (TTK150713125714; TTK150612119319)"
   },
   {
    "role": "funder",
-   "name": "Department of Science and Technology, Ministry of Science and Technology, India"
+   "name": "Department of Science and Technology, AWARE project"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "african",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

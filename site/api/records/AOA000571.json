@@ -1,7 +1,7 @@
 {
  "id": "AOA000571",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteomic analysis of extracellular vesicles from a Plasmodium falciparum Kenyan clinical isolate defines a core parasite secretome",
  "year": 2017,
  "journal": "Wellcome Open Research",
@@ -23,17 +23,16 @@
   "countries": [
    "KEN"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Kilifi County Hospital (clinical isolate 9605)"
+  ]
  },
  "authorship": {
   "first_author": {
    "name": "Abdirahman I. Abdi",
    "countries": [
-    "KEN",
-    "IND",
-    "ITA",
-    "GBR"
+    "KEN"
    ],
    "orcid": "0000-0001-7989-2125",
    "institution": "Pwani University"
@@ -61,121 +60,96 @@
   ],
   "author_count": 7,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Wellcome Trust Sanger Institute"
-  ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
   "status": "public_repository",
+  "evidence": "stated",
   "deposits": [
    {
     "repository": "PRIDE",
     "accession": "PXD006925"
    }
-  ],
-  "evidence": "inferred",
-  "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+  ]
  },
  "funding": {
   "countries": [
    "GBR"
   ],
+  "evidence": "stated",
   "funders": [
-   "Wellcome Trust",
-   "Medical Research Council"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Wellcome Trust (103956)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified against the open-access full text (Europe PMC PMC5583745) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-12"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Extracellular vesicle proteomics of a Kenyan P. falciparum isolate",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "separation": [
-    {
-     "value": "rplc",
-     "label": "Reversed-phase LC (C18, C8, T3 and similar)"
-    }
-   ],
-   "digestion_enzyme": [
-    {
-     "value": "trypsin",
-     "label": "Trypsin"
-    }
-   ],
-   "instrument_vendor": "Thermo Fisher Scientific",
-   "instrument_model": {
-    "value": "LTQ Orbitrap Velos",
-    "cv": "MS:1001742"
-   },
-   "fdr_percent": 1,
-   "software": [
-    "MaxQuant"
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "KEMRI Scientific and Ethics Review Unit",
+    "country": "KEN",
+    "reference": "KEMRI/SERU/CGMRC/022/3149"
+   }
+  ],
+  "note": "Consent from the child's guardian."
+ },
  "completeness": {
-  "percent": 41,
-  "filled": 9,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
    "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
    "Assay 1: Quality control"
   ]
  },
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "separation": [
-   "rplc"
-  ],
-  "instrument_vendor": [
-   "Thermo Fisher Scientific"
-  ],
-  "digestion_enzyme": [
-   "trypsin"
-  ],
-  "instrument_model": [
-   "LTQ Orbitrap Velos"
-  ],
-  "software": [
-   "MaxQuant"
   ]
  },
  "organisations": [
@@ -204,33 +178,17 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "facility",
-   "name": "Wellcome Trust Sanger Institute",
-   "ror": "https://ror.org/05cy4wa09",
-   "ror_name": "Wellcome Sanger Institute",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
    "role": "funder",
-   "name": "Wellcome Trust",
-   "ror": "https://ror.org/029chgv08",
-   "ror_name": "Wellcome Trust",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Medical Research Council"
+   "name": "Wellcome Trust (103956)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
+  "measurement": "unknown",
   "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "KEN"

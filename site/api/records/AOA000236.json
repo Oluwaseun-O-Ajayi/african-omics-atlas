@@ -1,7 +1,7 @@
 {
  "id": "AOA000236",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteomic profiling of the plasma of Gambian children with cerebral malaria",
  "year": 2018,
  "journal": "Malaria Journal",
@@ -23,8 +23,10 @@
   "countries": [
    "GMB"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Royal Victoria Teaching Hospital, Banjul"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -38,7 +40,6 @@
   "senior_author": {
    "name": "Climent Casals‐Pascual",
    "countries": [
-    "GBR",
     "ESP"
    ],
    "orcid": "0000-0002-0867-8954",
@@ -57,72 +58,74 @@
   ],
   "author_count": 11,
   "authors_with_african_affiliation": 2,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Proteomic data in the supplementary information; raw data on request; clinical data via MalariaGEN."
  },
  "funding": {
   "countries": [
    "GBR",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Foundation for the National Institutes of Health",
-   "Bill and Melinda Gates Foundation",
-   "Wellcome Trust",
-   "National Institutes of Health",
-   "Medical Research Council"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Wellcome Trust (077383/Z/05/Z; 090532/Z/09/Z)",
+   "Bill & Melinda Gates Foundation through the Foundation for the NIH (566)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC6154937) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-12"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Plasma proteomics of children with cerebral malaria",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "quantification": [
-    {
-     "value": "label_free",
-     "label": "Label-free (proteomics)",
-     "cv": "MS:1001834"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Joint Gambia Government/MRC Ethics Committee",
+    "country": "GMB",
+    "reference": "630; 670"
+   }
+  ],
+  "note": "Consent from a parent or guardian."
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -130,6 +133,7 @@
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
@@ -141,9 +145,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "quantification": [
-   "label_free"
   ]
  },
  "organisations": [
@@ -161,44 +162,20 @@
   },
   {
    "role": "funder",
-   "name": "Foundation for the National Institutes of Health",
-   "ror": "https://ror.org/00k86s890",
-   "ror_name": "Foundation for the National Institutes of Health",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Wellcome Trust (077383/Z/05/Z; 090532/Z/09/Z)"
   },
   {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation",
-   "ror": "https://ror.org/0456r8d26",
-   "ror_name": "Gates Foundation",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Wellcome Trust",
-   "ror": "https://ror.org/029chgv08",
-   "ror_name": "Wellcome Trust",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "Medical Research Council"
+   "name": "Bill & Melinda Gates Foundation through the Foundation for the NIH (566)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "GMB"

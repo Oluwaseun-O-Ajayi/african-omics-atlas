@@ -485,6 +485,13 @@ def main() -> int:
     (lib.ROOT / "site" / "docs").mkdir(exist_ok=True)
     shutil.copy(lib.ROOT / "docs" / "curation-guide.md", lib.ROOT / "site" / "docs" / "curation-guide.md")
     absolutize_social(lib.ROOT / "site", (config.get("site_url") or "").rstrip("/"))
+    # custom domain for GitHub Pages (Actions deployments read it from site/CNAME)
+    host = re.sub(r"^https?://", "", (config.get("site_url") or "")).split("/")[0]
+    cname_file = lib.ROOT / "site" / "CNAME"
+    if host and not host.endswith("github.io"):
+        cname_file.write_text(host + "\n", encoding="utf-8")
+    elif cname_file.exists():
+        cname_file.unlink()
     write_catalog_jsonld(lib.ROOT / "site", config, summary)
     # Facility registry: linked studies are recomputed at every build, so new studies attach themselves.
     import facilities as fac_mod

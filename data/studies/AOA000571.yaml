@@ -1,6 +1,6 @@
 id: AOA000571
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Proteomic analysis of extracellular vesicles from a Plasmodium falciparum Kenyan clinical isolate
   defines a core parasite secretome
 year: 2017
@@ -19,16 +19,14 @@ organism_group: microbe
 sample_origin:
   countries:
   - KEN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Kilifi County Hospital (clinical isolate 9605)
 authorship:
   first_author:
     name: Abdirahman I. Abdi
     countries:
     - KEN
-    - IND
-    - ITA
-    - GBR
     orcid: 0000-0001-7989-2125
     institution: Pwani University
   senior_author:
@@ -48,49 +46,44 @@ authorship:
     institution: Pwani University
   author_count: 7
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities:
-  - Wellcome Trust Sanger Institute
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
   status: public_repository
+  evidence: stated
   deposits:
   - repository: PRIDE
     accession: PXD006925
-  evidence: inferred
-  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
 funding:
   countries:
   - GBR
+  evidence: stated
   funders:
-  - Wellcome Trust
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Wellcome Trust (103956)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC5583745) on 2026-12-12: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-12'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  separation: rplc
-  digestion_enzyme:
-  - trypsin
-  instrument_vendor: Thermo Fisher Scientific
-  instrument_model: LTQ Orbitrap Velos
-  fdr_percent: 1
-  software:
-  - MaxQuant
+  label: Extracellular vesicle proteomics of a Kenyan P. falciparum isolate
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: KEMRI Scientific and Ethics Review Unit
+    country: KEN
+    reference: KEMRI/SERU/CGMRC/022/3149
+  note: Consent from the child's guardian.
