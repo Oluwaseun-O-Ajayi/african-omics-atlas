@@ -1,6 +1,6 @@
 id: AOA000071
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Tissue-specific metabolomic profiling reveals cultivar-dependent drought tolerance mechanisms in
   rice (Oryza sativa L.)
 year: 2026
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Rice Research Department, Sakha, Kafr El-Sheikh (cultivar seed)
 authorship:
   first_author:
     name: Sobhi F. Lamlom
@@ -47,33 +48,36 @@ authorship:
     institution: Alexandria University
   author_count: 5
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 7890B/5977A GC-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Data in the article; datasets on reasonable request.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Science and Technology Development Fund
-  - Alexandria University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: stated
+  note: The funding statement names only open-access publication support (STDF with the Egyptian Knowledge
+    Bank); no research funder is named.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC12849649) on 2026-12-12: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-12'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: Tissue-specific GC-MS metabolomics of rice under drought
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

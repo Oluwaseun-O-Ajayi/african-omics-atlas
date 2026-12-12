@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Uganda</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/UGA.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/UGA.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/UGA.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/UGA.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Physiological and proteomic profiles of Trypanosoma brucei rhodesiense parasite isolated from suramin responsive and non-responsive HAT patients in Busoga, Uganda</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000517.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000517.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000517.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000517.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Proteomics; International Journal for Parasitology Drugs and Drug Resistance 2021; AOA000517</summary>
   </entry>
   <entry>
     <title>Plasma metabolites in childhood Burkitt lymphoma cases and cancer-free controls in Uganda</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000375.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000375.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000375.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000375.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolomics 2024; AOA000375</summary>
   </entry>
   <entry>
     <title>A metabolic biosignature of early response to anti-tuberculosis treatment</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000219.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000219.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000219.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000219.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; BMC Infectious Diseases 2014; AOA000219</summary>
   </entry>
   <entry>
     <title>Integrative LC-HR-QTOF-MS and Computational Metabolomics Approaches for Compound Annotation, Chemometric Profiling and In Silico Antibacterial Evaluation of Ugandan Propolis</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000152.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000152.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000152.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000152.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2026; AOA000152</summary>
   </entry>

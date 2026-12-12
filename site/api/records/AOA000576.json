@@ -1,7 +1,7 @@
 {
  "id": "AOA000576",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Systemic inflammation and metabolic disturbances underlie inpatient mortality among ill children with severe malnutrition",
  "year": 2022,
  "journal": "Science Advances",
@@ -26,8 +26,11 @@
    "KEN",
    "MWI"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Kilifi County Hospital; Coast General Teaching and Referral Hospital, Mombasa",
+   "Queen Elizabeth Central Hospital"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -42,8 +45,8 @@
    "name": "Robert Bandsma",
    "countries": [
     "CAN",
-    "MWI",
-    "KEN"
+    "KEN",
+    "MWI"
    ],
    "orcid": "0000-0001-6358-4750",
    "institution": "University of Malawi"
@@ -86,16 +89,28 @@
    }
   ],
   "author_count": 14,
-  "authors_with_african_affiliation": 7,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 10,
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "CAN"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "The Metabolomics Innovation Centre (metabolomics)"
+  ],
+  "note": "Location of the proteomics instrument not given."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "MassIVE",
+    "accession": "PXD022792"
+   }
+  ]
  },
  "funding": {
   "countries": [
@@ -104,48 +119,143 @@
    "GBR",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Bill and Melinda Gates Foundation",
-   "Thrasher Research Fund",
-   "Wellcome Trust",
-   "University of Oxford",
-   "Fonds Wetenschappelijk Onderzoek",
-   "University of Toronto",
-   "Universiteit Gent",
-   "Hospital for Sick Children",
-   "VLIRUOS",
-   "Canadian Institutes of Health Research",
-   "Medical Research Council"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Bill & Melinda Gates Foundation (OPP1131320)",
+   "Thrasher Research Fund (9403; 15122)",
+   "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)",
+   "Research Foundation Flanders",
+   "VLIR-UOS Ghent University Global Minds Fund",
+   "Canadian Institutes of Health Research (156307)",
+   "Hospital for Sick Children and Ontario Graduate Scholarship"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC8849276) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-12"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "College of Medicine Research and Ethics Committee, University of Malawi",
+    "country": "MWI"
+   },
+   {
+    "body": "KEMRI Scientific Ethical Review Committee",
+    "country": "KEN"
+   },
+   {
+    "body": "Oxford Tropical Research Ethics Committee",
+    "country": "GBR"
+   },
+   {
+    "body": "Hospital for Sick Children, Toronto",
+    "country": "CAN"
+   }
+  ],
+  "note": "Consent from parents or caregivers."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "Targeted serum metabolomics (Biocrates p180)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "DI-MS",
+   "label": "Flow injection analysis (Biocrates p180)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "label": "Untargeted plasma proteomics (Q Exactive)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 10,
+  "filled": 5,
+  "total": 48,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control",
+   "Assay 3: How many samples were run in this assay?",
+   "Assay 3: Instrument",
+   "Assay 3: Separation before detection",
+   "Assay 3: Ion source",
+   "Assay 3: Ion polarity",
+   "Assay 3: Mass analyzer(s)",
+   "Assay 3: Acquisition mode",
+   "Assay 3: Quantification",
+   "Assay 3: False discovery rate threshold (%)",
+   "Assay 3: Database or library searched",
+   "Assay 3: Software used for processing and identification",
+   "Assay 3: Sample preparation in one or two lines",
+   "Assay 3: Digestion enzyme",
+   "Assay 3: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "DI-MS",
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -196,89 +306,48 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Bill and Melinda Gates Foundation",
-   "ror": "https://ror.org/0456r8d26",
-   "ror_name": "Gates Foundation",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "role": "facility",
+   "name": "The Metabolomics Innovation Centre (metabolomics)"
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund",
-   "ror": "https://ror.org/03hnrwx04",
-   "ror_name": "Thrasher Research Fund",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Bill & Melinda Gates Foundation (OPP1131320)"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust",
-   "ror": "https://ror.org/029chgv08",
-   "ror_name": "Wellcome Trust",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "Thrasher Research Fund (9403; 15122)"
   },
   {
    "role": "funder",
-   "name": "University of Oxford",
-   "ror": "https://ror.org/052gg0110",
-   "ror_name": "University of Oxford",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)"
   },
   {
    "role": "funder",
-   "name": "Fonds Wetenschappelijk Onderzoek"
+   "name": "Research Foundation Flanders"
   },
   {
    "role": "funder",
-   "name": "University of Toronto",
-   "ror": "https://ror.org/03dbr7087",
-   "ror_name": "University of Toronto",
-   "ror_country": "CA",
-   "ror_source": "ror_affiliation"
+   "name": "VLIR-UOS Ghent University Global Minds Fund"
   },
   {
    "role": "funder",
-   "name": "Universiteit Gent",
-   "ror": "https://ror.org/00cv9y106",
-   "ror_name": "Ghent University",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
+   "name": "Canadian Institutes of Health Research (156307)"
   },
   {
    "role": "funder",
-   "name": "Hospital for Sick Children"
-  },
-  {
-   "role": "funder",
-   "name": "VLIRUOS"
-  },
-  {
-   "role": "funder",
-   "name": "Canadian Institutes of Health Research",
-   "ror": "https://ror.org/01gavpb45",
-   "ror_name": "Canadian Institutes of Health Research",
-   "ror_country": "CA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Medical Research Council"
+   "name": "Hospital for Sick Children and Ontario Graduate Scholarship"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "KEN",
   "MWI"
- ],
- "assays": []
+ ]
 }

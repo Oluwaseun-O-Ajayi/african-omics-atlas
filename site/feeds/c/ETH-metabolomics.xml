@@ -1,64 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Ethiopia</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ETH-metabolomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/ETH-metabolomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ETH-metabolomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/ETH-metabolomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Impact of Drying Method and Solvent Extraction on Ethiopian Verbascum sinaiticum (Qetetina) Leaves: Metabolite Profiling and Evaluation of Antioxidant Capacity</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000501.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000501.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000501.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000501.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Processes 2024; AOA000501</summary>
   </entry>
   <entry>
     <title>Identification and Quantification of Bioactive Molecules Inhibiting Pro-inflammatory Cytokine Production in Spent Coffee Grounds Using Metabolomics Analyses</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000477.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000477.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000477.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000477.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Frontiers in pharmacology 2020; AOA000477</summary>
   </entry>
   <entry>
     <title>Global metabolic changes induced by plant-derived pyrrolizidine alkaloids following a human poisoning outbreak and in a mouse model</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000475.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000475.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000475.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000475.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Toxicology research 2016; AOA000475</summary>
   </entry>
   <entry>
     <title>GC-MS metabolite profiling and multi-target Docking analysis of Calotropis procera and Euphorbia tirucalli stem extracts for cytotoxicity and antioxidant activity</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000444.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000444.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000444.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000444.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Scientific Reports 2026; AOA000444</summary>
   </entry>
   <entry>
     <title>Rapid LA-REIMS-based metabolic fingerprinting of serum discriminates aflatoxin-exposed from non-exposed pregnant women: a prospective cohort from the Butajira Nutrition, Mental Health, and Pregnancy (BUNMAP) Study in rural Ethiopia</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000355.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000355.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000355.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000355.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Mycotoxin Research 2024; AOA000355</summary>
   </entry>
   <entry>
     <title>GC–MS metabolite profiling, elemental composition, and molecular docking analysis of camel milk extracts: insights into antioxidant and antibacterial activities</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000200.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000200.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000200.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000200.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Scientific Reports 2026; AOA000200</summary>
   </entry>
   <entry>
     <title>Secondary Metabolite Profiling, In Vitro Antimicrobial Activity Evaluation, and In Vivo Acute Toxicity Assessment of Osyris quadripartita and Toddalia asiatica Leaves and Stem Bark Extracts</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000073.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000073.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000073.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000073.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Journal of Tropical Medicine 2026; AOA000073</summary>
   </entry>
   <entry>
     <title>Metabolomics and databases driven approach of identification of phytochemicals from seed of Salvia schimperi using high-performance liquid chromatography tandem mass spectrometry</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000065.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000065.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000065.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000065.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; PLoS ONE 2025; AOA000065</summary>
   </entry>

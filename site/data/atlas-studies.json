@@ -7786,7 +7786,7 @@
  {
   "id": "AOA000009",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Free Radical Scavenging Activity: Antiproliferative and Proteomics Analyses of the Differential Expression of Apoptotic Proteins in MCF-7 Cells Treated with Acetone Leaf Extract ofDiospyros lycioides(Ebenaceae)",
   "year": 2015,
   "journal": "Evidence-based Complementary and Alternative Medicine",
@@ -7808,8 +7808,10 @@
    "countries": [
     "ZAF"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Bolahlakgomo area, Lepelle-Nkumpi Municipality, Limpopo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -7839,54 +7841,76 @@
    ],
    "author_count": 7,
    "authors_with_african_affiliation": 7,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
-    "GBR",
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "South African Medical Research Council",
-    "Medical Research Council"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "South African Medical Research Council (South African National Treasury funds)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC4589632) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "note": "Plant extract tested on cultured cell lines."
+  },
+  "assays": [
+   {
+    "omics_type": "proteomics",
+    "platform": "gel_based",
+    "label": "2D gel proteomics of extract-treated cancer cells",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 29,
+   "filled": 5,
+   "total": 17,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Quantification",
+    "Assay 1: False discovery rate threshold (%)",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Digestion enzyme",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "gel_based"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -7914,24 +7938,16 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council",
-    "ror": "https://ror.org/05q60vz69",
-    "ror_name": "South African Medical Research Council",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Medical Research Council"
+    "name": "South African Medical Research Council (South African National Treasury funds)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "african",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -18689,7 +18705,7 @@
  {
   "id": "AOA000071",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Tissue-specific metabolomic profiling reveals cultivar-dependent drought tolerance mechanisms in rice (Oryza sativa L.)",
   "year": 2026,
   "journal": "BMC Plant Biology",
@@ -18711,8 +18727,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Rice Research Department, Sakha, Kafr El-Sheikh (cultivar seed)"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -18751,56 +18769,55 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 7890B/5977A GC-MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "Data in the article; datasets on reasonable request."
   },
   "funding": {
-   "countries": [
-    "EGY"
-   ],
-   "funders": [
-    "Science and Technology Development Fund",
-    "Alexandria University"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "countries": [],
+   "evidence": "stated",
+   "note": "The funding statement names only open-access publication support (STDF with the Egyptian Knowledge Bank); no research funder is named."
   },
   "provenance": {
    "source": "openalex_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC12849649) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred"
+    "label": "Tissue-specific GC-MS metabolomics of rice under drought",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -18853,27 +18870,15 @@
     "ror_name": "Alexandria University",
     "ror_country": "EG",
     "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Science and Technology Development Fund"
-   },
-   {
-    "role": "funder",
-    "name": "Alexandria University",
-    "ror": "https://ror.org/00mzz1w90",
-    "ror_name": "Alexandria University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "none",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -18882,7 +18887,7 @@
  {
   "id": "AOA000072",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Metabolomic profiling and biological evaluation demonstrate the antioxidant, PPAR-γ, TAAR1, and FABP4 modulatory potential of Strelitzia species",
   "year": 2026,
   "journal": "Scientific Reports",
@@ -18905,8 +18910,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Orman Botanical Garden, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -18936,57 +18943,58 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "on_request",
+   "evidence": "stated",
+   "note": "Available from the corresponding author on reasonable request."
   },
   "funding": {
    "countries": [
     "EGY"
    ],
+   "evidence": "stated",
    "funders": [
-    "Ain Shams University",
-    "Science and Technology Development Fund"
+    "Ain Shams University"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "note": "Ain Shams University is named in the publisher's funding metadata; the funding statement itself names only open-access support (STDF with EKB)."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC12920919) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
-    "platform": "LC-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "esi"
-    ]
+    "platform": "GC-MS",
+    "label": "GC-MS of flower hexane extracts and oils",
+    "evidence": "stated"
    },
    {
     "omics_type": "metabolomics",
-    "platform": "GC-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "esi"
-    ]
+    "platform": "LC-MS",
+    "label": "LC-MS/MS of methanol extracts",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
    "percent": 15,
    "filled": 5,
@@ -18995,11 +19003,10 @@
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
     "Assay 1: Ion polarity",
     "Assay 1: Mass analyzer(s)",
     "Assay 1: Acquisition mode",
@@ -19012,6 +19019,7 @@
     "Assay 2: How many samples were run in this assay?",
     "Assay 2: Instrument",
     "Assay 2: Separation before detection",
+    "Assay 2: Ion source",
     "Assay 2: Ion polarity",
     "Assay 2: Mass analyzer(s)",
     "Assay 2: Acquisition mode",
@@ -19027,9 +19035,6 @@
    "platform": [
     "GC-MS",
     "LC-MS"
-   ],
-   "ionization": [
-    "esi"
    ]
   },
   "organisations": [
@@ -19064,19 +19069,15 @@
     "ror_name": "Ain Shams University",
     "ror_country": "EG",
     "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Science and Technology Development Fund"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -23903,7 +23904,7 @@
  {
   "id": "AOA000100",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Investigation of the Metabolic Profile and Toxigenic Variability of Fungal Species Occurring in Fermented Foods and Beverage from Nigeria and South Africa Using UPLC-MS/MS",
   "year": 2019,
   "journal": "Toxins",
@@ -23926,8 +23927,11 @@
     "NGA",
     "ZAF"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Markets in southwestern Nigeria",
+    "Tshwane municipalities, Gauteng"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -23958,58 +23962,87 @@
    ],
    "author_count": 8,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Waters Xevo TQ-S, Quattro Premier XE and SYNAPT G2."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "BEL",
     "ITA",
+    "KEN",
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "University of Pretoria",
-    "University of the Western Cape",
-    "Universiteit Gent",
     "Organization for Women in Science for the Developing World",
-    "Bijzonder Onderzoeksfonds UGent"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "DST-NRF Centre of Excellence in Food Security (University of Pretoria and University of the Western Cape)",
+    "African Women in Agricultural Research and Development",
+    "MYTOX-SOUTH, Ghent University",
+    "Hercules infrastructure funding (AUGE/13/13)",
+    "Special Research Fund, Ghent University"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC6409632) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "label": "Secondary metabolite and mycotoxin profiling of food-borne fungi",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -24037,30 +24070,6 @@
    },
    {
     "role": "funder",
-    "name": "University of Pretoria",
-    "ror": "https://ror.org/00g0p6g84",
-    "ror_name": "University of Pretoria",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "University of the Western Cape",
-    "ror": "https://ror.org/00h2vm590",
-    "ror_name": "University of the Western Cape",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Universiteit Gent",
-    "ror": "https://ror.org/00cv9y106",
-    "ror_name": "Ghent University",
-    "ror_country": "BE",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
     "name": "Organization for Women in Science for the Developing World",
     "ror": "https://ror.org/00fszdj92",
     "ror_name": "Organization for Women in Science for the Developing World",
@@ -24069,16 +24078,32 @@
    },
    {
     "role": "funder",
-    "name": "Bijzonder Onderzoeksfonds UGent"
+    "name": "DST-NRF Centre of Excellence in Food Security (University of Pretoria and University of the Western Cape)"
+   },
+   {
+    "role": "funder",
+    "name": "African Women in Agricultural Research and Development"
+   },
+   {
+    "role": "funder",
+    "name": "MYTOX-SOUTH, Ghent University"
+   },
+   {
+    "role": "funder",
+    "name": "Hercules infrastructure funding (AUGE/13/13)"
+   },
+   {
+    "role": "funder",
+    "name": "Special Research Fund, Ghent University"
    }
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "NGA",
@@ -43624,7 +43649,7 @@
  {
   "id": "AOA000222",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "A Comparative Metabolomics Approach Reveals Early Biomarkers for Metabolic Response to Acute Myocardial Infarction",
   "year": 2016,
   "journal": "Scientific Reports",
@@ -43647,7 +43672,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "National Heart Institute, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -43678,62 +43706,71 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. The acknowledgements thank the Humboldt Foundation for providing SPME-GC/MS and the Leibniz Institute of Plant Biochemistry for NMR assistance."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "DEU"
    ],
+   "evidence": "stated",
    "funders": [
-    "Alexander von Humboldt-Stiftung",
-    "Leibniz-Institut für Pflanzenbiochemie",
-    "Leibniz-Gemeinschaft"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "Alexander von Humboldt Foundation"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC5099572) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred"
+    "label": "GC/MS serum metabolite and fatty acid profiling",
+    "evidence": "stated"
    },
    {
     "omics_type": "metabolomics",
     "platform": "NMR",
-    "evidence": "inferred"
+    "label": "1H NMR serum fingerprinting",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Ethics Review Committee, German University in Cairo",
+     "country": "EGY"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 9,
-   "filled": 3,
+   "percent": 16,
+   "filled": 5,
    "total": 32,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -43785,36 +43822,16 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt-Stiftung",
-    "ror": "https://ror.org/012kf4317",
-    "ror_name": "Alexander von Humboldt Foundation",
-    "ror_country": "DE",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Leibniz-Institut für Pflanzenbiochemie",
-    "ror": "https://ror.org/01mzk5576",
-    "ror_name": "Leibniz Institute of Plant Biochemistry",
-    "ror_country": "DE",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Leibniz-Gemeinschaft",
-    "ror": "https://ror.org/01n6r0e97",
-    "ror_name": "Leibniz Association",
-    "ror_country": "DE",
-    "ror_source": "ror_affiliation"
+    "name": "Alexander von Humboldt Foundation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "EGY"
@@ -44683,7 +44700,7 @@
  {
   "id": "AOA000228",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Characterization of the Theileria parva sporozoite proteome",
   "year": 2017,
   "journal": "International Journal for Parasitology",
@@ -44705,7 +44722,10 @@
    "countries": [
     "KEN"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "International Livestock Research Institute, Kenya"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -44737,66 +44757,76 @@
    ],
    "author_count": 8,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "GBR"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "Target Discovery Institute Mass Spectrometry Laboratory"
+   ]
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement. Proteins are listed in the supplementary tables."
   },
   "funding": {
    "countries": [
-    "CHE",
-    "FRA",
     "GBR",
     "KEN",
     "USA"
    ],
+   "evidence": "stated",
    "funders": [
-    "U.S. Department of Agriculture",
-    "United States Agency for International Development",
-    "Bill and Melinda Gates Foundation",
-    "University of Bern",
-    "Department for International Development, UK Government",
-    "International Livestock Research Institute",
-    "Consortium of International Agricultural Research Centers",
-    "Agricultural Research Service"
+    "CGIAR Research Program on Livestock and Fish (Kenya)",
+    "USAID Feed the Future and USDA-ARS Norman Borlaug Commemorative Research Initiative (58-5348-2-117F)",
+    "Department for International Development, UK",
+    "Bill & Melinda Gates Foundation (OPP1078791)"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "note": "The CGIAR programme is recorded under Kenya as the article states."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC5854367) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "proteomics",
     "platform": "LC-MS",
-    "evidence": "inferred"
+    "label": "Theileria parva sporozoite proteome (Q Exactive)",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "ILRI Institutional Animal Care and Use Committee",
+     "country": "KEN",
+     "reference": "2014.01"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 23,
+   "filled": 5,
    "total": 22,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -44844,69 +44874,33 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "U.S. Department of Agriculture"
+    "role": "facility",
+    "name": "Target Discovery Institute Mass Spectrometry Laboratory"
    },
    {
     "role": "funder",
-    "name": "United States Agency for International Development",
-    "ror": "https://ror.org/01n6e6j62",
-    "ror_name": "United States Agency for International Development",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "name": "CGIAR Research Program on Livestock and Fish (Kenya)"
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation",
-    "ror": "https://ror.org/0456r8d26",
-    "ror_name": "Gates Foundation",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "name": "USAID Feed the Future and USDA-ARS Norman Borlaug Commemorative Research Initiative (58-5348-2-117F)"
    },
    {
     "role": "funder",
-    "name": "University of Bern",
-    "ror": "https://ror.org/02k7v4d05",
-    "ror_name": "University of Bern",
-    "ror_country": "CH",
-    "ror_source": "ror_affiliation"
+    "name": "Department for International Development, UK"
    },
    {
     "role": "funder",
-    "name": "Department for International Development, UK Government"
-   },
-   {
-    "role": "funder",
-    "name": "International Livestock Research Institute",
-    "ror": "https://ror.org/01jxjwb74",
-    "ror_name": "International Livestock Research Institute",
-    "ror_country": "KE",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Consortium of International Agricultural Research Centers",
-    "ror": "https://ror.org/04c4bm785",
-    "ror_name": "CGIAR",
-    "ror_country": "FR",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Agricultural Research Service",
-    "ror": "https://ror.org/02d2m2044",
-    "ror_name": "Agricultural Research Service",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "name": "Bill & Melinda Gates Foundation (OPP1078791)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "abroad",
+   "data_custody": "not_deposited",
    "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "KEN"
@@ -45293,7 +45287,7 @@
  {
   "id": "AOA000231",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Metabolomics analyses identify platelet activating factors and heme breakdown products as Lassa fever biomarkers",
   "year": 2017,
   "journal": "PLoS neglected tropical diseases",
@@ -45315,8 +45309,10 @@
    "countries": [
     "SLE"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Kenema Government Hospital, Lassa Fever Ward"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -45346,62 +45342,84 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 1,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "USA"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "Mass Spectrometry Core, Montana State University"
+   ],
+   "note": "From the acknowledgements."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "public_repository",
+   "evidence": "stated",
+   "deposits": [
+    {
+     "repository": "XCMS Online (XCMS Public)",
+     "accession": "Lassa_Serum_PLOS_NTD",
+     "operator_country": "USA"
+    }
+   ],
+   "note": "Raw data in XCMS Public, searchable by the project name."
   },
   "funding": {
    "countries": [
     "USA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Bill and Melinda Gates Foundation",
-    "Paul G. Allen Family Foundation",
-    "Harvard University",
-    "University of Texas Medical Branch",
-    "Montana State University",
-    "Broad Institute",
     "National Institutes of Health",
-    "National Institute of Allergy and Infectious Diseases"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "Bill & Melinda Gates Foundation",
+    "Paul G. Allen Family Foundation"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC5619842) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "LC-MS",
-    "evidence": "inferred"
+    "label": "Untargeted serum metabolomics of Lassa fever patients",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Tulane University Institutional Review Board",
+     "country": "USA"
+    },
+    {
+     "body": "Sierra Leone Ethics and Scientific Research Committee",
+     "country": "SLE"
+    }
+   ],
+   "note": "Parents or guardians consented for children."
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -45448,12 +45466,16 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Mass Spectrometry Core, Montana State University"
+   },
+   {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation",
-    "ror": "https://ror.org/0456r8d26",
-    "ror_name": "Gates Foundation",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "name": "National Institutes of Health"
+   },
+   {
+    "role": "funder",
+    "name": "Bill & Melinda Gates Foundation"
    },
    {
     "role": "funder",
@@ -45462,55 +45484,15 @@
     "ror_name": "Paul G. Allen Family Foundation",
     "ror_country": "US",
     "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Harvard University",
-    "ror": "https://ror.org/03vek6s52",
-    "ror_name": "Harvard University",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "University of Texas Medical Branch"
-   },
-   {
-    "role": "funder",
-    "name": "Montana State University",
-    "ror": "https://ror.org/02w0trx84",
-    "ror_name": "Montana State University",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Broad Institute",
-    "ror": "https://ror.org/05a0ya142",
-    "ror_name": "Broad Institute",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "National Institutes of Health"
-   },
-   {
-    "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases",
-    "ror": "https://ror.org/043z4tv69",
-    "ror_name": "National Institute of Allergy and Infectious Diseases",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "abroad",
+   "data_custody": "abroad",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "SLE"
@@ -46091,7 +46073,7 @@
  {
   "id": "AOA000235",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Worldwide Variation in Human Milk Metabolome: Indicators of Breast Physiology and Maternal Lifestyle?",
   "year": 2018,
   "journal": "Nutrients",
@@ -46111,10 +46093,20 @@
   "organism_group": "human",
   "sample_origin": {
    "countries": [
+    "AUS",
+    "JPN",
+    "NOR",
+    "USA",
     "ZAF"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Perth",
+    "Chiba",
+    "Oslo",
+    "Detroit",
+    "Cape Town"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -46143,81 +46135,96 @@
      "institution": "University of Alberta"
     }
    ],
-   "author_count": 14,
+   "author_count": 13,
    "authors_with_african_affiliation": 1,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed",
-   "facilities": [
-    "The Metabolomics Innovation Centre"
+   "countries": [
+    "CAN"
    ],
-   "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+   "evidence": "stated",
+   "facilities": [
+    "The Metabolomics Innovation Centre, Edmonton"
+   ]
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
-    "AUS",
     "CAN",
     "CHE",
-    "DEU",
-    "GBR",
-    "JPN",
-    "NLD",
-    "NOR",
-    "RUS",
-    "ZAF"
+    "USA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Philipps-Universität Marburg",
-    "University of Alberta",
-    "Imperial College London",
-    "Monash University",
-    "Universiteit Maastricht",
-    "University of Cape Town",
-    "Chiba University",
-    "Medela",
-    "I.M. Sechenov First Moscow State Medical University",
     "Worldwide Universities Network",
     "Canadian Institutes of Health Research",
-    "Norwegian Institute of Public Health"
+    "Medela AG (unrestricted grant)"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "note": "The Worldwide Universities Network is recorded under the address given in the article (USA)."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-28"
+   "note": "Verified against the open-access full text (Europe PMC PMC6163258) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-28",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "NMR",
-    "evidence": "inferred"
+    "label": "1H NMR of human milk (Varian 500 MHz)",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_stated",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Human Research Ethics Committee, The University of Western Australia",
+     "country": "AUS"
+    },
+    {
+     "body": "Human Research Ethics Committee, Princess Margaret Hospital",
+     "country": "AUS"
+    },
+    {
+     "body": "Committee on Human Research, Chiba University",
+     "country": "JPN"
+    },
+    {
+     "body": "Institutional Review Board, Henry Ford Health System",
+     "country": "USA"
+    },
+    {
+     "body": "Regional Committees for Medical and Health Research Ethics",
+     "country": "NOR"
+    },
+    {
+     "body": "Human Research Ethics Committee, University of Cape Town",
+     "country": "ZAF"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 16,
-   "filled": 3,
+   "percent": 26,
+   "filled": 5,
    "total": 19,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Quantification",
@@ -46263,75 +46270,7 @@
    },
    {
     "role": "facility",
-    "name": "The Metabolomics Innovation Centre",
-    "ror": "https://ror.org/03r5x2b75",
-    "ror_name": "The Metabolomics Innovation Centre",
-    "ror_country": "CA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Philipps-Universität Marburg",
-    "ror": "https://ror.org/01rdrb571",
-    "ror_name": "Philipps University of Marburg",
-    "ror_country": "DE",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "University of Alberta",
-    "ror": "https://ror.org/0160cpw27",
-    "ror_name": "University of Alberta",
-    "ror_country": "CA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Imperial College London",
-    "ror": "https://ror.org/041kmwe10",
-    "ror_name": "Imperial College London",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Monash University",
-    "ror": "https://ror.org/02bfwt286",
-    "ror_name": "Monash University",
-    "ror_country": "AU",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Universiteit Maastricht",
-    "ror": "https://ror.org/02jz4aj89",
-    "ror_name": "Maastricht University",
-    "ror_country": "NL",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "University of Cape Town",
-    "ror": "https://ror.org/03p74gp79",
-    "ror_name": "University of Cape Town",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Chiba University",
-    "ror": "https://ror.org/01hjzeq58",
-    "ror_name": "Chiba University",
-    "ror_country": "JP",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Medela"
-   },
-   {
-    "role": "funder",
-    "name": "I.M. Sechenov First Moscow State Medical University"
+    "name": "The Metabolomics Innovation Centre, Edmonton"
    },
    {
     "role": "funder",
@@ -46351,20 +46290,16 @@
    },
    {
     "role": "funder",
-    "name": "Norwegian Institute of Public Health",
-    "ror": "https://ror.org/046nvst19",
-    "ror_name": "Norwegian Institute of Public Health",
-    "ror_country": "NO",
-    "ror_source": "ror_affiliation"
+    "name": "Medela AG (unrestricted grant)"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "abroad",
+   "data_custody": "not_deposited",
+   "funding": "external",
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "ZAF"
@@ -46551,7 +46486,7 @@
  {
   "id": "AOA000238",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Profiling of plasma metabolomics in patients with hepatitis C-related liver cirrhosis and hepatocellular carcinoma",
   "year": 2019,
   "journal": "Clinical and Experimental Hepatology",
@@ -46573,7 +46508,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Medical Research Institute Hospital, Alexandria University"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -46603,55 +46541,61 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
-   "countries": [
-    "EGY"
-   ],
-   "funders": [
-    "Alexandria University"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "countries": [],
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC6935851) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred"
+    "label": "GC-MS plasma metabolomics",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Ethics Committee, Medical Research Institute, Alexandria University",
+     "country": "EGY"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -46696,23 +46640,15 @@
     "ror_name": "Alexandria University",
     "ror_country": "EG",
     "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Alexandria University",
-    "ror": "https://ror.org/00mzz1w90",
-    "ror_name": "Alexandria University",
-    "ror_country": "EG",
-    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "EGY"
@@ -47833,7 +47769,7 @@
  {
   "id": "AOA000245",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Central systolic pressure and a nonessential amino acid metabolomics profile: the African Prospective study on the Early Detection and Identification of Cardiovascular disease and Hypertension",
   "year": 2019,
   "journal": "Journal of Hypertension",
@@ -47857,7 +47793,10 @@
    "countries": [
     "ZAF"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "African-PREDICT study, Hypertension Research and Training Clinic, North-West University"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -47888,87 +47827,96 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed",
-   "facilities": [],
-   "note": ""
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "GBR",
-    "USA",
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "Pfizer",
-    "GlaxoSmithKline",
-    "Government of the United Kingdom",
-    "National Research Foundation",
     "South African Medical Research Council",
-    "North-West University",
-    "National Treasury",
-    "Medical Research Council"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "SARChI, Department of Science and Technology and National Research Foundation (UID86895)",
+    "SAMRC SHIP (National Department of Health funds)",
+    "GlaxoSmithKline R&D Africa NCD Open Lab",
+    "UK Medical Research Council and Newton Fund",
+    "Pfizer (South Africa)",
+    "Novartis (South Africa)",
+    "Medi Clinic Hospital Group",
+    "Roche Diagnostics (in kind)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC6513088) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
+    "platform": "NMR",
+    "label": "1H NMR",
+    "evidence": "stated"
+   },
+   {
+    "omics_type": "metabolomics",
     "platform": "LC-MS",
-    "evidence": "inferred"
+    "label": "LC-MS/MS",
+    "evidence": "stated"
    },
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred"
-   },
-   {
-    "omics_type": "metabolomics",
-    "platform": "NMR",
-    "evidence": "inferred"
+    "label": "GC-TOF-MS",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Health Research Ethics Committee, North-West University",
+     "country": "ZAF",
+     "reference": "NWU-00001-12-A1"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 7,
-   "filled": 3,
+   "percent": 11,
+   "filled": 5,
    "total": 45,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
     "Assay 1: Quantification",
     "Assay 1: Highest metabolite identification level reported",
     "Assay 1: Database or library searched",
     "Assay 1: Software used for processing and identification",
+    "Assay 1: Spectrometer frequency (1H, MHz)",
+    "Assay 1: Nuclei observed",
+    "Assay 1: NMR experiments",
     "Assay 1: Sample preparation in one or two lines",
     "Assay 1: Quality control",
     "Assay 2: How many samples were run in this assay?",
@@ -47986,13 +47934,15 @@
     "Assay 2: Quality control",
     "Assay 3: How many samples were run in this assay?",
     "Assay 3: Instrument",
+    "Assay 3: Separation before detection",
+    "Assay 3: Ion source",
+    "Assay 3: Ion polarity",
+    "Assay 3: Mass analyzer(s)",
+    "Assay 3: Acquisition mode",
     "Assay 3: Quantification",
     "Assay 3: Highest metabolite identification level reported",
     "Assay 3: Database or library searched",
     "Assay 3: Software used for processing and identification",
-    "Assay 3: Spectrometer frequency (1H, MHz)",
-    "Assay 3: Nuclei observed",
-    "Assay 3: NMR experiments",
     "Assay 3: Sample preparation in one or two lines",
     "Assay 3: Quality control"
    ]
@@ -48031,26 +47981,6 @@
    },
    {
     "role": "funder",
-    "name": "Pfizer"
-   },
-   {
-    "role": "funder",
-    "name": "GlaxoSmithKline"
-   },
-   {
-    "role": "funder",
-    "name": "Government of the United Kingdom",
-    "ror": "https://ror.org/05wnh3t63",
-    "ror_name": "Government of the United Kingdom",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "National Research Foundation"
-   },
-   {
-    "role": "funder",
     "name": "South African Medical Research Council",
     "ror": "https://ror.org/05q60vz69",
     "ror_name": "South African Medical Research Council",
@@ -48059,32 +47989,44 @@
    },
    {
     "role": "funder",
-    "name": "North-West University",
-    "ror": "https://ror.org/010f1sq29",
-    "ror_name": "North-West University",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
+    "name": "SARChI, Department of Science and Technology and National Research Foundation (UID86895)"
    },
    {
     "role": "funder",
-    "name": "National Treasury",
-    "ror": "https://ror.org/03fbgfy04",
-    "ror_name": "National Treasury",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
+    "name": "SAMRC SHIP (National Department of Health funds)"
    },
    {
     "role": "funder",
-    "name": "Medical Research Council"
+    "name": "GlaxoSmithKline R&D Africa NCD Open Lab"
+   },
+   {
+    "role": "funder",
+    "name": "UK Medical Research Council and Newton Fund"
+   },
+   {
+    "role": "funder",
+    "name": "Pfizer (South Africa)"
+   },
+   {
+    "role": "funder",
+    "name": "Novartis (South Africa)"
+   },
+   {
+    "role": "funder",
+    "name": "Medi Clinic Hospital Group"
+   },
+   {
+    "role": "funder",
+    "name": "Roche Diagnostics (in kind)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "ZAF"
@@ -49163,7 +49105,7 @@
  {
   "id": "AOA000252",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Using an UPLC/MS-based untargeted metabolomics approach for assessing the antioxidant capacity and anti-aging potential of selected herbs",
   "year": 2020,
   "journal": "RSC Advances",
@@ -49185,7 +49127,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Experimental Station of Medicinal and Aromatic Plants, Faculty of Pharmacy, Cairo University, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -49214,49 +49159,77 @@
      "institution": "Cairo University"
     }
    ],
-   "author_count": 6,
-   "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "author_count": 7,
+   "authors_with_african_affiliation": 5,
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
+   "note": "Verified against the open-access full text (Europe PMC PMC9056420) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_reviewed": "2026-12-12",
    "last_modified": "2026-12-04"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "label": "UPLC-HRMS (Exactive) of plant extracts",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -49285,11 +49258,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -49703,7 +49676,7 @@
  {
   "id": "AOA000255",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "NMR-Based Metabolomic Analysis and Microbial Composition of Soil Supporting Burkea africana Growth",
   "year": 2020,
   "journal": "Metabolites",
@@ -49720,14 +49693,18 @@
   ],
   "platforms": [
    "LC-MS",
-   "NMR"
+   "NMR",
+   "sequencing"
   ],
   "organism_group": "environmental",
   "sample_origin": {
    "countries": [
     "ZAF"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Telperion Nature Reserve, Mpumalanga"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -49758,90 +49735,121 @@
    ],
    "author_count": 3,
    "authors_with_african_affiliation": 2,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "Inqaba Biotechnology, Pretoria (16S and ITS sequencing)"
+   ],
+   "note": "Location of the NMR and LC-MS instruments not given."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "public_repository",
+   "evidence": "stated",
+   "deposits": [
+    {
+     "repository": "Mendeley Data",
+     "accession": "10.17632/59c4853by5.1"
+    }
+   ]
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "National Research Foundation"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "National Research Foundation (11282)",
+    "E Oppenheimer and Sons"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04). Omics types: metagenomics added (microbial community sequencing). Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC7600111) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
-    "platform": "LC-MS",
-    "evidence": "inferred"
+    "platform": "NMR",
+    "label": "1H NMR of soil",
+    "evidence": "stated"
    },
    {
     "omics_type": "metabolomics",
-    "platform": "NMR",
-    "evidence": "inferred"
+    "platform": "LC-MS",
+    "label": "LC-MS of soil",
+    "evidence": "stated"
+   },
+   {
+    "omics_type": "metagenomics",
+    "platform": "sequencing",
+    "label": "16S rRNA and ITS amplicon sequencing (Illumina MiSeq)",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 9,
-   "filled": 3,
-   "total": 32,
+   "percent": 12,
+   "filled": 5,
+   "total": 40,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
     "Assay 1: Quantification",
     "Assay 1: Highest metabolite identification level reported",
     "Assay 1: Database or library searched",
     "Assay 1: Software used for processing and identification",
+    "Assay 1: Spectrometer frequency (1H, MHz)",
+    "Assay 1: Nuclei observed",
+    "Assay 1: NMR experiments",
     "Assay 1: Sample preparation in one or two lines",
     "Assay 1: Quality control",
     "Assay 2: How many samples were run in this assay?",
     "Assay 2: Instrument",
+    "Assay 2: Separation before detection",
+    "Assay 2: Ion source",
+    "Assay 2: Ion polarity",
+    "Assay 2: Mass analyzer(s)",
+    "Assay 2: Acquisition mode",
     "Assay 2: Quantification",
     "Assay 2: Highest metabolite identification level reported",
     "Assay 2: Database or library searched",
     "Assay 2: Software used for processing and identification",
-    "Assay 2: Spectrometer frequency (1H, MHz)",
-    "Assay 2: Nuclei observed",
-    "Assay 2: NMR experiments",
     "Assay 2: Sample preparation in one or two lines",
-    "Assay 2: Quality control"
+    "Assay 2: Quality control",
+    "Assay 3: How many samples were run in this assay?",
+    "Assay 3: Instrument",
+    "Assay 3: Sequencing technology",
+    "Assay 3: Library or assay type",
+    "Assay 3: Reference genome, database or annotation",
+    "Assay 3: Software used for processing and identification",
+    "Assay 3: Sample preparation in one or two lines",
+    "Assay 3: Quality control"
    ]
   },
   "facets": {
    "platform": [
     "LC-MS",
-    "NMR"
+    "NMR",
+    "sequencing"
    ]
   },
   "organisations": [
@@ -49870,17 +49878,25 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Inqaba Biotechnology, Pretoria (16S and ITS sequencing)"
+   },
+   {
     "role": "funder",
-    "name": "National Research Foundation"
+    "name": "National Research Foundation (11282)"
+   },
+   {
+    "role": "funder",
+    "name": "E Oppenheimer and Sons"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "in_africa",
+   "data_custody": "abroad",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -50283,7 +50299,7 @@
  {
   "id": "AOA000258",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Serum proteomics of active tuberculosis patients and contacts reveals unique processes activated during Mycobacterium tuberculosis infection",
   "year": 2020,
   "journal": "Scientific Reports",
@@ -50303,11 +50319,14 @@
   "organism_group": "human",
   "sample_origin": {
    "countries": [
-    "MOZ",
-    "ESP"
+    "ESP",
+    "MOZ"
    ],
    "evidence": "stated",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "sites": [
+    "Complexo Hospitalario Universitario de Pontevedra",
+    "Maputo Region"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -50346,53 +50365,101 @@
    ],
    "author_count": 12,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ESP"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "Proteomics Facility, University of Vigo (CACTI)"
+   ]
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "public_repository",
+   "evidence": "stated",
+   "deposits": [
+    {
+     "repository": "MassIVE",
+     "accession": "MSV000083645"
+    }
+   ]
   },
   "funding": {
-   "countries": [],
-   "funders": [
-    "European Commission",
-    "Universidade de Vigo",
-    "Centro Singular de Investigación de Galicia",
-    "Servicio Gallego de Salud"
+   "countries": [
+    "BEL"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+   "evidence": "stated",
+   "funders": [
+    "European Union Horizon 2020, EMI-TB (643558)"
+   ],
+   "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC7052228) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Spanish National Bioethics Committee",
+     "country": "ESP"
+    },
+    {
+     "body": "Mozambican National Bioethics Committee",
+     "country": "MOZ",
+     "reference": "298/CNBS/15"
+    }
+   ]
+  },
+  "assays": [
+   {
+    "omics_type": "proteomics",
+    "platform": "LC-MS",
+    "label": "Serum shotgun proteomics (LTQ-Orbitrap Elite)",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 23,
+   "filled": 5,
+   "total": 22,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: False discovery rate threshold (%)",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Digestion enzyme",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -50427,45 +50494,21 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "European Commission",
-    "ror": "https://ror.org/00k4n6c32",
-    "ror_name": "European Commission",
-    "ror_country": "BE",
-    "ror_source": "ror_affiliation"
+    "role": "facility",
+    "name": "Proteomics Facility, University of Vigo (CACTI)"
    },
    {
     "role": "funder",
-    "name": "Universidade de Vigo",
-    "ror": "https://ror.org/05rdf8595",
-    "ror_name": "Universidade de Vigo",
-    "ror_country": "ES",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Centro Singular de Investigación de Galicia",
-    "ror": "https://ror.org/0280bnq76",
-    "ror_name": "Center for Research in Molecular Medicine and Chronic Diseases",
-    "ror_country": "ES",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Servicio Gallego de Salud",
-    "ror": "https://ror.org/0591s4t67",
-    "ror_name": "Servicio Gallego de Salud",
-    "ror_country": "ES",
-    "ror_source": "ror_affiliation"
+    "name": "European Union Horizon 2020, EMI-TB (643558)"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "unknown",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "abroad",
+   "data_custody": "abroad",
+   "funding": "external",
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "MOZ"
@@ -51161,7 +51204,7 @@
  {
   "id": "AOA000263",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Microalgae polysaccharides bio-stimulating effect on tomato plants: Growth and metabolic distribution",
   "year": 2020,
   "journal": "Biotechnology Reports",
@@ -51183,7 +51226,10 @@
    "countries": [
     "MAR"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Microalgae from Moroccan aquatic ecosystems (MAScIR collection); tomato plants grown in a phytotron"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -51214,56 +51260,59 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "MAR"
    ],
+   "evidence": "stated",
    "funders": [
-    "Centre National pour la Recherche Scientifique et Technique",
-    "Ministère de l'Enseignement Supérieur, de la Recherche Scientifique et de la Formation des Cadres"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "MESRSFC and CNRST Morocco (PPR2)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC7011035) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred"
+    "label": "GC-MS of tomato leaf metabolites",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -51311,24 +51360,16 @@
    },
    {
     "role": "funder",
-    "name": "Centre National pour la Recherche Scientifique et Technique",
-    "ror": "https://ror.org/00675rp98",
-    "ror_name": "Centre National pour la Recherche Scientifique et Technique (CNRST)",
-    "ror_country": "MA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Ministère de l'Enseignement Supérieur, de la Recherche Scientifique et de la Formation des Cadres"
+    "name": "MESRSFC and CNRST Morocco (PPR2)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "MAR"
@@ -51337,7 +51378,7 @@
  {
   "id": "AOA000264",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Schistosoma haematobium infection is associated with alterations in energy and purine-related metabolism in preschool-aged children",
   "year": 2020,
   "journal": "PLoS neglected tropical diseases",
@@ -51359,8 +51400,10 @@
    "countries": [
     "ZWE"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Madziwa"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -51391,60 +51434,109 @@
    ],
    "author_count": 6,
    "authors_with_african_affiliation": 1,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "JPN"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "Human Metabolome Technologies, Yamagata"
+   ]
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "public_repository",
+   "evidence": "stated",
+   "deposits": [
+    {
+     "repository": "Edinburgh DataShare",
+     "accession": "10.7488/ds/2930",
+     "operator_country": "GBR"
+    }
+   ],
+   "note": "Raw metabolite data in Edinburgh DataShare."
   },
   "funding": {
    "countries": [
+    "CHE",
     "GBR",
     "USA"
    ],
+   "evidence": "stated",
    "funders": [
+    "Thrasher Research Fund (12440)",
+    "Wellcome Trust (108061/Z/15/Z)",
     "Oak Foundation",
-    "Thrasher Research Fund",
-    "Wellcome Trust",
-    "Government of the United Kingdom",
-    "National Institute for Health and Care Research",
-    "Department of Health and Social Care",
-    "University of Edinburgh",
-    "Darwin Trust of Edinburgh"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "Darwin Trust of Edinburgh",
+    "NIHR Global Health Research programme (16/136/33)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC7735607) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Medical Research Council of Zimbabwe",
+     "country": "ZWE",
+     "reference": "MRCZ/A/1964"
+    },
+    {
+     "body": "University of Edinburgh",
+     "country": "GBR",
+     "reference": "fmutapi-0002"
+    }
+   ],
+   "note": "Consent from parents or guardians."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "CE-MS",
+    "label": "CE-TOF-MS serum metabolomics",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "CE-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -51471,6 +51563,18 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "Human Metabolome Technologies, Yamagata"
+   },
+   {
+    "role": "funder",
+    "name": "Thrasher Research Fund (12440)"
+   },
+   {
+    "role": "funder",
+    "name": "Wellcome Trust (108061/Z/15/Z)"
+   },
+   {
     "role": "funder",
     "name": "Oak Foundation",
     "ror": "https://ror.org/006ss0h52",
@@ -51480,64 +51584,20 @@
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund",
-    "ror": "https://ror.org/03hnrwx04",
-    "ror_name": "Thrasher Research Fund",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Wellcome Trust",
-    "ror": "https://ror.org/029chgv08",
-    "ror_name": "Wellcome Trust",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Government of the United Kingdom",
-    "ror": "https://ror.org/05wnh3t63",
-    "ror_name": "Government of the United Kingdom",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "National Institute for Health and Care Research",
-    "ror": "https://ror.org/0187kwz08",
-    "ror_name": "National Institute for Health and Care Research",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Department of Health and Social Care",
-    "ror": "https://ror.org/03sbpja79",
-    "ror_name": "Department of Health and Social Care",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "University of Edinburgh",
-    "ror": "https://ror.org/01nrxwf90",
-    "ror_name": "University of Edinburgh",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
     "name": "Darwin Trust of Edinburgh"
+   },
+   {
+    "role": "funder",
+    "name": "NIHR Global Health Research programme (16/136/33)"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "abroad",
+   "data_custody": "abroad",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "ZWE"
@@ -55254,7 +55314,7 @@
  {
   "id": "AOA000286",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Metabolite profile of Bambara groundnut (Vigna subterranea) and dawadawa (an African fermented condiment) investigation using gas chromatography high resolution time-of-flight mass spectrometry (GC-HRTOF-MS)",
   "year": 2021,
   "journal": "Heliyon",
@@ -55313,52 +55373,80 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. LECO Pegasus GC-HRTOF-MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "In the article, supplementary material or cited sources."
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "National Research Foundation"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "National Research Foundation (120751)",
+    "NRF National Equipment Programme (99047)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC8050003) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-HRTOF-MS of Bambara groundnut and dawadawa",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -55394,16 +55482,20 @@
    },
    {
     "role": "funder",
-    "name": "National Research Foundation"
+    "name": "National Research Foundation (120751)"
+   },
+   {
+    "role": "funder",
+    "name": "NRF National Equipment Programme (99047)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -68786,7 +68878,7 @@
  {
   "id": "AOA000361",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Characterising the urinary metabolome in HIV/TB coinfection and the impact of antiretroviral treatment",
   "year": 2024,
   "journal": "BMC Infectious Diseases",
@@ -68808,7 +68900,10 @@
    "countries": [
     "ZAF"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Masiphumelele and Ocean View, Cape Town"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -68839,64 +68934,80 @@
    ],
    "author_count": 3,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Pegasus 4D GCxGC-TOFMS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "public_repository",
+   "evidence": "stated",
+   "deposits": [
+    {
+     "repository": "BioStudies",
+     "accession": "S-BSST1726",
+     "operator_country": "GBR"
+    }
+   ]
   },
   "funding": {
    "countries": [
-    "CHE",
-    "GBR",
     "USA",
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "National Research Foundation",
-    "South African Medical Research Council",
-    "Bundesamt für Gesundheit",
-    "University of Cape Town",
-    "National Institutes of Health",
-    "Medical Research Council",
-    "National Institute of Allergy and Infectious Diseases"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "National Research Foundation (129871)",
+    "South African Medical Research Council (MRC-RFA-UFSP-01-2013/CCAMP)",
+    "NIAID, National Institutes of Health (R01AI147347)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC13214072) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred"
+    "label": "Untargeted urine GCxGC-TOFMS",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Research Ethics Committee, North-West University",
+     "country": "ZAF",
+     "reference": "NWU-00355-20-A1; sub-study NWU-00355-20-A1-04"
+    },
+    {
+     "body": "Human Research Ethics Committee, University of Cape Town",
+     "country": "ZAF",
+     "reference": "680/2013"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -68944,52 +69055,24 @@
    },
    {
     "role": "funder",
-    "name": "National Research Foundation"
+    "name": "National Research Foundation (129871)"
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council",
-    "ror": "https://ror.org/05q60vz69",
-    "ror_name": "South African Medical Research Council",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
+    "name": "South African Medical Research Council (MRC-RFA-UFSP-01-2013/CCAMP)"
    },
    {
     "role": "funder",
-    "name": "Bundesamt für Gesundheit"
-   },
-   {
-    "role": "funder",
-    "name": "University of Cape Town",
-    "ror": "https://ror.org/03p74gp79",
-    "ror_name": "University of Cape Town",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "National Institutes of Health"
-   },
-   {
-    "role": "funder",
-    "name": "Medical Research Council"
-   },
-   {
-    "role": "funder",
-    "name": "National Institute of Allergy and Infectious Diseases",
-    "ror": "https://ror.org/043z4tv69",
-    "ror_name": "National Institute of Allergy and Infectious Diseases",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "name": "NIAID, National Institutes of Health (R01AI147347)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "abroad",
    "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "ZAF"
@@ -79228,7 +79311,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified against the open-access full text (Europe PMC PMC12034791) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-12",
    "last_reviewed": "2026-12-12"
   },
   "ethics": {
@@ -90489,7 +90572,7 @@
  {
   "id": "AOA000482",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Non-targeted metabolomics of cooked cowpea (Vigna unguiculata) and pigeon pea (Cajanus cajan) from Ghana using two distinct and complementary analytical platforms",
   "year": 2022,
   "journal": "Food chemistry. Molecular sciences",
@@ -90512,7 +90595,10 @@
     "USA"
    ],
    "evidence": "stated",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "sites": [
+    "Market in Tamale, northern Ghana",
+    "Common bean flour from ADM Edible Bean Specialties (comparator)"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -90532,55 +90618,64 @@
    "corresponding_authors": [],
    "author_count": 6,
    "authors_with_african_affiliation": 0,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "USA"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "ARC-BIO, Colorado State University, Fort Collins",
+    "Metabolon, Durham, NC"
+   ]
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "USA"
    ],
+   "evidence": "stated",
    "funders": [
-    "United States Agency for International Development"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "USAID Feed the Future Innovation Lab for Legume Systems Research (7200AA18LE00003)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC8991828) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "LC-MS",
-    "evidence": "inferred"
+    "label": "Non-targeted metabolomics on two platforms",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -90611,21 +90706,25 @@
     "name": "Department of Environmental and Radiological Health Sciences"
    },
    {
+    "role": "facility",
+    "name": "ARC-BIO, Colorado State University, Fort Collins"
+   },
+   {
+    "role": "facility",
+    "name": "Metabolon, Durham, NC"
+   },
+   {
     "role": "funder",
-    "name": "United States Agency for International Development",
-    "ror": "https://ror.org/01n6e6j62",
-    "ror_name": "United States Agency for International Development",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "name": "USAID Feed the Future Innovation Lab for Legume Systems Research (7200AA18LE00003)"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "abroad",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "GHA"
@@ -93897,7 +93996,7 @@
  {
   "id": "AOA000508",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "The Effect of Temperature on Pressurised Hot Water Extraction of Pharmacologically Important Metabolites as Analysed by UPLC-qTOF-MS and PCA",
   "year": 2014,
   "journal": "Evidence-based complementary and alternative medicine : eCAM",
@@ -93919,7 +94018,10 @@
    "countries": [
     "ZAF"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Moringa farm, Lebowakgomo, Limpopo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -93949,52 +94051,80 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Waters Synapt UHPLC-HDMS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "University of Johannesburg"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "University of Johannesburg",
+    "NEP/RISP programme (instrument)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC4211180) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "label": "UHPLC-QTOF-MS of pressurised hot water extracts",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -94027,15 +94157,19 @@
     "ror_name": "University of Johannesburg",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "NEP/RISP programme (instrument)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -96315,7 +96449,7 @@
  {
   "id": "AOA000521",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Chemical Composition and Metabolomic Analysis of Amaranthus cruentus Grains Harvested at Different Stages",
   "year": 2022,
   "journal": "Molecules",
@@ -96332,13 +96466,15 @@
   "platforms": [
    "LC-MS"
   ],
-  "organism_group": "human",
+  "organism_group": "plant",
   "sample_origin": {
    "countries": [
     "ZAF"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Taung Experimental Farm, North West Department of Agriculture and Rural Development"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -96369,53 +96505,85 @@
    ],
    "author_count": 6,
    "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "LCMS Lab, Stellenbosch University"
+   ],
+   "note": "From the acknowledgements."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "on_request",
+   "evidence": "stated",
+   "note": "Available on request from the corresponding author."
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "National Research Foundation",
+    "National Research Foundation (118245)",
     "University of South Africa"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-27",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC8839114) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "label": "UPLC-QTOF-MS of Amaranthus cruentus grains",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -96442,8 +96610,12 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "LCMS Lab, Stellenbosch University"
+   },
+   {
     "role": "funder",
-    "name": "National Research Foundation"
+    "name": "National Research Foundation (118245)"
    },
    {
     "role": "funder",
@@ -96456,11 +96628,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "in_africa",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -103160,7 +103332,7 @@
  {
   "id": "AOA000567",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Diversity in Secondary Metabolites Including Mycotoxins from Strains of Aspergillus Section Nigri Isolated from Raw Cashew Nuts from Benin, West Africa",
   "year": 2016,
   "journal": "PloS one",
@@ -103182,8 +103354,10 @@
    "countries": [
     "BEN"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Cashew nut sampling sites in Benin"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -103215,54 +103389,86 @@
    ],
    "author_count": 11,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed",
-   "facilities": [],
-   "note": ""
+   "countries": [
+    "DNK"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "DTU Metabolomics Platform, Technical University of Denmark"
+   ],
+   "note": "From the acknowledgements (access to the UHPLC-QTOF instrument)."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "Within the paper and supporting information."
   },
   "funding": {
-   "countries": [],
-   "funders": [
-    "Danmarks Tekniske Universitet",
-    "Wageningen University and Research",
-    "FP7 Food, Agriculture and Fisheries, Biotechnology"
+   "countries": [
+    "BEL"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+   "evidence": "stated",
+   "funders": [
+    "European Commission FP7 project MycoRed (KBBE-2007-222690-2)"
+   ],
+   "note": "The funding statement says no external funding; the acknowledgements name this support. European Union funds are recorded under Belgium (European Commission, Brussels)."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-27",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC5074577) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "note": "Sampling with the permission of IITA Benin and the Beninese Government; no other permissions were required (as stated)."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "label": "UHPLC-QTOF secondary metabolite profiling of Aspergillus section Nigri",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -103285,33 +103491,21 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Danmarks Tekniske Universitet",
-    "ror": "https://ror.org/04qtj9h94",
-    "ror_name": "Technical University of Denmark",
-    "ror_country": "DK",
-    "ror_source": "ror_affiliation"
+    "role": "facility",
+    "name": "DTU Metabolomics Platform, Technical University of Denmark"
    },
    {
     "role": "funder",
-    "name": "Wageningen University and Research",
-    "ror": "https://ror.org/04qw24q55",
-    "ror_name": "Wageningen University & Research",
-    "ror_country": "NL",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "FP7 Food, Agriculture and Fisheries, Biotechnology"
+    "name": "European Commission FP7 project MycoRed (KBBE-2007-222690-2)"
    }
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "unknown",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "abroad",
+   "data_custody": "not_deposited",
+   "funding": "external",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "BEN"
@@ -103881,7 +104075,7 @@
  {
   "id": "AOA000572",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "TB-IRIS: Proteomic analysis of in vitro PBMC responses to Mycobacterium tuberculosis and response modulation by dexamethasone",
   "year": 2017,
   "journal": "Experimental and Molecular Pathology",
@@ -103903,8 +104097,10 @@
    "countries": [
     "ZAF"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Brooklyn Chest Hospital, Cape Town"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -103935,117 +104131,91 @@
    ],
    "author_count": 7,
    "authors_with_african_affiliation": 7,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
-   "countries": [],
-   "funders": [
-    "Wellcome Trust",
-    "Francis Crick Institute",
-    "European Commission",
-    "National Research Foundation",
-    "South African Medical Research Council",
-    "Medical Research Council"
+   "countries": [
+    "BEL",
+    "GBR",
+    "ZAF"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+   "evidence": "stated",
+   "funders": [
+    "South African Medical Research Council",
+    "National Research Foundation (64760; 64787; 85858; 96841)",
+    "Wellcome Trust (098316; 084323; 088316)",
+    "European Union FP7 (305578; IRSES)"
+   ],
+   "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-27",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC5446321) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "proteomics",
     "platform": "LC-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "nano_esi"
-    ],
-    "acquisition": [
-     "dda"
-    ],
-    "quantification": [
-     "label_free",
-     "spectral_counting"
-    ],
-    "separation": "rplc",
-    "digestion_enzyme": [
-     "trypsin"
-    ],
-    "instrument_vendor": "Thermo Fisher Scientific",
-    "instrument_model": "LTQ Orbitrap Velos",
-    "polarity": "positive",
-    "software": [
-     "Xcalibur"
-    ]
+    "label": "PBMC proteomics (LTQ Orbitrap Velos)",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Human Research Ethics Committee, University of Cape Town",
+     "country": "ZAF",
+     "reference": "049/2009"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 50,
-   "filled": 11,
+   "percent": 23,
+   "filled": 5,
    "total": 22,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
     "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
     "Assay 1: False discovery rate threshold (%)",
     "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
     "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Digestion enzyme",
     "Assay 1: Quality control"
    ]
   },
   "facets": {
    "platform": [
     "LC-MS"
-   ],
-   "separation": [
-    "rplc"
-   ],
-   "ionization": [
-    "nano_esi"
-   ],
-   "polarity": [
-    "positive"
-   ],
-   "acquisition": [
-    "dda"
-   ],
-   "quantification": [
-    "label_free",
-    "spectral_counting"
-   ],
-   "instrument_vendor": [
-    "Thermo Fisher Scientific"
-   ],
-   "digestion_enzyme": [
-    "trypsin"
-   ],
-   "instrument_model": [
-    "LTQ Orbitrap Velos"
-   ],
-   "software": [
-    "Xcalibur"
    ]
   },
   "organisations": [
@@ -104075,30 +104245,6 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust",
-    "ror": "https://ror.org/029chgv08",
-    "ror_name": "Wellcome Trust",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Francis Crick Institute"
-   },
-   {
-    "role": "funder",
-    "name": "European Commission",
-    "ror": "https://ror.org/00k4n6c32",
-    "ror_name": "European Commission",
-    "ror_country": "BE",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "National Research Foundation"
-   },
-   {
-    "role": "funder",
     "name": "South African Medical Research Council",
     "ror": "https://ror.org/05q60vz69",
     "ror_name": "South African Medical Research Council",
@@ -104107,16 +104253,24 @@
    },
    {
     "role": "funder",
-    "name": "Medical Research Council"
+    "name": "National Research Foundation (64760; 64787; 85858; 96841)"
+   },
+   {
+    "role": "funder",
+    "name": "Wellcome Trust (098316; 084323; 088316)"
+   },
+   {
+    "role": "funder",
+    "name": "European Union FP7 (305578; IRSES)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "unknown",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "mixed",
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "ZAF"
@@ -104125,7 +104279,7 @@
  {
   "id": "AOA000573",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Durum Wheat Stress Tolerance Induced by Endophyte Pantoea agglomerans with Genes Contributing to Plant Functions and Secondary Metabolite Arsenal",
   "year": 2019,
   "journal": "International Journal of Molecular Sciences",
@@ -104148,8 +104302,10 @@
    "countries": [
     "DZA"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Durum wheat fields, Bou-Saada region"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -104180,89 +104336,89 @@
    ],
    "author_count": 14,
    "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement. The strain's genome sequence is deposited in GenBank."
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "DZA"
+   ],
+   "evidence": "stated",
+   "funders": [
+    "Algerian Ministry of Higher Education and Scientific Research"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-27",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+   "note": "Verified against the open-access full text (Europe PMC PMC6720286) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_reviewed": "2026-12-12",
    "last_modified": "2026-11-27"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "LC-MS",
-    "evidence": "inferred",
-    "instrument_vendor": "Thermo Fisher Scientific",
-    "instrument_model": "LTQ Orbitrap",
-    "polarity": "both_separate",
-    "software": [
-     "MZmine",
-     "SIMCA",
-     "Xcalibur"
-    ]
+    "label": "HPLC-HRMS (LTQ Orbitrap) of bacterial metabolites",
+    "evidence": "stated"
    },
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred",
-    "instrument_vendor": "Thermo Fisher Scientific",
-    "instrument_model": "LTQ Orbitrap",
-    "polarity": "both_separate",
-    "software": [
-     "MZmine",
-     "SIMCA",
-     "Xcalibur"
-    ]
+    "label": "GC-MS of volatile organic compounds",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 24,
-   "filled": 8,
+   "percent": 15,
+   "filled": 5,
    "total": 34,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
     "Assay 1: Separation before detection",
     "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
     "Assay 1: Mass analyzer(s)",
     "Assay 1: Acquisition mode",
     "Assay 1: Quantification",
     "Assay 1: Highest metabolite identification level reported",
     "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
     "Assay 1: Sample preparation in one or two lines",
     "Assay 1: Quality control",
     "Assay 2: How many samples were run in this assay?",
+    "Assay 2: Instrument",
     "Assay 2: Separation before detection",
     "Assay 2: Ion source",
+    "Assay 2: Ion polarity",
     "Assay 2: Mass analyzer(s)",
     "Assay 2: Acquisition mode",
     "Assay 2: Quantification",
     "Assay 2: Highest metabolite identification level reported",
     "Assay 2: Database or library searched",
+    "Assay 2: Software used for processing and identification",
     "Assay 2: Sample preparation in one or two lines",
     "Assay 2: Quality control"
    ]
@@ -104271,20 +104427,6 @@
    "platform": [
     "GC-MS",
     "LC-MS"
-   ],
-   "polarity": [
-    "both_separate"
-   ],
-   "instrument_vendor": [
-    "Thermo Fisher Scientific"
-   ],
-   "instrument_model": [
-    "LTQ Orbitrap"
-   ],
-   "software": [
-    "MZmine",
-    "SIMCA",
-    "Xcalibur"
    ]
   },
   "organisations": [
@@ -104311,15 +104453,19 @@
     "ror_name": "University of Neuchâtel",
     "ror_country": "CH",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Algerian Ministry of Higher Education and Scientific Research"
    }
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "african",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "DZA"
@@ -104328,7 +104474,7 @@
  {
   "id": "AOA000574",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Changes in the Proteome in the Development of Chronic Human Papillomavirus Infection—A Prospective Study in HIV Positive and HIV Negative Rwandan Women",
   "year": 2021,
   "journal": "Cancers",
@@ -104350,8 +104496,11 @@
    "countries": [
     "RWA"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "University Teaching Hospital of Kigali",
+    "University Teaching Hospital of Butare"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -104382,58 +104531,74 @@
    ],
    "author_count": 8,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "SWE"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "Proteomics Core Facility, Sahlgrenska Academy, University of Gothenburg"
+   ]
   },
   "data": {
    "status": "public_repository",
+   "evidence": "stated",
    "deposits": [
     {
      "repository": "PRIDE",
      "accession": "PXD029798"
     }
-   ],
-   "evidence": "inferred",
-   "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+   ]
   },
   "funding": {
    "countries": [
     "SWE"
    ],
+   "evidence": "stated",
    "funders": [
-    "Styrelsen för Internationellt Utvecklingssamarbete",
-    "Stiftelserna Wilhelm och Martina Lundgrens",
-    "Göteborgs Universitet",
-    "Sahlgrenska Akademin"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "Assar Gabrielsson Foundation (FB19-59)",
+    "Gosta Milton Donation Foundation",
+    "Serena Ehrenstrom and Torsten och Sara Jansson foundations",
+    "Swedish International Development Cooperation Agency",
+    "Wilhelm and Martina Lundgren Foundation (2019-2833)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-27",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified against the open-access full text (Europe PMC PMC8656715) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "proteomics",
     "platform": "LC-MS",
-    "evidence": "inferred",
-    "software": [
-     "Perseus"
-    ]
+    "label": "Quantitative cervical proteomics",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Institutional Review Board, College of Medicine and Health Sciences, University of Rwanda",
+     "country": "RWA"
+    },
+    {
+     "body": "Regional Ethical Review Board in Gothenburg",
+     "country": "SWE"
+    }
+   ]
+  },
   "completeness": {
    "percent": 23,
    "filled": 5,
@@ -104442,7 +104607,6 @@
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -104453,6 +104617,7 @@
     "Assay 1: Quantification",
     "Assay 1: False discovery rate threshold (%)",
     "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
     "Assay 1: Sample preparation in one or two lines",
     "Assay 1: Digestion enzyme",
     "Assay 1: Quality control"
@@ -104461,9 +104626,6 @@
   "facets": {
    "platform": [
     "LC-MS"
-   ],
-   "software": [
-    "Perseus"
    ]
   },
   "organisations": [
@@ -104492,37 +104654,37 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Styrelsen för Internationellt Utvecklingssamarbete",
-    "ror": "https://ror.org/01fn7me06",
-    "ror_name": "Swedish International Development Cooperation Agency",
-    "ror_country": "SE",
-    "ror_source": "ror_affiliation"
+    "role": "facility",
+    "name": "Proteomics Core Facility, Sahlgrenska Academy, University of Gothenburg"
    },
    {
     "role": "funder",
-    "name": "Stiftelserna Wilhelm och Martina Lundgrens"
+    "name": "Assar Gabrielsson Foundation (FB19-59)"
    },
    {
     "role": "funder",
-    "name": "Göteborgs Universitet",
-    "ror": "https://ror.org/01tm6cn81",
-    "ror_name": "University of Gothenburg",
-    "ror_country": "SE",
-    "ror_source": "ror_affiliation"
+    "name": "Gosta Milton Donation Foundation"
    },
    {
     "role": "funder",
-    "name": "Sahlgrenska Akademin"
+    "name": "Serena Ehrenstrom and Torsten och Sara Jansson foundations"
+   },
+   {
+    "role": "funder",
+    "name": "Swedish International Development Cooperation Agency"
+   },
+   {
+    "role": "funder",
+    "name": "Wilhelm and Martina Lundgren Foundation (2019-2833)"
    }
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
+   "measurement": "abroad",
    "data_custody": "abroad",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "RWA"
@@ -104804,7 +104966,7 @@
  {
   "id": "AOA000576",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Systemic inflammation and metabolic disturbances underlie inpatient mortality among ill children with severe malnutrition",
   "year": 2022,
   "journal": "Science Advances",
@@ -104829,8 +104991,11 @@
     "KEN",
     "MWI"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Kilifi County Hospital; Coast General Teaching and Referral Hospital, Mombasa",
+    "Queen Elizabeth Central Hospital"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -104845,8 +105010,8 @@
     "name": "Robert Bandsma",
     "countries": [
      "CAN",
-     "MWI",
-     "KEN"
+     "KEN",
+     "MWI"
     ],
     "orcid": "0000-0001-6358-4750",
     "institution": "University of Malawi"
@@ -104889,16 +105054,28 @@
     }
    ],
    "author_count": 14,
-   "authors_with_african_affiliation": 7,
-   "evidence": "structured_metadata"
+   "authors_with_african_affiliation": 10,
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "CAN"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "The Metabolomics Innovation Centre (metabolomics)"
+   ],
+   "note": "Location of the proteomics instrument not given."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "public_repository",
+   "evidence": "stated",
+   "deposits": [
+    {
+     "repository": "MassIVE",
+     "accession": "PXD022792"
+    }
+   ]
   },
   "funding": {
    "countries": [
@@ -104907,48 +105084,128 @@
     "GBR",
     "USA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Bill and Melinda Gates Foundation",
-    "Thrasher Research Fund",
-    "Wellcome Trust",
-    "University of Oxford",
-    "Fonds Wetenschappelijk Onderzoek",
-    "University of Toronto",
-    "Universiteit Gent",
-    "Hospital for Sick Children",
-    "VLIRUOS",
-    "Canadian Institutes of Health Research",
-    "Medical Research Council"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "Bill & Melinda Gates Foundation (OPP1131320)",
+    "Thrasher Research Fund (9403; 15122)",
+    "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)",
+    "Research Foundation Flanders",
+    "VLIR-UOS Ghent University Global Minds Fund",
+    "Canadian Institutes of Health Research (156307)",
+    "Hospital for Sick Children and Ontario Graduate Scholarship"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
    "created": "2026-11-27",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "note": "Verified against the open-access full text (Europe PMC PMC8849276) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+   "last_modified": "2026-12-04",
+   "last_reviewed": "2026-12-12"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_applicable",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "College of Medicine Research and Ethics Committee, University of Malawi",
+     "country": "MWI"
+    },
+    {
+     "body": "KEMRI Scientific Ethical Review Committee",
+     "country": "KEN"
+    },
+    {
+     "body": "Oxford Tropical Research Ethics Committee",
+     "country": "GBR"
+    },
+    {
+     "body": "Hospital for Sick Children, Toronto",
+     "country": "CAN"
+    }
+   ],
+   "note": "Consent from parents or caregivers."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "label": "Targeted serum metabolomics (Biocrates p180)",
+    "evidence": "stated"
+   },
+   {
+    "omics_type": "metabolomics",
+    "platform": "DI-MS",
+    "label": "Flow injection analysis (Biocrates p180)",
+    "evidence": "stated"
+   },
+   {
+    "omics_type": "proteomics",
+    "platform": "LC-MS",
+    "label": "Untargeted plasma proteomics (Q Exactive)",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 10,
+   "filled": 5,
+   "total": 48,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control",
+    "Assay 2: How many samples were run in this assay?",
+    "Assay 2: Instrument",
+    "Assay 2: Separation before detection",
+    "Assay 2: Ion source",
+    "Assay 2: Ion polarity",
+    "Assay 2: Mass analyzer(s)",
+    "Assay 2: Acquisition mode",
+    "Assay 2: Quantification",
+    "Assay 2: Highest metabolite identification level reported",
+    "Assay 2: Database or library searched",
+    "Assay 2: Software used for processing and identification",
+    "Assay 2: Sample preparation in one or two lines",
+    "Assay 2: Quality control",
+    "Assay 3: How many samples were run in this assay?",
+    "Assay 3: Instrument",
+    "Assay 3: Separation before detection",
+    "Assay 3: Ion source",
+    "Assay 3: Ion polarity",
+    "Assay 3: Mass analyzer(s)",
+    "Assay 3: Acquisition mode",
+    "Assay 3: Quantification",
+    "Assay 3: False discovery rate threshold (%)",
+    "Assay 3: Database or library searched",
+    "Assay 3: Software used for processing and identification",
+    "Assay 3: Sample preparation in one or two lines",
+    "Assay 3: Digestion enzyme",
+    "Assay 3: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "DI-MS",
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -104999,85 +105256,45 @@
     "ror_source": "ror_affiliation"
    },
    {
-    "role": "funder",
-    "name": "Bill and Melinda Gates Foundation",
-    "ror": "https://ror.org/0456r8d26",
-    "ror_name": "Gates Foundation",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "role": "facility",
+    "name": "The Metabolomics Innovation Centre (metabolomics)"
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund",
-    "ror": "https://ror.org/03hnrwx04",
-    "ror_name": "Thrasher Research Fund",
-    "ror_country": "US",
-    "ror_source": "ror_affiliation"
+    "name": "Bill & Melinda Gates Foundation (OPP1131320)"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust",
-    "ror": "https://ror.org/029chgv08",
-    "ror_name": "Wellcome Trust",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
+    "name": "Thrasher Research Fund (9403; 15122)"
    },
    {
     "role": "funder",
-    "name": "University of Oxford",
-    "ror": "https://ror.org/052gg0110",
-    "ror_name": "University of Oxford",
-    "ror_country": "GB",
-    "ror_source": "ror_affiliation"
+    "name": "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)"
    },
    {
     "role": "funder",
-    "name": "Fonds Wetenschappelijk Onderzoek"
+    "name": "Research Foundation Flanders"
    },
    {
     "role": "funder",
-    "name": "University of Toronto",
-    "ror": "https://ror.org/03dbr7087",
-    "ror_name": "University of Toronto",
-    "ror_country": "CA",
-    "ror_source": "ror_affiliation"
+    "name": "VLIR-UOS Ghent University Global Minds Fund"
    },
    {
     "role": "funder",
-    "name": "Universiteit Gent",
-    "ror": "https://ror.org/00cv9y106",
-    "ror_name": "Ghent University",
-    "ror_country": "BE",
-    "ror_source": "ror_affiliation"
+    "name": "Canadian Institutes of Health Research (156307)"
    },
    {
     "role": "funder",
-    "name": "Hospital for Sick Children"
-   },
-   {
-    "role": "funder",
-    "name": "VLIRUOS"
-   },
-   {
-    "role": "funder",
-    "name": "Canadian Institutes of Health Research",
-    "ror": "https://ror.org/01gavpb45",
-    "ror_name": "Canadian Institutes of Health Research",
-    "ror_country": "CA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Medical Research Council"
+    "name": "Hospital for Sick Children and Ontario Graduate Scholarship"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "abroad",
+   "data_custody": "abroad",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_applicable"
   },
   "atlas_countries": [
    "KEN",

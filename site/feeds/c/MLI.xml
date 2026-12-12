@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Mali</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MLI.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/MLI.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MLI.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/MLI.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Metabolic and immune consequences of antibiotic related microbiome alterations during first-line tuberculosis treatment in Bamako, Mali</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000580.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000580.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000580.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000580.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; Frontiers in Immunology 2025; AOA000580</summary>
   </entry>
   <entry>
     <title>The human gut microbiome and its metabolic pathway dynamics before and during HIV antiretroviral therapy</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000510.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000510.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000510.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000510.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metagenomics; Microbiology spectrum 2025; AOA000510</summary>
   </entry>

@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Kenya</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/KEN-metabolomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/KEN-metabolomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/KEN-metabolomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/KEN-metabolomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Systemic inflammation and metabolic disturbances underlie inpatient mortality among ill children with severe malnutrition</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000576.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000576.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000576.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics, Proteomics; Science Advances 2022; AOA000576</summary>
   </entry>
   <entry>
     <title>Metabolomics-based profiling of 4 avocado varieties using HPLC–MS/MS and GC/MS and evaluation of their antidiabetic activity</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000291.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000291.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000291.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000291.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Scientific Reports 2022; AOA000291</summary>
   </entry>
   <entry>
     <title>Comprehensive Metabolomic Profiling of Common Bean (Phaseolus vulgaris L.) Reveals Biomarkers Involved in Viral Disease Detection and Monitoring</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000187.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000187.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000187.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000187.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; International Journal of Plant Biology 2025; AOA000187</summary>
   </entry>
   <entry>
     <title>UPLC-MS based metabolomics analysis reveals metabolite compositional differences between Kenyan Commercial and NonCommercial black tea (Camellia sinensis L.) cultivars.</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000163.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000163.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000163.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000163.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Natural Resources for Human Health 2021; AOA000163</summary>
   </entry>

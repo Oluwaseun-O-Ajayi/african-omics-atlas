@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Namibia</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NAM.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/NAM.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NAM.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/NAM.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Metabolomic Profiling of the Desiccation-Tolerant Medicinal Shrub Myrothamnus flabellifolia Indicates Phenolic Variability Across Its Natural Habitat: Implications for Tea and Cosmetics Production</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000246.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000246.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000246.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000246.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Molecules 2019; AOA000246</summary>
   </entry>
   <entry>
     <title>Metabolite Profiling of Different Tissues of Barleria dinteri through the GC-MS Analysis</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000166.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000166.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000166.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000166.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Asian Journal of Chemistry 2021; AOA000166</summary>
   </entry>
   <entry>
     <title>Metabolomic analysis on anti-HIV activity of selected Helichrysum species</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000156.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000156.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000156.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000156.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; South African Journal of Botany 2017; AOA000156</summary>
   </entry>

@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Libya</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/LBY-metabolomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/LBY-metabolomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/LBY-metabolomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/LBY-metabolomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>UHPLC–MS/MS Metabolite Fingerprinting and Antimicrobial Mechanisms of Gymnocarpos sclerocephalus (syn. Sclerocephalus arabicus) from the Saharo–Arabian Desert, Libya</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000585.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000585.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000585.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000585.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; AlQalam Journal of Medical and Applied Sciences 2026; AOA000585</summary>
   </entry>
   <entry>
     <title>Fagonia glutinosa from Libya as a Potential Source of Lead Compounds: GC-MS Characterization of Metabolites with Antimicrobial and Anticancer Activities</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000195.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000195.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000195.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000195.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Razi Medical Journal 2025; AOA000195</summary>
   </entry>

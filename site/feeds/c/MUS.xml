@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Mauritius</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MUS.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/MUS.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MUS.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/MUS.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Untargeted Metabolomic Profiling, Multivariate Analysis and Biological Evaluation of the True Mangrove (Rhizophora mucronata Lam.)</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000243.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000243.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000243.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000243.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Antioxidants 2019; AOA000243</summary>
   </entry>
   <entry>
     <title>Antimicrobial properties and metabolite profiling of the ethyl acetate fractions of Sinularia polydactyla and Cespitularia simplex surrounding Mauritius Island</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000177.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000177.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000177.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000177.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Indo Pacific Journal of Ocean Life 2023; AOA000177</summary>
   </entry>
   <entry>
     <title>Metabolic Profiling, Antiviral Activity and the Microbiome of Some Mauritian Soft Corals</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000042.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000042.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000042.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000042.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Marine Drugs 2023; AOA000042</summary>
   </entry>
   <entry>
     <title>Antiproliferative activity of Syzygium coriaceum, an endemic plant of Mauritius, with its UPLC-MS metabolite fingerprint: A mechanistic study</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000019.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000019.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000019.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000019.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; PLoS ONE 2021; AOA000019</summary>
   </entry>

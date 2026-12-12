@@ -1,7 +1,7 @@
 {
  "id": "AOA000264",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Schistosoma haematobium infection is associated with alterations in energy and purine-related metabolism in preschool-aged children",
  "year": 2020,
  "journal": "PLoS neglected tropical diseases",
@@ -23,8 +23,10 @@
   "countries": [
    "ZWE"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Madziwa"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,60 +57,114 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 1,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "JPN"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Human Metabolome Technologies, Yamagata"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "Edinburgh DataShare",
+    "accession": "10.7488/ds/2930",
+    "operator_country": "GBR"
+   }
+  ],
+  "note": "Raw metabolite data in Edinburgh DataShare."
  },
  "funding": {
   "countries": [
+   "CHE",
    "GBR",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
+   "Thrasher Research Fund (12440)",
+   "Wellcome Trust (108061/Z/15/Z)",
    "Oak Foundation",
-   "Thrasher Research Fund",
-   "Wellcome Trust",
-   "Government of the United Kingdom",
-   "National Institute for Health and Care Research",
-   "Department of Health and Social Care",
-   "University of Edinburgh",
-   "Darwin Trust of Edinburgh"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Darwin Trust of Edinburgh",
+   "NIHR Global Health Research programme (16/136/33)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC7735607) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-12"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Medical Research Council of Zimbabwe",
+    "country": "ZWE",
+    "reference": "MRCZ/A/1964"
+   },
+   {
+    "body": "University of Edinburgh",
+    "country": "GBR",
+    "reference": "fmutapi-0002"
+   }
+  ],
+  "note": "Consent from parents or guardians."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "CE-MS",
+   "label": "CE-TOF-MS serum metabolomics",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "CE-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -135,6 +191,18 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Human Metabolome Technologies, Yamagata"
+  },
+  {
+   "role": "funder",
+   "name": "Thrasher Research Fund (12440)"
+  },
+  {
+   "role": "funder",
+   "name": "Wellcome Trust (108061/Z/15/Z)"
+  },
+  {
    "role": "funder",
    "name": "Oak Foundation",
    "ror": "https://ror.org/006ss0h52",
@@ -144,67 +212,22 @@
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund",
-   "ror": "https://ror.org/03hnrwx04",
-   "ror_name": "Thrasher Research Fund",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Wellcome Trust",
-   "ror": "https://ror.org/029chgv08",
-   "ror_name": "Wellcome Trust",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Government of the United Kingdom",
-   "ror": "https://ror.org/05wnh3t63",
-   "ror_name": "Government of the United Kingdom",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute for Health and Care Research",
-   "ror": "https://ror.org/0187kwz08",
-   "ror_name": "National Institute for Health and Care Research",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Department of Health and Social Care",
-   "ror": "https://ror.org/03sbpja79",
-   "ror_name": "Department of Health and Social Care",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "University of Edinburgh",
-   "ror": "https://ror.org/01nrxwf90",
-   "ror_name": "University of Edinburgh",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
    "name": "Darwin Trust of Edinburgh"
+  },
+  {
+   "role": "funder",
+   "name": "NIHR Global Health Research programme (16/136/33)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZWE"
- ],
- "assays": []
+ ]
 }

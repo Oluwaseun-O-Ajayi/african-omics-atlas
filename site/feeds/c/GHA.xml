@@ -1,71 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Ghana</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/GHA.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GHA.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/GHA.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Malaria exposure remodels the plasma proteome of Ghanaian children</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000529.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000529.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000529.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000529.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Proteomics; BMC Infectious Diseases 2025; AOA000529</summary>
   </entry>
   <entry>
     <title>Serum Metabolome Signatures Characterizing Co-Infection of Plasmodium falciparum and HBV in Pregnant Women</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000522.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000522.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000522.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000522.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; Diseases 2023; AOA000522</summary>
   </entry>
   <entry>
     <title>Non-targeted metabolomics of cooked cowpea (Vigna unguiculata) and pigeon pea (Cajanus cajan) from Ghana using two distinct and complementary analytical platforms</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000482.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000482.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000482.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000482.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Food chemistry. Molecular sciences 2022; AOA000482</summary>
   </entry>
   <entry>
     <title>Proteomic analysis of microparticles isolated from malaria positive blood samples</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000476.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000476.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000476.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000476.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; Proteome science 2016; AOA000476</summary>
   </entry>
   <entry>
     <title>Integrative proteomic profiling of malaria-derived microparticles: A mass spectrometry–based study</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000431.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000431.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000431.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000431.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; MalariaWorld journal 2026; AOA000431</summary>
   </entry>
   <entry>
     <title>Metabolite Fingerprinting of Kersting&#x27;s Groundnut [Macrotyloma geocarpum (Harms) Maréchal &amp; Baudet] Seeds Using UPLC-qTOF-MS Reveals the Nutraceutical and Antioxidant Potentials of the Orphan Legume</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000254.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000254.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000254.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000254.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Frontiers in Nutrition 2020; AOA000254</summary>
   </entry>
   <entry>
     <title>GC-MS-based metabolomics, antibacterial and anti-inflammatory investigations to characterize the quality of essential oil obtained from dried Xylopia aethiopica fruits from Ghana and Nigeria</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000247.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000247.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000247.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000247.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Journal of Pharmacy and Pharmacology 2019; AOA000247</summary>
   </entry>
   <entry>
     <title>Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko, a Ghanaian Fermented Cereal Porridge</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000107.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000107.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics, Metagenomics; Frontiers in Microbiology 2021; AOA000107</summary>
   </entry>
   <entry>
     <title>Seed coat metabolite profiling of cowpea (Vigna unguiculata L. Walp.) accessions from Ghana using UPLC-PDA-QTOF-MS and chemometrics</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000099.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000099.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000099.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000099.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Natural Product Research 2019; AOA000099</summary>
   </entry>

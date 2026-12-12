@@ -1,6 +1,6 @@
 id: AOA000576
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Systemic inflammation and metabolic disturbances underlie inpatient mortality among ill children
   with severe malnutrition
 year: 2022
@@ -22,8 +22,10 @@ sample_origin:
   countries:
   - KEN
   - MWI
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Kilifi County Hospital; Coast General Teaching and Referral Hospital, Mombasa
+  - Queen Elizabeth Central Hospital
 authorship:
   first_author:
     name: Bijun Wen
@@ -35,8 +37,8 @@ authorship:
     name: Robert Bandsma
     countries:
     - CAN
-    - MWI
     - KEN
+    - MWI
     orcid: 0000-0001-6358-4750
     institution: University of Malawi
   corresponding_authors:
@@ -64,43 +66,70 @@ authorship:
     orcid: 0000-0001-6358-4750
     institution: University of Malawi
   author_count: 14
-  authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  authors_with_african_affiliation: 10
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - CAN
+  evidence: stated
+  facilities:
+  - The Metabolomics Innovation Centre (metabolomics)
+  note: Location of the proteomics instrument not given.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: MassIVE
+    accession: PXD022792
 funding:
   countries:
   - BEL
   - CAN
   - GBR
   - USA
+  evidence: stated
   funders:
-  - Bill and Melinda Gates Foundation
-  - Thrasher Research Fund
-  - Wellcome Trust
-  - University of Oxford
-  - Fonds Wetenschappelijk Onderzoek
-  - University of Toronto
-  - Universiteit Gent
-  - Hospital for Sick Children
-  - VLIRUOS
-  - Canadian Institutes of Health Research
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Bill & Melinda Gates Foundation (OPP1131320)
+  - Thrasher Research Fund (9403; 15122)
+  - MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)
+  - Research Foundation Flanders
+  - VLIR-UOS Ghent University Global Minds Fund
+  - Canadian Institutes of Health Research (156307)
+  - Hospital for Sick Children and Ontario Graduate Scholarship
 provenance:
   source: openalex_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Affiliation order of the last author Corrected by the curator from the article
-    during the accuracy check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC8849276) on 2026-12-12: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-12'
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: College of Medicine Research and Ethics Committee, University of Malawi
+    country: MWI
+  - body: KEMRI Scientific Ethical Review Committee
+    country: KEN
+  - body: Oxford Tropical Research Ethics Committee
+    country: GBR
+  - body: Hospital for Sick Children, Toronto
+    country: CAN
+  note: Consent from parents or caregivers.
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: Targeted serum metabolomics (Biocrates p180)
+  evidence: stated
+- omics_type: metabolomics
+  platform: DI-MS
+  label: Flow injection analysis (Biocrates p180)
+  evidence: stated
+- omics_type: proteomics
+  platform: LC-MS
+  label: Untargeted plasma proteomics (Q Exactive)
+  evidence: stated

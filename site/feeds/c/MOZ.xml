@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Mozambique</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MOZ.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/MOZ.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/MOZ.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/MOZ.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Genome reshaping by Helitron transposons in Fusarium oxysporum TR4 affects secondary metabolism but not virulence</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000592.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000592.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000592.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000592.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Metabolomics; Nature Communications 2026; AOA000592</summary>
   </entry>
   <entry>
     <title>NMR-based metabolic profiling and discrimination of wild tropical tunas by species, size category, geographic origin, and on-board storage condition</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000483.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000483.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000483.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000483.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Food chemistry 2022; AOA000483</summary>
   </entry>
   <entry>
     <title>Serum proteomics of active tuberculosis patients and contacts reveals unique processes activated during Mycobacterium tuberculosis infection</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000258.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000258.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000258.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000258.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; Scientific Reports 2020; AOA000258</summary>
   </entry>
   <entry>
     <title>Characterization of the Primary Metabolome of Brachystegia boehmii and Colophospermum mopane under Different Fire Regimes in Miombo and Mopane African Woodlands</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000093.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000093.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000093.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000093.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Frontiers in Plant Science 2017; AOA000093</summary>
   </entry>

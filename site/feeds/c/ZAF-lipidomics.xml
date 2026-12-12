@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added lipidomics studies, South Africa</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-lipidomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/ZAF-lipidomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZAF-lipidomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/ZAF-lipidomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Metabolomics profiling of hypervitaminosis A in South African preschoolers is characterised by modified serum lysophospholipids and oxylipins</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000407.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000407.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000407.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000407.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Lipidomics, Metabolomics; British Journal Of Nutrition 2025; AOA000407</summary>
   </entry>
   <entry>
     <title>Serum Metabolomic and Lipoprotein Profiling of Pancreatic Ductal Adenocarcinoma Patients of African Ancestry</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000282.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000282.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000282.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000282.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Lipidomics, Metabolomics; Metabolites 2021; AOA000282</summary>
   </entry>
   <entry>
     <title>Metabolites and Lipoproteins May Predict the Severity of Early Acute Pancreatitis in a South African Cohort</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000087.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000087.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000087.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000087.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Lipidomics; Biomedicines 2024; AOA000087</summary>
   </entry>

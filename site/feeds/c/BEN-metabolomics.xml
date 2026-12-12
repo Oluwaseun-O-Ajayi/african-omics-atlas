@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Benin</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BEN-metabolomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/BEN-metabolomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BEN-metabolomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/BEN-metabolomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Diversity in Secondary Metabolites Including Mycotoxins from Strains of Aspergillus Section Nigri Isolated from Raw Cashew Nuts from Benin, West Africa</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000567.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000567.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000567.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000567.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; PloS one 2016; AOA000567</summary>
   </entry>
   <entry>
     <title>Comparison of the composition and antiplasmodial activity of Artemisia annua teas using an untargeted metabolomic approach</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000382.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000382.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000382.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000382.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; PLoS ONE 2025; AOA000382</summary>
   </entry>
   <entry>
     <title>Antimicrobial and Anti-Inflammatory Activities and Metabolomic Profiling Through Feature-Based Molecular Networking of Five Medicinal Plants Traditionally Used to Treat Dermatosis in Southern Benin</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000199.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000199.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000199.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000199.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Applied Sciences 2026; AOA000199</summary>
   </entry>

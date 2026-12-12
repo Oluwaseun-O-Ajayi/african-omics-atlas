@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Cameroon</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/CMR-metabolomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/CMR-metabolomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/CMR-metabolomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/CMR-metabolomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Metabolomic Changes Underpinning Permethrin Resistance in the Anopheles gambiae Vector from Cameroon</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000535.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000535.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000535.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000535.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; ACS Measurement Science Au 2026; AOA000535</summary>
   </entry>
   <entry>
     <title>Trans cohort metabolic reprogramming towards glutaminolysis in long-term successfully treated HIV-infection</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000304.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000304.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000304.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000304.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Communications Biology 2022; AOA000304</summary>
   </entry>
   <entry>
     <title>Urine metabolites for the identification of Onchocerca volvulus infections in patients from Cameroon</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000272.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000272.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000272.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000272.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Parasites &amp; Vectors 2021; AOA000272</summary>
   </entry>
   <entry>
     <title>Targeting multi-drug-resistant ESKAPE pathogens: antibacterial, antioxidant, cytotoxicity, and metabolic profiling of selected Cameroonian plants</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000188.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000188.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000188.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000188.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Future Journal of Pharmaceutical Sciences 2025; AOA000188</summary>
   </entry>
   <entry>
     <title>Exploring the chemogeographical variation of a commercially important medicinal tree (Prunus africana (Hook.f.) Kalkman) using a metabolomics approach</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000183.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000183.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000183.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000183.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Journal of Applied Research on Medicinal and Aromatic Plants 2024; AOA000183</summary>
   </entry>
   <entry>
     <title>Metabolomic profiling and bactericidal effect of Polyalthia longifolia (Sonn.) Twaites. stem bark against methicillin-resistant Staphylococcus aureus</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000033.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000033.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000033.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000033.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Access Microbiology 2023; AOA000033</summary>
   </entry>

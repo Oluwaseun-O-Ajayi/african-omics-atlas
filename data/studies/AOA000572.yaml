@@ -1,6 +1,6 @@
 id: AOA000572
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'TB-IRIS: Proteomic analysis of in vitro PBMC responses to Mycobacterium tuberculosis and response
   modulation by dexamethasone'
 year: 2017
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Brooklyn Chest Hospital, Cape Town
 authorship:
   first_author:
     name: Liam Bell
@@ -42,52 +43,47 @@ authorship:
     institution: University of Cape Town
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
-  countries: []
+  countries:
+  - BEL
+  - GBR
+  - ZAF
+  evidence: stated
   funders:
-  - Wellcome Trust
-  - Francis Crick Institute
-  - European Commission
-  - National Research Foundation
   - South African Medical Research Council
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - National Research Foundation (64760; 64787; 85858; 96841)
+  - Wellcome Trust (098316; 084323; 088316)
+  - European Union FP7 (305578; IRSES)
+  note: European Union funds are recorded under Belgium (European Commission, Brussels).
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC5446321) on 2026-12-12: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-12'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - nano_esi
-  acquisition:
-  - dda
-  quantification:
-  - label_free
-  - spectral_counting
-  separation: rplc
-  digestion_enzyme:
-  - trypsin
-  instrument_vendor: Thermo Fisher Scientific
-  instrument_model: LTQ Orbitrap Velos
-  polarity: positive
-  software:
-  - Xcalibur
+  label: PBMC proteomics (LTQ Orbitrap Velos)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Human Research Ethics Committee, University of Cape Town
+    country: ZAF
+    reference: 049/2009

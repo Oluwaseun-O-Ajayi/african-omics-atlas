@@ -1,10 +1,10 @@
 {
   "name": "African Omics Atlas",
-  "stage": "beta",
-  "site_url": "https://oluwaseun-o-ajayi.github.io/african-omics-atlas",
+  "stage": "",
+  "site_url": "https://africanomicsatlas.org",
   "repository_url": "https://github.com/oluwaseun-o-ajayi/african-omics-atlas",
   "contact_email": "africanomicsatlas@gmail.com",
-  "citation": "African Omics Atlas (founded by Oluwaseun O. Ajayi). Open catalog of omics research involving Africa.",
+  "citation": "Ajayi, O. O. African Omics Atlas [Data set]. https://africanomicsatlas.org",
   "$comment": "site_url is the GitHub Pages address until a personal domain is bought; then change only site_url. contact_email: your personal address. deposit_public_key: from scripts/make_deposit_keys.py (seals embargoed deposits). private_repo: the private repository that stores embargoed records (private-intake/README.md). notice: a short message shown at the top of the site until the date in \"until\" (YYYY-MM-DD), for example a scheduled change; leave text empty for none. zenodo_record: the Zenodo record number of the latest release, for the Reach panel.",
   "private_intake_url": "",
   "deposit_public_key": "",

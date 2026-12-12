@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added lipidomics studies, Nigeria</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA-lipidomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/NGA-lipidomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/NGA-lipidomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/NGA-lipidomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Lipidomics of facial sebum in the comparison between acne and non-acne adolescents with dark skin</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000276.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000276.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000276.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000276.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Lipidomics; Scientific Reports 2021; AOA000276</summary>
   </entry>
   <entry>
     <title>Lipidomic Modulation in Stressed Albino Rats Is Altered by Yolk and Albumen of Quail (Coturnix japonica) Egg and Poultry Feed</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000226.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000226.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000226.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000226.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Lipidomics; Biochemistry Research International 2016; AOA000226</summary>
   </entry>
   <entry>
     <title>Lipidomic and metabolomic profiles of Coffea canephora L. beans cultivated in Southwestern Nigeria</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000110.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000110.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000110.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000110.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Lipidomics, Metabolomics; PLoS ONE 2021; AOA000110</summary>
   </entry>
   <entry>
     <title>1H NMR-Based Plasma Metabolomics and Machine Learning Reveal Distinct Metabolic Signatures of Breast Cancer in Nigerian Women</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000001.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000001.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000001.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000001.html"/>
     <updated>2026-11-25T00:00:00Z</updated>
     <summary>Metabolomics, Lipidomics; Journal of Proteome Research 2026; AOA000001</summary>
   </entry>

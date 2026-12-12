@@ -1,7 +1,7 @@
 {
  "id": "AOA000228",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Characterization of the Theileria parva sporozoite proteome",
  "year": 2017,
  "journal": "International Journal for Parasitology",
@@ -23,7 +23,10 @@
   "countries": [
    "KEN"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "International Livestock Research Institute, Kenya"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,71 +58,81 @@
   ],
   "author_count": 8,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Target Discovery Institute Mass Spectrometry Laboratory"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement. Proteins are listed in the supplementary tables."
  },
  "funding": {
   "countries": [
-   "CHE",
-   "FRA",
    "GBR",
    "KEN",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "U.S. Department of Agriculture",
-   "United States Agency for International Development",
-   "Bill and Melinda Gates Foundation",
-   "University of Bern",
-   "Department for International Development, UK Government",
-   "International Livestock Research Institute",
-   "Consortium of International Agricultural Research Centers",
-   "Agricultural Research Service"
+   "CGIAR Research Program on Livestock and Fish (Kenya)",
+   "USAID Feed the Future and USDA-ARS Norman Borlaug Commemorative Research Initiative (58-5348-2-117F)",
+   "Department for International Development, UK",
+   "Bill & Melinda Gates Foundation (OPP1078791)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "The CGIAR programme is recorded under Kenya as the article states."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC5854367) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-12"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Theileria parva sporozoite proteome (Q Exactive)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "ILRI Institutional Animal Care and Use Committee",
+    "country": "KEN",
+    "reference": "2014.01"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -167,69 +180,33 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "U.S. Department of Agriculture"
+   "role": "facility",
+   "name": "Target Discovery Institute Mass Spectrometry Laboratory"
   },
   {
    "role": "funder",
-   "name": "United States Agency for International Development",
-   "ror": "https://ror.org/01n6e6j62",
-   "ror_name": "United States Agency for International Development",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "CGIAR Research Program on Livestock and Fish (Kenya)"
   },
   {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation",
-   "ror": "https://ror.org/0456r8d26",
-   "ror_name": "Gates Foundation",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "USAID Feed the Future and USDA-ARS Norman Borlaug Commemorative Research Initiative (58-5348-2-117F)"
   },
   {
    "role": "funder",
-   "name": "University of Bern",
-   "ror": "https://ror.org/02k7v4d05",
-   "ror_name": "University of Bern",
-   "ror_country": "CH",
-   "ror_source": "ror_affiliation"
+   "name": "Department for International Development, UK"
   },
   {
    "role": "funder",
-   "name": "Department for International Development, UK Government"
-  },
-  {
-   "role": "funder",
-   "name": "International Livestock Research Institute",
-   "ror": "https://ror.org/01jxjwb74",
-   "ror_name": "International Livestock Research Institute",
-   "ror_country": "KE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Consortium of International Agricultural Research Centers",
-   "ror": "https://ror.org/04c4bm785",
-   "ror_name": "CGIAR",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Agricultural Research Service",
-   "ror": "https://ror.org/02d2m2044",
-   "ror_name": "Agricultural Research Service",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Bill & Melinda Gates Foundation (OPP1078791)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
   "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "KEN"

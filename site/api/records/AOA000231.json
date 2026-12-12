@@ -1,7 +1,7 @@
 {
  "id": "AOA000231",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomics analyses identify platelet activating factors and heme breakdown products as Lassa fever biomarkers",
  "year": 2017,
  "journal": "PLoS neglected tropical diseases",
@@ -23,8 +23,10 @@
   "countries": [
    "SLE"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Kenema Government Hospital, Lassa Fever Ward"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -54,67 +56,89 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 1,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "USA"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Mass Spectrometry Core, Montana State University"
+  ],
+  "note": "From the acknowledgements."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "XCMS Online (XCMS Public)",
+    "accession": "Lassa_Serum_PLOS_NTD",
+    "operator_country": "USA"
+   }
+  ],
+  "note": "Raw data in XCMS Public, searchable by the project name."
  },
  "funding": {
   "countries": [
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Bill and Melinda Gates Foundation",
-   "Paul G. Allen Family Foundation",
-   "Harvard University",
-   "University of Texas Medical Branch",
-   "Montana State University",
-   "Broad Institute",
    "National Institutes of Health",
-   "National Institute of Allergy and Infectious Diseases"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Bill & Melinda Gates Foundation",
+   "Paul G. Allen Family Foundation"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified against the open-access full text (Europe PMC PMC5619842) on 2026-12-12: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-12"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Untargeted serum metabolomics of Lassa fever patients",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Tulane University Institutional Review Board",
+    "country": "USA"
+   },
+   {
+    "body": "Sierra Leone Ethics and Scientific Research Committee",
+    "country": "SLE"
+   }
+  ],
+  "note": "Parents or guardians consented for children."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -161,12 +185,16 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Mass Spectrometry Core, Montana State University"
+  },
+  {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation",
-   "ror": "https://ror.org/0456r8d26",
-   "ror_name": "Gates Foundation",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "National Institutes of Health"
+  },
+  {
+   "role": "funder",
+   "name": "Bill & Melinda Gates Foundation"
   },
   {
    "role": "funder",
@@ -175,55 +203,15 @@
    "ror_name": "Paul G. Allen Family Foundation",
    "ror_country": "US",
    "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Harvard University",
-   "ror": "https://ror.org/03vek6s52",
-   "ror_name": "Harvard University",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "University of Texas Medical Branch"
-  },
-  {
-   "role": "funder",
-   "name": "Montana State University",
-   "ror": "https://ror.org/02w0trx84",
-   "ror_name": "Montana State University",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Broad Institute",
-   "ror": "https://ror.org/05a0ya142",
-   "ror_name": "Broad Institute",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "SLE"

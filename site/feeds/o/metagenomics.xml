@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metagenomics studies</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metagenomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/o/metagenomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/o/metagenomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/o/metagenomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Metagenomic insights into the taxonomic and metabolic diversity of the microbiome of Lake Karum in the Danakil Depression, Ethiopia</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000565.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000565.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000565.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000565.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metagenomics; Environmental microbiome 2026; AOA000565</summary>
   </entry>
   <entry>
     <title>Disturbances in the gut microbiota potentially associated with metabolic syndrome among patients living with HIV-1 and on antiretroviral therapy at Bafoussam Regional Hospital, Cameroon</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000511.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000511.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000511.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000511.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metagenomics; Diabetology &amp; metabolic syndrome 2025; AOA000511</summary>
   </entry>
   <entry>
     <title>The human gut microbiome and its metabolic pathway dynamics before and during HIV antiretroviral therapy</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000510.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000510.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000510.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000510.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metagenomics; Microbiology spectrum 2025; AOA000510</summary>
   </entry>
   <entry>
     <title>Metagenomic nanopore sequencing for exploring the nature of antimicrobial metabolites of Bacillus haynesii</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000509.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000509.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000509.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000509.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metagenomics; AMB Express 2024; AOA000509</summary>
   </entry>
   <entry>
     <title>NMR-Based Metabolomic Analysis and Microbial Composition of Soil Supporting Burkea africana Growth</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000255.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000255.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000255.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000255.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics, Metagenomics; Metabolites 2020; AOA000255</summary>
   </entry>
   <entry>
     <title>Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko, a Ghanaian Fermented Cereal Porridge</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000107.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000107.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000107.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics, Metagenomics; Frontiers in Microbiology 2021; AOA000107</summary>
   </entry>

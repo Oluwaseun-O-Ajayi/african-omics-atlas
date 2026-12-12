@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Zambia</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZMB.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/ZMB.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ZMB.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/ZMB.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Characterizing the metabolic phenotype of intestinal villus blunting in Zambian children with severe acute malnutrition and persistent diarrhea</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000597.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000597.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000597.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000597.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Metabolomics; PloS one 2018; AOA000597</summary>
   </entry>
   <entry>
     <title>Application of a Novel Proteomic Microarray Reveals High Exposure to Diarrhoeagenic Escherichia coli among Children in Zambia Participating in a Phase I Clinical Trial</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000587.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000587.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000587.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000587.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Proteomics; Microorganisms 2024; AOA000587</summary>
   </entry>
   <entry>
     <title>Metabolite profiling, phytochemical studies, heavy metal determination and health risk assessment of Entandrophragma delevoyi De Wild in Zambia</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000184.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000184.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000184.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000184.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; South African Journal of Botany 2024; AOA000184</summary>
   </entry>

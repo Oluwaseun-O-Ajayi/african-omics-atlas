@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added proteomics studies, Algeria</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA-proteomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/DZA-proteomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/DZA-proteomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/DZA-proteomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary relevance of tick microbiomes in northern Algeria</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000606.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000606.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000606.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000606.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Proteomics; Scientific reports 2026; AOA000606</summary>
   </entry>
   <entry>
     <title>VARIABILITY IN ALGERIAN Quercus suber POPULATIONS AS DETERMINED BY PROTEOMICS ANALYSIS OF ACORNS</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000186.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000186.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000186.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000186.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; AgroLife Scientific Journal 2025; AOA000186</summary>
   </entry>
   <entry>
     <title>Genomic and Proteomic Characterization of Bacteriocin-ProducingLeuconostoc mesenteroidesStrains Isolated from Raw Camel Milk in Two Southwest Algerian Arid Zones</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000091.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000091.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000091.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000091.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; BioMed Research International 2014; AOA000091</summary>
   </entry>
   <entry>
     <title>Integrated Proteomic and Molecular Identification of Thermophilic Geobacillus Strains from Algerian Desert Sands and Their Enzymatic Potential</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000064.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000064.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000064.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000064.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; Life 2025; AOA000064</summary>
   </entry>

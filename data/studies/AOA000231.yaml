@@ -1,6 +1,6 @@
 id: AOA000231
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomics analyses identify platelet activating factors and heme breakdown products as Lassa
   fever biomarkers
 year: 2017
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - SLE
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Kenema Government Hospital, Lassa Fever Ward
 authorship:
   first_author:
     name: Trevor V. Gale
@@ -41,39 +42,52 @@ authorship:
     institution: Tulane University
   author_count: 4
   authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - USA
+  evidence: stated
+  facilities:
+  - Mass Spectrometry Core, Montana State University
+  note: From the acknowledgements.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: XCMS Online (XCMS Public)
+    accession: Lassa_Serum_PLOS_NTD
+    operator_country: USA
+  note: Raw data in XCMS Public, searchable by the project name.
 funding:
   countries:
   - USA
+  evidence: stated
   funders:
-  - Bill and Melinda Gates Foundation
-  - Paul G. Allen Family Foundation
-  - Harvard University
-  - University of Texas Medical Branch
-  - Montana State University
-  - Broad Institute
   - National Institutes of Health
-  - National Institute of Allergy and Infectious Diseases
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Bill & Melinda Gates Foundation
+  - Paul G. Allen Family Foundation
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC5619842) on 2026-12-12: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-12'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Untargeted serum metabolomics of Lassa fever patients
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Tulane University Institutional Review Board
+    country: USA
+  - body: Sierra Leone Ethics and Scientific Research Committee
+    country: SLE
+  note: Parents or guardians consented for children.

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added glycomics studies, Ethiopia</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ETH-glycomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/ETH-glycomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/ETH-glycomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/ETH-glycomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Exploring serum and immunoglobulin G N-glycome as diagnostic biomarkers for early detection of breast cancer in Ethiopian women</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000240.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000240.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000240.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000240.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Glycomics; BMC Cancer 2019; AOA000240</summary>
   </entry>

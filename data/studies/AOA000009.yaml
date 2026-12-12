@@ -1,6 +1,6 @@
 id: AOA000009
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Free Radical Scavenging Activity: Antiproliferative and Proteomics Analyses of the Differential
   Expression of Apoptotic Proteins in MCF-7 Cells Treated with Acetone Leaf Extract ofDiospyros lycioides(Ebenaceae)'
 year: 2015
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Bolahlakgomo area, Lepelle-Nkumpi Municipality, Limpopo
 authorship:
   first_author:
     name: M. C. Pilane
@@ -41,30 +42,38 @@ authorship:
     institution: University of Limpopo
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
-  - GBR
   - ZAF
+  evidence: stated
   funders:
-  - South African Medical Research Council
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - South African Medical Research Council (South African National Treasury funds)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC4589632) on 2026-12-12: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-12'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  note: Plant extract tested on cultured cell lines.
+assays:
+- omics_type: proteomics
+  platform: gel_based
+  label: 2D gel proteomics of extract-treated cancer cells
+  evidence: stated

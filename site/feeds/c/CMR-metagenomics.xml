@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metagenomics studies, Cameroon</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/CMR-metagenomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/CMR-metagenomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/CMR-metagenomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/CMR-metagenomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Disturbances in the gut microbiota potentially associated with metabolic syndrome among patients living with HIV-1 and on antiretroviral therapy at Bafoussam Regional Hospital, Cameroon</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000511.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000511.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000511.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000511.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metagenomics; Diabetology &amp; metabolic syndrome 2025; AOA000511</summary>
   </entry>

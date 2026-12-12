@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Botswana</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BWA.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/BWA.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/BWA.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/BWA.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>comparative metabolite profiling, antioxidant, and antibacterial activities of three medicinal plants from Botswana</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000198.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000198.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000198.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000198.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Chemical Papers 2026; AOA000198</summary>
   </entry>
   <entry>
     <title>Metabolite Profiling of Different Tissues of Barleria dinteri through the GC-MS Analysis</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000166.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000166.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000166.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000166.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Asian Journal of Chemistry 2021; AOA000166</summary>
   </entry>
   <entry>
     <title>A solid‐phase microextraction gas chromatography–mass spectrometry technique for urinary metabolomics of human samples infected with schistosomiasis—Case of the Okavango Delta, Botswana</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000121.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000121.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000121.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000121.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Biomedical Chromatography 2023; AOA000121</summary>
   </entry>

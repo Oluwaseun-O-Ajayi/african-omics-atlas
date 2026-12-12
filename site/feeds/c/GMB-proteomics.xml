@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added proteomics studies, The Gambia</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GMB-proteomics.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/GMB-proteomics.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/GMB-proteomics.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/GMB-proteomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Protein Profiling in Hepatocellular Carcinoma by Label-Free Quantitative Proteomics in Two West African Populations</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000570.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000570.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000570.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000570.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Proteomics; PLoS ONE 2013; AOA000570</summary>
   </entry>
   <entry>
     <title>Discovery and validation of a prognostic proteomic signature for tuberculosis progression: A prospective cohort study</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000241.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000241.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000241.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000241.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; PLoS Medicine 2019; AOA000241</summary>
   </entry>
   <entry>
     <title>Proteomic profiling of the plasma of Gambian children with cerebral malaria</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000236.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000236.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000236.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000236.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Proteomics; Malaria Journal 2018; AOA000236</summary>
   </entry>

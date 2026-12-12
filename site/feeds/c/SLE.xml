@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Sierra Leone</title>
-  <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/SLE.xml</id>
+  <id>https://africanomicsatlas.org/feeds/c/SLE.xml</id>
   <updated>2026-12-12T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
-  <link rel="self" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/feeds/c/SLE.xml"/>
-  <link rel="alternate" href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/"/>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/SLE.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
   <entry>
     <title>Metabolic basis of post-infectious sequelae after Ebola virus disease</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000489.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000489.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000489.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000489.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolomics : Official journal of the Metabolomic Society 2026; AOA000489</summary>
   </entry>
   <entry>
     <title>Metabolomics analyses identify platelet activating factors and heme breakdown products as Lassa fever biomarkers</title>
-    <id>https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000231.html</id>
-    <link href="https://oluwaseun-o-ajayi.github.io/african-omics-atlas/s/AOA000231.html"/>
+    <id>https://africanomicsatlas.org/s/AOA000231.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000231.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; PLoS neglected tropical diseases 2017; AOA000231</summary>
   </entry>
