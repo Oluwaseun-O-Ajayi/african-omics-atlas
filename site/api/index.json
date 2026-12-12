@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "schema": "urn:african-omics-atlas:schema:study:1.3",
  "count": 608,
  "records": [
@@ -485,7 +485,7 @@
   },
   {
    "id": "AOA000018",
-   "status": "indexed",
+   "status": "verified",
    "title": "Profiling of Primary Metabolites and Volatile Determinants in Mahlab Cherry (Prunus mahaleb L.) Seeds in the Context of Its Different Varieties and Roasting as Analyzed Using Chemometric Tools",
    "year": 2021,
    "doi": "10.3390/foods10040728",
@@ -525,7 +525,7 @@
   },
   {
    "id": "AOA000023",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Profiling and Antioxidant Activities of Breonadia salicina Using 1H-NMR and UPLC-QTOF-MS Analysis",
    "year": 2021,
    "doi": "10.3390/molecules26216707",
@@ -533,7 +533,7 @@
   },
   {
    "id": "AOA000024",
-   "status": "indexed",
+   "status": "verified",
    "title": "How Does Allium Leafy Parts Metabolome Differ in Context to Edible or Inedible Taxa? Case Study in Seven Allium Species as Analyzed Using MS-Based Metabolomics",
    "year": 2022,
    "doi": "10.3390/metabo13010018",
@@ -573,7 +573,7 @@
   },
   {
    "id": "AOA000029",
-   "status": "indexed",
+   "status": "verified",
    "title": "Mass Spectrometry Metabolomics and Feature-Based Molecular Networking Reveals Population-Specific Chemistry in Some Species of the Sceletium Genus",
    "year": 2022,
    "doi": "10.3389/fnut.2022.819753",
@@ -1013,7 +1013,7 @@
   },
   {
    "id": "AOA000085",
-   "status": "indexed",
+   "status": "verified",
    "title": "GC-HRTOF-MS dataset of metabolites extracted from sorghum and ting (a fermented product) produced using two strains of Lactobacillus fermentum (singly and in combination)",
    "year": 2021,
    "doi": "10.1016/j.dib.2021.107102",
@@ -1189,7 +1189,7 @@
   },
   {
    "id": "AOA000107",
-   "status": "indexed",
+   "status": "verified",
    "title": "Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko, a Ghanaian Fermented Cereal Porridge",
    "year": 2021,
    "doi": "10.3389/fmicb.2021.681983",
@@ -1197,7 +1197,7 @@
   },
   {
    "id": "AOA000108",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic profiling, in vitro propagation, and genetic assessment of the endangered rare plant Anarrhinum pubescens",
    "year": 2021,
    "doi": "10.1186/s43141-021-00210-6",
@@ -1205,7 +1205,7 @@
   },
   {
    "id": "AOA000109",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic Profiling of the Oil of Sesame of the Egyptian Cultivar ‘Giza 32’ Employing LC-MS and Tandem MS-Based Untargeted Method",
    "year": 2021,
    "doi": "10.3390/foods10020298",
@@ -1213,7 +1213,7 @@
   },
   {
    "id": "AOA000110",
-   "status": "indexed",
+   "status": "verified",
    "title": "Lipidomic and metabolomic profiles of Coffea canephora L. beans cultivated in Southwestern Nigeria",
    "year": 2021,
    "doi": "10.1371/journal.pone.0234758",
@@ -1229,7 +1229,7 @@
   },
   {
    "id": "AOA000112",
-   "status": "indexed",
+   "status": "verified",
    "title": "Investigation of urinary metabolomics in a phase I hookworm vaccine trial in Gabon",
    "year": 2022,
    "doi": "10.1371/journal.pone.0275013",
@@ -2381,7 +2381,7 @@
   },
   {
    "id": "AOA000266",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Profiles of Essential Oils from Selected Rosa Varieties and Their Antimicrobial Activities",
    "year": 2021,
    "doi": "10.3390/plants10081721",
@@ -2397,7 +2397,7 @@
   },
   {
    "id": "AOA000268",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolome-based profiling of African baobab fruit (Adansonia digitata L.) using a multiplex approach of MS and NMR techniques in relation to its biological activity",
    "year": 2021,
    "doi": "10.1039/d1ra08277a",
@@ -2413,7 +2413,7 @@
   },
   {
    "id": "AOA000270",
-   "status": "indexed",
+   "status": "verified",
    "title": "Plicosepalus acacia Extract and Its Major Constituents, Methyl Gallate and Quercetin, Potentiate Therapeutic Angiogenesis in Diabetic Hind Limb Ischemia: HPTLC Quantification and LC-MS/MS Metabolic Profiling",
    "year": 2021,
    "doi": "10.3390/antiox10111701",
@@ -2541,7 +2541,7 @@
   },
   {
    "id": "AOA000287",
-   "status": "indexed",
+   "status": "verified",
    "title": "A Global Metabolic Map Defines the Effects of a Si-Based Biostimulant on Tomato Plants under Normal and Saline Conditions",
    "year": 2021,
    "doi": "10.3390/metabo11120820",
@@ -2581,7 +2581,7 @@
   },
   {
    "id": "AOA000292",
-   "status": "indexed",
+   "status": "verified",
    "title": "The Potential Neuroprotective Effect of Cyperus esculentus L. Extract in Scopolamine-Induced Cognitive Impairment in Rats: Extensive Biological and Metabolomics Approaches",
    "year": 2022,
    "doi": "10.3390/molecules27207118",
@@ -2589,7 +2589,7 @@
   },
   {
    "id": "AOA000293",
-   "status": "indexed",
+   "status": "verified",
    "title": "Protective Effects of Naringenin from Citrus sinensis (var. Valencia) Peels against CCl4-Induced Hepatic and Renal Injuries in Rats Assessed by Metabolomics, Histological and Biochemical Analyses",
    "year": 2022,
    "doi": "10.3390/nu14040841",
@@ -2669,7 +2669,7 @@
   },
   {
    "id": "AOA000304",
-   "status": "indexed",
+   "status": "verified",
    "title": "Trans cohort metabolic reprogramming towards glutaminolysis in long-term successfully treated HIV-infection",
    "year": 2022,
    "doi": "10.1038/s42003-021-02985-3",
@@ -2693,7 +2693,7 @@
   },
   {
    "id": "AOA000307",
-   "status": "indexed",
+   "status": "verified",
    "title": "A pilot study to show that asymptomatic sexually transmitted infections alter the foreskin epithelial proteome",
    "year": 2022,
    "doi": "10.3389/fmicb.2022.928317",
@@ -2701,7 +2701,7 @@
   },
   {
    "id": "AOA000308",
-   "status": "indexed",
+   "status": "verified",
    "title": "Computational Metabolomics Tools Reveal Metabolic Reconfigurations Underlying the Effects of Biostimulant Seaweed Extracts on Maize Plants under Drought Stress Conditions",
    "year": 2022,
    "doi": "10.3390/metabo12060487",
@@ -4581,7 +4581,7 @@
   },
   {
    "id": "AOA000558",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparative Proteomic Analysis of the Venoms from the Most Dangerous Scorpions in Morocco: Androctonus mauritanicus and Buthus occitanus",
    "year": 2023,
    "doi": "10.3390/life13051133",

@@ -1,7 +1,7 @@
 {
  "id": "AOA000304",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Trans cohort metabolic reprogramming towards glutaminolysis in long-term successfully treated HIV-infection",
  "year": 2022,
  "journal": "Communications Biology",
@@ -25,7 +25,10 @@
    "IND"
   ],
   "evidence": "stated",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "sites": [
+   "Yaounde University Teaching Hospital",
+   "Chennai cohorts"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -58,68 +61,98 @@
   ],
   "author_count": 21,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Swedish Metabolomics Centre"
+  "countries": [
+   "USA"
   ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "stated",
+  "facilities": [
+   "Metabolon Inc., North Carolina"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "Figshare",
+    "accession": "10.6084/m9.figshare.14984415.v1"
+   },
+   {
+    "repository": "PRIDE",
+    "accession": "PXD028531"
+   }
+  ]
  },
  "funding": {
   "countries": [
    "SWE"
   ],
+  "evidence": "stated",
   "funders": [
-   "Åke Wiberg Stiftelse",
-   "Jeanssons Stiftelser",
-   "Karolinska Institutet",
-   "Vetenskapsrådet",
-   "Center for Innovative Medicine"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Swedish Research Council",
+   "Karolinska Institutet Foundations",
+   "Ake Wiberg Foundation",
+   "Swedish Physicians Against AIDS Foundation",
+   "Jeanssons Foundations"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC8752762) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Untargeted plasma metabolomics (Metabolon)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Cameroon National Ethics Committee for Human Research",
+    "country": "CMR",
+    "reference": "2019/08-198-CE/CNERSH/SP"
+   },
+   {
+    "body": "Institutional Ethics Committee, National Institute for Research in Tuberculosis",
+    "country": "IND",
+    "reference": "2015023"
+   },
+   {
+    "body": "Institutional Review Board, Government Hospital for Thoracic Medicine",
+    "country": "IND",
+    "reference": "GHTM-27102015"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -167,48 +200,36 @@
   },
   {
    "role": "facility",
-   "name": "Swedish Metabolomics Centre"
+   "name": "Metabolon Inc., North Carolina"
   },
   {
    "role": "funder",
-   "name": "Åke Wiberg Stiftelse"
+   "name": "Swedish Research Council"
   },
   {
    "role": "funder",
-   "name": "Jeanssons Stiftelser",
-   "ror": "https://ror.org/00r6p8t42",
-   "ror_name": "Jeansson Foundations",
-   "ror_country": "SE",
-   "ror_source": "ror_affiliation"
+   "name": "Karolinska Institutet Foundations"
   },
   {
    "role": "funder",
-   "name": "Karolinska Institutet",
-   "ror": "https://ror.org/056d84691",
-   "ror_name": "Karolinska Institutet",
-   "ror_country": "SE",
-   "ror_source": "ror_affiliation"
+   "name": "Ake Wiberg Foundation"
   },
   {
    "role": "funder",
-   "name": "Vetenskapsrådet",
-   "ror": "https://ror.org/03zttf063",
-   "ror_name": "Swedish Research Council",
-   "ror_country": "SE",
-   "ror_source": "ror_affiliation"
+   "name": "Swedish Physicians Against AIDS Foundation"
   },
   {
    "role": "funder",
-   "name": "Center for Innovative Medicine"
+   "name": "Jeanssons Foundations"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "CMR"

@@ -1,7 +1,7 @@
 {
  "id": "AOA000112",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Investigation of urinary metabolomics in a phase I hookworm vaccine trial in Gabon",
  "year": 2022,
  "journal": "PLoS ONE",
@@ -23,16 +23,17 @@
   "countries": [
    "GAB"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Semi-urban and rural areas around Lambarene"
+  ]
  },
  "authorship": {
   "first_author": {
    "name": "Madeleine Eunice Betouke Ongwe",
    "countries": [
     "NLD",
-    "GAB",
-    "BFA"
+    "GAB"
    ],
    "orcid": "0000-0002-4206-1333",
    "institution": "Leiden University Medical Center"
@@ -59,66 +60,79 @@
   ],
   "author_count": 14,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Centre de Recherches Médicales de Lambaréné"
+  "countries": [
+   "NLD"
   ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "stated",
+  "facilities": [
+   "Leiden (Bruker 600 MHz)"
+  ],
+  "note": "Samples were shipped to Leiden for analysis."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Within the manuscript and supporting files."
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "Deutsches Zentrum für Infektionsforschung",
-   "European Commission",
-   "Horizon 2020 Framework Programme",
-   "Seventh Framework Programme",
-   "FP7 Research Potential of Convergence Regions"
+  "countries": [
+   "BEL",
+   "DEU"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "German Centre for Infection Research (DZIF, TTU 03.703)",
+   "Horizon 2020 (WISE grant)"
+  ],
+  "note": "EU funding is recorded under Belgium."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC9512193) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "Urinary 1H-NMR (Bruker 600 MHz)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "National Ethics Committee of Gabon",
+    "country": "GAB",
+    "reference": "0033/2014/SG/CNE"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 16,
-  "filled": 3,
+  "percent": 26,
+  "filled": 5,
   "total": 19,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -164,48 +178,24 @@
   },
   {
    "role": "facility",
-   "name": "Centre de Recherches Médicales de Lambaréné",
-   "ror": "https://ror.org/00rg88503",
-   "ror_name": "Centre de Recherche Médicales de Lambaréné",
-   "ror_country": "GA",
-   "ror_source": "ror_affiliation"
+   "name": "Leiden (Bruker 600 MHz)"
   },
   {
    "role": "funder",
-   "name": "Deutsches Zentrum für Infektionsforschung",
-   "ror": "https://ror.org/028s4q594",
-   "ror_name": "German Center for Infection Research",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
+   "name": "German Centre for Infection Research (DZIF, TTU 03.703)"
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Horizon 2020 Framework Programme"
-  },
-  {
-   "role": "funder",
-   "name": "Seventh Framework Programme"
-  },
-  {
-   "role": "funder",
-   "name": "FP7 Research Potential of Convergence Regions"
+   "name": "Horizon 2020 (WISE grant)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
+  "funding": "external",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "GAB"

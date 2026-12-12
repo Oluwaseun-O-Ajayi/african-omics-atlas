@@ -1,7 +1,7 @@
 {
  "id": "AOA000266",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomic Profiles of Essential Oils from Selected Rosa Varieties and Their Antimicrobial Activities",
  "year": 2021,
  "journal": "Plants",
@@ -18,12 +18,15 @@
  "platforms": [
   "GC-MS"
  ],
- "organism_group": "microbe",
+ "organism_group": "plant",
  "sample_origin": {
   "countries": [
    "EGY"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Merryland Botanical Garden, Cairo; private garden, Kirdassa, Giza"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -62,47 +65,80 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Available on request."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "stated",
+  "note": "No external funding (stated)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
+  "note": "Verified against the open-access full text (Europe PMC PMC8398089) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_reviewed": "2026-12-11",
   "last_modified": "2026-12-04"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS of rose essential oils",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -139,14 +175,13 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "none",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

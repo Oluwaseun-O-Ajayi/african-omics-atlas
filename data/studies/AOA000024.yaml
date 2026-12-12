@@ -1,6 +1,6 @@
 id: AOA000024
 schema_version: '1.3'
-status: indexed
+status: verified
 title: How Does Allium Leafy Parts Metabolome Differ in Context to Edible or Inedible Taxa? Case Study
   in Seven Allium Species as Analyzed Using MS-Based Metabolomics
 year: 2022
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Local farms, Qalyub, Qalyubia
 authorship:
   first_author:
     name: Mostafa H. Baky
@@ -42,32 +43,35 @@ authorship:
     institution: Cairo University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 5977B GC/MSD.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Available within the article.
 funding:
-  countries:
-  - DEU
-  funders:
-  - Alexander von Humboldt-Stiftung
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: stated
+  note: No external funding (stated).
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC9866920) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: SPME-GC-MS volatiles and GC-MS primary metabolites of seven Allium species
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

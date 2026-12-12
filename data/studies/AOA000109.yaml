@@ -1,6 +1,6 @@
 id: AOA000109
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic Profiling of the Oil of Sesame of the Egyptian Cultivar ‘Giza 32’ Employing LC-MS and
   Tandem MS-Based Untargeted Method
 year: 2021
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Egyptian cultivar Giza 32, supplied by the Ministry of Agriculture, Giza
 authorship:
   first_author:
     name: Reham Hassan Mekky
@@ -49,36 +50,40 @@ authorship:
     institution: Universidad de Granada
   author_count: 4
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 1200 with ESI-QTOF.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Partly in the supplementary material; other data on request.
 funding:
-  countries: []
+  countries:
+  - BEL
+  - ESP
+  evidence: stated
   funders:
-  - Junta de Andalucía
-  - Erasmus+
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - Erasmus Mundus Al Idrisi II scholarship
+  - FEDER UJA project 1260905 and Junta de Andalucia
+  note: EU programmes are recorded under Belgium.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified against the open-access full text (Europe PMC PMC7913063) on 2026-12-11: every field
+    checked; authors and affiliations from the article''s author list.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-11'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  separation: rplc
+  label: RP-HPLC-DAD-ESI-QTOF-MS/MS of sesame oil polar fraction
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

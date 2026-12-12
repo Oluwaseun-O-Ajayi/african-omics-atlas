@@ -25,7 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import atlas_lib as lib  # noqa: E402
 
 SIZE = 40          # records exported per batch
-MAX_TRIES = 120     # records looked up per run at most
+MAX_TRIES = 120    # records looked up per run at most
 cfg = json.loads((ROOT / "atlas.config.json").read_text(encoding="utf-8"))
 UA = {"User-Agent": f"AfricanOmicsAtlas-review (mailto:{cfg.get('contact_email') or 'africanomicsatlas@gmail.com'})"}
 WANT = re.compile(r"method|material|experiment|procedure|data availab|availability|funding|acknowledg|ethic|"
@@ -73,6 +73,25 @@ def sections(xml):
     for tag in ("ack", "funding-group", "fn-group"):
         for el in root.iter(tag):
             out.append(f"## {tag}\n{text_of(el)}")
+    # every other part of the back matter (funding, ethics, data and other statements that some
+    # publishers place in untitled sections or notes), except the reference list
+    seen_text = {o.split("\n", 1)[-1][:200] for o in out}
+    for back in root.iter("back"):
+        for el in back.iter():
+            if el.tag not in ("sec", "notes", "statement") or el in taken:
+                continue
+            if any(parent.get(x) is not None and x in taken for x in [el]):
+                continue
+            body = text_of(el)
+            if not body or body[:200] in seen_text or el.find(".//ref-list") is not None:
+                continue
+            seen_text.add(body[:200])
+            title = el.find("title")
+            out.append(f"## {text_of(title) if title is not None else el.get('sec-type') or el.tag}\n{body}")
+    for notes in root.iter("author-notes"):
+        body = text_of(notes)
+        if body and body[:200] not in seen_text:
+            out.append(f"## author-notes\n{body}")
     return "\n\n".join(out)
 
 

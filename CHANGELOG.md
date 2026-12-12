@@ -4,6 +4,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Verification batch 5 (11 December 2026): twenty more records checked field by field against the open-access full text. The export now includes every back-matter statement (funding, ethics, data), so records held for missing statements are re-exported in full.
+
 - Verification batch 4 (11 December 2026): thirty-six more records checked field by field against the open-access full text; four held for statements not in the exported text.
 
 - Citations rewritten in the standard data-citation form: "Ajayi, O. O. (year). African Omics Atlas (Version x.y.z) [Data set]. DOI", with each record cited as part of the release. CITATION.cff updated for release 1.0.0 (15 December 2026) at africanomicsatlas.org.

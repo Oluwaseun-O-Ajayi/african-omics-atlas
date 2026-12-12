@@ -1,7 +1,7 @@
 {
  "id": "AOA000307",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "A pilot study to show that asymptomatic sexually transmitted infections alter the foreskin epithelial proteome",
  "year": 2022,
  "journal": "Frontiers in Microbiology",
@@ -23,7 +23,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "KwaZulu-Natal (medical male circumcision)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -51,70 +54,88 @@
    }
   ],
   "author_count": 20,
-  "authors_with_african_affiliation": 18,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 19,
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Central Analytical Facility, Stellenbosch University"
+  ],
+  "note": "From the acknowledgement of technical assistance with the LC-MS runs."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD032798"
+   }
+  ]
  },
  "funding": {
   "countries": [
-   "IND",
    "NLD",
    "USA",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation",
-   "Department of Science and Technology, Ministry of Science and Technology, India",
-   "Universiteit Stellenbosch",
-   "National Institutes of Health",
-   "National Institute of Allergy and Infectious Diseases",
-   "National Institute of Diabetes and Digestive and Kidney Diseases",
-   "European and Developing Countries Clinical Trials Partnership"
+   "National Research Foundation (Thuthuka; early career award)",
+   "EDCTP Strategic Primer (SP.2011.41304.038)",
+   "Department of Science and Technology (DST/CON 0260/2012)",
+   "National Institutes of Health (R01 DK108434; U01AI131302)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "EDCTP is recorded under the Netherlands."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified against the open-access full text (Europe PMC PMC9618803) on 2026-12-11: every field checked; authors and affiliations from the article's author list.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-11"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Foreskin epithelial proteomics, LC-MS/MS",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Human Research Ethics Committee, University of Cape Town",
+    "country": "ZAF"
+   }
+  ],
+  "note": "Guardian consent for participants under 18."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -162,57 +183,33 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "National Research Foundation"
+   "role": "facility",
+   "name": "Central Analytical Facility, Stellenbosch University"
   },
   {
    "role": "funder",
-   "name": "Department of Science and Technology, Ministry of Science and Technology, India"
+   "name": "National Research Foundation (Thuthuka; early career award)"
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch",
-   "ror": "https://ror.org/05bk57929",
-   "ror_name": "Stellenbosch University",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "EDCTP Strategic Primer (SP.2011.41304.038)"
   },
   {
    "role": "funder",
-   "name": "National Institutes of Health"
+   "name": "Department of Science and Technology (DST/CON 0260/2012)"
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
-   "ror": "https://ror.org/00adh9b73",
-   "ror_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "European and Developing Countries Clinical Trials Partnership",
-   "ror": "https://ror.org/031jv9v19",
-   "ror_name": "European & Developing Countries Clinical Trials Partnership",
-   "ror_country": "NL",
-   "ror_source": "ror_affiliation"
+   "name": "National Institutes of Health (R01 DK108434; U01AI131302)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "in_africa",
+  "data_custody": "abroad",
   "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"
