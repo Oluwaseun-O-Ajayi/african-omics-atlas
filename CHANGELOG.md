@@ -4,6 +4,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Every page footer links to the Atlas on Bluesky (@africanomicsatlas.org) and LinkedIn.
+
 - Verification batches 8 and 9 (12 December 2026): thirty-four more records checked field by field against the open-access full text.
 
 - Verification batch 7 (12 December 2026): fourteen more records checked field by field against the open-access full text.

@@ -45,6 +45,25 @@
     }
   });
 
+
+  // Follow links in every page footer (one place to change them).
+  const FOLLOW = [["Bluesky", "https://bsky.app/profile/africanomicsatlas.org"], ["LinkedIn", "https://www.linkedin.com/company/african-omics-atlas/"]];
+  function addFollow() {
+    document.querySelectorAll("footer").forEach((f) => {
+      if (f.querySelector(".footer-follow")) return;
+      const p = document.createElement("p");
+      p.className = "footer-follow";
+      const fr = (window.AOA_LANG || document.documentElement.lang || "").slice(0, 2) === "fr";
+      p.appendChild(document.createTextNode(fr ? "Suivre l\u2019Atlas : " : "Follow the Atlas: "));
+      FOLLOW.forEach(([name, url], i) => {
+        if (i) { const s = document.createElement("span"); s.setAttribute("aria-hidden", "true"); s.textContent = " \u00b7 "; p.appendChild(s); }
+        const a = document.createElement("a"); a.href = url; a.rel = "me noopener"; a.textContent = name; p.appendChild(a);
+      });
+      (f.firstElementChild || f).appendChild(p);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addFollow); else addFollow();
+
   window.aoaContact = apply;
   fetch(cfgUrl).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((cfg) => {
     email = (cfg && cfg.contact_email) || null;
