@@ -37,10 +37,12 @@
    "institution": "University of Cape Town"
   },
   "senior_author": {
-   "name": "ACS and GC6–74 cohort study groups",
+   "name": "Thomas J. Scriba",
    "countries": [
     "ZAF"
-   ]
+   ],
+   "orcid": "0000-0002-0641-1359",
+   "institution": "South African Tuberculosis Vaccine Initiative, University of Cape Town"
   },
   "corresponding_authors": [
    {
@@ -149,6 +151,10 @@
    "ror_name": "University of Cape Town",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "South African Tuberculosis Vaccine Initiative, University of Cape Town"
   },
   {
    "role": "corresponding_author",

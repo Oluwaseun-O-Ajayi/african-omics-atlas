@@ -17,7 +17,7 @@ The goal: researchers cite AOA identifiers in data availability statements as ro
 - [ ] Have the six seed records reviewed by a second curator (they currently list `oluwaseun-o-ajayi` as the only curator).
 - [ ] Open the website's Deposit page on a phone and a laptop and complete one deposit of each kind (public, embargoed).
 - [ ] Connect the repository to Zenodo and publish release v1.0.0; add the Zenodo concept DOI to `CITATION.cff` and the website.
-- [ ] Do one test deposit of each kind through the form, end to end, in the separate private repository `aoa-test` (docs/launch-plan.md, step 9), so test identifiers never enter the permanent ledger.
+- [ ] Do one test deposit of each kind through the form, end to end, in a separate private test repository, so test identifiers never enter the permanent ledger.
 
 ## 2. Make AOA identifiers resolvable everywhere
 

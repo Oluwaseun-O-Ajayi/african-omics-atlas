@@ -4,6 +4,11 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Report: each finding also gives the share among verified records alone, so values taken from publisher metadata can be compared with checked ones; the method section says where indexed values come from.
+- About page: states that the completeness of the harvest has not yet been measured against an independent reference list.
+- Records: 125 verified records now carry their verification date as last modified; three titles and two author names published in capitals are written in normal case; AOA000241 records its last named author (Thomas J. Scriba) instead of a cohort study group. Group authors named in the plural are now recognised by the pipeline.
+- Withdrawn records are no longer listed in the sitemap and ask search engines not to index them; record pages describe the study (title, journal, year) to search engines.
+- Internal setup notes removed from the public repository.
 - Wording of verification corrected (definition change): batch verification checks each field against the relevant article sections (author list and affiliations, methods, data availability, funding, ethics and acknowledgements), not every page of the article. The site, guides, vocabulary and the notes of 137 verified records now say so. No field values changed.
 - All twelve guides (accuracy, translation, governance, contributor terms, privacy, curation guide, deposit guide, ownership and continuity, critique, sustainability, security, research use) are now also in French (docs/fr/), published as <guide>.fr.html. The language switch moves between the two versions; each French page states that the English original prevails.
 - Guide pages: the language switch now appears on them, and text no longer touches the screen edge on phones.

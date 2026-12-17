@@ -39,11 +39,12 @@ T = {
                  "measurement": ("Measurement", "were measured entirely in Africa"),
                  "data_custody": ("Data custody", "had their data held entirely by African-operated repositories"),
                  "funding": ("Funding", "were funded entirely from Africa")},
-        "finding": "{pct} of studies {phrase}{extra} ({counts} assessed).", "extra": "; a further {pct} partly",
+        "finding": "{pct} of studies {phrase}{extra} ({counts} assessed).{ver}", "extra": "; a further {pct} partly",
+        "ver_only": " Among verified records only: {pct} ({counts}).",
         "counts2": "{a} and {b} of {n}", "counts1": "{a} of {n}",
         "unfunded1": "One study states that the work received no external funding; it is left out of the funding share.", "unfunded": "{n} studies state that the work received no external funding; they are left out of the funding share.", "abroad_h": "Samples sent abroad.",
         "abroad": "Of {n} studies on samples collected in Africa with a stated measurement location, {k} ({pct}) were measured wholly or partly outside Africa",
-        "most_often": ", most often in {top}", "ethics_h": "Ethics oversight.",
+        "most_often": " (most often: {top})", "ethics_h": "Ethics oversight.",
         "ethics": "Of {n} approved studies with a recorded sampling country, {pct} had approval from a committee in a country where samples were collected.",
         "change_h": "Change over time.", "change": "The share of African-led studies was {p1} in {s1} (n = {n1}) and {p2} in {s2} (n = {n2}).",
         "h_findings": "Key findings", "h_year": "Studies per year", "early": "Plus {n} studies published before {y}.",
@@ -57,8 +58,9 @@ T = {
         "h_method": "Method and limits",
         "method": ("Studies are found by a continual search of OpenAlex, Europe PMC, PubMed, DataCite and omics data repositories in English, French and Portuguese, "
                    "and by author deposit. Indicators are derived from each record by fixed rules set out in the <a href=\"docs/curation-guide.html\">curation guide</a>; "
-                   "a study counts in a share only where the article states the field. Indexed records have not yet been checked against the article, so their "
-                   "values may change at verification.{acc} The report describes where control of the research sat; it does not measure scientific quality, "
+                   "a study counts in a share only where the field is known: stated in the article for verified records, or taken from publisher and indexing "
+                   "metadata (author affiliations, funder lists) for indexed records. Indexed values have not yet been checked against the article and may change "
+                   "at verification; each finding therefore also gives the share among verified records where there are at least 20.{acc} The report describes where control of the research sat; it does not measure scientific quality, "
                    "and collaboration across borders is not a fault."),
         "acc": " On a hand-checked random sample of {n} automatically indexed records, {rate} were correctly in scope (95% CI {lo} to {hi}).",
         "h_cite": "Cite this report", "cite_suffix": "Report generated {gen}.",
@@ -81,11 +83,12 @@ T = {
                  "measurement": ("Mesure", "ont été mesurées entièrement en Afrique"),
                  "data_custody": ("Garde des données", "ont leurs données conservées entièrement par des entrepôts gérés en Afrique"),
                  "funding": ("Financement", "ont été financées entièrement depuis l'Afrique")},
-        "finding": "{pct} des études {phrase}{extra} ({counts} évaluées).", "extra": " ; {pct} en partie",
+        "finding": "{pct} des études {phrase}{extra} ({counts} évaluées).{ver}", "extra": " ; {pct} en partie",
+        "ver_only": " Parmi les seules fiches vérifiées : {pct} ({counts}).",
         "counts2": "{a} et {b} sur {n}", "counts1": "{a} sur {n}",
         "unfunded1": "Une étude déclare n'avoir reçu aucun financement externe ; elle n'est pas comptée dans la part du financement.", "unfunded": "{n} études déclarent n'avoir reçu aucun financement externe ; elles ne sont pas comptées dans la part du financement.", "abroad_h": "Échantillons envoyés à l'étranger.",
         "abroad": "Sur {n} études portant sur des échantillons prélevés en Afrique et dont le lieu de mesure est indiqué, {k} ({pct}) ont été mesurées entièrement ou en partie hors d'Afrique",
-        "most_often": ", le plus souvent dans les pays suivants : {top}", "ethics_h": "Contrôle éthique.",
+        "most_often": " (le plus souvent : {top})", "ethics_h": "Contrôle éthique.",
         "ethics": "Sur {n} études approuvées dont le pays de prélèvement est renseigné, {pct} ont été approuvées par un comité d'un pays où les échantillons ont été prélevés.",
         "change_h": "Évolution.", "change": "La part des études dirigées en Afrique était de {p1} en {s1} (n = {n1}) et de {p2} en {s2} (n = {n2}).",
         "h_findings": "Principaux résultats", "h_year": "Études par année", "early": "S'y ajoutent {n} études publiées avant {y}.",
@@ -99,8 +102,9 @@ T = {
         "h_method": "Méthode et limites",
         "method": ("Les études sont repérées par une recherche continue dans OpenAlex, Europe PMC, PubMed, DataCite et les entrepôts de données omiques, en anglais, français et portugais, "
                    "et par le dépôt des auteurs. Les indicateurs sont déduits de chaque fiche selon des règles fixes décrites dans le <a href=\"docs/curation-guide.fr.html\">guide de curation</a> ; "
-                   "une étude n'entre dans une part que si l'article renseigne le champ. Les fiches indexées n'ont pas encore été vérifiées sur l'article : leurs valeurs peuvent changer "
-                   "lors de la vérification.{acc} Le rapport décrit où se situait la maîtrise de la recherche ; il ne mesure pas la qualité scientifique, et la collaboration internationale n'est pas un défaut."),
+                   "une étude n'entre dans une part que si le champ est connu : indiqué dans l'article pour les fiches vérifiées, ou tiré des métadonnées des éditeurs et des bases "
+                   "d'indexation (affiliations des auteurs, listes de bailleurs) pour les fiches indexées. Ces valeurs n'ont pas encore été vérifiées sur l'article et peuvent changer "
+                   "lors de la vérification ; chaque résultat donne donc aussi la part parmi les fiches vérifiées lorsqu'elles sont au moins 20.{acc} Le rapport décrit où se situait la maîtrise de la recherche ; il ne mesure pas la qualité scientifique, et la collaboration internationale n'est pas un défaut."),
         "acc": " Sur un échantillon aléatoire de {n} fiches indexées automatiquement et vérifiées manuellement, {rate} étaient bien dans le champ (IC à 95 % : {lo} à {hi}).",
         "h_cite": "Citer ce rapport", "cite_suffix": "Rapport produit le {gen}.",
         "buckets": {"pos": "Africain", "part": "En partie africain", "neg": "Hors d'Afrique", "na": "Non précisé ou pas encore examiné"},
@@ -239,7 +243,12 @@ def build_report(records: list[dict], summary: dict, config: dict, countries: di
             if assessed:
                 extra = L["extra"].format(pct=P(part, assessed)) if part else ""
                 counts = (L["counts2"].format(a=N(pos), b=N(part), n=N(assessed)) if part else L["counts1"].format(a=N(pos), n=N(assessed)))
-                find.append(f"<li><strong>{e(title)}.</strong> " + L["finding"].format(pct=P(pos, assessed), phrase=phrase, extra=extra, counts=counts) + "</li>")
+                vpos, vpart, vass = share([r for r in recs if r["status"] == "verified"], dim)
+                ver = ""
+                if vass >= MIN_COMPARE and vass < assessed:
+                    vcounts = (L["counts2"].format(a=N(vpos), b=N(vpart), n=N(vass)) if vpart else L["counts1"].format(a=N(vpos), n=N(vass)))
+                    ver = L["ver_only"].format(pct=P(vpos, vass), counts=vcounts)
+                find.append(f"<li><strong>{e(title)}.</strong> " + L["finding"].format(pct=P(pos, assessed), phrase=phrase, extra=extra, counts=counts, ver=ver) + "</li>")
         unfunded = sum(r["indicators"].get("funding") == "none" for r in recs)
         if unfunded:
             find.append("<li>" + (L["unfunded1"] if unfunded == 1 else L["unfunded"].format(n=N(unfunded))) + "</li>")

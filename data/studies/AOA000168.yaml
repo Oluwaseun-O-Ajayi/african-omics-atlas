@@ -1,8 +1,8 @@
 id: AOA000168
 schema_version: '1.3'
 status: indexed
-title: ISOLATION OF TALAROMYCES FLAVUS FROM ROODEPLAAT DAM AND SCREENING OF ITS SECONDARY METABOLITES
-  IN ARTIFICIAL MEDIA
+title: Isolation of Talaromyces flavus from Roodeplaat Dam and screening of its secondary metabolites
+  in artificial media
 year: 2021
 journal: Applied Ecology and Environmental Research
 identifiers:
@@ -21,7 +21,7 @@ sample_origin:
   note: Countries named in the title or abstract; not yet confirmed by a curator.
 authorship:
   first_author:
-    name: N.M. MAGWAZA
+    name: N. M. Magwaza
     countries:
     - ZAF
     institution: University of South Africa

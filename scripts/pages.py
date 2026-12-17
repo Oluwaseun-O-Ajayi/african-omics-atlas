@@ -439,8 +439,8 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(r['id'])}: {e(clean_title(r['title'])[:120])}</title>
-<meta name="description" content="{e(name)} record {e(r['id'])}. {e(STATUS_TEXT_EMBARGO if r.get('embargo') else STATUS_TEXT[r['status']])}">
-{canonical}<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css">
+<meta name="description" content="{e(describe(r, name))}">
+{'<meta name="robots" content="noindex">' if r['status'] == 'withdrawn' else ''}{canonical}<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css">
 <script type="application/ld+json">{ld}</script><script src="../i18n.js" defer></script><script src="../contact.js" defer></script></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> {e(name)}</a>
 {SUB_NAV}</div></header>
@@ -451,6 +451,18 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
 {body}
 </main>{SUB_FOOTER.format(name=e(name), extra=" Record data CC BY 4.0.")}</body></html>
 """
+
+
+def describe(r: dict, name: str) -> str:
+    """Meta description: what the study is, where it appeared, and the record's status."""
+    status = STATUS_TEXT_EMBARGO if r.get("embargo") else STATUS_TEXT[r["status"]]
+    if r.get("embargo") or r["status"] == "withdrawn":
+        return f"{name} record {r['id']}. {status}"
+    where = ", ".join(str(x) for x in (display_journal(r.get("journal") or ""), r.get("year")) if x)
+    head = clean_title(r.get("title") or "")
+    if len(head) > 150:
+        head = head[:150].rsplit(" ", 1)[0] + "…"
+    return f"{head}" + (f" ({where})" if where else "") + f". {name} record {r['id']}. {status}"
 
 
 def write_pages(site_dir: Path, records: list[dict], base: str, name: str, countries: dict, revision_date: str):
@@ -469,7 +481,7 @@ def write_pages(site_dir: Path, records: list[dict], base: str, name: str, count
         lines.append(f"Sitemap: {base.rstrip('/')}/sitemap.xml")
         b = base.rstrip("/")
         urls = [f"{b}/{p}" for p in ("index.html", "about.html", "report.html", "report.fr.html", "facilities.html", "deposit.html", "get-involved.html")] + \
-               [f"{b}/docs/{d}{v}.html" for d in ("curation-guide", "deposit-guide", "accuracy", "research-use", "governance", "privacy") for v in ("", ".fr")] + [record_url(base, r["id"]) for r in records] + \
+               [f"{b}/docs/{d}{v}.html" for d in ("curation-guide", "deposit-guide", "accuracy", "research-use", "governance", "privacy") for v in ("", ".fr")] + [record_url(base, r["id"]) for r in records if r["status"] != "withdrawn" and not r.get("embargo")] + \
                [f"{b}/{p.relative_to(site_dir).as_posix()}" for d in ("r", "o") for p in sorted((site_dir / d).glob("*.html"))]
         xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         xml += [f"  <url><loc>{html.escape(u)}</loc><lastmod>{revision_date}</lastmod></url>" for u in urls]

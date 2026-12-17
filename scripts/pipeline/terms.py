@@ -166,7 +166,7 @@ def mentioned_countries(text: str, countries: list[dict]) -> list[str]:
 
 
 CONSORTIUM_PATTERN = re.compile(
-    r"\b(consortium|collaborat\w*|group|network|investigators|study team|working party|initiative)\b", re.I)
+    r"\b(consorti(um|a)|collaborat\w*|groups?|networks?|investigators|study teams?|working part(y|ies)|initiative)\b", re.I)
 
 
 def is_consortium(name: str) -> bool:

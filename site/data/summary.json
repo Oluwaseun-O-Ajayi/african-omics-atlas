@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-17",
- "revision": "1ac75fe0",
+ "revision": "00ba99c9",
  "osi_min_assessed": 10,
  "totals": {
   "studies": 563,
@@ -4798,7 +4798,7 @@
   ]
  },
  "ror_linked": {
-  "names": 3058,
+  "names": 3059,
   "linked": 2423
  },
  "reach": {

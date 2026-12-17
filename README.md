@@ -2,7 +2,7 @@
 
 # African Omics Atlas
 
-An open, curated catalog of omics research on African samples or material, or led from African institutions: proteomics, metabolomics, lipidomics, glycomics, glycoproteomics, peptidomics, metallomics, genomics, transcriptomics, microbiome and more, from the earliest published work to today.
+The open, global reference for omics research on African samples or material, or led from African institutions: proteomics, metabolomics, lipidomics, glycomics, glycoproteomics, peptidomics, metallomics, genomics, transcriptomics, microbiome and more, from the earliest published work to today.
 
 For every study the Atlas records four facts that omics data repositories do not:
 
@@ -15,7 +15,7 @@ For every study the Atlas records four facts that omics data repositories do not
 
 Together they give the **Omics Sovereignty Index (OSI)**, a 0 to 100 score for any country, region, year or field, published only with its denominators. Definitions are in [`docs/curation-guide.md`](docs/curation-guide.md).
 
-Each record also states ethics approval and consent, and, for plants, animals and microbes, access and benefit-sharing permits, so the Atlas shows whether approval came from a country where the samples were collected. Institutions, facilities and funders are linked to ROR identifiers. The accuracy of the catalog is measured on hand-checked random samples and published with confidence intervals ([`docs/accuracy.md`](docs/accuracy.md)). A report of what the Atlas shows is written from the data at every build, in English and French ([`docs/translation.md`](docs/translation.md)).
+Each record also states ethics approval and consent, and, for plants, animals and microbes, access and benefit-sharing permits, so the Atlas shows whether approval came from a country where the samples were collected. Institutions, facilities and funders are linked to ROR identifiers. The accuracy of automatic indexing is measured on hand-checked random samples and published with confidence intervals ([`docs/accuracy.md`](docs/accuracy.md)). A report of what the Atlas shows is written from the data at every build, in English and French ([`docs/translation.md`](docs/translation.md)).
 
 The Atlas accepts every omics type. Its automatic search concentrates on the molecular omics that the existing African genomics resources do not index, on every platform: LC-, GC-, CE-, MALDI-, ambient, ion-mobility and ICP-MS; NMR; LC and CE with optical detection; infrared and Raman spectroscopy; microarrays; mass cytometry; affinity panels; gel-based proteomics; and any other technique a depositor names. Genomic, transcriptomic, epigenomic and microbiome studies are accepted by deposit and curator addition, with sequencing methods recorded in the same way; the pipeline indexes one automatically only when the article is confirmed to cite a deposited dataset.
 
@@ -97,9 +97,9 @@ The Atlas belongs to its founder and does not depend on any one host: every clon
 
 Laboratories and core facilities in Africa register themselves on the website (Facilities > Register a facility): instruments, services, sample types, and access and fees for each group of users (own institution, academic users in the same country, elsewhere in Africa and outside Africa, students, government and non-profit organisations, industry), each marked free, cost-recovery, commercial rate, through collaboration, on request or not offered. Each receives a permanent `AOAF` identifier from its own ledger (`data/facility_ids.csv`), appears in the searchable directory within minutes, and is linked automatically to the Atlas studies whose measurements it performed, including studies added later.
 
-## Launch and credit
+## Credit
 
-The dated steps to go live before the end of 2026 are in [`docs/launch-plan.md`](docs/launch-plan.md). How priority and credit are protected while the Atlas stays open: [`docs/credit-and-priority.md`](docs/credit-and-priority.md).
+How priority and credit are protected while the Atlas stays open: [`docs/credit-and-priority.md`](docs/credit-and-priority.md).
 
 ## Running it with little effort
 

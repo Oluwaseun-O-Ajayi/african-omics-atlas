@@ -447,3 +447,8 @@ def test_abstracts_protocols_and_case_reports_never_auto_indexed():
               "PO 8439 EFFECT OF PLASMODIUM FALCIPARUM EXPOSURE ON HUMAN URINARY METABOLOMICS PROFILING"]:
         assert TS.NOT_STUDY_TITLE.search(t)
     assert not TS.NOT_STUDY_TITLE.search("Untargeted metabolomic profiling of type 2 diabetes in Nigerians")
+
+
+def test_group_authors_in_plural_are_not_people():
+    assert T.is_consortium("ACS and GC6-74 cohort study groups") and T.is_consortium("H3Africa Consortia")
+    assert not T.is_consortium("Thomas J. Scriba") and not T.is_consortium("Mary Ann De Groote")
