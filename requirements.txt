@@ -1,8 +1,8 @@
-pyyaml>=6.0
-jsonschema>=4.20
-pycountry>=23.12
-requests>=2.31
-pytest>=8.0
-cryptography>=42
-markdown>=3.5
-openpyxl>=3.1
+pyyaml>=6.0.4
+jsonschema>=4.26.0
+pycountry>=26.2.16
+requests>=2.34.2
+pytest>=9.2.0
+cryptography>=51.0.1
+markdown>=3.11.4
+openpyxl>=3.1.5
