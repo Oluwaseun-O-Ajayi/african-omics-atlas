@@ -51,7 +51,7 @@
 </tr>
 <tr>
 <td><code>verified</code></td>
-<td>Un curateur a vérifié chaque champ par rapport au texte intégral. Une seconde vérification par un autre curateur est consignée sur la fiche lorsqu'elle est faite.</td>
+<td>Un curateur a vérifié chaque champ sur les sections pertinentes de l'article (liste des auteurs et affiliations, méthodes, disponibilité des données, financement, éthique et remerciements). Une seconde vérification par un autre curateur est consignée sur la fiche lorsqu'elle est faite.</td>
 <td>Oui</td>
 </tr>
 <tr>
@@ -65,7 +65,7 @@
 <h3>Ce qui exige une intervention humaine, et ce qui n'en exige pas</h3>
 <ul>
 <li><strong>Sans intervention humaine :</strong> attribution des identifiants aux dépôts ; vérification des réponses des dépôts ; liaison des enregistrements aux DOI ; indexation des études collectées à haut niveau de confiance (règles dans <code>scripts/pipeline/triage_sheets.py</code>, <code>auto_include</code>) ; génération et publication du site.</li>
-<li><strong>Avec intervention humaine :</strong> candidats collectés situés à la limite (tri sur tableur) ; vérification par rapport au texte intégral ; corrections et litiges ; modifications de ces règles.</li>
+<li><strong>Avec intervention humaine :</strong> candidats collectés situés à la limite (tri sur tableur) ; vérification sur l'article ; corrections et litiges ; modifications de ces règles.</li>
 </ul>
 <p>Les éléments collectés attendent dans la base locale des candidats jusqu'à ce qu'une règle ou un curateur décide. Les candidats exclus sont consignés dans <code>candidates/excluded.csv</code> avec un code de motif, afin de ne jamais être triés deux fois ; les exclusions automatiques utilisent <code>R1-auto</code> et peuvent être annulées.</p>
 <h2>3. Règles par champ</h2>
@@ -175,7 +175,7 @@
 <h2>5. Corrections et litiges</h2>
 <p>Les auteurs peuvent demander la modification de tout champ d'une fiche concernant leur travail, depuis la page de la fiche par courriel ou en ouvrant un ticket, avec une preuve (par exemple une déclaration de méthodes ou une facture de plateforme). Les corrections sont appliquées dans les 30 jours et notées dans <code>provenance.note</code>. Le retrait d'une fiche n'est possible que si l'article lui-même est rétracté ; les articles rétractés sont exclus des indicateurs et conservés avec une étiquette <code>retracted</code> par souci de transparence. Chaque fiche indexée et vérifiée est comparée chaque semaine à l'indicateur de rétractation d'OpenAlex (<code>run_pipeline.py retractions</code>). Lorsqu'un article est rétracté, les autres fiches ayant le même premier ou dernier auteur et des titres proches sont signalées à un curateur. Si l'une d'elles rapporte les mêmes participants ou résultats, sa <code>provenance.note</code> mentionne la fiche rétractée ; elle reste dans l'Atlas sauf si elle est elle-même rétractée.</p>
 <h2>6. Vérification et seconde vérification</h2>
-<p>Un curateur fait passer une fiche de <code>indexed</code> à <code>verified</code> après avoir vérifié chaque champ par rapport au texte intégral, et il est nommé dans l'historique de la fiche avec la date. Lorsqu'un second curateur confirme la fiche, la seconde vérification est consignée avec son nom et la date, et affichée sur la page de la fiche. Les fiches ayant une seconde vérification sont comptées à part dans le rapport d'exactitude. Un curateur ne vérifie pas, et ne contre-vérifie pas, une étude dont il est l'un des auteurs.</p>
+<p>Un curateur fait passer une fiche de <code>indexed</code> à <code>verified</code> après avoir vérifié chaque champ sur les sections pertinentes de l'article, et il est nommé dans l'historique de la fiche avec la date. Lorsqu'un second curateur confirme la fiche, la seconde vérification est consignée avec son nom et la date, et affichée sur la page de la fiche. Les fiches ayant une seconde vérification sont comptées à part dans le rapport d'exactitude. Un curateur ne vérifie pas, et ne contre-vérifie pas, une étude dont il est l'un des auteurs.</p>
 <p>Jusqu'à la constitution de l'équipe de curation, les fiches sont vérifiées par une seule curatrice (la fondatrice). Cette règle a pris effet le 7 décembre 2026, avant le lancement public, et a remplacé l'exigence antérieure d'un second curateur pour chaque vérification.</p>
 <h2>7. Valeurs déclarées par les auteurs et proposées par la machine</h2>
 <p>Les valeurs déclarées par les déposants sont consignées avec le niveau de preuve <code>stated</code> et une note indiquant qu'elles ont été déclarées au moyen du formulaire de dépôt. Les valeurs proposées par la chaîne de traitement sont consignées comme <code>inferred</code> (origine des échantillons nommée dans un résumé) ou <code>structured_metadata</code> (pays des auteurs tirés d'OpenAlex), jamais comme <code>stated</code>. La vérification remplace les unes et les autres par des valeurs vérifiées dans l'article.</p></div></main>

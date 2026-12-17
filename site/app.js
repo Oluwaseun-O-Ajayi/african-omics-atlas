@@ -126,7 +126,7 @@
     const tiles = [
       { value: t.studies, label: "studies in the Atlas" },
       { value: t.countries, label: t.countries_searched ? `of the ${t.countries_searched} African countries and territories represented` : "African countries represented" },
-      { value: t.verified, label: "records verified against full text" },
+      { value: t.verified, label: "records verified against the relevant article sections" },
       { value: ledShare === null ? "n/a" : fmtPct(ledShare), label: "African-led (first and last author)" },
     ];
     $("#stats").innerHTML = tiles.map((s) => `<div class="stat"><div class="value">${esc(s.value)}</div><div class="label">${esc(s.label)}</div></div>`).join("");

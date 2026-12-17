@@ -1,6 +1,6 @@
 # African Omics Atlas
 
-> Open, curated catalog of omics research involving Africa (proteomics, metabolomics, lipidomics, glycomics, genomics, metagenomics and related fields). For each study it records who led it, where it was measured, where the data are held and who funded it. 563 studies (143 verified against the full text) as of 2026-12-17.
+> Open, curated catalog of omics research involving Africa (proteomics, metabolomics, lipidomics, glycomics, genomics, metagenomics and related fields). For each study it records who led it, where it was measured, where the data are held and who funded it. 563 studies (143 verified against the relevant article sections) as of 2026-12-17.
 
 Each study has a permanent identifier of the form AOA000123 and a page at https://africanomicsatlas.org/s/<identifier>.html.
 Records are licensed CC BY 4.0. Cite the record and the original article.
@@ -18,5 +18,5 @@ Records are licensed CC BY 4.0. Cite the record and the original article.
 - [Using the Atlas for research](https://africanomicsatlas.org/docs/research-use.html)
 
 ## Notes for automated readers
-- Each field carries an evidence level. Records with status 'indexed' may contain values extracted automatically and not yet checked; status 'verified' means checked against the full text.
+- Each field carries an evidence level. Records with status 'indexed' may contain values extracted automatically and not yet checked; status 'verified' means each field was checked against the relevant article sections.
 - Withdrawn records keep their page with the reason; do not treat them as part of the catalog.

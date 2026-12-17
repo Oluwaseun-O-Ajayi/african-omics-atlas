@@ -39,7 +39,7 @@ When a preprint is later published, index the peer-reviewed version only.
 |---|---|---|
 | `registered` | Authors deposit before publication through the deposit form. Details are as declared. An embargoed registration shows only its ID and dates until the embargo ends. | No |
 | `indexed` | In scope and published (or a public dataset). Arrives by author deposit (tag `author-submitted`), by the pipeline's automatic rules (tag `auto-indexed`), or by curator triage. | Yes |
-| `verified` | A curator has checked every field against the full text. A second check by another curator is recorded on the record when it is done. | Yes |
+| `verified` | A curator has checked every field against the relevant article sections (author list and affiliations, methods, data availability, funding, ethics and acknowledgements). A second check by another curator is recorded on the record when it is done. | Yes |
 | `withdrawn` | Duplicate, out of scope, retracted, merged or abandoned registration. | No |
 
 Registered records move to `indexed` automatically when the pipeline finds the published article (near-identical title, a registered author among the article's authors, publication after registration), or when the depositor replies with the DOI.
@@ -47,7 +47,7 @@ Registered records move to `indexed` automatically when the pipeline finds the p
 ### What needs a person, and what does not
 
 - **No person needed:** minting IDs for deposits; checking deposit answers; linking registrations to DOIs; indexing high-confidence harvested studies (rules in `scripts/pipeline/triage_sheets.py`, `auto_include`); building and publishing the site.
-- **A person needed:** borderline harvested candidates (spreadsheet triage); verification against full text; corrections and disputes; changes to these rules.
+- **A person needed:** borderline harvested candidates (spreadsheet triage); verification against the article; corrections and disputes; changes to these rules.
 
 Harvested items wait in the local candidate store until a rule or a curator decides. Excluded candidates are logged in `candidates/excluded.csv` with a reason code so they are never triaged twice; automatic exclusions use `R1-auto` and can be reversed.
 
@@ -148,7 +148,7 @@ Authors may ask for any field in a record about their work to be amended, from t
 
 ## 6. Verification and the second check
 
-A curator changes a record from `indexed` to `verified` after checking every field against the full text, and is named in the record's history with the date. When a second curator confirms the record, the second check is recorded with their name and date and shown on the record page. Records with a second check are counted separately in the accuracy report. A curator does not verify, or give a second check to, a study on which they are an author.
+A curator changes a record from `indexed` to `verified` after checking every field against the relevant article sections, and is named in the record's history with the date. When a second curator confirms the record, the second check is recorded with their name and date and shown on the record page. Records with a second check are counted separately in the accuracy report. A curator does not verify, or give a second check to, a study on which they are an author.
 
 Until the curator team is formed, records are verified by one curator (the founder). This rule took effect on 7 December 2026, before the public launch, and replaced the earlier requirement of a second curator for every verification.
 

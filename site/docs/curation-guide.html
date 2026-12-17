@@ -50,7 +50,7 @@
 </tr>
 <tr>
 <td><code>verified</code></td>
-<td>A curator has checked every field against the full text. A second check by another curator is recorded on the record when it is done.</td>
+<td>A curator has checked every field against the relevant article sections (author list and affiliations, methods, data availability, funding, ethics and acknowledgements). A second check by another curator is recorded on the record when it is done.</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -64,7 +64,7 @@
 <h3>What needs a person, and what does not</h3>
 <ul>
 <li><strong>No person needed:</strong> minting IDs for deposits; checking deposit answers; linking registrations to DOIs; indexing high-confidence harvested studies (rules in <code>scripts/pipeline/triage_sheets.py</code>, <code>auto_include</code>); building and publishing the site.</li>
-<li><strong>A person needed:</strong> borderline harvested candidates (spreadsheet triage); verification against full text; corrections and disputes; changes to these rules.</li>
+<li><strong>A person needed:</strong> borderline harvested candidates (spreadsheet triage); verification against the article; corrections and disputes; changes to these rules.</li>
 </ul>
 <p>Harvested items wait in the local candidate store until a rule or a curator decides. Excluded candidates are logged in <code>candidates/excluded.csv</code> with a reason code so they are never triaged twice; automatic exclusions use <code>R1-auto</code> and can be reversed.</p>
 <h2>3. Field rules</h2>
@@ -174,7 +174,7 @@
 <h2>5. Corrections and disputes</h2>
 <p>Authors may ask for any field in a record about their work to be amended, from the record page by email or by opening an issue, with evidence (for example, a methods statement or facility invoice). Corrections are applied within 30 days and noted in <code>provenance.note</code>. Removal of a record is possible only if the article itself is retracted; retracted articles are excluded from indicators and kept with a <code>retracted</code> tag for transparency. Every indexed and verified record is checked against the OpenAlex retraction flag each week (<code>run_pipeline.py retractions</code>). When an article is retracted, other records with the same first or last author and overlapping titles are listed for a curator. If one reports the same participants or results, its <code>provenance.note</code> names the retracted record; it stays in the Atlas unless it is itself retracted.</p>
 <h2>6. Verification and the second check</h2>
-<p>A curator changes a record from <code>indexed</code> to <code>verified</code> after checking every field against the full text, and is named in the record's history with the date. When a second curator confirms the record, the second check is recorded with their name and date and shown on the record page. Records with a second check are counted separately in the accuracy report. A curator does not verify, or give a second check to, a study on which they are an author.</p>
+<p>A curator changes a record from <code>indexed</code> to <code>verified</code> after checking every field against the relevant article sections, and is named in the record's history with the date. When a second curator confirms the record, the second check is recorded with their name and date and shown on the record page. Records with a second check are counted separately in the accuracy report. A curator does not verify, or give a second check to, a study on which they are an author.</p>
 <p>Until the curator team is formed, records are verified by one curator (the founder). This rule took effect on 7 December 2026, before the public launch, and replaced the earlier requirement of a second curator for every verification.</p>
 <h2>7. Author-declared and machine-suggested values</h2>
 <p>Values declared by depositors are recorded with evidence <code>stated</code> and a note saying they were declared through the deposit form. Values suggested by the pipeline are recorded as <code>inferred</code> (sample origin named in an abstract) or <code>structured_metadata</code> (author countries from OpenAlex), never as <code>stated</code>. Verification replaces both with values checked against the article.</p></div></main>

@@ -34,7 +34,7 @@ T = {
         "span2": "from {y0} to {y1}", "span1": "in {y0}",
         "intro": ("The Atlas holds <strong>{n}</strong> omics studies involving <strong>{nc}</strong> of the {nall} African countries and territories it searches. "
                   "Searches cover every publication year; the studies found so far were published {span}. "
-                  "{nv} are verified against the full text by a curator; the rest are indexed from bibliographic metadata and automatic checks. Most common omics types: {top}."),
+                  "{nv} are verified field by field against the relevant article sections; the rest are indexed from bibliographic metadata and automatic checks. Most common omics types: {top}."),
         "dims": {"leadership": ("Leadership", "were led by African institutions (first and last authors)"),
                  "measurement": ("Measurement", "were measured entirely in Africa"),
                  "data_custody": ("Data custody", "had their data held entirely by African-operated repositories"),
@@ -57,7 +57,7 @@ T = {
         "h_method": "Method and limits",
         "method": ("Studies are found by a continual search of OpenAlex, Europe PMC, PubMed, DataCite and omics data repositories in English, French and Portuguese, "
                    "and by author deposit. Indicators are derived from each record by fixed rules set out in the <a href=\"docs/curation-guide.html\">curation guide</a>; "
-                   "a study counts in a share only where the article states the field. Indexed records have not yet been checked against the full text, so their "
+                   "a study counts in a share only where the article states the field. Indexed records have not yet been checked against the article, so their "
                    "values may change at verification.{acc} The report describes where control of the research sat; it does not measure scientific quality, "
                    "and collaboration across borders is not a fault."),
         "acc": " On a hand-checked random sample of {n} automatically indexed records, {rate} were correctly in scope (95% CI {lo} to {hi}).",
@@ -76,7 +76,7 @@ T = {
         "span2": "de {y0} à {y1}", "span1": "en {y0}",
         "intro": ("L'Atlas compte <strong>{n}</strong> études omiques impliquant <strong>{nc}</strong> des {nall} pays et territoires africains qu'il couvre. "
                   "La recherche porte sur toutes les années de publication ; les études trouvées à ce jour ont été publiées {span}. "
-                  "{nv} sont vérifiées sur le texte intégral par un curateur ; les autres sont indexées à partir de métadonnées bibliographiques et de contrôles automatiques. Types omiques les plus fréquents : {top}."),
+                  "{nv} sont vérifiées champ par champ sur les sections pertinentes de l'article ; les autres sont indexées à partir de métadonnées bibliographiques et de contrôles automatiques. Types omiques les plus fréquents : {top}."),
         "dims": {"leadership": ("Direction", "ont été dirigées par des institutions africaines (premier et dernier auteurs)"),
                  "measurement": ("Mesure", "ont été mesurées entièrement en Afrique"),
                  "data_custody": ("Garde des données", "ont leurs données conservées entièrement par des entrepôts gérés en Afrique"),
@@ -98,8 +98,8 @@ T = {
         "org_note": "Les organisations sont comptées selon leur identifiant ROR, de sorte que les différentes graphies sont regroupées. Les noms non encore reliés à ROR ne sont pas comptés ici.",
         "h_method": "Méthode et limites",
         "method": ("Les études sont repérées par une recherche continue dans OpenAlex, Europe PMC, PubMed, DataCite et les entrepôts de données omiques, en anglais, français et portugais, "
-                   "et par le dépôt des auteurs. Les indicateurs sont déduits de chaque fiche selon des règles fixes décrites dans le <a href=\"docs/curation-guide.html\">guide de curation</a> (en anglais) ; "
-                   "une étude n'entre dans une part que si l'article renseigne le champ. Les fiches indexées n'ont pas encore été vérifiées sur le texte intégral : leurs valeurs peuvent changer "
+                   "et par le dépôt des auteurs. Les indicateurs sont déduits de chaque fiche selon des règles fixes décrites dans le <a href=\"docs/curation-guide.fr.html\">guide de curation</a> ; "
+                   "une étude n'entre dans une part que si l'article renseigne le champ. Les fiches indexées n'ont pas encore été vérifiées sur l'article : leurs valeurs peuvent changer "
                    "lors de la vérification.{acc} Le rapport décrit où se situait la maîtrise de la recherche ; il ne mesure pas la qualité scientifique, et la collaboration internationale n'est pas un défaut."),
         "acc": " Sur un échantillon aléatoire de {n} fiches indexées automatiquement et vérifiées manuellement, {rate} étaient bien dans le champ (IC à 95 % : {lo} à {hi}).",
         "h_cite": "Citer ce rapport", "cite_suffix": "Rapport produit le {gen}.",

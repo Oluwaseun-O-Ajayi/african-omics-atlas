@@ -4,7 +4,7 @@
  "record_status": {
   "registered": "Submitted by its authors to obtain an AOA ID before or at publication. Not counted in indicators until published and indexed.",
   "indexed": "Confirmed in scope from title and abstract. Authorship countries come from structured affiliation data. Measurement, data and funding fields may still read not_reviewed.",
-  "verified": "A curator has read the full text. Every ownership dimension carries an evidence level other than not_reviewed.",
+  "verified": "A curator has checked the relevant article sections (author list and affiliations, methods, data availability, funding, ethics and acknowledgements). Every ownership dimension carries an evidence level other than not_reviewed.",
   "withdrawn": "Tombstone: the record was removed (duplicate, out of scope, retracted or abandoned). The ID still resolves and is never reused."
  },
  "publication_type": {
@@ -101,8 +101,8 @@
   "stated": "The article says it explicitly (affiliations, methods, data availability or funding statements).",
   "inferred": "Reasoned from strong indirect evidence, such as a core-facility author being the only group with the named instrument. The reasoning goes in the field's note.",
   "structured_metadata": "Taken automatically from structured bibliographic metadata (OpenAlex institution records). Applies to authorship only.",
-  "not_stated": "A curator read the full text and the article does not say.",
-  "not_reviewed": "Nobody has checked the full text for this field yet."
+  "not_stated": "A curator checked the relevant article sections and the article does not say.",
+  "not_reviewed": "Nobody has checked the article for this field yet."
  },
  "data_status": {
   "public_repository": "Raw or processed omics data openly downloadable from a named repository.",

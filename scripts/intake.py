@@ -595,7 +595,7 @@ def main(argv=None) -> int:
                                          f"Permanent page: {record_page(rid)}\n\n{extra}"
                                          "Please keep the sentence above in the published article, with the full name of the Atlas: "
                                          "that is how readers find the record and how use of the Atlas is counted.\n\n"
-                                         "Atlas curators may later verify the record against the full text."}
+                                         "Atlas curators may later verify the record against the relevant article sections."}
     Path(a.out).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(result["message"])
     return 0

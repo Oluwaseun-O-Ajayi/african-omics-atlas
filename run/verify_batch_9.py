@@ -1,4 +1,4 @@
-"""Verify batch 9: forty records checked field by field against the full text
+"""Verify batch 9: forty records checked field by field against the relevant article sections
 (candidates/verify/second batch_8.zip export (40 records), reviewed 12 December 2026).
 
 For each record this sets sample origin, measurement, data, funding, ethics, method details
@@ -465,8 +465,8 @@ for rid, dec in D.items():
     prov = rec.setdefault("provenance", {})
     prov["last_reviewed"] = TODAY
     prov["curators"] = [CURATOR]
-    prov["note"] = (f"Verified against the open-access full text (Europe PMC {pmcid}) on {TODAY}: every field checked; "
-                    "authors and affiliations from the article's author list.")
+    prov["note"] = (f"Verified on {TODAY} against the relevant sections of the open-access article (Europe PMC {pmcid}): "
+                    "author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.")
     done.append((rid, changes))
     if apply:
         lib.dump_record(rec, path)

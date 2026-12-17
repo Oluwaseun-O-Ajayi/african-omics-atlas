@@ -36,7 +36,7 @@ COLUMNS = [
     ("Assays", 26, True), ("Notes", 34, True),
 ]
 HELP = [
-    ("Decision", "Verify (every field checked against the full text) or Hold (leave the record as it is). Blank rows are skipped."),
+    ("Decision", "Verify (every field checked against the relevant article sections) or Hold (leave the record as it is). Blank rows are skipped."),
     ("Countries", "Three-letter codes (NGA, ZAF, KEN, GBR, USA...), several separated by ; . See the Countries tab."),
     ("First/last author countries", "Countries of the first and last authors' affiliations, as printed in the article."),
     ("Measured in", "Country codes of the instrument location, only if the article says where (acknowledgements count; say so in Notes). Otherwise: not stated."),

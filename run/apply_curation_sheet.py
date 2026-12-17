@@ -169,7 +169,7 @@ def main():
         rec["status"] = "verified"
         prov = rec.setdefault("provenance", {})
         prov["last_reviewed"], prov["curators"] = TODAY, [CURATOR]
-        prov["note"] = f"Verified against the full text by a curator on {TODAY}: every field checked." + (f" {note}" if note else "")
+        prov["note"] = (f"Verified on {TODAY} against the relevant article sections (author list and affiliations, methods, data availability, funding, ethics and acknowledgements): every field checked.") + (f" {note}" if note else "")
         done.append(rid)
         if apply:
             lib.dump_record(rec, path)

@@ -39,7 +39,7 @@ Lorsqu'une prépublication donne lieu à un article publié, seule la version é
 |---|---|---|
 | `registered` | Les auteurs déposent avant publication au moyen du formulaire de dépôt. Les informations sont telles que déclarées. Un enregistrement sous embargo n'affiche que son identifiant et ses dates jusqu'à la fin de l'embargo. | Non |
 | `indexed` | Dans le champ et publiée (ou jeu de données public). Arrive par dépôt d'auteur (étiquette `author-submitted`), par les règles automatiques de la chaîne de traitement (étiquette `auto-indexed`) ou par le tri d'un curateur. | Oui |
-| `verified` | Un curateur a vérifié chaque champ par rapport au texte intégral. Une seconde vérification par un autre curateur est consignée sur la fiche lorsqu'elle est faite. | Oui |
+| `verified` | Un curateur a vérifié chaque champ sur les sections pertinentes de l'article (liste des auteurs et affiliations, méthodes, disponibilité des données, financement, éthique et remerciements). Une seconde vérification par un autre curateur est consignée sur la fiche lorsqu'elle est faite. | Oui |
 | `withdrawn` | Doublon, hors champ, article rétracté, fusion ou enregistrement abandonné. | Non |
 
 Les fiches enregistrées passent automatiquement à `indexed` lorsque la chaîne de traitement trouve l'article publié (titre quasi identique, un auteur enregistré parmi les auteurs de l'article, publication postérieure à l'enregistrement), ou lorsque le déposant répond en indiquant le DOI.
@@ -47,7 +47,7 @@ Les fiches enregistrées passent automatiquement à `indexed` lorsque la chaîne
 ### Ce qui exige une intervention humaine, et ce qui n'en exige pas
 
 - **Sans intervention humaine :** attribution des identifiants aux dépôts ; vérification des réponses des dépôts ; liaison des enregistrements aux DOI ; indexation des études collectées à haut niveau de confiance (règles dans `scripts/pipeline/triage_sheets.py`, `auto_include`) ; génération et publication du site.
-- **Avec intervention humaine :** candidats collectés situés à la limite (tri sur tableur) ; vérification par rapport au texte intégral ; corrections et litiges ; modifications de ces règles.
+- **Avec intervention humaine :** candidats collectés situés à la limite (tri sur tableur) ; vérification sur l'article ; corrections et litiges ; modifications de ces règles.
 
 Les éléments collectés attendent dans la base locale des candidats jusqu'à ce qu'une règle ou un curateur décide. Les candidats exclus sont consignés dans `candidates/excluded.csv` avec un code de motif, afin de ne jamais être triés deux fois ; les exclusions automatiques utilisent `R1-auto` et peuvent être annulées.
 
@@ -148,7 +148,7 @@ Les auteurs peuvent demander la modification de tout champ d'une fiche concernan
 
 ## 6. Vérification et seconde vérification
 
-Un curateur fait passer une fiche de `indexed` à `verified` après avoir vérifié chaque champ par rapport au texte intégral, et il est nommé dans l'historique de la fiche avec la date. Lorsqu'un second curateur confirme la fiche, la seconde vérification est consignée avec son nom et la date, et affichée sur la page de la fiche. Les fiches ayant une seconde vérification sont comptées à part dans le rapport d'exactitude. Un curateur ne vérifie pas, et ne contre-vérifie pas, une étude dont il est l'un des auteurs.
+Un curateur fait passer une fiche de `indexed` à `verified` après avoir vérifié chaque champ sur les sections pertinentes de l'article, et il est nommé dans l'historique de la fiche avec la date. Lorsqu'un second curateur confirme la fiche, la seconde vérification est consignée avec son nom et la date, et affichée sur la page de la fiche. Les fiches ayant une seconde vérification sont comptées à part dans le rapport d'exactitude. Un curateur ne vérifie pas, et ne contre-vérifie pas, une étude dont il est l'un des auteurs.
 
 Jusqu'à la constitution de l'équipe de curation, les fiches sont vérifiées par une seule curatrice (la fondatrice). Cette règle a pris effet le 7 décembre 2026, avant le lancement public, et a remplacé l'exigence antérieure d'un second curateur pour chaque vérification.
 

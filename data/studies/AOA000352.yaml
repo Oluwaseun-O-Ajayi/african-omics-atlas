@@ -61,8 +61,9 @@ provenance:
   created: '2026-11-26'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Verified against the open-access full text (Europe PMC PMC10902333) on 2026-12-11: every field
-    checked; authors and affiliations from the article''s author list.'
+  note: 'Verified on 2026-12-11 against the relevant sections of the open-access article (Europe PMC PMC10902333):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
   last_reviewed: '2026-12-11'
 ethics:

@@ -124,7 +124,6 @@
   "Request a correction.": "Demander une correction.",
   "If a field describing your work is inaccurate, submit a correction request with supporting evidence. Corrections are applied within 30 days.": "Si un champ décrivant vos travaux est inexact, soumettez une demande de correction avec les justificatifs. Les corrections sont appliquées sous 30 jours.",
   "Become a country curator.": "Devenir curateur pour un pays.",
-  "Curators verify records against the full text. Each verification requires approval by a second curator, and no curator verifies their own publications.": "Les curateurs vérifient les fiches sur le texte intégral. Chaque vérification doit être approuvée par un second curateur, et aucun curateur ne vérifie ses propres publications.",
   "Register a facility.": "Enregistrer une plateforme.",
   "Laboratories and core facilities in Africa can list their instruments, services and terms of access in the": "Les laboratoires et plateformes d'Afrique peuvent présenter leurs instruments, services et conditions d'accès dans l'",
   "facilities directory": "annuaire des plateformes",
@@ -250,7 +249,6 @@
   "Added by a curator": "Ajoutée par un curateur",
   "studies in the Atlas": "études dans l'Atlas",
   "African countries represented": "pays africains représentés",
-  "records verified against full text": "fiches vérifiées sur le texte intégral",
   "measured fully or partly in Africa": "mesurées entièrement ou en partie en Afrique",
   "with data in a public or controlled repository": "avec des données dans un entrepôt public ou à accès contrôlé",
   "UN subregion": "Sous-région de l'ONU",
@@ -866,10 +864,7 @@
   "25 or more": "25 ou plus",
   "Deposit a study and receive a permanent AOA identifier for your data availability statement, before or after publication. A draft is kept in your browser, so you can stop and return.": "Déposez une étude et recevez un identifiant AOA permanent pour votre déclaration de disponibilité des données, avant ou après publication. Un brouillon est conservé dans votre navigateur : vous pouvez vous arrêter et reprendre.",
   "For facilities located in Africa. Each registration receives a permanent AOAF identifier. Entries are shown as declared by the facility until verified. Submit the form again with the same facility name to update an entry.": "Pour les plateformes situées en Afrique. Chaque enregistrement reçoit un identifiant AOAF permanent. Les fiches sont affichées telles que déclarées par la plateforme jusqu'à leur vérification. Pour mettre à jour une fiche, soumettez à nouveau le formulaire avec le même nom de plateforme.",
-  "records have been checked field by field against the full text by a curator. A record also shows a second check once another curator has confirmed it.": "sont des fiches contrôlées champ par champ sur le texte intégral par un curateur. Une fiche indique aussi une seconde vérification lorsqu'un autre curateur l'a confirmée.",
-  "Check candidate studies for your country or region, verify records against the full text, and give a second check to records other curators have verified. No curator verifies a study they co-authored.": "Examiner les études candidates de votre pays ou région, vérifier les fiches sur le texte intégral et effectuer la seconde vérification des fiches vérifiées par d'autres curateurs. Aucun curateur ne vérifie une étude qu'il a coécrite.",
   "Second check": "Seconde vérification",
-  "Verified against the full text by an Atlas curator.": "Vérifiée sur le texte intégral par un curateur de l'Atlas.",
   "Join as a curator": "Devenir curateur ou curatrice",
   "Contribute:": "Contribuer :",
   "The open, global reference for omics research involving Africa": "La référence mondiale ouverte de la recherche omique liée à l'Afrique",
@@ -990,8 +985,8 @@
       "Part globale détenue en Afrique sur les quatre faits : $1 sur 100 (études évaluées : direction $2, mesure $3, garde des données $4, financement $5).$6"
     ],
     [
-      "^· Verified against the full text by an Atlas curator\\.$",
-      "· Vérifiée sur le texte intégral par un curateur de l'Atlas."
+      "^· Verified field by field against the relevant article sections by an Atlas curator\\.$",
+      "· Vérifiée champ par champ sur les sections pertinentes de l'article par un curateur de l'Atlas."
     ],
     [
       "^Analyse (\\d+) : Software used for processing and identification$",
@@ -1010,5 +1005,9 @@
   "What every record shows": "Ce que montre chaque fiche",
   "Browse the catalog": "Parcourir le catalogue",
   "Page not found": "Page introuvable",
-  "This address does not lead to a page of the Atlas. A study's page is at /s/ followed by its AOA identifier, for example": "Cette adresse ne mène à aucune page de l'Atlas. La page d'une étude se trouve à /s/ suivi de son identifiant AOA, par exemple"
+  "This address does not lead to a page of the Atlas. A study's page is at /s/ followed by its AOA identifier, for example": "Cette adresse ne mène à aucune page de l'Atlas. La page d'une étude se trouve à /s/ suivi de son identifiant AOA, par exemple",
+  "records verified against the relevant article sections": "fiches vérifiées sur les sections pertinentes de l'article",
+  "Verified field by field against the relevant article sections by an Atlas curator.": "Vérifiée champ par champ sur les sections pertinentes de l'article par un curateur de l'Atlas.",
+  "Check candidate studies for your country or region, verify records field by field against the relevant article sections, and give a second check to records other curators have verified. No curator verifies a study they co-authored.": "Examiner les études candidates de votre pays ou région, vérifier les fiches champ par champ sur les sections pertinentes de l'article et effectuer la seconde vérification des fiches vérifiées par d'autres curateurs. Aucun curateur ne vérifie une étude qu'il a coécrite.",
+  "records have been checked field by field against the relevant article sections (the author list and affiliations, methods, data availability, funding, ethics and acknowledgements). A record also shows a second check once another curator has confirmed it.": "sont des fiches contrôlées champ par champ sur les sections pertinentes de l'article (liste des auteurs et affiliations, méthodes, disponibilité des données, financement, éthique et remerciements). Une fiche indique aussi une seconde vérification lorsqu'un autre curateur l'a confirmée."
 }

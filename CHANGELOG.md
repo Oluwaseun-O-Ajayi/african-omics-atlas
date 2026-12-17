@@ -4,6 +4,7 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Wording of verification corrected (definition change): batch verification checks each field against the relevant article sections (author list and affiliations, methods, data availability, funding, ethics and acknowledgements), not every page of the article. The site, guides, vocabulary and the notes of 137 verified records now say so. No field values changed.
 - All twelve guides (accuracy, translation, governance, contributor terms, privacy, curation guide, deposit guide, ownership and continuity, critique, sustainability, security, research use) are now also in French (docs/fr/), published as <guide>.fr.html. The language switch moves between the two versions; each French page states that the English original prevails.
 - Guide pages: the language switch now appears on them, and text no longer touches the screen edge on phones.
 - Deposit guide: button and menu names match the form.
@@ -27,29 +28,29 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 - Every page footer links to the Atlas on Bluesky (@africanomicsatlas.org) and LinkedIn.
 
-- Verification batches 8 and 9 (12 December 2026): thirty-four more records checked field by field against the open-access full text.
+- Verification batches 8 and 9 (12 December 2026): thirty-four more records checked field by field against the relevant sections of the open-access article.
 
-- Verification batch 7 (12 December 2026): fourteen more records checked field by field against the open-access full text.
+- Verification batch 7 (12 December 2026): fourteen more records checked field by field against the relevant sections of the open-access article.
 - Website address moved to https://africanomicsatlas.org.
 
-- Verification batch 5 (11 December 2026): twenty more records checked field by field against the open-access full text. The export now includes every back-matter statement (funding, ethics, data), so records held for missing statements are re-exported in full.
+- Verification batch 5 (11 December 2026): twenty more records checked field by field against the relevant sections of the open-access article. The export now includes every back-matter statement (funding, ethics, data), so records held for missing statements are re-exported in full.
 
-- Verification batch 4 (11 December 2026): thirty-six more records checked field by field against the open-access full text; four held for statements not in the exported text.
+- Verification batch 4 (11 December 2026): thirty-six more records checked field by field against the relevant sections of the open-access article; four held for statements not in the exported text.
 
 - Citations rewritten in the standard data-citation form: "Ajayi, O. O. (year). African Omics Atlas (Version x.y.z) [Data set]. DOI", with each record cited as part of the release. CITATION.cff updated for release 1.0.0 (15 December 2026) at africanomicsatlas.org.
 - Pre-launch review of the website and public documents: "beta" label removed; home-page summary no longer claims to hold every study; ownership statement clarifies that code and data are openly licensed; contributor terms finalised; governance, limitations and continuity pages brought in line with the one-curator verification rule and the services actually configured; accuracy figures and remaining record-page labels translated into French.
 
-- Verification batch 3 (11 December 2026): thirteen more records checked field by field against the open-access full text.
+- Verification batch 3 (11 December 2026): thirteen more records checked field by field against the relevant sections of the open-access article.
 
-- Verification batch 2 (11 December 2026): fourteen more records checked field by field against the open-access full text, including AOA000489 carried over from batch 1.
+- Verification batch 2 (11 December 2026): fourteen more records checked field by field against the relevant sections of the open-access article, including AOA000489 carried over from batch 1.
 
 - Funding rule: support named only for open-access publication is noted but not counted as research funding (curation guide, Funding). Applied first in verification batch 1.
-- Verification batch 1 (10 December 2026): twenty records checked field by field against the open-access full text. Each is set to verified once its authorship is confirmed from the article's author list; organism group corrected for eight.
+- Verification batch 1 (10 December 2026): twenty records checked field by field against the relevant sections of the open-access article. Each is set to verified once its authorship is confirmed from the article's author list; organism group corrected for eight.
 
 - Sample origin filled for 113 records from the Methods of each article (10 December 2026): 107 with the country where samples were collected, grown or recruited, and 6 laboratory strains or cell cultures marked as having no sampling country. Ten records that name only a shop or an imported product are left for a decision from the article.
 - Home-page heading now reads "The open, global reference for omics research involving Africa". A "Contribute" line in every footer linking to the deposit form, facility registration and curator roles. The home page no longer overflows on narrow phones in French.
 
-- Verification rule (7 December 2026, before public launch): a record is verified when one curator has checked every field against the full text. A second curator's confirmation is recorded as a second check (new optional field provenance.second_check) and shown on the record page. This replaces the requirement of two curators for every verification until the curator team is formed.
+- Verification rule (7 December 2026, before public launch): a record is verified when one curator has checked every field against the relevant article sections. A second curator's confirmation is recorded as a second check (new optional field provenance.second_check) and shown on the record page. This replaces the requirement of two curators for every verification until the curator team is formed.
 
 - Removed time estimates for depositing a study or registering a facility; the deposit form keeps a draft so it can be finished later. Email and web-address fields in forms now match the others. Reach figures on the Method page appear once they are above zero.
 

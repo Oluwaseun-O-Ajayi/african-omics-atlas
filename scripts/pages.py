@@ -33,8 +33,8 @@ PERMIT_TEXT = {"nagoya_ircc": "Internationally recognised certificate of complia
                "material_transfer_agreement": "Material transfer agreement", "other": "Other permit"}
 STATUS_TEXT_EMBARGO = "Registered by its authors and under embargo. Details become public on the embargo date."
 STATUS_TEXT = {
-    "verified": "Verified against the full text by an Atlas curator.",
-    "indexed": "Indexed from bibliographic metadata; full-text verification pending.",
+    "verified": "Verified field by field against the relevant article sections by an Atlas curator.",
+    "indexed": "Indexed from bibliographic metadata; verification against the article pending.",
     "registered": "Registered by its authors before publication. Details are as declared and will be checked at publication.",
     "withdrawn": "This record has been withdrawn. The identifier is permanent and is never reused.",
 }

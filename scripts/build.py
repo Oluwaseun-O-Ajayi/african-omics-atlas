@@ -287,7 +287,7 @@ def write_llms_txt(site: Path, config: dict, summary: dict) -> None:
         f"> Open, curated catalog of omics research involving Africa (proteomics, metabolomics, lipidomics, glycomics, "
         f"genomics, metagenomics and related fields). For each study it records who led it, where it was measured, "
         f"where the data are held and who funded it. {t.get('studies', 0)} studies "
-        f"({t.get('verified', 0)} verified against the full text) as of {summary.get('generated', '')}.",
+        f"({t.get('verified', 0)} verified against the relevant article sections) as of {summary.get('generated', '')}.",
         "",
         "Each study has a permanent identifier of the form AOA000123 and a page at " + u("s/") + "<identifier>.html.",
         "Records are licensed CC BY 4.0. Cite the record and the original article.",
@@ -306,7 +306,7 @@ def write_llms_txt(site: Path, config: dict, summary: dict) -> None:
         "",
         "## Notes for automated readers",
         "- Each field carries an evidence level. Records with status 'indexed' may contain values extracted "
-        "automatically and not yet checked; status 'verified' means checked against the full text.",
+        "automatically and not yet checked; status 'verified' means each field was checked against the relevant article sections.",
         "- Withdrawn records keep their page with the reason; do not treat them as part of the catalog.",
     ]
     (site / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
