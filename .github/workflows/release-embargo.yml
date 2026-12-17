@@ -30,20 +30,20 @@ jobs:
           TOKEN: ${{ secrets.AOA_PRIVATE_TOKEN }}
         run: |
           if [ -n "$TOKEN" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "No AOA_PRIVATE_TOKEN secret, so nothing to release."; fi
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: steps.gate.outputs.ok == 'true'
         with:
           ref: main
       - id: cfg
         if: steps.gate.outputs.ok == 'true'
         run: echo "private_repo=$(python3 -c "import json;print(json.load(open('atlas.config.json')).get('private_repo',''))")" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: steps.gate.outputs.ok == 'true'
         with:
           repository: ${{ steps.cfg.outputs.private_repo }}
           token: ${{ secrets.AOA_PRIVATE_TOKEN }}
           path: private
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         if: steps.gate.outputs.ok == 'true'
         with:
           python-version: "3.12"
