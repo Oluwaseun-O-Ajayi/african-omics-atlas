@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metagenomics studies, Mali</title>
   <id>https://africanomicsatlas.org/feeds/c/MLI-metagenomics.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/MLI-metagenomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -11,6 +11,6 @@
     <id>https://africanomicsatlas.org/s/AOA000510.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000510.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metagenomics; Microbiology spectrum 2025; AOA000510</summary>
+    <summary>Metagenomics; Microbiology Spectrum 2025; AOA000510</summary>
   </entry>
 </feed>

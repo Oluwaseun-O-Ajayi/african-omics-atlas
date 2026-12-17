@@ -60,8 +60,8 @@ def flat_row(r: dict, ind: dict, countries: list[str]) -> dict:
         "id": r["id"],
         "status": r["status"],
         "year": r["year"],
-        "title": r["title"],
-        "journal": r.get("journal", ""),
+        "title": lib.clean_title(r["title"]),
+        "journal": lib.display_journal(r.get("journal", "")),
         "doi": ids.get("doi", ""),
         "pmid": ids.get("pmid", ""),
         "omics_types": ";".join(r["omics_types"]),
@@ -323,6 +323,9 @@ def catalog_record(r: dict, countries_meta: dict) -> dict:
     a = r.get("authorship") or {}
     m, d, f = r.get("measurement") or {}, r.get("data") or {}, r.get("funding") or {}
     out = {k: r[k] for k in CATALOG_KEYS if r.get(k) not in (None, [], {}, "")}
+    out["title"] = lib.clean_title(r["title"])
+    if out.get("journal"):
+        out["journal"] = lib.display_journal(out["journal"])
     out["authorship"] = {"first_author": person(a.get("first_author")), "senior_author": person(a.get("senior_author")),
                          "corresponding_authors": [person(p) for p in a.get("corresponding_authors") or []]}
     out["organisms"] = [{"name": o["name"]} for o in r.get("organisms") or [] if o.get("name")]

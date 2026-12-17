@@ -6,6 +6,8 @@ always follow docs/curation-guide.md section 4.
 """
 from __future__ import annotations
 
+import re
+
 import json
 from collections import defaultdict
 from pathlib import Path
@@ -105,6 +107,20 @@ def clean_title(title: str) -> str:
     import re as _re
     t = _re.sub(r"</?(?:i|em|b|strong|sup|sub|scp|span|u|sc|mml:[a-z]+)\b[^>]*>", "", title or "", flags=_re.I)
     return _re.sub(r"\s+", " ", html.unescape(t)).strip()
+
+
+SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "de", "des", "du", "et", "for", "in", "la", "le", "of", "on", "or", "the", "to", "und", "with"}
+
+
+def display_journal(name: str) -> str:
+    """Journal name as readers expect it: 'Scientific reports' -> 'Scientific Reports'; drops NLM subtitles after ' : '.
+    Names that already carry capitals after the first letter (PLoS ONE, eLife, Journal of Proteome Research) are kept."""
+    j = clean_title(name or "").split(" : ")[0].strip().rstrip(".")
+    j = re.sub(r"\s*\([^()]*,[^()]*\)$", "", j)  # NLM place qualifier: "Molecules (Basel, Switzerland)"
+    if not j or any(c.isupper() for c in j[1:]):
+        return j
+    words = j.split(" ")
+    return " ".join(w if (i and w.lower() in SMALL_WORDS) else (w[:1].upper() + w[1:]) for i, w in enumerate(words))
 
 
 def dump_record(record: dict, path: Path) -> None:

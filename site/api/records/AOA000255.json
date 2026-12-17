@@ -219,7 +219,11 @@
   },
   {
    "role": "facility",
-   "name": "Inqaba Biotechnology, Pretoria (16S and ITS sequencing)"
+   "name": "Inqaba Biotechnology, Pretoria (16S and ITS sequencing)",
+   "ror": "https://ror.org/004yh2r83",
+   "ror_name": "Inqaba Biotechnical Industries",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

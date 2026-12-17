@@ -169,11 +169,19 @@
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg Research Committee"
+   "name": "University of Johannesburg Research Committee",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Faculty of Science Research Committee, University of Johannesburg"
+   "name": "Faculty of Science Research Committee, University of Johannesburg",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

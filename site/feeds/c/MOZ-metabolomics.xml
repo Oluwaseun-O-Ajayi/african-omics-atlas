@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Mozambique</title>
   <id>https://africanomicsatlas.org/feeds/c/MOZ-metabolomics.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/MOZ-metabolomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -18,7 +18,7 @@
     <id>https://africanomicsatlas.org/s/AOA000483.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000483.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Food chemistry 2022; AOA000483</summary>
+    <summary>Metabolomics; Food Chemistry 2022; AOA000483</summary>
   </entry>
   <entry>
     <title>Characterization of the Primary Metabolome of Brachystegia boehmii and Colophospermum mopane under Different Fire Regimes in Miombo and Mopane African Woodlands</title>

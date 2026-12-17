@@ -175,7 +175,11 @@
   },
   {
    "role": "funder",
-   "name": "South African Medical Research Council (MKOLO24/25)"
+   "name": "South African Medical Research Council (MKOLO24/25)",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

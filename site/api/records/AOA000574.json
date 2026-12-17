@@ -187,11 +187,19 @@
   },
   {
    "role": "facility",
-   "name": "Proteomics Core Facility, Sahlgrenska Academy, University of Gothenburg"
+   "name": "Proteomics Core Facility, Sahlgrenska Academy, University of Gothenburg",
+   "ror": "https://ror.org/01tm6cn81",
+   "ror_name": "University of Gothenburg",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Assar Gabrielsson Foundation (FB19-59)"
+   "name": "Assar Gabrielsson Foundation (FB19-59)",
+   "ror": "https://ror.org/019xtsv53",
+   "ror_name": "Assar Gabrielsson Foundation",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -199,11 +207,19 @@
   },
   {
    "role": "funder",
-   "name": "Serena Ehrenstrom and Torsten och Sara Jansson foundations"
+   "name": "Serena Ehrenstrom and Torsten och Sara Jansson foundations",
+   "ror": "https://ror.org/00r6p8t42",
+   "ror_name": "Jeansson Foundations",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Swedish International Development Cooperation Agency"
+   "name": "Swedish International Development Cooperation Agency",
+   "ror": "https://ror.org/01fn7me06",
+   "ror_name": "Swedish International Development Cooperation Agency",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

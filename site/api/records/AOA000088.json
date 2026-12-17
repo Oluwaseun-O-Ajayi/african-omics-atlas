@@ -183,11 +183,19 @@
   },
   {
    "role": "funder",
-   "name": "European and Developing Countries Clinical Trials Partnership (SP.2011.41304.038)"
+   "name": "European and Developing Countries Clinical Trials Partnership (SP.2011.41304.038)",
+   "ror": "https://ror.org/031jv9v19",
+   "ror_name": "European & Developing Countries Clinical Trials Partnership",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "National Health and Medical Research Council (Australia)"
+   "name": "National Health and Medical Research Council (Australia)",
+   "ror": "https://ror.org/011kf5r70",
+   "ror_name": "National Health and Medical Research Council",
+   "ror_country": "AU",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

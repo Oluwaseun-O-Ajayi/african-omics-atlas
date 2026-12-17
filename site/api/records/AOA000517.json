@@ -187,7 +187,11 @@
   },
   {
    "role": "funder",
-   "name": "Foundation for the National Institutes of Health (U01 AI115648)"
+   "name": "Foundation for the National Institutes of Health (U01 AI115648)",
+   "ror": "https://ror.org/00k86s890",
+   "ror_name": "Foundation for the National Institutes of Health",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

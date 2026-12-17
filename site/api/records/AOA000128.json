@@ -188,7 +188,11 @@
   },
   {
    "role": "funder",
-   "name": "Princess Nourah bint Abdulrahman University (PNURSP2023R23)"
+   "name": "Princess Nourah bint Abdulrahman University (PNURSP2023R23)",
+   "ror": "https://ror.org/05b0cyh02",
+   "ror_name": "Princess Nourah bint Abdulrahman University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

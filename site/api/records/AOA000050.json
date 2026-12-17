@@ -167,7 +167,11 @@
   },
   {
    "role": "facility",
-   "name": "Centre for Human Metabolomics, North-West University"
+   "name": "Centre for Human Metabolomics, North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

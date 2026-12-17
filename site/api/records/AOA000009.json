@@ -158,7 +158,11 @@
   },
   {
    "role": "funder",
-   "name": "South African Medical Research Council (South African National Treasury funds)"
+   "name": "South African Medical Research Council (South African National Treasury funds)",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

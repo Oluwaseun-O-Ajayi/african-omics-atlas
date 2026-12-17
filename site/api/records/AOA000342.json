@@ -192,7 +192,11 @@
   },
   {
    "role": "facility",
-   "name": "LCMS unit, Central Analytical Facility, Stellenbosch University"
+   "name": "LCMS unit, Central Analytical Facility, Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -200,7 +204,11 @@
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg Research Committee"
+   "name": "University of Johannesburg Research Committee",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

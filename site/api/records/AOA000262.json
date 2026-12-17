@@ -165,7 +165,11 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation, Shimadzu and University of Johannesburg fellowship"
+   "name": "National Research Foundation, Shimadzu and University of Johannesburg fellowship",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

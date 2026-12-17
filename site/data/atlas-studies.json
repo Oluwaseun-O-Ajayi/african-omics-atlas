@@ -7938,7 +7938,11 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council (South African National Treasury funds)"
+    "name": "South African Medical Research Council (South African National Treasury funds)",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -9355,7 +9359,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt Foundation"
+    "name": "Alexander von Humboldt Foundation",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -10271,11 +10279,19 @@
    },
    {
     "role": "funder",
-    "name": "Sasol Foundation"
+    "name": "Sasol Foundation",
+    "ror": "https://ror.org/0354a0368",
+    "ror_name": "Sahelian Solutions Foundation",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Venda Research and Publications Committee"
+    "name": "University of Venda Research and Publications Committee",
+    "ror": "https://ror.org/0338xea48",
+    "ror_name": "University of Venda",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -11349,7 +11365,11 @@
    },
    {
     "role": "facility",
-    "name": "Central Analytical Facility, Stellenbosch University"
+    "name": "Central Analytical Facility, Stellenbosch University",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -11361,7 +11381,11 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council (Self-initiated Research grant)"
+    "name": "South African Medical Research Council (Self-initiated Research grant)",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -12966,7 +12990,11 @@
    },
    {
     "role": "facility",
-    "name": "Biochemistry Department, University of Venda (Shimadzu LCMS-9030)"
+    "name": "Biochemistry Department, University of Venda (Shimadzu LCMS-9030)",
+    "ror": "https://ror.org/0338xea48",
+    "ror_name": "University of Venda",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -14898,7 +14926,11 @@
    },
    {
     "role": "facility",
-    "name": "Centre for Human Metabolomics, North-West University"
+    "name": "Centre for Human Metabolomics, North-West University",
+    "ror": "https://ror.org/010f1sq29",
+    "ror_name": "North-West University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -15732,7 +15764,11 @@
    },
    {
     "role": "funder",
-    "name": "National Health Laboratory Service (South Africa)"
+    "name": "National Health Laboratory Service (South Africa)",
+    "ror": "https://ror.org/00znvbk37",
+    "ror_name": "National Health Laboratory Service",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -16105,7 +16141,11 @@
    },
    {
     "role": "facility",
-    "name": "Centre for Human Metabolomics, North-West University"
+    "name": "Centre for Human Metabolomics, North-West University",
+    "ror": "https://ror.org/010f1sq29",
+    "ror_name": "North-West University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -16113,7 +16153,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation (23/84)"
+    "name": "Poliomyelitis Research Foundation (23/84)",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -16306,7 +16350,11 @@
    },
    {
     "role": "facility",
-    "name": "Centre for Human Metabolomics, North-West University"
+    "name": "Centre for Human Metabolomics, North-West University",
+    "ror": "https://ror.org/010f1sq29",
+    "ror_name": "North-West University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -16314,7 +16362,11 @@
    },
    {
     "role": "funder",
-    "name": "Poliomyelitis Research Foundation (23/84; 23-96)"
+    "name": "Poliomyelitis Research Foundation (23/84; 23-96)",
+    "ror": "https://ror.org/02d540t02",
+    "ror_name": "Poliomyelitis Research Foundation",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -19451,7 +19503,11 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council (RCDI-Nested PhD Scholarship Programme)"
+    "name": "South African Medical Research Council (RCDI-Nested PhD Scholarship Programme)",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -19850,7 +19906,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg and NRF scholarships"
+    "name": "University of Johannesburg and NRF scholarships",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -20758,7 +20818,11 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council (RCDI-Nested PhD Scholarship Programme)"
+    "name": "South African Medical Research Council (RCDI-Nested PhD Scholarship Programme)",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -21430,11 +21494,19 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg GES 4.0 Catalytic Initiative Grant"
+    "name": "University of Johannesburg GES 4.0 Catalytic Initiative Grant",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg Research Committee"
+    "name": "University of Johannesburg Research Committee",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -21590,11 +21662,19 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg Global Excellence and Stature (GES 4.0)"
+    "name": "University of Johannesburg Global Excellence and Stature (GES 4.0)",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg Research Committee (URC 2022)"
+    "name": "University of Johannesburg Research Committee (URC 2022)",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -21932,11 +22012,19 @@
    },
    {
     "role": "funder",
-    "name": "European and Developing Countries Clinical Trials Partnership (SP.2011.41304.038)"
+    "name": "European and Developing Countries Clinical Trials Partnership (SP.2011.41304.038)",
+    "ror": "https://ror.org/031jv9v19",
+    "ror_name": "European & Developing Countries Clinical Trials Partnership",
+    "ror_country": "NL",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "National Health and Medical Research Council (Australia)"
+    "name": "National Health and Medical Research Council (Australia)",
+    "ror": "https://ror.org/011kf5r70",
+    "ror_name": "National Health and Medical Research Council",
+    "ror_country": "AU",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -24086,7 +24174,11 @@
    },
    {
     "role": "funder",
-    "name": "MYTOX-SOUTH, Ghent University"
+    "name": "MYTOX-SOUTH, Ghent University",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -24094,7 +24186,11 @@
    },
    {
     "role": "funder",
-    "name": "Special Research Fund, Ghent University"
+    "name": "Special Research Fund, Ghent University",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -25335,11 +25431,19 @@
    },
    {
     "role": "facility",
-    "name": "Quadram Institute Bioscience, Norwich"
+    "name": "Quadram Institute Bioscience, Norwich",
+    "ror": "https://ror.org/04td3ys19",
+    "ror_name": "Quadram Institute",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "UK Biotechnology and Biological Sciences Research Council (GCRF; BB/R012512/1; BB/R012490/1)"
+    "name": "UK Biotechnology and Biological Sciences Research Council (GCRF; BB/R012512/1; BB/R012490/1)",
+    "ror": "https://ror.org/00cwqg982",
+    "ror_name": "Biotechnology and Biological Sciences Research Council",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -25928,7 +26032,11 @@
    },
    {
     "role": "facility",
-    "name": "West Coast Metabolomics Center, University of California, Davis"
+    "name": "West Coast Metabolomics Center, University of California, Davis",
+    "ror": "https://ror.org/05rrcem69",
+    "ror_name": "University of California, Davis",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -26338,11 +26446,19 @@
    },
    {
     "role": "funder",
-    "name": "German Centre for Infection Research (DZIF, TTU 03.703)"
+    "name": "German Centre for Infection Research (DZIF, TTU 03.703)",
+    "ror": "https://ror.org/028s4q594",
+    "ror_name": "German Center for Infection Research",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Horizon 2020 (WISE grant)"
+    "name": "Horizon 2020 (WISE grant)",
+    "ror": "https://ror.org/00q2y5s03",
+    "ror_name": "Horizon Discovery (United Kingdom)",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -29234,7 +29350,11 @@
    },
    {
     "role": "funder",
-    "name": "Princess Nourah bint Abdulrahman University (PNURSP2023R23)"
+    "name": "Princess Nourah bint Abdulrahman University (PNURSP2023R23)",
+    "ror": "https://ror.org/05b0cyh02",
+    "ror_name": "Princess Nourah bint Abdulrahman University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -33167,7 +33287,11 @@
    },
    {
     "role": "funder",
-    "name": "European Regional Development Fund (grant 100195374)"
+    "name": "European Regional Development Fund (grant 100195374)",
+    "ror": "https://ror.org/01rkhv978",
+    "ror_name": "Development Fund",
+    "ror_country": "NO",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -37252,8 +37376,16 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "funders": [
+    "National Research Foundation",
+    "South African Medical Research Council",
+    "Tshwane University of Technology"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-13. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -37294,8 +37426,8 @@
    }
   ],
   "completeness": {
-   "percent": 11,
-   "filled": 5,
+   "percent": 13,
+   "filled": 6,
    "total": 45,
    "missing": [
     "Study design",
@@ -37303,7 +37435,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -37374,13 +37505,33 @@
     "ror_name": "South African Medical Research Council",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "National Research Foundation"
+   },
+   {
+    "role": "funder",
+    "name": "South African Medical Research Council",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Tshwane University of Technology",
+    "ror": "https://ror.org/037mrss42",
+    "ror_name": "Tshwane University of Technology",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "african",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -43822,7 +43973,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt Foundation"
+    "name": "Alexander von Humboldt Foundation",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -44875,7 +45030,11 @@
    },
    {
     "role": "facility",
-    "name": "Target Discovery Institute Mass Spectrometry Laboratory"
+    "name": "Target Discovery Institute Mass Spectrometry Laboratory",
+    "ror": "https://ror.org/05t8s3y29",
+    "ror_name": "Discovery Institute",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -44891,7 +45050,11 @@
    },
    {
     "role": "funder",
-    "name": "Bill & Melinda Gates Foundation (OPP1078791)"
+    "name": "Bill & Melinda Gates Foundation (OPP1078791)",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -45467,7 +45630,11 @@
    },
    {
     "role": "facility",
-    "name": "Mass Spectrometry Core, Montana State University"
+    "name": "Mass Spectrometry Core, Montana State University",
+    "ror": "https://ror.org/02w0trx84",
+    "ror_name": "Montana State University",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -45475,7 +45642,11 @@
    },
    {
     "role": "funder",
-    "name": "Bill & Melinda Gates Foundation"
+    "name": "Bill & Melinda Gates Foundation",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -46270,7 +46441,11 @@
    },
    {
     "role": "facility",
-    "name": "The Metabolomics Innovation Centre, Edmonton"
+    "name": "The Metabolomics Innovation Centre, Edmonton",
+    "ror": "https://ror.org/03r5x2b75",
+    "ror_name": "The Metabolomics Innovation Centre",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -46464,11 +46639,19 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust (077383/Z/05/Z; 090532/Z/09/Z)"
+    "name": "Wellcome Trust (077383/Z/05/Z; 090532/Z/09/Z)",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Bill & Melinda Gates Foundation through the Foundation for the NIH (566)"
+    "name": "Bill & Melinda Gates Foundation through the Foundation for the NIH (566)",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -49879,7 +50062,11 @@
    },
    {
     "role": "facility",
-    "name": "Inqaba Biotechnology, Pretoria (16S and ITS sequencing)"
+    "name": "Inqaba Biotechnology, Pretoria (16S and ITS sequencing)",
+    "ror": "https://ror.org/004yh2r83",
+    "ror_name": "Inqaba Biotechnical Industries",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -50495,11 +50682,19 @@
    },
    {
     "role": "facility",
-    "name": "Proteomics Facility, University of Vigo (CACTI)"
+    "name": "Proteomics Facility, University of Vigo (CACTI)",
+    "ror": "https://ror.org/05rdf8595",
+    "ror_name": "Universidade de Vigo",
+    "ror_country": "ES",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Union Horizon 2020, EMI-TB (643558)"
+    "name": "European Union Horizon 2020, EMI-TB (643558)",
+    "ror": "https://ror.org/019w4f821",
+    "ror_name": "European Union",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -51186,7 +51381,11 @@
    },
    {
     "role": "funder",
-    "name": "National Research Foundation, Shimadzu and University of Johannesburg fellowship"
+    "name": "National Research Foundation, Shimadzu and University of Johannesburg fellowship",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -51564,15 +51763,27 @@
    },
    {
     "role": "facility",
-    "name": "Human Metabolome Technologies, Yamagata"
+    "name": "Human Metabolome Technologies, Yamagata",
+    "ror": "https://ror.org/04t4rvp17",
+    "ror_name": "Human Metabolome Technologies, Inc. (Japan)",
+    "ror_country": "JP",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund (12440)"
+    "name": "Thrasher Research Fund (12440)",
+    "ror": "https://ror.org/03hnrwx04",
+    "ror_name": "Thrasher Research Fund",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust (108061/Z/15/Z)"
+    "name": "Wellcome Trust (108061/Z/15/Z)",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -51588,7 +51799,11 @@
    },
    {
     "role": "funder",
-    "name": "NIHR Global Health Research programme (16/136/33)"
+    "name": "NIHR Global Health Research programme (16/136/33)",
+    "ror": "https://ror.org/059qgvg50",
+    "ror_name": "Health Research",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -51778,11 +51993,19 @@
    },
    {
     "role": "funder",
-    "name": "American University in Cairo Research Support Grant (RSG1-18)"
+    "name": "American University in Cairo Research Support Grant (RSG1-18)",
+    "ror": "https://ror.org/0176yqn58",
+    "ror_name": "American University in Cairo",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt Foundation"
+    "name": "Alexander von Humboldt Foundation",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -52371,7 +52594,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt Foundation"
+    "name": "Alexander von Humboldt Foundation",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -56819,7 +57046,11 @@
    },
    {
     "role": "funder",
-    "name": "National Research Centre (12010118)"
+    "name": "National Research Centre (12010118)",
+    "ror": "https://ror.org/02n85j827",
+    "ror_name": "National Research Centre",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -58667,7 +58898,11 @@
    },
    {
     "role": "funder",
-    "name": "Karolinska Institutet Foundations"
+    "name": "Karolinska Institutet Foundations",
+    "ror": "https://ror.org/056d84691",
+    "ror_name": "Karolinska Institutet",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -59015,7 +59250,11 @@
    },
    {
     "role": "facility",
-    "name": "Mass Spectrometry Unit, Central Analytical Facility, Stellenbosch University"
+    "name": "Mass Spectrometry Unit, Central Analytical Facility, Stellenbosch University",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -59215,7 +59454,11 @@
    },
    {
     "role": "facility",
-    "name": "Central Analytical Facility, Stellenbosch University"
+    "name": "Central Analytical Facility, Stellenbosch University",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -60124,7 +60367,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg Research Committee (Faculty Strategic Intervention 2020)"
+    "name": "University of Johannesburg Research Committee (Faculty Strategic Intervention 2020)",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -62294,7 +62541,11 @@
    },
    {
     "role": "funder",
-    "name": "Alexander von Humboldt Foundation"
+    "name": "Alexander von Humboldt Foundation",
+    "ror": "https://ror.org/012kf4317",
+    "ror_name": "Alexander von Humboldt Foundation",
+    "ror_country": "DE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -63723,11 +63974,19 @@
    },
    {
     "role": "funder",
-    "name": "European Research Council, Horizon Europe (101039841)"
+    "name": "European Research Council, Horizon Europe (101039841)",
+    "ror": "https://ror.org/0472cxd90",
+    "ror_name": "European Research Council",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg GES fellowship"
+    "name": "University of Johannesburg GES fellowship",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -64097,7 +64356,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg University Research Council (URC.62/2015(1))"
+    "name": "University of Johannesburg University Research Council (URC.62/2015(1))",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -65023,7 +65286,11 @@
    },
    {
     "role": "funder",
-    "name": "Agricultural Research Council, Animal Production Parliamentary Grant (P02000032)"
+    "name": "Agricultural Research Council, Animal Production Parliamentary Grant (P02000032)",
+    "ror": "https://ror.org/03tcppy59",
+    "ror_name": "The Research Council",
+    "ror_country": "OM",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -65630,7 +65897,11 @@
    },
    {
     "role": "facility",
-    "name": "LCMS unit, Central Analytical Facility, Stellenbosch University"
+    "name": "LCMS unit, Central Analytical Facility, Stellenbosch University",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -65638,7 +65909,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg Research Committee"
+    "name": "University of Johannesburg Research Committee",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -65891,8 +66166,14 @@
    "evidence": "not_reviewed"
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "POL"
+   ],
+   "funders": [
+    "Uniwersytet Medyczny w Lublinie"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-13. The article's funding statement has not yet been checked by a curator."
   },
   "provenance": {
    "source": "europepmc_harvest",
@@ -65917,8 +66198,8 @@
    }
   ],
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 19,
+   "filled": 4,
    "total": 21,
    "missing": [
     "Study design",
@@ -65926,7 +66207,6 @@
     "Number of individuals",
     "Where the instruments were",
     "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -65973,13 +66253,21 @@
     "ror_name": "University of Sfax",
     "ror_country": "TN",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Uniwersytet Medyczny w Lublinie",
+    "ror": "https://ror.org/016f61126",
+    "ror_name": "Medical University of Lublin",
+    "ror_country": "PL",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
    "measurement": "not_reviewed",
    "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
+   "funding": "external",
    "ethics": "not_reviewed",
    "benefit_sharing": "not_reviewed"
   },
@@ -67975,7 +68263,11 @@
    },
    {
     "role": "facility",
-    "name": "Centre of Excellence in Mycotoxicology and Public Health, Ghent University"
+    "name": "Centre of Excellence in Mycotoxicology and Public Health, Ghent University",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -67983,15 +68275,27 @@
    },
    {
     "role": "funder",
-    "name": "Ghent University (MYTOX-SOUTH)"
+    "name": "Ghent University (MYTOX-SOUTH)",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Addis Ababa University thematic research grant"
+    "name": "Addis Ababa University thematic research grant",
+    "ror": "https://ror.org/038b8e254",
+    "ror_name": "Addis Ababa University",
+    "ror_country": "ET",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Research Council (Horizon 2020)"
+    "name": "European Research Council (Horizon 2020)",
+    "ror": "https://ror.org/0472cxd90",
+    "ror_name": "European Research Council",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -69059,7 +69363,11 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council (MRC-RFA-UFSP-01-2013/CCAMP)"
+    "name": "South African Medical Research Council (MRC-RFA-UFSP-01-2013/CCAMP)",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -69715,11 +70023,19 @@
    },
    {
     "role": "funder",
-    "name": "Sasol Foundation"
+    "name": "Sasol Foundation",
+    "ror": "https://ror.org/0354a0368",
+    "ror_name": "Sahelian Solutions Foundation",
+    "ror_country": "KE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Venda Research and Publications Committee"
+    "name": "University of Venda Research and Publications Committee",
+    "ror": "https://ror.org/0338xea48",
+    "ror_name": "University of Venda",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -71257,7 +71573,11 @@
    },
    {
     "role": "funder",
-    "name": "International AIDS Society, CIPHER grant 2017/560-FEU"
+    "name": "International AIDS Society, CIPHER grant 2017/560-FEU",
+    "ror": "https://ror.org/00p8ta394",
+    "ror_name": "International AIDS Society",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -72599,7 +72919,11 @@
    },
    {
     "role": "funder",
-    "name": "National Research Centre (Egypt), project 13050416"
+    "name": "National Research Centre (Egypt), project 13050416",
+    "ror": "https://ror.org/02n85j827",
+    "ror_name": "National Research Centre",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -74411,7 +74735,11 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)"
+    "name": "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)",
+    "ror": "https://ror.org/052kwzs30",
+    "ror_name": "King Khalid University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -74997,7 +75325,11 @@
    },
    {
     "role": "funder",
-    "name": "Beni-Suef University (project YR4-BSU2112)"
+    "name": "Beni-Suef University (project YR4-BSU2112)",
+    "ror": "https://ror.org/05pn4yv70",
+    "ror_name": "Beni-Suef University",
+    "ror_country": "EG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -77897,7 +78229,11 @@
    },
    {
     "role": "facility",
-    "name": "Biochemistry Department, University of Venda (Shimadzu LCMS-9030 qTOF)"
+    "name": "Biochemistry Department, University of Venda (Shimadzu LCMS-9030 qTOF)",
+    "ror": "https://ror.org/0338xea48",
+    "ror_name": "University of Venda",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -78821,7 +79157,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg and NRF scholarship"
+    "name": "University of Johannesburg and NRF scholarship",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -79004,7 +79344,11 @@
    },
    {
     "role": "funder",
-    "name": "Federal Ministry of Agriculture, Food and Regional Identity (BMLEH) via the Federal Office for Agriculture and Food (BLE), FKZ 2819DOKA03"
+    "name": "Federal Ministry of Agriculture, Food and Regional Identity (BMLEH) via the Federal Office for Agriculture and Food (BLE), FKZ 2819DOKA03",
+    "ror": "https://ror.org/04mk29570",
+    "ror_name": "Federal Office for Agriculture",
+    "ror_country": "CH",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -79203,11 +79547,19 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council (Junior Research Fellowship)"
+    "name": "South African Medical Research Council (Junior Research Fellowship)",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "University of Cape Town and CSIR bursaries"
+    "name": "University of Cape Town and CSIR bursaries",
+    "ror": "https://ror.org/03p74gp79",
+    "ror_name": "University of Cape Town",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -79388,11 +79740,19 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg Research Committee"
+    "name": "University of Johannesburg Research Committee",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Faculty of Science Research Committee, University of Johannesburg"
+    "name": "Faculty of Science Research Committee, University of Johannesburg",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -80370,11 +80730,19 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust (203919/Z/16/Z)"
+    "name": "Wellcome Trust (203919/Z/16/Z)",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "NIHR Southampton Biomedical Research Centre (NIHR203319)"
+    "name": "NIHR Southampton Biomedical Research Centre (NIHR203319)",
+    "ror": "https://ror.org/01qqpzg67",
+    "ror_name": "NIHR Southampton Biomedical Research Centre",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -83348,7 +83716,11 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, Imam Mohammad Ibn Saud Islamic University (IMSIU-DDRSP2601)"
+    "name": "Deanship of Scientific Research, Imam Mohammad Ibn Saud Islamic University (IMSIU-DDRSP2601)",
+    "ror": "https://ror.org/05gxjyb39",
+    "ror_name": "Imam Mohammad ibn Saud Islamic University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -85282,7 +85654,11 @@
    },
    {
     "role": "funder",
-    "name": "Deanship of Scientific Research, Imam Mohammad Ibn Saud Islamic University (IMSIU-DDRSP2601)"
+    "name": "Deanship of Scientific Research, Imam Mohammad Ibn Saud Islamic University (IMSIU-DDRSP2601)",
+    "ror": "https://ror.org/05gxjyb39",
+    "ror_name": "Imam Mohammad ibn Saud Islamic University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -86687,7 +87063,11 @@
    },
    {
     "role": "funder",
-    "name": "University of South Africa (M and D bursary)"
+    "name": "University of South Africa (M and D bursary)",
+    "ror": "https://ror.org/048cwvf49",
+    "ror_name": "University of South Africa",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -88162,7 +88542,11 @@
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg (Faculty of Science; University Research Committee)"
+    "name": "University of Johannesburg (Faculty of Science; University Research Committee)",
+    "ror": "https://ror.org/04z6c2n17",
+    "ror_name": "University of Johannesburg",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -90707,7 +91091,11 @@
    },
    {
     "role": "facility",
-    "name": "ARC-BIO, Colorado State University, Fort Collins"
+    "name": "ARC-BIO, Colorado State University, Fort Collins",
+    "ror": "https://ror.org/03k1gpj17",
+    "ror_name": "Colorado State University",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "facility",
@@ -91403,11 +91791,19 @@
    },
    {
     "role": "facility",
-    "name": "Proteom'IC core facility, Institut Cochin, Paris"
+    "name": "Proteom'IC core facility, Institut Cochin, Paris",
+    "ror": "https://ror.org/051sk4035",
+    "ror_name": "Institut Cochin",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche (17-CE17-0001; 23-CE17-0050)"
+    "name": "Agence Nationale de la Recherche (17-CE17-0001; 23-CE17-0050)",
+    "ror": "https://ror.org/00rbzpz17",
+    "ror_name": "Agence Nationale de la Recherche",
+    "ror_country": "FR",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -94659,11 +95055,19 @@
    },
    {
     "role": "facility",
-    "name": "Genotypic Technology Pvt (Illumina HiSeq X Ten); analysis at ICMR-National AIDS Research Institute"
+    "name": "Genotypic Technology Pvt (Illumina HiSeq X Ten); analysis at ICMR-National AIDS Research Institute",
+    "ror": "https://ror.org/05etrx234",
+    "ror_name": "National AIDS Research Institute",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Department of Science and Technology, Government of India: Research Training Fellowship for Developing Country Scientists (DCS/2018/000079)"
+    "name": "Department of Science and Technology, Government of India: Research Training Fellowship for Developing Country Scientists (DCS/2018/000079)",
+    "ror": "https://ror.org/036h6g940",
+    "ror_name": "Government of India",
+    "ror_country": "IN",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -95886,7 +96290,11 @@
    },
    {
     "role": "funder",
-    "name": "Foundation for the National Institutes of Health (U01 AI115648)"
+    "name": "Foundation for the National Institutes of Health (U01 AI115648)",
+    "ror": "https://ror.org/00k86s890",
+    "ror_name": "Foundation for the National Institutes of Health",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -96611,7 +97019,11 @@
    },
    {
     "role": "facility",
-    "name": "LCMS Lab, Stellenbosch University"
+    "name": "LCMS Lab, Stellenbosch University",
+    "ror": "https://ror.org/05bk57929",
+    "ror_name": "Stellenbosch University",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -98122,11 +98534,19 @@
    },
    {
     "role": "funder",
-    "name": "World Bank African Centres of Excellence (WACCBIP + NCDs)"
+    "name": "World Bank African Centres of Excellence (WACCBIP + NCDs)",
+    "ror": "https://ror.org/00ae7jd04",
+    "ror_name": "World Bank",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust and UK FCDO through DELTAS Africa (DEL-15-007)"
+    "name": "Wellcome Trust and UK FCDO through DELTAS Africa (DEL-15-007)",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -99058,7 +99478,11 @@
    },
    {
     "role": "funder",
-    "name": "South African Medical Research Council (MKOLO24/25)"
+    "name": "South African Medical Research Council (MKOLO24/25)",
+    "ror": "https://ror.org/05q60vz69",
+    "ror_name": "South African Medical Research Council",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -101224,7 +101648,11 @@
    },
    {
     "role": "funder",
-    "name": "Princess Nourah bint Abdulrahman University (PNURSP2023R3)"
+    "name": "Princess Nourah bint Abdulrahman University (PNURSP2023R3)",
+    "ror": "https://ror.org/05b0cyh02",
+    "ror_name": "Princess Nourah bint Abdulrahman University",
+    "ror_country": "SA",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -103492,11 +103920,19 @@
    },
    {
     "role": "facility",
-    "name": "DTU Metabolomics Platform, Technical University of Denmark"
+    "name": "DTU Metabolomics Platform, Technical University of Denmark",
+    "ror": "https://ror.org/04qtj9h94",
+    "ror_name": "Technical University of Denmark",
+    "ror_country": "DK",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Commission FP7 project MycoRed (KBBE-2007-222690-2)"
+    "name": "European Commission FP7 project MycoRed (KBBE-2007-222690-2)",
+    "ror": "https://ror.org/00k4n6c32",
+    "ror_name": "European Commission",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -104057,7 +104493,11 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust (103956)"
+    "name": "Wellcome Trust (103956)",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -104257,11 +104697,19 @@
    },
    {
     "role": "funder",
-    "name": "Wellcome Trust (098316; 084323; 088316)"
+    "name": "Wellcome Trust (098316; 084323; 088316)",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Union FP7 (305578; IRSES)"
+    "name": "European Union FP7 (305578; IRSES)",
+    "ror": "https://ror.org/019w4f821",
+    "ror_name": "European Union",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
@@ -104655,11 +105103,19 @@
    },
    {
     "role": "facility",
-    "name": "Proteomics Core Facility, Sahlgrenska Academy, University of Gothenburg"
+    "name": "Proteomics Core Facility, Sahlgrenska Academy, University of Gothenburg",
+    "ror": "https://ror.org/01tm6cn81",
+    "ror_name": "University of Gothenburg",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Assar Gabrielsson Foundation (FB19-59)"
+    "name": "Assar Gabrielsson Foundation (FB19-59)",
+    "ror": "https://ror.org/019xtsv53",
+    "ror_name": "Assar Gabrielsson Foundation",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -104667,11 +105123,19 @@
    },
    {
     "role": "funder",
-    "name": "Serena Ehrenstrom and Torsten och Sara Jansson foundations"
+    "name": "Serena Ehrenstrom and Torsten och Sara Jansson foundations",
+    "ror": "https://ror.org/00r6p8t42",
+    "ror_name": "Jeansson Foundations",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Swedish International Development Cooperation Agency"
+    "name": "Swedish International Development Cooperation Agency",
+    "ror": "https://ror.org/01fn7me06",
+    "ror_name": "Swedish International Development Cooperation Agency",
+    "ror_country": "SE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -105257,19 +105721,35 @@
    },
    {
     "role": "facility",
-    "name": "The Metabolomics Innovation Centre (metabolomics)"
+    "name": "The Metabolomics Innovation Centre (metabolomics)",
+    "ror": "https://ror.org/03r5x2b75",
+    "ror_name": "The Metabolomics Innovation Centre",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Bill & Melinda Gates Foundation (OPP1131320)"
+    "name": "Bill & Melinda Gates Foundation (OPP1131320)",
+    "ror": "https://ror.org/0456r8d26",
+    "ror_name": "Gates Foundation",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund (9403; 15122)"
+    "name": "Thrasher Research Fund (9403; 15122)",
+    "ror": "https://ror.org/03hnrwx04",
+    "ror_name": "Thrasher Research Fund",
+    "ror_country": "US",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)"
+    "name": "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)",
+    "ror": "https://ror.org/029chgv08",
+    "ror_name": "Wellcome Trust",
+    "ror_country": "GB",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -105277,11 +105757,19 @@
    },
    {
     "role": "funder",
-    "name": "VLIR-UOS Ghent University Global Minds Fund"
+    "name": "VLIR-UOS Ghent University Global Minds Fund",
+    "ror": "https://ror.org/00cv9y106",
+    "ror_name": "Ghent University",
+    "ror_country": "BE",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Canadian Institutes of Health Research (156307)"
+    "name": "Canadian Institutes of Health Research (156307)",
+    "ror": "https://ror.org/01gavpb45",
+    "ror_name": "Canadian Institutes of Health Research",
+    "ror_country": "CA",
+    "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
@@ -105673,7 +106161,11 @@
    },
    {
     "role": "funder",
-    "name": "Tertiary Education Trust Fund (TETFund) National Research Fund"
+    "name": "Tertiary Education Trust Fund (TETFund) National Research Fund",
+    "ror": "https://ror.org/03p8jwd38",
+    "ror_name": "Tertiary Education Trust Fund",
+    "ror_country": "NG",
+    "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {

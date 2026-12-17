@@ -24,21 +24,33 @@ jobs:
        contains(github.event.issue.labels.*.name, 'deposit'))
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - id: gate
+        # Skip quietly until the private intake repository and its token are set up.
+        env:
+          TOKEN: ${{ secrets.AOA_PRIVATE_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "No AOA_PRIVATE_TOKEN secret, so nothing to release."; fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.ok == 'true'
         with:
           ref: main
       - id: cfg
+        if: steps.gate.outputs.ok == 'true'
         run: echo "private_repo=$(python3 -c "import json;print(json.load(open('atlas.config.json')).get('private_repo',''))")" >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.ok == 'true'
         with:
           repository: ${{ steps.cfg.outputs.private_repo }}
           token: ${{ secrets.AOA_PRIVATE_TOKEN }}
           path: private
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.ok == 'true'
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+        if: steps.gate.outputs.ok == 'true'
       - name: Release due records (and the one requested, if any)
+        if: steps.gate.outputs.ok == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -50,6 +62,7 @@ jobs:
           fi
           python scripts/release_embargo.py --private-dir private/embargoed ${NOW:+--now $NOW}
       - name: Commit, deploy and record
+        if: steps.gate.outputs.ok == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

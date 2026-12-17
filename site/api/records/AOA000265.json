@@ -178,11 +178,19 @@
   },
   {
    "role": "funder",
-   "name": "American University in Cairo Research Support Grant (RSG1-18)"
+   "name": "American University in Cairo Research Support Grant (RSG1-18)",
+   "ror": "https://ror.org/0176yqn58",
+   "ror_name": "American University in Cairo",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Alexander von Humboldt Foundation"
+   "name": "Alexander von Humboldt Foundation",
+   "ror": "https://ror.org/012kf4317",
+   "ror_name": "Alexander von Humboldt Foundation",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -161,7 +161,11 @@
   },
   {
    "role": "funder",
-   "name": "Agricultural Research Council, Animal Production Parliamentary Grant (P02000032)"
+   "name": "Agricultural Research Council, Animal Production Parliamentary Grant (P02000032)",
+   "ror": "https://ror.org/03tcppy59",
+   "ror_name": "The Research Council",
+   "ror_country": "OM",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

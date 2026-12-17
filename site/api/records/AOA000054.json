@@ -204,7 +204,11 @@
   },
   {
    "role": "funder",
-   "name": "National Health Laboratory Service (South Africa)"
+   "name": "National Health Laboratory Service (South Africa)",
+   "ror": "https://ror.org/00znvbk37",
+   "ror_name": "National Health Laboratory Service",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

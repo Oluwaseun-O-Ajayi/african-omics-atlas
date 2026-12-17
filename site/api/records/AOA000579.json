@@ -173,7 +173,11 @@
   },
   {
    "role": "funder",
-   "name": "Tertiary Education Trust Fund (TETFund) National Research Fund"
+   "name": "Tertiary Education Trust Fund (TETFund) National Research Fund",
+   "ror": "https://ror.org/03p8jwd38",
+   "ror_name": "Tertiary Education Trust Fund",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -173,11 +173,19 @@
   },
   {
    "role": "facility",
-   "name": "Genotypic Technology Pvt (Illumina HiSeq X Ten); analysis at ICMR-National AIDS Research Institute"
+   "name": "Genotypic Technology Pvt (Illumina HiSeq X Ten); analysis at ICMR-National AIDS Research Institute",
+   "ror": "https://ror.org/05etrx234",
+   "ror_name": "National AIDS Research Institute",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Department of Science and Technology, Government of India: Research Training Fellowship for Developing Country Scientists (DCS/2018/000079)"
+   "name": "Department of Science and Technology, Government of India: Research Training Fellowship for Developing Country Scientists (DCS/2018/000079)",
+   "ror": "https://ror.org/036h6g940",
+   "ror_name": "Government of India",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

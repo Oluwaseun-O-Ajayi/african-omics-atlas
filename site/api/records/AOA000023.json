@@ -193,11 +193,19 @@
   },
   {
    "role": "funder",
-   "name": "Sasol Foundation"
+   "name": "Sasol Foundation",
+   "ror": "https://ror.org/0354a0368",
+   "ror_name": "Sahelian Solutions Foundation",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of Venda Research and Publications Committee"
+   "name": "University of Venda Research and Publications Committee",
+   "ror": "https://ror.org/0338xea48",
+   "ror_name": "University of Venda",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

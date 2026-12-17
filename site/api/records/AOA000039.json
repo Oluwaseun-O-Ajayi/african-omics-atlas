@@ -162,7 +162,11 @@
   },
   {
    "role": "facility",
-   "name": "Biochemistry Department, University of Venda (Shimadzu LCMS-9030)"
+   "name": "Biochemistry Department, University of Venda (Shimadzu LCMS-9030)",
+   "ror": "https://ror.org/0338xea48",
+   "ror_name": "University of Venda",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

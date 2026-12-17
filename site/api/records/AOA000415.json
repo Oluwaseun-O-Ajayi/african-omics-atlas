@@ -171,7 +171,11 @@
   },
   {
    "role": "funder",
-   "name": "Federal Ministry of Agriculture, Food and Regional Identity (BMLEH) via the Federal Office for Agriculture and Food (BLE), FKZ 2819DOKA03"
+   "name": "Federal Ministry of Agriculture, Food and Regional Identity (BMLEH) via the Federal Office for Agriculture and Food (BLE), FKZ 2819DOKA03",
+   "ror": "https://ror.org/04mk29570",
+   "ror_name": "Federal Office for Agriculture",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

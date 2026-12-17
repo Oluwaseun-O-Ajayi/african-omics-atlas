@@ -177,7 +177,11 @@
   },
   {
    "role": "funder",
-   "name": "Alexander von Humboldt Foundation"
+   "name": "Alexander von Humboldt Foundation",
+   "ror": "https://ror.org/012kf4317",
+   "ror_name": "Alexander von Humboldt Foundation",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

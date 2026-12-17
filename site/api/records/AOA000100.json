@@ -188,7 +188,11 @@
   },
   {
    "role": "funder",
-   "name": "MYTOX-SOUTH, Ghent University"
+   "name": "MYTOX-SOUTH, Ghent University",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -196,7 +200,11 @@
   },
   {
    "role": "funder",
-   "name": "Special Research Fund, Ghent University"
+   "name": "Special Research Fund, Ghent University",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

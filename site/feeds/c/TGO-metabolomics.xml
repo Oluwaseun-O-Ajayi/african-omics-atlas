@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Togo</title>
   <id>https://africanomicsatlas.org/feeds/c/TGO-metabolomics.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/TGO-metabolomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -18,6 +18,6 @@
     <id>https://africanomicsatlas.org/s/AOA000190.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000190.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Next research. 2025; AOA000190</summary>
+    <summary>Metabolomics; Next Research 2025; AOA000190</summary>
   </entry>
 </feed>

@@ -186,7 +186,11 @@
   },
   {
    "role": "facility",
-   "name": "Mass Spectrometry Core, Montana State University"
+   "name": "Mass Spectrometry Core, Montana State University",
+   "ror": "https://ror.org/02w0trx84",
+   "ror_name": "Montana State University",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -194,7 +198,11 @@
   },
   {
    "role": "funder",
-   "name": "Bill & Melinda Gates Foundation"
+   "name": "Bill & Melinda Gates Foundation",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

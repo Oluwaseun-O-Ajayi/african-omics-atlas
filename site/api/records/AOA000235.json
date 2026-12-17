@@ -203,7 +203,11 @@
   },
   {
    "role": "facility",
-   "name": "The Metabolomics Innovation Centre, Edmonton"
+   "name": "The Metabolomics Innovation Centre, Edmonton",
+   "ror": "https://ror.org/03r5x2b75",
+   "ror_name": "The Metabolomics Innovation Centre",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

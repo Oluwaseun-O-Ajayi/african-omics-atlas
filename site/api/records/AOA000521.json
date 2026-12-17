@@ -168,7 +168,11 @@
   },
   {
    "role": "facility",
-   "name": "LCMS Lab, Stellenbosch University"
+   "name": "LCMS Lab, Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

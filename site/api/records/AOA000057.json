@@ -181,7 +181,11 @@
   },
   {
    "role": "facility",
-   "name": "Centre for Human Metabolomics, North-West University"
+   "name": "Centre for Human Metabolomics, North-West University",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -189,7 +193,11 @@
   },
   {
    "role": "funder",
-   "name": "Poliomyelitis Research Foundation (23/84; 23-96)"
+   "name": "Poliomyelitis Research Foundation (23/84; 23-96)",
+   "ror": "https://ror.org/02d540t02",
+   "ror_name": "Poliomyelitis Research Foundation",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

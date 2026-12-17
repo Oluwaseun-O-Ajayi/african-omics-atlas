@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies</title>
   <id>https://africanomicsatlas.org/feeds/all.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/all.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -11,49 +11,49 @@
     <id>https://africanomicsatlas.org/s/AOA000608.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000608.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Scientific reports 2026; AOA000608</summary>
+    <summary>Metabolomics; Scientific Reports 2026; AOA000608</summary>
   </entry>
   <entry>
     <title>Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)</title>
     <id>https://africanomicsatlas.org/s/AOA000607.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000607.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Neotropical entomology 2026; AOA000607</summary>
+    <summary>Metabolomics; Neotropical Entomology 2026; AOA000607</summary>
   </entry>
   <entry>
     <title>Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary relevance of tick microbiomes in northern Algeria</title>
     <id>https://africanomicsatlas.org/s/AOA000606.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000606.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Proteomics; Scientific reports 2026; AOA000606</summary>
+    <summary>Proteomics; Scientific Reports 2026; AOA000606</summary>
   </entry>
   <entry>
-    <title>&lt;i&gt;Washingtonia robusta&lt;/i&gt; H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition</title>
+    <title>Washingtonia robusta H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition</title>
     <id>https://africanomicsatlas.org/s/AOA000605.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000605.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Integrative cancer therapies 2025; AOA000605</summary>
+    <summary>Metabolomics; Integrative Cancer Therapies 2025; AOA000605</summary>
   </entry>
   <entry>
     <title>Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential</title>
     <id>https://africanomicsatlas.org/s/AOA000602.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000602.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society 2023; AOA000602</summary>
+    <summary>Metabolomics; Saudi Pharmaceutical Journal 2023; AOA000602</summary>
   </entry>
   <entry>
     <title>Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites by Gas Chromatography-Mass Spectrometry</title>
     <id>https://africanomicsatlas.org/s/AOA000599.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000599.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Life (Basel, Switzerland) 2021; AOA000599</summary>
+    <summary>Metabolomics; Life 2021; AOA000599</summary>
   </entry>
   <entry>
     <title>Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues</title>
     <id>https://africanomicsatlas.org/s/AOA000598.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000598.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in plant science 2019; AOA000598</summary>
+    <summary>Metabolomics; Frontiers in Plant Science 2019; AOA000598</summary>
   </entry>
   <entry>
     <title>Characterizing the metabolic phenotype of intestinal villus blunting in Zambian children with severe acute malnutrition and persistent diarrhea</title>
@@ -116,7 +116,7 @@
     <id>https://africanomicsatlas.org/s/AOA000583.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000583.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Proteomics; Plants (Basel, Switzerland) 2023; AOA000583</summary>
+    <summary>Proteomics; Plants 2023; AOA000583</summary>
   </entry>
   <entry>
     <title>Metabolites from chia seed (Salvia Hispanica L.) exert antioxidant effects through activation of the DAF-16 pathway and neuroprotective activity in the Caenorhabditis elegans model of Huntington’s disease</title>
@@ -221,7 +221,7 @@
     <id>https://africanomicsatlas.org/s/AOA000565.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000565.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metagenomics; Environmental microbiome 2026; AOA000565</summary>
+    <summary>Metagenomics; Environmental Microbiome 2026; AOA000565</summary>
   </entry>
   <entry>
     <title>The Proteome of African Spitting and Non‐Spitting Cobra Venoms and Cytotoxicity Against Pancreatic Cancer Cells</title>
@@ -284,7 +284,7 @@
     <id>https://africanomicsatlas.org/s/AOA000554.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000554.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules (Basel, Switzerland) 2022; AOA000554</summary>
+    <summary>Metabolomics; Molecules 2022; AOA000554</summary>
   </entry>
   <entry>
     <title>Metabolites profiling of Mimusops caffra leaf via multiplex GC-MS and UPLC-MS/MS approaches in relation to its antioxidant and anti-inflammatory activities</title>
@@ -354,7 +354,7 @@
     <id>https://africanomicsatlas.org/s/AOA000540.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000540.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in pharmacology 2021; AOA000540</summary>
+    <summary>Metabolomics; Frontiers in Pharmacology 2021; AOA000540</summary>
   </entry>
   <entry>
     <title>Proteomic Profiling of Extracellular Vesicle-Enriched Plasma Using Mag-Net for Biomarker Discovery in Pancreatic Ductal Adenocarcinoma</title>
@@ -550,14 +550,14 @@
     <id>https://africanomicsatlas.org/s/AOA000511.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000511.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metagenomics; Diabetology &amp; metabolic syndrome 2025; AOA000511</summary>
+    <summary>Metagenomics; Diabetology &amp; Metabolic Syndrome 2025; AOA000511</summary>
   </entry>
   <entry>
     <title>The human gut microbiome and its metabolic pathway dynamics before and during HIV antiretroviral therapy</title>
     <id>https://africanomicsatlas.org/s/AOA000510.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000510.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metagenomics; Microbiology spectrum 2025; AOA000510</summary>
+    <summary>Metagenomics; Microbiology Spectrum 2025; AOA000510</summary>
   </entry>
   <entry>
     <title>Metagenomic nanopore sequencing for exploring the nature of antimicrobial metabolites of Bacillus haynesii</title>
@@ -571,7 +571,7 @@
     <id>https://africanomicsatlas.org/s/AOA000508.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000508.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Evidence-based complementary and alternative medicine : eCAM 2014; AOA000508</summary>
+    <summary>Metabolomics; Evidence-based Complementary and Alternative Medicine 2014; AOA000508</summary>
   </entry>
   <entry>
     <title>Volatilome and derivatized metabolome via GC-MS of Heliotropium europaeum: antioxidant potential and anti-inflammatory activity with in-silico study</title>
@@ -651,25 +651,25 @@
     <summary>Proteomics; Egyptian Academic Journal of Biological Sciences. G, Microbiology 2010; AOA000491</summary>
   </entry>
   <entry>
-    <title>Dataset on the differential metabolite composition of ripe and green fruit coats of &lt;i&gt;Solanum mauritianum&lt;/i&gt;</title>
+    <title>Dataset on the differential metabolite composition of ripe and green fruit coats of Solanum mauritianum</title>
     <id>https://africanomicsatlas.org/s/AOA000490.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000490.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Data in brief 2026; AOA000490</summary>
+    <summary>Metabolomics; Data in Brief 2026; AOA000490</summary>
   </entry>
   <entry>
     <title>Metabolic basis of post-infectious sequelae after Ebola virus disease</title>
     <id>https://africanomicsatlas.org/s/AOA000489.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000489.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Metabolomics : Official journal of the Metabolomic Society 2026; AOA000489</summary>
+    <summary>Metabolomics; Metabolomics 2026; AOA000489</summary>
   </entry>
   <entry>
     <title>An archaeo-metabolomics approach for identifying cedar tar in archaeological samples: differentiating plant products and production processes</title>
     <id>https://africanomicsatlas.org/s/AOA000488.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000488.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Scientific reports 2026; AOA000488</summary>
+    <summary>Metabolomics; Scientific Reports 2026; AOA000488</summary>
   </entry>
   <entry>
     <title>Metabolomics-constrained modelling reveals dominant oxidative metabolism in the Egyptian fruit bat myocardium</title>
@@ -683,27 +683,27 @@
     <id>https://africanomicsatlas.org/s/AOA000486.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000486.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Molecular &amp; cellular proteomics : MCP 2026; AOA000486</summary>
+    <summary>Proteomics; Molecular &amp; Cellular Proteomics 2026; AOA000486</summary>
   </entry>
   <entry>
-    <title>Metabolic Profile of Senegalese Sole (&lt;i&gt;Solea senegalensis&lt;/i&gt;) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture</title>
+    <title>Metabolic Profile of Senegalese Sole (Solea senegalensis) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture</title>
     <id>https://africanomicsatlas.org/s/AOA000485.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000485.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules (Basel, Switzerland) 2025; AOA000485</summary>
+    <summary>Metabolomics; Molecules 2025; AOA000485</summary>
   </entry>
   <entry>
     <title>Untargeted metabolomics analysis of four date palm (Phoenix dactylifera L.) cultivars using MS and NMR</title>
     <id>https://africanomicsatlas.org/s/AOA000484.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000484.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Natural products and bioprospecting 2023; AOA000484</summary>
+    <summary>Metabolomics; Natural Products and Bioprospecting 2023; AOA000484</summary>
   </entry>
   <entry>
     <title>NMR-based metabolic profiling and discrimination of wild tropical tunas by species, size category, geographic origin, and on-board storage condition</title>
     <id>https://africanomicsatlas.org/s/AOA000483.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000483.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Food chemistry 2022; AOA000483</summary>
+    <summary>Metabolomics; Food Chemistry 2022; AOA000483</summary>
   </entry>
 </feed>

@@ -198,7 +198,11 @@
   },
   {
    "role": "facility",
-   "name": "Mass Spectrometry Unit, Central Analytical Facility, Stellenbosch University"
+   "name": "Mass Spectrometry Unit, Central Analytical Facility, Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

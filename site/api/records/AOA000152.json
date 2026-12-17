@@ -185,7 +185,11 @@
   },
   {
    "role": "funder",
-   "name": "European Regional Development Fund (grant 100195374)"
+   "name": "European Regional Development Fund (grant 100195374)",
+   "ror": "https://ror.org/01rkhv978",
+   "ror_name": "Development Fund",
+   "ror_country": "NO",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

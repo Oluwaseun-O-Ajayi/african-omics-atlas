@@ -202,11 +202,19 @@
   },
   {
    "role": "facility",
-   "name": "Proteomics Facility, University of Vigo (CACTI)"
+   "name": "Proteomics Facility, University of Vigo (CACTI)",
+   "ror": "https://ror.org/05rdf8595",
+   "ror_name": "Universidade de Vigo",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Union Horizon 2020, EMI-TB (643558)"
+   "name": "European Union Horizon 2020, EMI-TB (643558)",
+   "ror": "https://ror.org/019w4f821",
+   "ror_name": "European Union",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

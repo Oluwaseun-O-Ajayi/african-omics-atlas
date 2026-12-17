@@ -13,6 +13,8 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from atlas_lib import clean_title
+
 import atlas_lib as lib
 import pages
 
@@ -53,7 +55,7 @@ def _study_rows(items: list[tuple[dict, str]], countries: dict) -> str:
     for r, role in sorted(items, key=lambda x: (-(x[0].get("year") or 0), x[0]["id"])):
         so = ", ".join(cname(c) for c in (r.get("sample_origin") or {}).get("countries", [])) or "Not stated"
         mi = ", ".join(cname(c) for c in (r.get("measurement") or {}).get("countries", [])) or "Not stated"
-        rows.append(f'<tr><td>{e(str(r.get("year") or ""))}</td><td><a href="../s/{e(r["id"])}.html">{e(r["title"])}</a> '
+        rows.append(f'<tr><td>{e(str(r.get("year") or ""))}</td><td><a href="../s/{e(r["id"])}.html">{e(clean_title(r["title"]))}</a> '
                     f'<span class="note">{e(r["id"])}</span></td><td>{e(role)}</td>'
                     f'<td>{e(", ".join(o.capitalize() for o in r.get("omics_types") or []))}</td><td>{e(so)}</td><td>{e(mi)}</td></tr>')
     return ('<div class="table-wrap"><table class="data-table"><thead><tr><th>Year</th><th>Study</th><th>Role</th><th>Omics</th>'

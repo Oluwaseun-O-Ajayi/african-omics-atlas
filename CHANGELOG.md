@@ -4,6 +4,14 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Footer follow links now include X and Instagram.
+- Light and dark theme switch in the menu on every page; the choice is kept on the reader's device, and the site follows the device setting until then.
+- Menu items in bold; on phones the menu wraps onto extra lines instead of hiding items off screen.
+- Home page: the four facts every record shows are set out beside the search; the hero buttons no longer repeat "Add your study".
+- Titles no longer show publisher markup such as <i>; journal names are shown as published (Scientific Reports, not "Scientific reports").
+- Unchecked records say "Not yet recorded" instead of "Not stated in article", which is a finding only a full-text check can make.
+- The embargo-release workflow skips quietly until the private intake repository is set up, instead of failing every day.
+
 - Every page footer links to the Atlas on Bluesky (@africanomicsatlas.org) and LinkedIn.
 
 - Verification batches 8 and 9 (12 December 2026): thirty-four more records checked field by field against the open-access full text.

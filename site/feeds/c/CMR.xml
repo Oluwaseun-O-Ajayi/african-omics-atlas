@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Cameroon</title>
   <id>https://africanomicsatlas.org/feeds/c/CMR.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/CMR.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -18,7 +18,7 @@
     <id>https://africanomicsatlas.org/s/AOA000511.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000511.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metagenomics; Diabetology &amp; metabolic syndrome 2025; AOA000511</summary>
+    <summary>Metagenomics; Diabetology &amp; Metabolic Syndrome 2025; AOA000511</summary>
   </entry>
   <entry>
     <title>Trans cohort metabolic reprogramming towards glutaminolysis in long-term successfully treated HIV-infection</title>

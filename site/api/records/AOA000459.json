@@ -167,7 +167,11 @@
   },
   {
    "role": "funder",
-   "name": "University of South Africa (M and D bursary)"
+   "name": "University of South Africa (M and D bursary)",
+   "ror": "https://ror.org/048cwvf49",
+   "ror_name": "University of South Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -174,11 +174,19 @@
   },
   {
    "role": "funder",
-   "name": "European Research Council, Horizon Europe (101039841)"
+   "name": "European Research Council, Horizon Europe (101039841)",
+   "ror": "https://ror.org/0472cxd90",
+   "ror_name": "European Research Council",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg GES fellowship"
+   "name": "University of Johannesburg GES fellowship",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

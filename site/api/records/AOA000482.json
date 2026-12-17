@@ -141,7 +141,11 @@
   },
   {
    "role": "facility",
-   "name": "ARC-BIO, Colorado State University, Fort Collins"
+   "name": "ARC-BIO, Colorado State University, Fort Collins",
+   "ror": "https://ror.org/03k1gpj17",
+   "ror_name": "Colorado State University",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",

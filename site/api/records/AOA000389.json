@@ -183,7 +183,11 @@
   },
   {
    "role": "funder",
-   "name": "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)"
+   "name": "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)",
+   "ror": "https://ror.org/052kwzs30",
+   "ror_name": "King Khalid University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

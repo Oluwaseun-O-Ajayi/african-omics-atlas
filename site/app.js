@@ -64,7 +64,7 @@
   }
   const $ = (sel) => document.querySelector(sel);
   const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-  const darkMode = () => window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  const darkMode = () => { const t = document.documentElement.getAttribute("data-theme"); if (t) return t === "dark"; return !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches); };
   const fmtPct = (x) => (x * 100).toFixed(0) + "%";
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const cname = (iso3) => (state.countries.get(iso3) || {}).name || iso3;
@@ -662,11 +662,13 @@
       window.addEventListener("hashchange", openFromHash);
       openFromHash();
       let lastDark = darkMode();
-      window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+      const rerender = () => {
         if (darkMode() === lastDark) return;
         lastDark = darkMode();
         renderMap(geo); renderYears(); renderOmics(); renderOwnership(); renderExplore(); renderCatalog();
-      });
+      };
+      window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", rerender);
+      document.addEventListener("aoa-theme", rerender);
     } catch (err) {
       $("#stats").innerHTML = `<p class="note">The Atlas data could not be loaded (${esc(err.message)}). If you opened this file directly from disk, serve the site folder with a local web server instead, for example <code>python -m http.server</code> inside <code>site/</code>.</p>`;
     }

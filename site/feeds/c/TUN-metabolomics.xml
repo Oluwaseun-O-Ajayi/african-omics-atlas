@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Tunisia</title>
   <id>https://africanomicsatlas.org/feeds/c/TUN-metabolomics.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/TUN-metabolomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -11,7 +11,7 @@
     <id>https://africanomicsatlas.org/s/AOA000484.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000484.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Natural products and bioprospecting 2023; AOA000484</summary>
+    <summary>Metabolomics; Natural Products and Bioprospecting 2023; AOA000484</summary>
   </entry>
   <entry>
     <title>Exploring the metabolic changes of Ceratitis capitata Vienna 8 strain across three developmental stages through probiotic larval diet supplementation</title>

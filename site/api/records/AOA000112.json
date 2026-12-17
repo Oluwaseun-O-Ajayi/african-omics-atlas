@@ -182,11 +182,19 @@
   },
   {
    "role": "funder",
-   "name": "German Centre for Infection Research (DZIF, TTU 03.703)"
+   "name": "German Centre for Infection Research (DZIF, TTU 03.703)",
+   "ror": "https://ror.org/028s4q594",
+   "ror_name": "German Center for Infection Research",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Horizon 2020 (WISE grant)"
+   "name": "Horizon 2020 (WISE grant)",
+   "ror": "https://ror.org/00q2y5s03",
+   "ror_name": "Horizon Discovery (United Kingdom)",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

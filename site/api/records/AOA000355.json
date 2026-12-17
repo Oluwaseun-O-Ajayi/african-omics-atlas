@@ -194,7 +194,11 @@
   },
   {
    "role": "facility",
-   "name": "Centre of Excellence in Mycotoxicology and Public Health, Ghent University"
+   "name": "Centre of Excellence in Mycotoxicology and Public Health, Ghent University",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -202,15 +206,27 @@
   },
   {
    "role": "funder",
-   "name": "Ghent University (MYTOX-SOUTH)"
+   "name": "Ghent University (MYTOX-SOUTH)",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Addis Ababa University thematic research grant"
+   "name": "Addis Ababa University thematic research grant",
+   "ror": "https://ror.org/038b8e254",
+   "ror_name": "Addis Ababa University",
+   "ror_country": "ET",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Research Council (Horizon 2020)"
+   "name": "European Research Council (Horizon 2020)",
+   "ror": "https://ror.org/0472cxd90",
+   "ror_name": "European Research Council",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

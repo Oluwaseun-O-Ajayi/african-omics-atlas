@@ -169,7 +169,11 @@
   },
   {
    "role": "funder",
-   "name": "National Research Centre (12010118)"
+   "name": "National Research Centre (12010118)",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, South Africa</title>
   <id>https://africanomicsatlas.org/feeds/c/ZAF-metabolomics.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/ZAF-metabolomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -11,14 +11,14 @@
     <id>https://africanomicsatlas.org/s/AOA000599.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000599.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Life (Basel, Switzerland) 2021; AOA000599</summary>
+    <summary>Metabolomics; Life 2021; AOA000599</summary>
   </entry>
   <entry>
     <title>Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes: Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent Tissues</title>
     <id>https://africanomicsatlas.org/s/AOA000598.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000598.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in plant science 2019; AOA000598</summary>
+    <summary>Metabolomics; Frontiers in Plant Science 2019; AOA000598</summary>
   </entry>
   <entry>
     <title>Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis</title>
@@ -60,7 +60,7 @@
     <id>https://africanomicsatlas.org/s/AOA000540.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000540.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in pharmacology 2021; AOA000540</summary>
+    <summary>Metabolomics; Frontiers in Pharmacology 2021; AOA000540</summary>
   </entry>
   <entry>
     <title>Integration of metabolomics and chemometrics with in-silico and in-vitro approaches to unravel SARS-Cov-2 inhibitors from South African plants</title>
@@ -116,7 +116,7 @@
     <id>https://africanomicsatlas.org/s/AOA000508.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000508.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Evidence-based complementary and alternative medicine : eCAM 2014; AOA000508</summary>
+    <summary>Metabolomics; Evidence-based Complementary and Alternative Medicine 2014; AOA000508</summary>
   </entry>
   <entry>
     <title>Machine Learning-based Differentiation of Japanese Plum Cultivars Based on Metabolite Profiling</title>
@@ -133,11 +133,11 @@
     <summary>Metabolomics; South African Journal of Science 2016; AOA000495</summary>
   </entry>
   <entry>
-    <title>Dataset on the differential metabolite composition of ripe and green fruit coats of &lt;i&gt;Solanum mauritianum&lt;/i&gt;</title>
+    <title>Dataset on the differential metabolite composition of ripe and green fruit coats of Solanum mauritianum</title>
     <id>https://africanomicsatlas.org/s/AOA000490.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000490.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Data in brief 2026; AOA000490</summary>
+    <summary>Metabolomics; Data in Brief 2026; AOA000490</summary>
   </entry>
   <entry>
     <title>Species- and Caste-Specific Gut Metabolomes in Fungus-Farming Termites</title>
@@ -151,7 +151,7 @@
     <id>https://africanomicsatlas.org/s/AOA000478.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000478.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Data in brief 2020; AOA000478</summary>
+    <summary>Metabolomics; Data in Brief 2020; AOA000478</summary>
   </entry>
   <entry>
     <title>In vitro inhibitory effects of Hypoxis hemerocallidea and Pentanisia prunelloides on α-amylase, α-glucosidase and pancreatic lipase activities associated with obesity-related metabolic disorders</title>

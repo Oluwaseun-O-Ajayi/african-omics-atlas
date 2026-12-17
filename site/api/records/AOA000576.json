@@ -307,19 +307,35 @@
   },
   {
    "role": "facility",
-   "name": "The Metabolomics Innovation Centre (metabolomics)"
+   "name": "The Metabolomics Innovation Centre (metabolomics)",
+   "ror": "https://ror.org/03r5x2b75",
+   "ror_name": "The Metabolomics Innovation Centre",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Bill & Melinda Gates Foundation (OPP1131320)"
+   "name": "Bill & Melinda Gates Foundation (OPP1131320)",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund (9403; 15122)"
+   "name": "Thrasher Research Fund (9403; 15122)",
+   "ror": "https://ror.org/03hnrwx04",
+   "ror_name": "Thrasher Research Fund",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)"
+   "name": "MRC/DfID/Wellcome Trust Global Health Trials Scheme (MR/M007367/1)",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -327,11 +343,19 @@
   },
   {
    "role": "funder",
-   "name": "VLIR-UOS Ghent University Global Minds Fund"
+   "name": "VLIR-UOS Ghent University Global Minds Fund",
+   "ror": "https://ror.org/00cv9y106",
+   "ror_name": "Ghent University",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Canadian Institutes of Health Research (156307)"
+   "name": "Canadian Institutes of Health Research (156307)",
+   "ror": "https://ror.org/01gavpb45",
+   "ror_name": "Canadian Institutes of Health Research",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

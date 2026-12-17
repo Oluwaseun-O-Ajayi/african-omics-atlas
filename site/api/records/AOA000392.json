@@ -192,7 +192,11 @@
   },
   {
    "role": "funder",
-   "name": "Beni-Suef University (project YR4-BSU2112)"
+   "name": "Beni-Suef University (project YR4-BSU2112)",
+   "ror": "https://ror.org/05pn4yv70",
+   "ror_name": "Beni-Suef University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

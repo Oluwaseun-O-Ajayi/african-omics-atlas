@@ -12,6 +12,8 @@ import html
 import json
 from pathlib import Path
 
+from atlas_lib import clean_title, display_journal
+
 LABELS = {
     "leadership": {"african_led": "African-led", "co_led": "Co-led", "external": "Led from outside Africa", "unknown": "Unknown"},
     "measurement": {"in_africa": "Measured in Africa", "partly": "Partly measured in Africa", "abroad": "Measured outside Africa", "unknown": "Not stated in article", "not_reviewed": "Not yet reviewed", "not_applicable": "No new measurements (computational)"},
@@ -83,7 +85,7 @@ def jsonld(r: dict, base: str, name: str, countries: dict) -> dict:
     ids = r.get("identifiers", {})
     doc = {
         "@context": "https://schema.org", "@type": "Dataset",
-        "name": f"{r['id']}: {r['title']}",
+        "name": f"{r['id']}: {clean_title(r['title'])}",
         "description": (f"{name} record for a {', '.join(r.get('omics_types') or ['omics'])} study"
                         + (f" on samples from {', '.join(countries.get(c, c) for c in r.get('sample_origin', {}).get('countries', []))}" if r.get("sample_origin", {}).get("countries") else "")
                         + ". Includes leadership, measurement location, data custody and funding."),
@@ -209,7 +211,7 @@ def improve_html(r: dict, base: str, name: str) -> str:
     """Ways for readers and authors to improve a record. Addresses come from contact.js at view time."""
     rid = r["id"]
     url = record_url(base, rid) if base else f"{rid}.html"
-    title = (r.get("title") or "")[:150]
+    title = clean_title(r.get("title") or "")[:150]
     corr = (f"Record: {rid} ({url})\nField to change (for example omics type, platform, sample origin, an author's country, a dataset):\n"
             "Current value:\nSuggested value:\nEvidence (section, table or figure of the article, or a data accession):\n"
             "Your name and affiliation (optional):\n")
@@ -285,7 +287,7 @@ def related_html(items: list, countries: dict) -> str:
     li = []
     for o, why in items:
         reasons = ", ".join(countries.get(w, w) for w in why[:3])
-        li.append(f'<li><a href="{e(o["id"])}.html">{e(o["title"])}</a> <span class="note">({e(o.get("year") or "")}; shared: {e(reasons)})</span></li>')
+        li.append(f'<li><a href="{e(o["id"])}.html">{e(clean_title(o["title"]))}</a> <span class="note">({e(o.get("year") or "")}; shared: {e(reasons)})</span></li>')
     return ('<h2 style="font-size:18px;margin-top:22px">Related studies in the Atlas</h2>'
             '<p class="note">Chosen from shared topic, organism, sample country, keywords, lead institution and omics type. '
             'No reading history is used.</p><ul class="related">' + "".join(li) + "</ul>")
@@ -293,7 +295,7 @@ def related_html(items: list, countries: dict) -> str:
 
 def share_html(r: dict, base: str, name: str) -> str:
     url = record_url(base, r["id"]) if base else f'{r["id"]}.html'
-    text = f'{r["title"][:180]} ({r["id"]}, {name})'
+    text = f'{clean_title(r["title"])[:180]} ({r["id"]}, {name})'
     from urllib.parse import quote
     return ('<h2 style="font-size:18px;margin-top:22px">Share this record</h2><p class="share">'
             f'<button type="button" class="btn-link" data-copy="{e(url)}">Copy link</button> · '
@@ -345,7 +347,12 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
                 + (f'<p>See <a href="{e(sup)}.html">{e(sup)}</a>.</p>' if sup else ""))
     else:
         if ind:
-            own = "".join(f'<div class="own"><span class="k">{DIM_NAMES[k]}</span><span class="v">{e(LABELS[k].get(ind[k], ind[k]))}</span></div>'
+            def ind_label(k):
+                # "Not stated in article" is a finding of the full-text check; before that check it would overstate.
+                if ind[k] == "unknown" and r.get("status") != "verified":
+                    return "Not yet recorded"
+                return LABELS[k].get(ind[k], ind[k])
+            own = "".join(f'<div class="own"><span class="k">{DIM_NAMES[k]}</span><span class="v">{e(ind_label(k))}</span></div>'
                           for k in DIM_NAMES if k in ind)
         else:
             own = ""
@@ -431,7 +438,7 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
     ld = json.dumps(jsonld(r, base, name, countries), ensure_ascii=False).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(r['id'])}: {e(r['title'][:120])}</title>
+<title>{e(r['id'])}: {e(clean_title(r['title'])[:120])}</title>
 <meta name="description" content="{e(name)} record {e(r['id'])}. {e(STATUS_TEXT_EMBARGO if r.get('embargo') else STATUS_TEXT[r['status']])}">
 {canonical}<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css">
 <script type="application/ld+json">{ld}</script><script src="../i18n.js" defer></script><script src="../contact.js" defer></script></head>
@@ -439,8 +446,8 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
 {SUB_NAV}</div></header>
 <main class="wrap" style="padding:32px 20px">
 <p class="note">{e(r['id'])} · <span class="badge {e(r['status'])}">{e(r['status'])}</span> · {e(STATUS_TEXT_EMBARGO if r.get('embargo') else STATUS_TEXT[r['status']])}</p>
-<h1 style="font-size:clamp(22px,3vw,30px);line-height:1.25;margin:6px 0 8px">{e(r['title'])}</h1>
-<p style="color:var(--ink-2);margin:0 0 12px">{e(r.get('journal') or '')} {e(r.get('year') or '')} {' · '.join(links)}</p>
+<h1 style="font-size:clamp(22px,3vw,30px);line-height:1.25;margin:6px 0 8px">{e(clean_title(r['title']))}</h1>
+<p style="color:var(--ink-2);margin:0 0 12px">{e(display_journal(r.get('journal') or ''))} {e(r.get('year') or '')} {' · '.join(links)}</p>
 {body}
 </main>{SUB_FOOTER.format(name=e(name), extra=" Record data CC BY 4.0.")}</body></html>
 """
@@ -486,9 +493,9 @@ def _atom(title: str, self_url: str, site_url: str, entries: list[dict], updated
         when = (r.get("provenance") or {}).get("created") or updated
         summary = "; ".join(x for x in (
             ", ".join(o.capitalize() for o in r.get("omics_types") or []),
-            f"{r.get('journal') or ''} {r.get('year') or ''}".strip(),
+            f"{display_journal(r.get('journal') or '')} {r.get('year') or ''}".strip(),
             r["id"]) if x)
-        out += ["  <entry>", f"    <title>{html.escape(r['title'])}</title>", f"    <id>{html.escape(iri(r['id']))}</id>",
+        out += ["  <entry>", f"    <title>{html.escape(clean_title(r['title']))}</title>", f"    <id>{html.escape(iri(r['id']))}</id>",
                 f'    <link href="{html.escape(iri(r["id"]))}"/>' if base else "", f"    <updated>{when}T00:00:00Z</updated>",
                 f"    <summary>{html.escape(summary)}</summary>", "  </entry>"]
     out.append("</feed>")

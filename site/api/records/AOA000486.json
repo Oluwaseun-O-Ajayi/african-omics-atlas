@@ -155,11 +155,19 @@
   },
   {
    "role": "facility",
-   "name": "Proteom'IC core facility, Institut Cochin, Paris"
+   "name": "Proteom'IC core facility, Institut Cochin, Paris",
+   "ror": "https://ror.org/051sk4035",
+   "ror_name": "Institut Cochin",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Agence Nationale de la Recherche (17-CE17-0001; 23-CE17-0050)"
+   "name": "Agence Nationale de la Recherche (17-CE17-0001; 23-CE17-0050)",
+   "ror": "https://ror.org/00rbzpz17",
+   "ror_name": "Agence Nationale de la Recherche",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

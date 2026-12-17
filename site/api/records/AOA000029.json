@@ -186,7 +186,11 @@
   },
   {
    "role": "facility",
-   "name": "Central Analytical Facility, Stellenbosch University"
+   "name": "Central Analytical Facility, Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -198,7 +202,11 @@
   },
   {
    "role": "funder",
-   "name": "South African Medical Research Council (Self-initiated Research grant)"
+   "name": "South African Medical Research Council (Self-initiated Research grant)",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

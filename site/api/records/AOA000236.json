@@ -162,11 +162,19 @@
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust (077383/Z/05/Z; 090532/Z/09/Z)"
+   "name": "Wellcome Trust (077383/Z/05/Z; 090532/Z/09/Z)",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Bill & Melinda Gates Foundation through the Foundation for the NIH (566)"
+   "name": "Bill & Melinda Gates Foundation through the Foundation for the NIH (566)",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Senegal</title>
   <id>https://africanomicsatlas.org/feeds/c/SEN.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/SEN.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -14,11 +14,11 @@
     <summary>Metabolomics; Science Advances 2025; AOA000581</summary>
   </entry>
   <entry>
-    <title>Metabolic Profile of Senegalese Sole (&lt;i&gt;Solea senegalensis&lt;/i&gt;) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture</title>
+    <title>Metabolic Profile of Senegalese Sole (Solea senegalensis) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture</title>
     <id>https://africanomicsatlas.org/s/AOA000485.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000485.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules (Basel, Switzerland) 2025; AOA000485</summary>
+    <summary>Metabolomics; Molecules 2025; AOA000485</summary>
   </entry>
   <entry>
     <title>Chemical composition and antioxidant properties of selected mangrove species from the Sine Saloum Delta (Senegal) using UHPLC-MS/MS and molecular networking</title>

@@ -167,7 +167,11 @@
   },
   {
    "role": "funder",
-   "name": "International AIDS Society, CIPHER grant 2017/560-FEU"
+   "name": "International AIDS Society, CIPHER grant 2017/560-FEU",
+   "ror": "https://ror.org/00p8ta394",
+   "ror_name": "International AIDS Society",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

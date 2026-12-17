@@ -201,11 +201,19 @@
   },
   {
    "role": "facility",
-   "name": "Quadram Institute Bioscience, Norwich"
+   "name": "Quadram Institute Bioscience, Norwich",
+   "ror": "https://ror.org/04td3ys19",
+   "ror_name": "Quadram Institute",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "UK Biotechnology and Biological Sciences Research Council (GCRF; BB/R012512/1; BB/R012490/1)"
+   "name": "UK Biotechnology and Biological Sciences Research Council (GCRF; BB/R012512/1; BB/R012490/1)",
+   "ror": "https://ror.org/00cwqg982",
+   "ror_name": "Biotechnology and Biological Sciences Research Council",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

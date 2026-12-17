@@ -174,7 +174,11 @@
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg and NRF scholarships"
+   "name": "University of Johannesburg and NRF scholarships",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

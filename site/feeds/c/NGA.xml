@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Nigeria</title>
   <id>https://africanomicsatlas.org/feeds/c/NGA.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/NGA.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -207,7 +207,7 @@
     <id>https://africanomicsatlas.org/s/AOA000086.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000086.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Data in brief 2023; AOA000086</summary>
+    <summary>Metabolomics; Data in Brief 2023; AOA000086</summary>
   </entry>
   <entry>
     <title>Metabolite profiling for biomarkers in Schistosoma haematobium infection and associated bladder pathologies</title>

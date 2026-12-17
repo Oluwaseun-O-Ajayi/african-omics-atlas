@@ -46,8 +46,51 @@
   });
 
 
+
+  // Light or dark theme: follows the device until the reader chooses; the choice is kept on this device.
+  const THEME_KEY = "aoa-theme";
+  const rootEl = document.documentElement;
+  const media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+  function savedTheme() { try { return localStorage.getItem(THEME_KEY); } catch (e) { return null; } }
+  function setTheme(t) {
+    if (t === "light" || t === "dark") rootEl.setAttribute("data-theme", t); else rootEl.removeAttribute("data-theme");
+  }
+  function effectiveTheme() { return rootEl.getAttribute("data-theme") || (media && media.matches ? "dark" : "light"); }
+  setTheme(savedTheme());
+  const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+  function themeLabel(fr) {
+    const next = effectiveTheme() === "dark" ? "light" : "dark";
+    if (fr) return next === "dark" ? "Thème sombre" : "Thème clair";
+    return next === "dark" ? "Dark" : "Light";
+  }
+  function addThemeSwitch() {
+    const ul = document.querySelector(".site-header nav ul");
+    if (!ul || document.getElementById("theme-switch")) return;
+    const fr = (window.AOA_LANG || rootEl.lang || "").slice(0, 2) === "fr";
+    const li = document.createElement("li");
+    const b = document.createElement("button");
+    b.type = "button"; b.id = "theme-switch";
+    const paint = () => {
+      const toDark = effectiveTheme() !== "dark";
+      b.innerHTML = (toDark ? MOON : SUN) + "<span>" + themeLabel(fr) + "</span>";
+      b.setAttribute("aria-label", fr ? (toDark ? "Passer au thème sombre" : "Passer au thème clair") : (toDark ? "Switch to dark theme" : "Switch to light theme"));
+    };
+    b.addEventListener("click", () => {
+      const t = effectiveTheme() === "dark" ? "light" : "dark";
+      setTheme(t);
+      try { localStorage.setItem(THEME_KEY, t); } catch (e) { /* private mode: applies to this page only */ }
+      paint();
+      document.dispatchEvent(new CustomEvent("aoa-theme"));
+    });
+    if (media && media.addEventListener) media.addEventListener("change", paint);
+    paint();
+    li.appendChild(b);
+    ul.appendChild(li);
+  }
+
   // Follow links in every page footer (one place to change them).
-  const FOLLOW = [["Bluesky", "https://bsky.app/profile/africanomicsatlas.org"], ["LinkedIn", "https://www.linkedin.com/company/african-omics-atlas/"]];
+  const FOLLOW = [["LinkedIn", "https://www.linkedin.com/company/african-omics-atlas/"], ["Bluesky", "https://bsky.app/profile/africanomicsatlas.org"], ["X", "https://x.com/africanomicsatl"], ["Instagram", "https://www.instagram.com/africanomicsatlas/"]];
   function addFollow() {
     document.querySelectorAll("footer").forEach((f) => {
       if (f.querySelector(".footer-follow")) return;
@@ -62,7 +105,8 @@
       (f.firstElementChild || f).appendChild(p);
     });
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", addFollow); else addFollow();
+  const onReady = () => { addFollow(); addThemeSwitch(); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", onReady); else onReady();
 
   window.aoaContact = apply;
   fetch(cfgUrl).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((cfg) => {

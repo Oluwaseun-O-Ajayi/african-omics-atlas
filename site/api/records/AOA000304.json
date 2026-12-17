@@ -208,7 +208,11 @@
   },
   {
    "role": "funder",
-   "name": "Karolinska Institutet Foundations"
+   "name": "Karolinska Institutet Foundations",
+   "ror": "https://ror.org/056d84691",
+   "ror_name": "Karolinska Institutet",
+   "ror_country": "SE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

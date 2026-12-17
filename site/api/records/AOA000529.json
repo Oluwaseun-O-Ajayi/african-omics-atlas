@@ -243,11 +243,19 @@
   },
   {
    "role": "funder",
-   "name": "World Bank African Centres of Excellence (WACCBIP + NCDs)"
+   "name": "World Bank African Centres of Excellence (WACCBIP + NCDs)",
+   "ror": "https://ror.org/00ae7jd04",
+   "ror_name": "World Bank",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust and UK FCDO through DELTAS Africa (DEL-15-007)"
+   "name": "Wellcome Trust and UK FCDO through DELTAS Africa (DEL-15-007)",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

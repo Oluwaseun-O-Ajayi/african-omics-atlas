@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Ghana</title>
   <id>https://africanomicsatlas.org/feeds/c/GHA.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/GHA.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -32,7 +32,7 @@
     <id>https://africanomicsatlas.org/s/AOA000476.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000476.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Proteome science 2016; AOA000476</summary>
+    <summary>Proteomics; Proteome Science 2016; AOA000476</summary>
   </entry>
   <entry>
     <title>Integrative proteomic profiling of malaria-derived microparticles: A mass spectrometry–based study</title>

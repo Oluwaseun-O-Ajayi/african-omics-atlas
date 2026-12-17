@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metabolomics studies, Egypt</title>
   <id>https://africanomicsatlas.org/feeds/c/EGY-metabolomics.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/EGY-metabolomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -11,28 +11,28 @@
     <id>https://africanomicsatlas.org/s/AOA000608.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000608.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Scientific reports 2026; AOA000608</summary>
+    <summary>Metabolomics; Scientific Reports 2026; AOA000608</summary>
   </entry>
   <entry>
     <title>Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)</title>
     <id>https://africanomicsatlas.org/s/AOA000607.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000607.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Neotropical entomology 2026; AOA000607</summary>
+    <summary>Metabolomics; Neotropical Entomology 2026; AOA000607</summary>
   </entry>
   <entry>
-    <title>&lt;i&gt;Washingtonia robusta&lt;/i&gt; H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition</title>
+    <title>Washingtonia robusta H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition</title>
     <id>https://africanomicsatlas.org/s/AOA000605.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000605.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Integrative cancer therapies 2025; AOA000605</summary>
+    <summary>Metabolomics; Integrative Cancer Therapies 2025; AOA000605</summary>
   </entry>
   <entry>
     <title>Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential</title>
     <id>https://africanomicsatlas.org/s/AOA000602.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000602.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Metabolomics; Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society 2023; AOA000602</summary>
+    <summary>Metabolomics; Saudi Pharmaceutical Journal 2023; AOA000602</summary>
   </entry>
   <entry>
     <title>Metabolites Proﬁling of Pouteria Campechiana (Kunth) Baehni Different Organs Using UPLC-PDA-MS and its Biological Activities</title>
@@ -60,7 +60,7 @@
     <id>https://africanomicsatlas.org/s/AOA000554.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000554.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules (Basel, Switzerland) 2022; AOA000554</summary>
+    <summary>Metabolomics; Molecules 2022; AOA000554</summary>
   </entry>
   <entry>
     <title>Metabolites profiling of Mimusops caffra leaf via multiplex GC-MS and UPLC-MS/MS approaches in relation to its antioxidant and anti-inflammatory activities</title>
@@ -186,7 +186,7 @@
     <id>https://africanomicsatlas.org/s/AOA000480.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000480.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Saudi journal of biological sciences 2021; AOA000480</summary>
+    <summary>Metabolomics; Saudi Journal of Biological Sciences 2021; AOA000480</summary>
   </entry>
   <entry>
     <title>Guazuma ulmifolia butanol extract protects against cadmium-induced hepatotoxicity via HO-1/Sirt-1 activation, miRNA–lncRNA modulation, and metabolic reprogramming</title>

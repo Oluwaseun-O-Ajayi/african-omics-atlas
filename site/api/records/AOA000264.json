@@ -192,15 +192,27 @@
   },
   {
    "role": "facility",
-   "name": "Human Metabolome Technologies, Yamagata"
+   "name": "Human Metabolome Technologies, Yamagata",
+   "ror": "https://ror.org/04t4rvp17",
+   "ror_name": "Human Metabolome Technologies, Inc. (Japan)",
+   "ror_country": "JP",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund (12440)"
+   "name": "Thrasher Research Fund (12440)",
+   "ror": "https://ror.org/03hnrwx04",
+   "ror_name": "Thrasher Research Fund",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust (108061/Z/15/Z)"
+   "name": "Wellcome Trust (108061/Z/15/Z)",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -216,7 +228,11 @@
   },
   {
    "role": "funder",
-   "name": "NIHR Global Health Research programme (16/136/33)"
+   "name": "NIHR Global Health Research programme (16/136/33)",
+   "ror": "https://ror.org/059qgvg50",
+   "ror_name": "Health Research",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

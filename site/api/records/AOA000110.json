@@ -217,7 +217,11 @@
   },
   {
    "role": "facility",
-   "name": "West Coast Metabolomics Center, University of California, Davis"
+   "name": "West Coast Metabolomics Center, University of California, Davis",
+   "ror": "https://ror.org/05rrcem69",
+   "ror_name": "University of California, Davis",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

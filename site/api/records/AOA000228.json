@@ -181,7 +181,11 @@
   },
   {
    "role": "facility",
-   "name": "Target Discovery Institute Mass Spectrometry Laboratory"
+   "name": "Target Discovery Institute Mass Spectrometry Laboratory",
+   "ror": "https://ror.org/05t8s3y29",
+   "ror_name": "Discovery Institute",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -197,7 +201,11 @@
   },
   {
    "role": "funder",
-   "name": "Bill & Melinda Gates Foundation (OPP1078791)"
+   "name": "Bill & Melinda Gates Foundation (OPP1078791)",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

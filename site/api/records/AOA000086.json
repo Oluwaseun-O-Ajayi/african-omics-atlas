@@ -136,11 +136,19 @@
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg Global Excellence and Stature (GES 4.0)"
+   "name": "University of Johannesburg Global Excellence and Stature (GES 4.0)",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg Research Committee (URC 2022)"
+   "name": "University of Johannesburg Research Committee (URC 2022)",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added proteomics studies</title>
   <id>https://africanomicsatlas.org/feeds/o/proteomics.xml</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/o/proteomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -11,7 +11,7 @@
     <id>https://africanomicsatlas.org/s/AOA000606.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000606.html"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Proteomics; Scientific reports 2026; AOA000606</summary>
+    <summary>Proteomics; Scientific Reports 2026; AOA000606</summary>
   </entry>
   <entry>
     <title>Application of a Novel Proteomic Microarray Reveals High Exposure to Diarrhoeagenic Escherichia coli among Children in Zambia Participating in a Phase I Clinical Trial</title>
@@ -25,7 +25,7 @@
     <id>https://africanomicsatlas.org/s/AOA000583.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000583.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Proteomics; Plants (Basel, Switzerland) 2023; AOA000583</summary>
+    <summary>Proteomics; Plants 2023; AOA000583</summary>
   </entry>
   <entry>
     <title>Comparative Label-Based Proteomics of Venoms from Echis ocellatus, Naja nigricollis, and Bitis arietans</title>
@@ -200,14 +200,14 @@
     <id>https://africanomicsatlas.org/s/AOA000486.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000486.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Molecular &amp; cellular proteomics : MCP 2026; AOA000486</summary>
+    <summary>Proteomics; Molecular &amp; Cellular Proteomics 2026; AOA000486</summary>
   </entry>
   <entry>
     <title>Proteomic analysis of microparticles isolated from malaria positive blood samples</title>
     <id>https://africanomicsatlas.org/s/AOA000476.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000476.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Proteome science 2016; AOA000476</summary>
+    <summary>Proteomics; Proteome Science 2016; AOA000476</summary>
   </entry>
   <entry>
     <title>Proteomics Using Draft Genomes: A Case Study in Spotted Hyena</title>

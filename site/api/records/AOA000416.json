@@ -187,11 +187,19 @@
   },
   {
    "role": "funder",
-   "name": "South African Medical Research Council (Junior Research Fellowship)"
+   "name": "South African Medical Research Council (Junior Research Fellowship)",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of Cape Town and CSIR bursaries"
+   "name": "University of Cape Town and CSIR bursaries",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

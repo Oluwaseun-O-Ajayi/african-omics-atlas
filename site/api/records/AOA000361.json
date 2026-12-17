@@ -187,7 +187,11 @@
   },
   {
    "role": "funder",
-   "name": "South African Medical Research Council (MRC-RFA-UFSP-01-2013/CCAMP)"
+   "name": "South African Medical Research Council (MRC-RFA-UFSP-01-2013/CCAMP)",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
