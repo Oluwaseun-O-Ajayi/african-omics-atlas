@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr" data-en-version="sustainability.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Déclaration de pérennité · African Omics Atlas</title><meta name="description" content="L&#x27;African Omics Atlas est conçu pour fonctionner pendant des décennies, pour un coût presque nul, avec peu de travail courant, et pour rester utilisable là où la connexion et les budgets sont limités."><link rel="alternate" hreflang="en" href="sustainability.html"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=5c7f85da97"><script src="../i18n.js?v=5ca5d2f300" defer></script><script src="../contact.js?v=98b33e8c00" defer></script></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><p class="note">Traduction française. La <a href="sustainability.html" lang="en" onclick="try{localStorage.setItem('aoa-lang','en')}catch(e){}">version anglaise</a> fait foi en cas de divergence.</p>
+<h1>Déclaration de pérennité</h1>
+<p>L'African Omics Atlas est conçu pour fonctionner pendant des décennies, pour un coût presque nul, avec peu de travail courant, et pour rester utilisable là où la connexion et les budgets sont limités.</p>
+<h2>Financement et coût de fonctionnement</h2>
+<table>
+<thead>
+<tr>
+<th>Poste</th>
+<th>Service</th>
+<th>Coût</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Code, historique, dépôts, automatisation</td>
+<td>GitHub (dépôt public, Actions, Pages)</td>
+<td>Gratuit pour les dépôts publics</td>
+</tr>
+<tr>
+<td>Archives des versions avec DOI</td>
+<td>Zenodo (CERN)</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td>Archive du code source</td>
+<td>Software Heritage</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td>Miroir</td>
+<td>Codeberg ou GitLab</td>
+<td>Gratuit</td>
+</tr>
+<tr>
+<td>Nom de domaine</td>
+<td>N'importe quel bureau d'enregistrement, détenu à titre personnel</td>
+<td>Environ le prix d'un domaine chaque année</td>
+</tr>
+</tbody>
+</table>
+<p>Aucune subvention n'est nécessaire pour maintenir l'Atlas en ligne. Les financements futurs serviront à la curation, à la formation et au rayonnement ; la pérennité des fiches n'en dépend jamais.</p>
+<h2>Financer la croissance sans vendre les données</h2>
+<p>Faire fonctionner l'Atlas ne coûte presque rien ; le faire grandir (curateurs dans chaque région, relecture en français et dans d'autres langues, formation, rapport annuel) a un coût. Cette croissance sera financée de manière à garder les données ouvertes et indépendantes :</p>
+<ul>
+<li><strong>Subventions et bourses</strong> pour la curation, la formation et le rapport annuel, auprès de financeurs des infrastructures de recherche, de la science ouverte et de la science en Afrique.</li>
+<li><strong>Partenaires institutionnels</strong> (universités, conseils de la recherche, plateformes, consortiums) qui soutiennent la curation dans leur pays ou leur domaine, mentionnés sur la page « Participer ».</li>
+<li><strong>Analyses et notes de synthèse commandées</strong>, fondées sur les données publiques, pour des financeurs, des gouvernements et des revues. L'analyse est payante ; les données qu'elle utilise restent gratuites pour tous.</li>
+<li><strong>Formations</strong> au dépôt, à la gestion des données et aux indicateurs, pour les laboratoires et les programmes doctoraux.</li>
+</ul>
+<p>Règles qu'aucun financement ne modifie :</p>
+<ol>
+<li>Les fiches, les identifiants, les téléchargements et l'API restent gratuits et ouverts (CC BY 4.0). Personne ne paie pour figurer dans l'Atlas, et personne ne peut payer pour en être retiré ou pour modifier une fiche.</li>
+<li>L'Atlas ne publie aucun score ni classement de chercheurs ou d'institutions, payant ou non.</li>
+<li>Un financeur ou un partenaire n'a aucun droit de regard sur les fiches, les définitions ou les indicateurs publiés, y compris ceux qui concernent ses propres financements. Les définitions ne changent que selon la procédure décrite dans la page de gouvernance, chaque changement étant consigné dans le journal des modifications.</li>
+<li>Chaque source de financement est publiée avec son montant et son objet.</li>
+</ol>
+<h2>Aspects techniques</h2>
+<ul>
+<li>Le site est statique : des fichiers simples construits à partir des fiches. Il n'y a ni serveur ni base de données à maintenir, à mettre à jour ou à payer.</li>
+<li>Chaque modification est vérifiée automatiquement (schéma, vocabulaires, registre des identifiants, tests) avant publication. Une vérification échouée arrête la publication et laisse le site en ligne inchangé.</li>
+<li>La publication remplace tout le site d'un coup : les visiteurs ne voient jamais une page à moitié mise à jour, et la maintenance courante n'entraîne aucune interruption.</li>
+<li>Un contrôle hebdomadaire teste le site en ligne, les fiches et l'accès aux dépôts sous embargo, et ouvre un ticket (qui envoie un courriel à la personne responsable) en cas de problème.</li>
+<li>Les formats sont ouverts et simples (YAML, JSON, CSV, HTML), lisibles sans logiciel particulier dans plusieurs décennies.</li>
+</ul>
+<h2>Aspects environnementaux</h2>
+<p>Les pages stockées ne demandent aucun calcul à chaque visite. Le site ne charge aucun script, police, traceur ou publicité de tiers, et les graphiques sont dessinés dans le navigateur du visiteur à partir de petits fichiers de données. La page d'accueil charge une version allégée de chaque fiche et ne récupère les mots utilisés pour la recherche que lorsque quelqu'un lance une recherche ; elle s'ouvre donc rapidement sur une connexion mobile lente.</p>
+<h2>Aspects sociaux et scientifiques</h2>
+<ul>
+<li>Un dépôt prend quelques minutes, ne demande aucun logiciel et fonctionne sur un téléphone.</li>
+<li>Les règles, les définitions et chaque chiffre sont publics et versionnés : les résultats peuvent être vérifiés, contestés et reproduits.</li>
+<li>La reconnaissance est permanente : chaque étude conserve son identifiant AOA, et chaque page mentionne ses auteurs et ses déposants.</li>
+<li>Les curateurs sont recrutés dans des institutions africaines, et la gouvernance donne la majorité des voix aux chercheurs africains sur les règles à mesure que la communauté grandit.</li>
+</ul>
+<h2>Continuité</h2>
+<p>Les miroirs, archives, sauvegardes et la succession sont décrits dans <a href="ownership-and-continuity.fr.html">propriété et continuité</a>.</p></div></main>
+<footer class="site-footer"><div class="wrap"><p class="footer-invite"><strong>Contribute:</strong> <a href="../deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="../facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="../get-involved.html#interest">Join as a curator</a></p> African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer></body></html>

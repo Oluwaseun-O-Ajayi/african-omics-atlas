@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Translation · African Omics Atlas</title><meta name="description" content="The website is in English and French. A visitor switches with the Français / English link at the end of the menu; the choice is remembered in their browser. A link can also open a page in French..."><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=d42a38239b"><script src="../contact.js?v=98b33e8c00" defer></script></head>
+<html lang="en" data-fr-version="translation.fr.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation · African Omics Atlas</title><meta name="description" content="The website is in English and French. A visitor switches with the Français / English link at the end of the menu; the choice is remembered in their browser. A link can also open a page in French..."><link rel="alternate" hreflang="fr" href="translation.fr.html"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=5c7f85da97"><script src="../i18n.js?v=5ca5d2f300" defer></script><script src="../contact.js?v=98b33e8c00" defer></script></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
 <nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
 <main><div class="wrap narrow prose doc"><h1>Translation</h1>
@@ -10,10 +10,11 @@
 <li><code>site/i18n/fr.json</code> holds every French text, keyed by the English text it replaces. Pages and scripts stay in English and need no change: <code>site/i18n.js</code> replaces each matching text on the page, including text the page scripts add later (filters, charts, form messages).</li>
 <li>Sentences that contain numbers are matched by the patterns at the end of the file (<code>_patterns</code>): a regular expression for the English sentence and its French form, with <code>$1</code>, <code>$2</code> for the numbers.</li>
 <li>The report page is written in both languages at each build (<code>report.html</code>, <code>report.fr.html</code>) by <code>scripts/report.py</code>; its French text is in the <code>T["fr"]</code> block of that file.</li>
-<li>Study data are never translated: titles, names, institutions, and the methods vocabulary of the deposit form (instrument, ionisation and acquisition terms), which follows the international PSI-MS terms used in English by francophone laboratories as well. The guides under <code>docs/</code> are in English.</li>
+<li>Study data are never translated: titles, names, institutions, and the methods vocabulary of the deposit form (instrument, ionisation and acquisition terms), which follows the international PSI-MS terms used in English by francophone laboratories as well.</li>
+<li>The guides under <code>docs/</code> are in English and French (<code>docs/fr/</code>). Each French guide links to the English original, which prevails if the two differ.</li>
 </ul>
-<h2>Review before launch</h2>
-<p>The French text was written for the Atlas and has not yet been reviewed by a native French-speaking scientist. Before launch, ask a francophone colleague (ideally from West or Central Africa) to read the home page, the deposit form and the report in French and send corrections.</p>
+<h2>Review</h2>
+<p>The French text was written for the Atlas and has not yet been reviewed by a native French-speaking scientist. Ask a francophone colleague (ideally from West or Central Africa) to read the home page, the deposit form, the report and the guides in French and send corrections.</p>
 <h2>Correcting or adding a translation</h2>
 <p>Program: a text editor (VS Code).</p>
 <ol>

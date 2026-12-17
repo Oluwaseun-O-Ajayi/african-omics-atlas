@@ -13,7 +13,13 @@
   let lang = params.get("lang") || saved || "en";
   if (!["en", "fr"].includes(lang)) lang = "en";
   if (params.get("lang")) { try { localStorage.setItem(KEY, lang); } catch (_) { /* ignore */ } }
+  /* Guides exist as separate English and French pages. A reader who has chosen a language is taken to that
+     page; a reader with no choice yet who lands on a French page (from a search, say) stays in French. */
+  const pageLang = (document.documentElement.lang || "en").slice(0, 2);
+  if (!saved && !params.get("lang") && pageLang === "fr") lang = "fr";
   window.AOA_LANG = lang;
+  const other = document.documentElement.getAttribute(lang === "fr" ? "data-fr-version" : "data-en-version");
+  if (other && pageLang !== lang) { window.location.replace(other + window.location.hash); return; }
 
   function addSwitch() {
     const ul = document.querySelector(".site-header nav ul");

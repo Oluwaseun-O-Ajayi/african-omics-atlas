@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr" data-en-version="translation.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traduction · African Omics Atlas</title><meta name="description" content="Le site est en anglais et en français. Le visiteur change de langue avec le lien Français / English à la fin du menu ; son choix est mémorisé dans son navigateur. Un lien peut aussi ouvrir..."><link rel="alternate" hreflang="en" href="translation.html"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=5c7f85da97"><script src="../i18n.js?v=5ca5d2f300" defer></script><script src="../contact.js?v=98b33e8c00" defer></script></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><p class="note">Traduction française. La <a href="translation.html" lang="en" onclick="try{localStorage.setItem('aoa-lang','en')}catch(e){}">version anglaise</a> fait foi en cas de divergence.</p>
+<h1>Traduction</h1>
+<p>Le site est en anglais et en français. Le visiteur change de langue avec le lien <strong>Français / English</strong> à la fin du menu ; son choix est mémorisé dans son navigateur. Un lien peut aussi ouvrir directement une page en français en ajoutant <code>?lang=fr</code> à l'adresse.</p>
+<h2>Fonctionnement</h2>
+<ul>
+<li><code>site/i18n/fr.json</code> contient tous les textes français, chacun associé au texte anglais qu'il remplace. Les pages et les scripts restent en anglais et n'ont pas besoin d'être modifiés : <code>site/i18n.js</code> remplace chaque texte correspondant sur la page, y compris le texte que les scripts ajoutent ensuite (filtres, graphiques, messages des formulaires).</li>
+<li>Les phrases qui contiennent des nombres sont traitées par les modèles en fin de fichier (<code>_patterns</code>) : une expression régulière pour la phrase anglaise et sa forme française, avec <code>$1</code>, <code>$2</code> pour les nombres.</li>
+<li>La page du rapport est écrite dans les deux langues à chaque génération du site (<code>report.html</code>, <code>report.fr.html</code>) par <code>scripts/report.py</code> ; son texte français se trouve dans le bloc <code>T["fr"]</code> de ce fichier.</li>
+<li>Les guides sous <code>docs/</code> existent en anglais et en français (<code>docs/fr/</code>). La version française de chaque guide renvoie à l'original anglais, qui fait foi en cas de divergence.</li>
+<li>Les données des études ne sont jamais traduites : titres, noms, institutions, et le vocabulaire des méthodes du formulaire de dépôt (termes d'instrument, d'ionisation et d'acquisition), qui suit les termes internationaux PSI-MS, employés en anglais également par les laboratoires francophones.</li>
+</ul>
+<h2>Relecture</h2>
+<p>Le texte français a été rédigé pour l'Atlas et n'a pas encore été relu par un ou une scientifique dont le français est la langue maternelle. Il est demandé à un ou une collègue francophone (de préférence d'Afrique de l'Ouest ou centrale) de lire en français la page d'accueil, le formulaire de dépôt, le rapport et les guides, puis d'envoyer ses corrections.</p>
+<h2>Corriger ou ajouter une traduction</h2>
+<p>Programme : un éditeur de texte (VS Code).</p>
+<ol>
+<li>Ouvrir <code>site/i18n/fr.json</code>. Chercher le texte anglais (Ctrl+F) et modifier le texte français après les deux-points. Conserver les guillemets et la virgule en fin de ligne.</li>
+<li>Si un texte anglais apparaît encore sur une page en français, ajouter une ligne : <code>"Texte anglais tel qu'il s'affiche": "texte français",</code>.</li>
+<li>Pour un guide, modifier le fichier correspondant dans <code>docs/fr/</code>.</li>
+<li>Vérification : ouvrir la page avec <code>?lang=fr</code> une fois le site reconstruit. Les tests automatiques (le processus <code>validate</code>) vérifient que le fichier reste valide.</li>
+</ol>
+<h2>Ajouter une langue</h2>
+<p>Copier <code>fr.json</code>, par exemple en <code>pt.json</code> ou <code>ar.json</code>, traduire les valeurs, puis ajouter le code de la langue à la liste de <code>site/i18n.js</code> (<code>["en", "fr"]</code>) et au lien de changement de langue. L'arabe s'écrit de droite à gauche et demande aussi <code>dir="rtl"</code> sur la page lorsqu'il est choisi.</p></div></main>
+<footer class="site-footer"><div class="wrap"><p class="footer-invite"><strong>Contribute:</strong> <a href="../deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="../facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="../get-involved.html#interest">Join as a curator</a></p> African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer></body></html>

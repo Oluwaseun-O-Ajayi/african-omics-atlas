@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr" data-en-version="research-use.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utiliser l&#x27;Atlas comme jeu de données de recherche · African Omics Atlas</title><meta name="description" content="L&#x27;Atlas est conçu pour que ses fiches puissent être analysées, et pas seulement consultées : par exemple, comment l&#x27;origine du financement est liée à qui dirige les études omiques africaines, où..."><link rel="alternate" hreflang="en" href="research-use.html"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=5c7f85da97"><script src="../i18n.js?v=5ca5d2f300" defer></script><script src="../contact.js?v=98b33e8c00" defer></script></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><p class="note">Traduction française. La <a href="research-use.html" lang="en" onclick="try{localStorage.setItem('aoa-lang','en')}catch(e){}">version anglaise</a> fait foi en cas de divergence.</p>
+<h1>Utiliser l'Atlas comme jeu de données de recherche</h1>
+<p>L'Atlas est conçu pour que ses fiches puissent être analysées, et pas seulement consultées : par exemple, comment l'origine du financement est liée à qui dirige les études omiques africaines, où les échantillons sont mesurés et où les données sont conservées, par pays et dans le temps. Cette page décrit les fichiers, les variables et les limites que toute analyse de ce type doit mentionner.</p>
+<h2>Fichiers</h2>
+<table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th>Unité</th>
+<th>Où</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>atlas-studies.csv</code></td>
+<td>Une ligne par étude</td>
+<td>Section « Données » du site et chaque version publiée</td>
+</tr>
+<tr>
+<td><code>atlas-assays.csv</code></td>
+<td>Une ligne par analyse (bloc de méthode) au sein d'une étude</td>
+<td>Idem</td>
+</tr>
+<tr>
+<td><code>atlas-studies.json</code></td>
+<td>Fiches complètes avec indicateurs dérivés</td>
+<td>Idem</td>
+</tr>
+<tr>
+<td>API (<code>api/</code>)</td>
+<td>Un fichier JSON par étude, plus des index</td>
+<td>Site</td>
+</tr>
+</tbody>
+</table>
+<p>Pour une analyse publiée, utiliser les fichiers d'une version numérotée et citer son DOI Zenodo. Les fichiers en ligne changent chaque semaine ; seule une version permet de reproduire un résultat.</p>
+<h2>Variables pour les questions de financement</h2>
+<table>
+<thead>
+<tr>
+<th>Colonne</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>year</code></td>
+<td>Année de publication</td>
+</tr>
+<tr>
+<td><code>atlas_countries</code></td>
+<td>Pays africains auxquels l'étude est rattachée (origine des échantillons, direction ou mesure)</td>
+</tr>
+<tr>
+<td><code>first_author_country</code>, <code>senior_author_country</code></td>
+<td>Pays de l'affiliation principale du premier et du dernier auteur</td>
+</tr>
+<tr>
+<td><code>funders</code>, <code>funding_countries</code>, <code>funder_rors</code></td>
+<td>Financeurs nommés, leurs pays et leurs identifiants ROR lorsqu'ils sont liés</td>
+</tr>
+<tr>
+<td><code>funding_evidence</code></td>
+<td><code>stated</code> (vérifié dans l'article), <code>structured_metadata</code> (métadonnées de financement de l'éditeur), <code>not_stated</code>, <code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><code>ind_funding</code></td>
+<td><code>african</code>, <code>mixed</code>, <code>external</code>, <code>none</code> (l'article indique l'absence de financement externe), <code>unknown</code>, <code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><code>ind_leadership</code>, <code>ind_measurement</code>, <code>ind_data_custody</code></td>
+<td>Les trois autres indicateurs, définis dans le guide de curation</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>verified</code> (vérifié par un curateur) ou <code>indexed</code> (accepté à partir du titre, du résumé et des données structurées)</td>
+</tr>
+</tbody>
+</table>
+<p>Les financeurs internationaux sont enregistrés sous le pays de leur siège (guide de curation, Financement).</p>
+<h2>Limites à mentionner dans toute analyse</h2>
+<ol>
+<li><strong>Couverture.</strong> L'Atlas contient les études qu'il a trouvées. La collecte s'appuie sur OpenAlex, Europe PMC, PubMed et des entrepôts de données, qui indexent mieux les revues anglophones et internationales que les revues africaines et francophones. Présenter les résultats comme portant sur « les études de l'Atlas », en indiquant à côté le rappel mesuré de l'Atlas (<code>docs/accuracy.md</code>).</li>
+<li><strong>Un financement manquant n'est pas une absence de financement.</strong> <code>not_reviewed</code> et <code>unknown</code> signifient que le financement n'est pas connu. Seul <code>none</code> signifie que l'article indique qu'il n'y a pas eu de financement externe. Exclure les deux premiers des proportions, ou les analyser comme un groupe à part ; ne jamais les traiter comme non financés.</li>
+<li><strong>Les métadonnées de financement sont incomplètes.</strong> Les éditeurs déposent des métadonnées de financement pour certains articles et pas pour d'autres, et n'indiquent parfois qu'une partie des financeurs. Pour une analyse stricte, se limiter à <code>funding_evidence = stated</code>, et montrer comment le résultat change lorsque <code>structured_metadata</code> est inclus.</li>
+<li><strong>Fiches indexées et vérifiées.</strong> Les fiches indexées ont un taux d'erreur mesuré (<code>docs/accuracy.md</code>). Présenter les résultats pour les seules fiches vérifiées et pour l'ensemble des fiches.</li>
+<li><strong>Pas de montants.</strong> Les articles indiquent rarement le montant des subventions ; l'Atlas enregistre donc qui a financé une étude, pas combien. Les questions de montants nécessitent des bases de données de subventions, reliées par les identifiants ROR des financeurs et les numéros de subvention.</li>
+<li><strong>Délai de publication.</strong> Un financement apparaît dans les articles plusieurs années après son attribution. Les effets d'un programme lancé une année donnée se voient dans les années de publication suivantes.</li>
+<li><strong>On compte des études, pas des personnes ni une qualité.</strong> Un nombre d'études ne dit rien de la taille ou de l'importance d'une étude. L'Atlas ne publie aucun score de chercheurs ou d'institutions, et ses données ne doivent pas servir à en construire.</li>
+</ol>
+<h2>Plans d'étude possibles</h2>
+<ul>
+<li>Part des études dirigées depuis l'Afrique selon la catégorie de financement, par pays et par année, avec les dénominateurs.</li>
+<li>Les études financées depuis l'Afrique sont-elles plus souvent mesurées et conservées en Afrique que celles financées de l'extérieur, à type d'omique et type d'échantillon comparables ?</li>
+<li>Évolution des indicateurs d'un pays avant et après un programme de financement donné, en tenant compte du délai de publication et avec un pays de comparaison.</li>
+</ul>
+<h2>Citer</h2>
+<p>Citer le DOI de la version (voir <code>CITATION.cff</code>) et, lorsque la méthode compte, l'article de présentation de la base de données une fois publié. Merci de nous signaler les publications qui utilisent l'Atlas, à l'adresse indiquée en bas de chaque page, afin qu'elles puissent être répertoriées.</p></div></main>
+<footer class="site-footer"><div class="wrap"><p class="footer-invite"><strong>Contribute:</strong> <a href="../deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="../facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="../get-involved.html#interest">Join as a curator</a></p> African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer></body></html>

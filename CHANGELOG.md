@@ -4,6 +4,10 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- All twelve guides (accuracy, translation, governance, contributor terms, privacy, curation guide, deposit guide, ownership and continuity, critique, sustainability, security, research use) are now also in French (docs/fr/), published as <guide>.fr.html. The language switch moves between the two versions; each French page states that the English original prevails.
+- Guide pages: the language switch now appears on them, and text no longer touches the screen edge on phones.
+- Deposit guide: button and menu names match the form.
+
 - AOA000182 withdrawn as a duplicate of AOA000175: the publisher registered the same article under two DOIs.
 - A branded "Page not found" page replaces GitHub's default.
 - Guide pages carry a description for search engines; every page's link preview uses the Atlas domain.

@@ -275,7 +275,7 @@ pre { white-space: pre-wrap; word-break: break-word; font-size: 12px; background
 .facet select, .facet input { min-width: 170px; }
 .assay-detail { margin: 0 0 8px; font-size: 13px; line-height: 1.45; }
 
-.doc { padding: 24px 0 48px; }
+.doc { padding: 24px 20px 48px; }
 .doc table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 12px 0; }
 .doc th, .doc td { border-bottom: 1px solid var(--grid); padding: 6px 8px; text-align: left; vertical-align: top; }
 .doc th { border-bottom: 2px solid var(--ink); }

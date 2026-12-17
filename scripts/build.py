@@ -222,40 +222,54 @@ DOC_PAGES = ["accuracy", "translation", "governance", "contributor-terms", "priv
 
 
 def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
-    """Render the reader-facing guides as plain HTML pages in the site's style."""
+    """Render the reader-facing guides as plain HTML pages in the site's style, in English and, where a
+    translation exists in docs/fr/, in French (<slug>.fr.html). i18n.js sends readers to their language's page."""
     import html as _html
+    import re as _re
+    import textwrap as _tw
     import markdown
     for slug in DOC_PAGES:
         src = lib.ROOT / "docs" / f"{slug}.md"
         if not src.exists():
             continue
-        text = src.read_text(encoding="utf-8")
-        body = markdown.markdown(text, extensions=["tables", "fenced_code"])
+        fr_src = lib.ROOT / "docs" / "fr" / f"{slug}.md"
+        versions = [("en", src)] + ([("fr", fr_src)] if fr_src.exists() else [])
+        for lang, path in versions:
+            text = path.read_text(encoding="utf-8")
+            body = markdown.markdown(text, extensions=["tables", "fenced_code"])
 
-        def fix(m):  # links to other repository files: rendered guide if there is one, else the file on GitHub
-            target = m.group(1)
-            stem = Path(target).stem
-            if target.endswith(".md") and stem in DOC_PAGES:
-                return f'href="{stem}.html"'
-            path = target.replace("../", "")
-            if not path.startswith("docs/") and Path(target).parent.name in ("", ".") and "/" not in target:
-                path = "docs/" + path
-            return f'href="{repo}/blob/main/{path}"' if repo else m.group(0)
-        import re as _re
-        body = _re.sub(r'href="((?!https?:|#|mailto:)[^"]+)"', fix, body)
-        title = text.splitlines()[0].lstrip("# ").strip()
-        first_para = next((ln.strip() for ln in text.splitlines()[1:] if ln.strip() and not ln.lstrip().startswith(("#", "|", "-", "*", ">", "<"))), title)
-        desc = _re.sub(r"[*_`]|\[([^\]]*)\]\([^)]*\)", lambda m: m.group(1) or "", first_para)
-        desc = __import__("textwrap").shorten(desc, 200, placeholder="...")
-        page = f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{_html.escape(title)} · {_html.escape(name)}</title><meta name="description" content="{_html.escape(desc, quote=True)}"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"><script src="../contact.js" defer></script></head>
+            def fix(m, lang=lang):  # other guides: their rendered page; other repository files: the file on GitHub
+                target = m.group(1)
+                stem = Path(target).stem
+                if target.endswith(".md") and stem in DOC_PAGES:
+                    fr_ok = (lib.ROOT / "docs" / "fr" / f"{stem}.md").exists()
+                    return f'href="{stem}.fr.html"' if lang == "fr" and fr_ok else f'href="{stem}.html"'
+                path_ = target.replace("../", "")
+                if not path_.startswith("docs/") and Path(target).parent.name in ("", ".") and "/" not in target:
+                    path_ = "docs/" + path_
+                return f'href="{repo}/blob/main/{path_}"' if repo else m.group(0)
+            body = _re.sub(r'href="((?!https?:|#|mailto:)[^"]+)"', fix, body)
+            title = text.splitlines()[0].lstrip("# ").strip()
+            first_para = next((ln.strip() for ln in text.splitlines()[1:] if ln.strip() and not ln.lstrip().startswith(("#", "|", "-", "*", ">", "<"))), title)
+            desc = _tw.shorten(_re.sub(r"[*_`]|\[([^\]]*)\]\([^)]*\)", lambda m: m.group(1) or "", first_para), 200, placeholder="...")
+            if lang == "fr":
+                alt = f' data-en-version="{slug}.html"'
+                note = (f'<p class="note">Traduction française. La <a href="{slug}.html" lang="en" '
+                        f'onclick="try{{localStorage.setItem(\'aoa-lang\',\'en\')}}catch(e){{}}">version anglaise</a> fait foi en cas de divergence.</p>\n')
+                links = f'<link rel="alternate" hreflang="en" href="{slug}.html">'
+            else:
+                alt = f' data-fr-version="{slug}.fr.html"' if len(versions) > 1 else ""
+                note = ""
+                links = f'<link rel="alternate" hreflang="fr" href="{slug}.fr.html">' if len(versions) > 1 else ""
+            page = f"""<!DOCTYPE html>
+<html lang="{lang}"{alt}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{_html.escape(title)} · {_html.escape(name)}</title><meta name="description" content="{_html.escape(desc, quote=True)}">{links}<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"><script src="../i18n.js" defer></script><script src="../contact.js" defer></script></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> {_html.escape(name)}</a>
 {pages.SUB_NAV}</div></header>
-<main><div class="wrap narrow prose doc">{body}</div></main>
+<main><div class="wrap narrow prose doc">{note}{body}</div></main>
 {pages.SUB_FOOTER.format(name=_html.escape(name), extra="")}</body></html>
 """
-        (out / f"{slug}.html").write_text(page, encoding="utf-8")
+            (out / (f"{slug}.html" if lang == "en" else f"{slug}.fr.html")).write_text(page, encoding="utf-8")
 
 
 ASSETS = ("app.js", "about.js", "deposit.js", "facilities.js", "i18n.js", "contact.js", "styles.css")

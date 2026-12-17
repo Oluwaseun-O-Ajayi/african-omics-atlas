@@ -469,7 +469,7 @@ def write_pages(site_dir: Path, records: list[dict], base: str, name: str, count
         lines.append(f"Sitemap: {base.rstrip('/')}/sitemap.xml")
         b = base.rstrip("/")
         urls = [f"{b}/{p}" for p in ("index.html", "about.html", "report.html", "report.fr.html", "facilities.html", "deposit.html", "get-involved.html")] + \
-               [f"{b}/docs/{d}.html" for d in ("curation-guide", "deposit-guide", "accuracy")] + [record_url(base, r["id"]) for r in records] + \
+               [f"{b}/docs/{d}{v}.html" for d in ("curation-guide", "deposit-guide", "accuracy", "research-use", "governance", "privacy") for v in ("", ".fr")] + [record_url(base, r["id"]) for r in records] + \
                [f"{b}/{p.relative_to(site_dir).as_posix()}" for d in ("r", "o") for p in sorted((site_dir / d).glob("*.html"))]
         xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         xml += [f"  <url><loc>{html.escape(u)}</loc><lastmod>{revision_date}</lastmod></url>" for u in urls]

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr" data-en-version="deposit-guide.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Déposer une étude · African Omics Atlas</title><meta name="description" content="Le dépôt se fait sur le site de l&#x27;Atlas : Ajouter votre étude dans le menu du haut (deposit.html). Le formulaire vérifie chaque réponse au fil de la saisie, conserve un brouillon dans votre..."><link rel="alternate" hreflang="en" href="deposit-guide.html"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=5c7f85da97"><script src="../i18n.js?v=5ca5d2f300" defer></script><script src="../contact.js?v=98b33e8c00" defer></script></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><p class="note">Traduction française. La <a href="deposit-guide.html" lang="en" onclick="try{localStorage.setItem('aoa-lang','en')}catch(e){}">version anglaise</a> fait foi en cas de divergence.</p>
+<h1>Déposer une étude</h1>
+<p>Le dépôt se fait sur le site de l'Atlas : <strong>Ajouter votre étude</strong> dans le menu du haut (<code>deposit.html</code>). Le formulaire vérifie chaque réponse au fil de la saisie, conserve un brouillon dans votre navigateur et produit un fichier de dépôt. Le bouton <strong>Envoyer sur GitHub</strong> ouvre un ticket prérempli ; en quelques minutes, une réponse vous donne votre identifiant AOA ou indique précisément ce qu'il faut corriger. Un compte GitHub gratuit est nécessaire pour l'envoi en ligne. Sans compte, téléchargez le fichier de dépôt et envoyez-le par courriel à l'adresse de l'Atlas indiquée en bas de chaque page.</p>
+<h2>Qui peut déposer</h2>
+<p>Les études portant sur des échantillons d'un pays africain, ou dont le premier auteur, le dernier auteur ou l'auteur correspondant a son affiliation principale en Afrique. Les dépôts sont acceptés avant la soumission, après l'acceptation, après la publication, et pour des jeux de données sans article.</p>
+<h2>Les questions</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Ce qu'il faut indiquer</th>
+<th>Cas particuliers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Étape et DOI</td>
+<td>Publié (avec DOI), accepté, en préparation, ou jeu de données seul</td>
+<td>Prépublication seulement : choisir « En préparation ou en évaluation ». Le titre doit correspondre au titre du DOI.</td>
+</tr>
+<tr>
+<td>Vous</td>
+<td>Votre nom tel qu'il figure sur ORCID, et votre identifiant ORCID</td>
+<td>Le nom inscrit sur la fiche ORCID est vérifié.</td>
+</tr>
+<tr>
+<td>Objet d'étude, plan d'étude, types d'échantillons</td>
+<td>Un groupe d'organismes, un plan d'étude, tous les types d'échantillons</td>
+<td>Tout ce qui n'est pas listé : choisir Autre et le nommer.</td>
+</tr>
+<tr>
+<td>Pays où les échantillons ont été prélevés</td>
+<td>Lieu de prélèvement, pas lieu d'analyse</td>
+<td>Matériel commercial acheté : laisser vide.</td>
+</tr>
+<tr>
+<td>Premier auteur, dernier auteur et auteur correspondant</td>
+<td>Nom et pays de la première affiliation imprimée dans l'article</td>
+<td>Double affiliation : la première imprimée.</td>
+</tr>
+<tr>
+<td>Plateformes</td>
+<td>Le laboratoire ou la plateforme qui a utilisé les instruments, et son pays</td>
+<td>Prestataire commercial : le pays du laboratoire qui a traité les échantillons.</td>
+</tr>
+<tr>
+<td>Méthodes (un bloc par analyse)</td>
+<td>Type d'omique et plateforme, puis les questions propres à cette plateforme</td>
+<td>Voir ci-dessous.</td>
+</tr>
+<tr>
+<td>Données</td>
+<td>Où se trouvent les données, et chaque numéro d'accès en entrepôt</td>
+<td>Pas encore déposées : « Seront déposées à la publication » ; ajouter le numéro d'accès plus tard par une correction. Aucun entrepôt adapté : téléverser sur Zenodo (gratuit, tout type de fichier, jusqu'à 50 Go par enregistrement) et indiquer son DOI.</td>
+</tr>
+<tr>
+<td>Financement</td>
+<td>Chaque financeur et son pays, ou « Aucun financement externe »</td>
+<td>Organisations internationales : le pays de leur siège.</td>
+</tr>
+<tr>
+<td>Éthique et permis</td>
+<td>Si un comité a approuvé l'étude, chaque comité et son pays, le type de consentement, et tout permis pour du matériel biologique non humain prélevé dans un pays</td>
+<td>Plusieurs comités (par exemple un par pays) : les indiquer tous. Plantes, animaux ou microbes prélevés : indiquer chaque permis d'accès et de partage des avantages, de collecte ou d'exportation, et le pays qui l'a délivré.</td>
+</tr>
+<tr>
+<td>Visibilité</td>
+<td>Public dès maintenant, ou embargo jusqu'à une date (études non publiées, jusqu'à trois ans)</td>
+<td>Voir ci-dessous.</td>
+</tr>
+</tbody>
+</table>
+<h3>Méthodes</h3>
+<p>Une fois le type d'omique et la plateforme choisis, le formulaire n'affiche que les questions pertinentes : par exemple source d'ions, polarité et mode d'acquisition pour la spectrométrie de masse ; champ magnétique, noyaux et séquences d'impulsions pour la RMN ; détecteur et marqueur pour la LC ou l'EC avec détection optique ; technique et domaine spectral pour l'infrarouge ou le Raman ; type de puce pour les puces à ADN. Les instruments et logiciels proviennent du vocabulaire contrôlé PSI-MS avec saisie semi-automatique, et tout modèle ou programme peut être saisi. Comme dans les laboratoires francophones, ce vocabulaire des méthodes reste en anglais dans le formulaire.</p>
+<ul>
+<li><strong>Une technique qui n'est pas listée :</strong> choisir <strong>Autre</strong> comme plateforme (ou comme type d'omique) et la nommer. Chaque liste du formulaire propose un choix Autre avec une case, et chaque analyse se termine par <strong>Any other method detail not covered above</strong> (tout autre détail de méthode), une zone de texte libre affichée sur la page de la fiche et prise en compte dans la recherche.</li>
+<li><strong>Modes positif et négatif :</strong> une analyse avec la polarité « Both, in separate runs » (ou « Both, polarity switching within a run »), ou deux analyses si les passages diffèrent par d'autres aspects.</li>
+<li><strong>Plusieurs plateformes ou types d'omique :</strong> un bloc pour chacun (<strong>Ajouter une analyse</strong> reprend la plateforme et l'instrument du bloc précédent).</li>
+</ul>
+<h2>Embargo</h2>
+<p>Choisir <strong>Embargo</strong> sous Visibilité et indiquer la date (études non publiées, jusqu'à trois ans). Appuyer ensuite sur <strong>Envoyer en privé (embargo)</strong>. Votre navigateur chiffre le dépôt avec la clé publique de l'Atlas avant qu'il ne quitte votre ordinateur : le ticket GitHub n'affiche qu'un texte illisible, et seul le système de réception de l'Atlas peut l'ouvrir. Le site public n'affiche que l'identifiant AOA, la date de dépôt et la date de fin d'embargo. À cette date, la fiche complète est publiée automatiquement. Pour la publier plus tôt, écrire <code>release now</code> en commentaire de votre ticket de dépôt.</p>
+<h2>Ce que vous recevez</h2>
+<p>Un identifiant AOA et une page permanente à l'adresse <code>&lt;site&gt;/s/AOA000123.html</code>, avec la phrase à reprendre dans votre déclaration de disponibilité des données :</p>
+<blockquote>
+<p>Study metadata are registered in the African Omics Atlas under accession AOA000123.</p>
+</blockquote>
+<p>(En français : « Les métadonnées de l'étude sont enregistrées dans l'African Omics Atlas sous le numéro d'accès AOA000123. »)</p>
+<p>Les dépôts non publiés sont <em>enregistrés</em> ; lorsque l'article paraît, l'Atlas trouve son DOI et le lie automatiquement.</p>
+<h2>Modifier un dépôt</h2>
+<p>Ouvrir le formulaire de dépôt, choisir <strong>Le charger pour le modifier</strong>, sélectionner votre fichier de dépôt, le corriger, puis coller le nouveau fichier dans votre ticket. Pour une fiche qui a déjà un identifiant, ouvrir un ticket <strong>Correct a record</strong>.</p></div></main>
+<footer class="site-footer"><div class="wrap"><p class="footer-invite"><strong>Contribute:</strong> <a href="../deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="../facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="../get-involved.html#interest">Join as a curator</a></p> African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer></body></html>

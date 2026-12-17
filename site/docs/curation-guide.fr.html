@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr" data-en-version="curation-guide.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide de curation · African Omics Atlas</title><meta name="description" content="Version 1.2. Ce guide détermine ce qui entre dans l&#x27;African Omics Atlas et comment chaque champ est rempli. Toute modification d&#x27;une définition de ce guide modifie les indicateurs publiés ; les..."><link rel="alternate" hreflang="en" href="curation-guide.html"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=5c7f85da97"><script src="../i18n.js?v=5ca5d2f300" defer></script><script src="../contact.js?v=98b33e8c00" defer></script></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><p class="note">Traduction française. La <a href="curation-guide.html" lang="en" onclick="try{localStorage.setItem('aoa-lang','en')}catch(e){}">version anglaise</a> fait foi en cas de divergence.</p>
+<h1>Guide de curation</h1>
+<p>Version 1.2. Ce guide détermine ce qui entre dans l'African Omics Atlas et comment chaque champ est rempli. Toute modification d'une définition de ce guide modifie les indicateurs publiés ; les modifications sont donc versionnées et consignées dans <code>CHANGELOG.md</code>.</p>
+<h2>1. Champ</h2>
+<p>Une étude est <strong>dans le champ</strong> lorsque les trois conditions sont réunies.</p>
+<ol>
+<li><strong>Nouvelles mesures.</strong> Elle rapporte des mesures omiques produites pour cet article : protéomique, métabolomique, lipidomique, glycomique, glycoprotéomique, peptidomique, métallomique, génomique, transcriptomique, épigénomique ou métagénomique (microbiome compris), ou une autre couche omique nommée par les auteurs (définitions dans <code>schema/vocab/terms.json</code>). Toute plateforme analytique convient, y compris la spectrométrie de masse, la RMN, la LC ou l'EC avec détection optique, le profilage infrarouge ou Raman, les puces à ADN, la cytométrie de masse, les panels d'affinité, la protéomique sur gel et le séquençage d'ADN ou d'ARN. Dans la version 1, la recherche automatique couvre les omiques moléculaires (de la protéomique à la métallomique) ; les études fondées sur le séquençage entrent par dépôt et ajout d'un curateur, ou automatiquement lorsqu'il est confirmé que l'article cite un jeu de données déposé (liaison aux jeux de données).</li>
+<li><strong>Échelle omique.</strong> La mesure est un profilage non ciblé, un profilage spectroscopique, un panel ciblé couvrant au moins 20 analytes (protéines, métabolites, lipides, glycanes ou éléments), ou un profil complet d'une classe moléculaire quelle que soit sa taille (par exemple tous les N-glycanes libérés d'une glycoprotéine, ou chaque espèce détectée d'une classe de lipides). Aucune norme publiée ne fixe de taille minimale de panel ; 20 est le seuil de travail de l'Atlas, assez bas pour admettre des panels ciblés et assez haut pour exclure la chimie analytique d'un seul dosage. La clause du profil de classe existe parce que certains profils complets comptent moins de 20 espèces tout en relevant de l'omique par leur méthode et leur objectif. Ce seuil fait de l'Atlas un recueil de la recherche omique : les études d'un ou de quelques analytes (par exemple un seul biomarqueur, une vitamine ou un dosage de médicament) relèvent de la chimie analytique courante ; elles se comptent par centaines de milliers et noieraient les travaux omiques que décrivent les indicateurs. Les laboratoires qui les réalisent figurent dans l'annuaire des plateformes, où leurs capacités sont visibles. Une étude qui dose trois métabolites par HPLC est hors champ.</li>
+<li><strong>Lien avec l'Afrique.</strong> Au moins une des conditions suivantes est vraie :</li>
+<li>les échantillons ont été prélevés dans un pays africain, ou</li>
+<li>le matériel est d'origine africaine mais a été étudié hors d'Afrique (une espèce originaire d'Afrique, ou des souches, isolats, cultivars, semences, lignées cellulaires ou échantillons de biobanque venus d'Afrique), consigné dans <code>sample_origin.material_origin</code>, ou</li>
+<li>le premier, le dernier ou l'auteur correspondant indique une institution africaine comme affiliation principale (la première indiquée).</li>
+</ol>
+<p><strong>Hors champ dans la version 1 :</strong> revues de la littérature, méta-analyses, éditoriaux, résumés de congrès, protocoles d'étude sans résultats, prépublications sans version évaluée par les pairs, et travaux computationnels qui n'utilisent aucune donnée omique. Les études génomiques répertoriées dans d'autres ressources africaines (par exemple par H3ABioNet) sont aussi les bienvenues ici ; l'Atlas renvoie vers elles au lieu de les concurrencer, et ajoute les détails de méthode et les quatre informations de maîtrise.</p>
+<p>Lorsqu'une prépublication donne lieu à un article publié, seule la version évaluée par les pairs est indexée.</p>
+<p><strong>Souches et colonies de laboratoire.</strong> La clause d'origine africaine couvre le matériel venu d'Afrique pour l'étude ou pour un programme étroitement lié : échantillons prélevés sur le terrain, isolats récents, semences ou matériel génétique collectés, et échantillons de biobanque dont la provenance africaine est consignée. Elle ne couvre pas les souches, colonies ou lignées cellulaires de laboratoire établies et maintenues hors d'Afrique depuis de nombreuses générations, même lorsque l'espèce ou le stock fondateur est africain (par exemple des lignées consanguines de killis ou de <em>Drosophila</em>, des souches de référence de laboratoire de <em>Plasmodium falciparum</em>, ou des lignées cellulaires établies de longue date). Une telle étude n'est dans le champ que par une autre condition : des échantillons prélevés en Afrique, ou un premier auteur, un dernier auteur ou un auteur correspondant africain. Lorsque l'article ne dit pas depuis combien de temps le matériel a quitté l'Afrique, l'exclure avec le motif R7 (souche de laboratoire) et noter le nom de la souche, afin que la décision puisse être réexaminée.</p>
+<p><strong>Profilage d'extraits.</strong> Le profilage métabolique d'extraits de plantes, de champignons ou de microbes par GC-MS, LC-MS ou RMN (souvent présenté avec des tests d'activité biologique) est dans le champ lorsqu'il remplit la condition 2 : profilage non ciblé, ou au moins 20 composés identifiés ou quantifiés. Un criblage phytochimique qui nomme moins de 20 composés, ou ne rapporte que des classes de composés, est hors champ. Pour les fiches de ce type indexées automatiquement, le nombre de composés ne peut pas être vérifié à partir du résumé ; le contrôle de précision et la vérification par un curateur appliquent donc cette règle, et les visiteurs peuvent les isoler avec le filtre de groupe d'organismes (plante, microbe).</p>
+<p><strong>Études computationnelles.</strong> Les analyses secondaires de données omiques existantes (réanalyse, analyse groupée, intégration, modélisation) sont dans le champ lorsqu'elles remplissent la condition 3. Elles utilisent la plateforme <code>computational</code>, listent les jeux de données réanalysés et sont exclues de l'indicateur de mesure, puisque rien de nouveau n'a été mesuré.</p>
+<p><strong>Pas de date de départ.</strong> Les études de toute année sont dans le champ. Les travaux publiés avant l'apparition des mots en « -omique » (par exemple les cartes protéomiques sur gel bidimensionnel ou le profilage métabolique des années 1970 à 1990) sont inclus lorsqu'ils remplissent les conditions 1 à 3.</p>
+<h2>2. Identifiants et statut des fiches</h2>
+<h3>Identifiants AOA</h3>
+<ul>
+<li>Format <code>AOA</code> suivi de six chiffres (<code>AOA000123</code>). Attribués uniquement par <code>data/ids.csv</code>, un registre qui ne fait que s'allonger et qui est vérifié à chaque modification : les identifiants sont uniques, croissants, jamais réutilisés et jamais renumérotés.</li>
+<li>Chaque identifiant attribué a un fichier de fiche pour toujours. Une fiche qui quitte l'Atlas devient une <strong>page de retrait</strong> (<code>status: withdrawn</code>, avec motif, date et, le cas échéant, <code>superseded_by</code>), et sa page reste accessible.</li>
+<li>Chaque étude collectée et incluse, chaque dépôt d'auteur et chaque dépôt de jeu de données reçoit son propre identifiant.</li>
+</ul>
+<h3>Statut</h3>
+<table>
+<thead>
+<tr>
+<th>Statut</th>
+<th>Comment une fiche y arrive</th>
+<th>Comptée dans les indicateurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>registered</code></td>
+<td>Les auteurs déposent avant publication au moyen du formulaire de dépôt. Les informations sont telles que déclarées. Un enregistrement sous embargo n'affiche que son identifiant et ses dates jusqu'à la fin de l'embargo.</td>
+<td>Non</td>
+</tr>
+<tr>
+<td><code>indexed</code></td>
+<td>Dans le champ et publiée (ou jeu de données public). Arrive par dépôt d'auteur (étiquette <code>author-submitted</code>), par les règles automatiques de la chaîne de traitement (étiquette <code>auto-indexed</code>) ou par le tri d'un curateur.</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td><code>verified</code></td>
+<td>Un curateur a vérifié chaque champ par rapport au texte intégral. Une seconde vérification par un autre curateur est consignée sur la fiche lorsqu'elle est faite.</td>
+<td>Oui</td>
+</tr>
+<tr>
+<td><code>withdrawn</code></td>
+<td>Doublon, hors champ, article rétracté, fusion ou enregistrement abandonné.</td>
+<td>Non</td>
+</tr>
+</tbody>
+</table>
+<p>Les fiches enregistrées passent automatiquement à <code>indexed</code> lorsque la chaîne de traitement trouve l'article publié (titre quasi identique, un auteur enregistré parmi les auteurs de l'article, publication postérieure à l'enregistrement), ou lorsque le déposant répond en indiquant le DOI.</p>
+<h3>Ce qui exige une intervention humaine, et ce qui n'en exige pas</h3>
+<ul>
+<li><strong>Sans intervention humaine :</strong> attribution des identifiants aux dépôts ; vérification des réponses des dépôts ; liaison des enregistrements aux DOI ; indexation des études collectées à haut niveau de confiance (règles dans <code>scripts/pipeline/triage_sheets.py</code>, <code>auto_include</code>) ; génération et publication du site.</li>
+<li><strong>Avec intervention humaine :</strong> candidats collectés situés à la limite (tri sur tableur) ; vérification par rapport au texte intégral ; corrections et litiges ; modifications de ces règles.</li>
+</ul>
+<p>Les éléments collectés attendent dans la base locale des candidats jusqu'à ce qu'une règle ou un curateur décide. Les candidats exclus sont consignés dans <code>candidates/excluded.csv</code> avec un code de motif, afin de ne jamais être triés deux fois ; les exclusions automatiques utilisent <code>R1-auto</code> et peuvent être annulées.</p>
+<h2>3. Règles par champ</h2>
+<h3>Pays</h3>
+<p>Tous les pays utilisent les codes ISO 3166-1 alpha-3. Les pays africains sont ceux de <code>schema/vocab/countries.json</code> (les 54 États membres de l'Union africaine plus le Sahara occidental, regroupés selon les sous-régions M49 de l'ONU).</p>
+<h3>Taille de l'échantillon</h3>
+<p><code>sample_size.total</code> est le nombre d'individus échantillonnés (personnes, animaux ou plantes) lorsque l'article l'indique. Lorsque seuls des nombres de spécimens sont donnés, ou que l'unité n'est pas l'individu (extraits de plantes, lignées cellulaires), laisser <code>total</code> à null et décrire le plan d'étude dans <code>sample_size.detail</code>.</p>
+<h3>Auteurs</h3>
+<ul>
+<li><code>first_author</code> est le premier auteur indiqué. <code>senior_author</code> est le dernier auteur indiqué. Pour un article à auteur unique, les deux désignent la même personne.</li>
+<li><code>countries</code> liste les pays d'affiliation de la personne <strong>dans l'ordre où l'article les imprime</strong>. La première entrée est l'affiliation principale et la seule utilisée pour les indicateurs. Une chercheuse basée à Lagos avec un poste honoraire à Londres compte comme affiliée à l'Afrique ; un chercheur basé à Londres avec un poste honoraire à Lagos ne compte pas comme tel.</li>
+<li><code>corresponding_authors</code> liste chaque auteur indiqué comme correspondant.</li>
+<li>Le niveau de preuve est <code>stated</code> lorsque l'information est copiée de l'article, <code>structured_metadata</code> lorsqu'elle provient des fiches d'institution d'OpenAlex par la collecte. Un curateur qui fait passer une fiche à <code>verified</code> doit vérifier les pays attribués automatiquement par rapport à l'article.</li>
+</ul>
+<h3>Origine des échantillons</h3>
+<p>Consigner chaque pays où des échantillons ont été prélevés. Pour les travaux non humains, consigner le lieu où l'organisme ou le matériel a été prélevé, et non le lieu d'achat. Les lignées cellulaires commerciales n'ont pas d'origine d'échantillon : laisser <code>countries</code> vide et mettre le niveau de preuve à <code>not_stated</code>, avec une note.</p>
+<p>Les désignations de population ou de groupe ethnique ne sont consignées que telles que l'article les indique, dans <code>sample_origin.note</code>, et jamais déduites.</p>
+<h3>Lieu de mesure</h3>
+<p>Il s'agit du pays où se trouve l'instrument omique qui a produit les données. C'est le champ le plus important que l'Atlas consigne, et celui que les articles omettent le plus souvent.</p>
+<ul>
+<li><code>stated</code> : la section Méthodes nomme une plateforme, un service commun, une entreprise ou une institution dont la localisation est connue, ou indique où l'analyse a été faite.</li>
+<li><code>inferred</code> : la section Méthodes ne nomme pas de lieu, mais un auteur appartenant à une plateforme ou à un laboratoire de SM ou de RMN est la seule source plausible des mesures. Le raisonnement figure dans <code>measurement.note</code>. Lorsque deux lieux ou plus sont plausibles, ne rien déduire ; utiliser <code>not_stated</code>.</li>
+<li>Les échantillons envoyés à l'étranger pour mesure sont consignés sous le pays destinataire.</li>
+<li>Un prestataire commercial est consigné sous le pays du laboratoire qui a traité les échantillons, avec le nom de l'entreprise dans <code>facilities</code>.</li>
+<li>Pour les fiches indexées dont le texte intégral est en libre accès, les noms des plateformes sont d'abord extraits automatiquement de la section Méthodes (<code>run_pipeline.py facilities</code>) et signalés comme tels dans <code>measurement.note</code>. Cela remplit seulement <code>facilities</code> ; le pays de mesure est toujours fixé par un curateur.</li>
+<li>L'annuaire des plateformes liste les plateformes nommées dans des études avant même leur inscription, lorsque ROR les situe dans un pays africain, avec seulement ce que montrent les études. Une plateforme qui s'inscrit remplace l'entrée qui la concernait.</li>
+</ul>
+<h3>Données</h3>
+<ul>
+<li><code>status</code> suit <code>schema/vocab/terms.json</code>. Une étude dont les données sont à la fois dans un entrepôt et dans des tableaux supplémentaires est <code>public_repository</code>.</li>
+<li>Chaque dépôt désigne l'entrepôt par sa clé dans <code>schema/vocab/repositories.json</code>. Pour un entrepôt non listé, ajouter <code>operator_country</code>.</li>
+<li>La localisation de l'entrepôt est le pays de <strong>l'institution qui l'exploite</strong>, car le droit et la politique de cette institution régissent l'accès, la conservation et le retrait. L'emplacement des serveurs n'est pas consigné.</li>
+</ul>
+<h3>Financement</h3>
+<p>Consigner les pays de chaque financeur nommé dans la déclaration de financement ou les remerciements. Les organisations internationales sont consignées sous le pays de leur siège, et l'organisation est nommée dans <code>funders</code>. Une étude sans déclaration de financement après examen du texte intégral est <code>not_stated</code>. Un soutien nommé seulement pour la publication en libre accès (des frais de publication payés par une université, un consortium ou un accord national) n'est pas un financement de recherche : il est indiqué dans la note et n'est pas compté ; si rien d'autre n'est nommé, le financement est <code>not_stated</code>. Une déclaration indiquant que le travail n'a reçu aucun financement est consignée avec <code>countries: []</code>, niveau de preuve <code>stated</code>, note « pas de financement externe » ; elle ne compte comme financement africain que si l'article dit que le travail a été soutenu par les ressources propres d'une institution africaine. Sinon, elle est affichée comme « Aucun financement externe (indiqué dans l'article) », comptée dans le rapport, et exclue de la part du financement.</p>
+<p>Le financement des fiches indexées automatiquement est d'abord rempli à partir des métadonnées de financement de l'éditeur (Crossref, via OpenAlex ; <code>run_pipeline.py funders</code>), avec le niveau de preuve <code>structured_metadata</code>. Les pays des financeurs ne sont remplis que lorsque chaque financeur listé a un pays connu ; sinon, les financeurs sont nommés sans pays et l'indicateur indique « non précisé ». Des métadonnées qui ne nomment aucun financeur laissent la fiche à <code>not_reviewed</code>, car les éditeurs ne déposent souvent aucune donnée de financement. Un curateur qui vérifie la déclaration de financement de l'article remplace cela par le niveau de preuve <code>stated</code>, en ajoutant tout financeur que les métadonnées ont omis.</p>
+<h3>Organisations (ROR)</h3>
+<p>Les noms d'institutions, de plateformes et de financeurs sont consignés exactement tels qu'ils sont imprimés. La chaîne de traitement relie chaque nom distinct au Research Organization Registry (ROR) et enregistre la correspondance dans <code>data/ror.json</code> ; seule la meilleure correspondance proposée par ROR lui-même est acceptée, si bien que certains noms restent non liés plutôt que de risquer un lien erroné. Les décomptes par institution, plateforme ou financeur utilisent le nom ROR, de sorte que les différentes graphies d'une même organisation sont comptées ensemble. Pour corriger un lien, ajouter une ligne à <code>data/ror_overrides.csv</code> : le nom tel qu'imprimé et l'identifiant ROR correct (<code>https://ror.org/...</code>), ou <code>none</code> pour supprimer une correspondance erronée. Les corrections prennent effet à la génération suivante du site.</p>
+<h3>Éthique et permis</h3>
+<p>Consigner ce que dit la déclaration éthique ; ne pas déduire une approbation d'un silence.</p>
+<ul>
+<li><code>approval</code> : <code>approved</code> lorsqu'un comité est nommé ou qu'une approbation est indiquée ; lister chaque comité dans <code>approvals</code> avec le pays où il siège et le numéro d'approbation s'il est imprimé. <code>not_required</code> seulement lorsque l'article dit qu'aucune approbation n'était nécessaire, ou que l'étude ne comporte ni participants humains, ni animaux vertébrés, ni données identifiantes. <code>not_stated</code> lorsque le texte intégral ne contient aucune déclaration éthique.</li>
+<li><code>consent</code> : <code>individual</code>, <code>community_and_individual</code> (l'article décrit un consentement de la communauté, des chefs, des anciens ou du groupe en plus du consentement individuel), <code>waived</code> (le comité a dispensé du consentement), <code>not_applicable</code> (pas de participants humains) ou <code>not_stated</code>.</li>
+<li><code>benefit_sharing</code> concerne les plantes, animaux, microbes et autre matériel biologique non humain prélevé dans un pays : <code>permits_held</code> (lister chaque permis dans <code>permits</code> : certificat de conformité au Protocole de Nagoya, permis national d'accès et de partage des avantages, permis de recherche ou de collecte, permis d'exportation ou d'importation, accord de transfert de matériel), <code>no_permit_required</code> (l'article le dit), <code>not_applicable</code> (pas de tel matériel) ou <code>not_stated</code>.</li>
+<li>Une fiche sans bloc <code>ethics</code> s'affiche « Pas encore examiné ». Les fiches indexées automatiquement commencent ainsi ; ajouter le bloc lors de la vérification.</li>
+</ul>
+<p>La génération du site en dérive un indicateur descriptif : l'approbation a-t-elle été donnée dans un pays où des échantillons ont été prélevés (<code>in_sample_country</code>), seulement ailleurs (<code>outside_sample_country</code>), approuvée sans pays de prélèvement consigné (<code>approved</code>), <code>not_required</code>, <code>not_stated</code> ou <code>not_reviewed</code>. Il est présenté à côté des quatre indicateurs de maîtrise et ne fait pas partie de l'OSI.</p>
+<h3>Méthodes (analyses)</h3>
+<p>Consigner une analyse par type de passage analytique, selon <code>schema/vocab/methods.json</code> (questions, valeurs autorisées, plateformes et types d'omique auxquels chaque champ s'applique, et numéros PSI-MS). Règles :</p>
+<ul>
+<li>Utiliser la valeur listée lorsqu'elle convient ; sinon <code>other</code> avec le texte <code>&lt;champ&gt;_other</code>. Ne jamais mettre de texte libre dans un champ à liste.</li>
+<li>Les fabricants et modèles d'instruments, ainsi que les logiciels, suivent les noms PSI-MS (<code>schema/vocab/instruments.json</code>, <code>software.json</code>) ; d'autres noms peuvent être saisis.</li>
+<li><code>evidence: stated</code> pour les valeurs tirées de l'article ou déclarées par les auteurs ; <code>inferred</code> pour les valeurs extraites automatiquement par la chaîne de traitement. Une fiche vérifiée n'a aucune analyse <code>inferred</code> : confirmer ou corriger chaque valeur d'après la section Méthodes et la mettre à <code>stated</code>.</li>
+<li>La complétude (affichée sur chaque fiche) est la part des éléments applicables de la liste qui sont remplis. Elle mesure le niveau de détail rapporté, pas la qualité, et n'est jamais utilisée dans les indicateurs.</li>
+</ul>
+<h2>4. Indicateurs de maîtrise</h2>
+<p><code>scripts/build.py</code> calcule quatre indicateurs pour chaque fiche. Ils ne sont jamais saisis à la main. Deux champs descriptifs, la supervision éthique et le partage des avantages (section 3), sont calculés de la même façon mais ne font pas partie de l'OSI.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Positif</th>
+<th>Partiel</th>
+<th>Négatif</th>
+<th>Non évalué</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Direction</strong></td>
+<td>Premier et dernier auteur tous deux affiliés à l'Afrique (<code>african_led</code>)</td>
+<td>Exactement l'un des deux (<code>co_led</code>)</td>
+<td>Aucun des deux (<code>external</code>)</td>
+<td>Une des listes de pays vide (<code>unknown</code>)</td>
+</tr>
+<tr>
+<td><strong>Mesure</strong></td>
+<td>Tous les pays de mesure africains (<code>in_africa</code>)</td>
+<td>Certains africains (<code>partly</code>)</td>
+<td>Aucun africain (<code>abroad</code>)</td>
+<td><code>not_stated</code> donne <code>unknown</code> ; <code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><strong>Garde des données</strong></td>
+<td>Tous les dépôts dans des entrepôts exploités en Afrique (<code>in_africa</code>)</td>
+<td>Certains (<code>partly</code>)</td>
+<td>Déposées seulement hors d'Afrique (<code>abroad</code>), ou non déposées dans un entrepôt (<code>not_deposited</code>)</td>
+<td><code>not_reviewed</code></td>
+</tr>
+<tr>
+<td><strong>Financement</strong></td>
+<td>Tous les pays des financeurs africains (<code>african</code>)</td>
+<td>Certains (<code>mixed</code>)</td>
+<td>Aucun (<code>external</code>)</td>
+<td><code>not_stated</code> donne <code>unknown</code> ; <code>not_reviewed</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Indice de souveraineté omique (OSI, Omics Sovereignty Index)</h3>
+<p>Pour tout groupe d'études (un pays, une région, une année, un type d'omique) :</p>
+<ul>
+<li><strong>Score d'une dimension</strong> = (positifs + 0,5 × partiels) / études évaluées, les études évaluées excluant <code>unknown</code> et <code>not_reviewed</code>.</li>
+<li><strong>OSI</strong> = la moyenne des quatre scores de dimension, sur une échelle de 0 à 100.</li>
+<li>L'OSI n'est publié que lorsque chaque dimension compte au moins 10 études évaluées. Chaque score publié est accompagné de ses effectifs évalués, si bien qu'aucun chiffre n'est cité sans son dénominateur.</li>
+</ul>
+<p>L'OSI mesure où se situe la maîtrise. Il ne mesure pas la qualité scientifique, et la collaboration avec des partenaires étrangers n'est pas un défaut. Une étude peut être excellente et obtenir zéro. L'indice existe pour montrer quelle part de la recherche omique africaine l'Afrique elle-même dirige, mesure, conserve et finance, et pour suivre si cette part augmente.</p>
+<h2>5. Corrections et litiges</h2>
+<p>Les auteurs peuvent demander la modification de tout champ d'une fiche concernant leur travail, depuis la page de la fiche par courriel ou en ouvrant un ticket, avec une preuve (par exemple une déclaration de méthodes ou une facture de plateforme). Les corrections sont appliquées dans les 30 jours et notées dans <code>provenance.note</code>. Le retrait d'une fiche n'est possible que si l'article lui-même est rétracté ; les articles rétractés sont exclus des indicateurs et conservés avec une étiquette <code>retracted</code> par souci de transparence. Chaque fiche indexée et vérifiée est comparée chaque semaine à l'indicateur de rétractation d'OpenAlex (<code>run_pipeline.py retractions</code>). Lorsqu'un article est rétracté, les autres fiches ayant le même premier ou dernier auteur et des titres proches sont signalées à un curateur. Si l'une d'elles rapporte les mêmes participants ou résultats, sa <code>provenance.note</code> mentionne la fiche rétractée ; elle reste dans l'Atlas sauf si elle est elle-même rétractée.</p>
+<h2>6. Vérification et seconde vérification</h2>
+<p>Un curateur fait passer une fiche de <code>indexed</code> à <code>verified</code> après avoir vérifié chaque champ par rapport au texte intégral, et il est nommé dans l'historique de la fiche avec la date. Lorsqu'un second curateur confirme la fiche, la seconde vérification est consignée avec son nom et la date, et affichée sur la page de la fiche. Les fiches ayant une seconde vérification sont comptées à part dans le rapport d'exactitude. Un curateur ne vérifie pas, et ne contre-vérifie pas, une étude dont il est l'un des auteurs.</p>
+<p>Jusqu'à la constitution de l'équipe de curation, les fiches sont vérifiées par une seule curatrice (la fondatrice). Cette règle a pris effet le 7 décembre 2026, avant le lancement public, et a remplacé l'exigence antérieure d'un second curateur pour chaque vérification.</p>
+<h2>7. Valeurs déclarées par les auteurs et proposées par la machine</h2>
+<p>Les valeurs déclarées par les déposants sont consignées avec le niveau de preuve <code>stated</code> et une note indiquant qu'elles ont été déclarées au moyen du formulaire de dépôt. Les valeurs proposées par la chaîne de traitement sont consignées comme <code>inferred</code> (origine des échantillons nommée dans un résumé) ou <code>structured_metadata</code> (pays des auteurs tirés d'OpenAlex), jamais comme <code>stated</code>. La vérification remplace les unes et les autres par des valeurs vérifiées dans l'article.</p></div></main>
+<footer class="site-footer"><div class="wrap"><p class="footer-invite"><strong>Contribute:</strong> <a href="../deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="../facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="../get-involved.html#interest">Join as a curator</a></p> African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer></body></html>

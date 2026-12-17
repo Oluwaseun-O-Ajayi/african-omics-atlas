@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr" data-en-version="security.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sécurité : protéger l&#x27;Atlas contre le vol, le piratage et les dommages · African Omics Atlas</title><meta name="description" content="Les fiches et le code sont sous licence ouverte : chacun peut les copier et les réutiliser en citant la source. C&#x27;est ainsi que l&#x27;Atlas gagne la confiance et les citations. Ce qui ne peut pas être..."><link rel="alternate" hreflang="en" href="security.html"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css?v=5c7f85da97"><script src="../i18n.js?v=5ca5d2f300" defer></script><script src="../contact.js?v=98b33e8c00" defer></script></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> African Omics Atlas</a>
+<nav aria-label="Main"><ul><li><a href="../index.html#catalog">Catalog</a></li><li><a href="../index.html#explore">Explore</a></li><li><a href="../facilities.html">Facilities</a></li><li><a href="../report.html">Report</a></li><li><a href="../about.html">About</a></li><li><a href="../get-involved.html">Get involved</a></li><li class="nav-cta"><a href="../deposit.html">Add your study</a></li></ul></nav></div></header>
+<main><div class="wrap narrow prose doc"><p class="note">Traduction française. La <a href="security.html" lang="en" onclick="try{localStorage.setItem('aoa-lang','en')}catch(e){}">version anglaise</a> fait foi en cas de divergence.</p>
+<h1>Sécurité : protéger l'Atlas contre le vol, le piratage et les dommages</h1>
+<h2>Ce qui est ouvert à dessein</h2>
+<p>Les fiches et le code sont sous licence ouverte : chacun peut les copier et les réutiliser en citant la source. C'est ainsi que l'Atlas gagne la confiance et les citations. Ce qui ne peut pas être pris : le nom, le préfixe d'identifiant <code>AOA</code>, la mention de la fondatrice (<code>NOTICE</code>), le domaine, et l'historique git, qui montre quand et par qui chaque élément a été créé. Une copie reste une copie ; elle ne peut ni attribuer d'identifiants AOA ni remplacer les pages des fiches originales.</p>
+<h2>Ce qui protège l'Atlas</h2>
+<table>
+<thead>
+<tr>
+<th>Menace</th>
+<th>Protection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intrusion dans le site</td>
+<td>Il n'y a ni serveur, ni base de données, ni connexion à forcer ; le site est fait de fichiers simples sur GitHub Pages.</td>
+</tr>
+<tr>
+<td>Prise de contrôle de votre compte GitHub</td>
+<td>Authentification à deux facteurs avec une clé d'accès (passkey) ou une application d'authentification, codes de récupération conservés hors ligne (voir la liste de contrôle).</td>
+</tr>
+<tr>
+<td>Envoi d'une modification nuisible</td>
+<td>Chaque modification passe la validation et les tests ; une modification qui échoue n'est pas publiée. La protection de branche bloque les envois forcés et la suppression de <code>main</code>.</td>
+</tr>
+<tr>
+<td>Fiches supprimées ou corrompues</td>
+<td>Historique complet dans git ; miroir sur une seconde forge ; archive locale hebdomadaire ; versions trimestrielles sur Zenodo ; archive Software Heritage. Toute version peut être restaurée.</td>
+</tr>
+<tr>
+<td>Dépôt malveillant (script ou formule de tableur dans un champ)</td>
+<td>Tout le texte des dépôts est échappé sur chaque page ; les exports CSV neutralisent les formules ; le JSON-LD est échappé.</td>
+</tr>
+<tr>
+<td>Spam ou faux dépôts en masse</td>
+<td>Contrôle de la somme de vérification ORCID et du nom, correspondance du titre avec le DOI, 10 dépôts par jour au maximum par identifiant ORCID ou compte GitHub ; les retraits sont des pages publiques de retrait.</td>
+</tr>
+<tr>
+<td>Fuite d'un travail sous embargo</td>
+<td>Les dépôts sont chiffrés dans le navigateur ; la clé n'existe que comme secret GitHub ; les fiches complètes sont conservées dans un dépôt privé.</td>
+</tr>
+<tr>
+<td>Compromission d'un outil utilisé par les processus automatiques</td>
+<td>Les processus ne demandent que les autorisations nécessaires ; Dependabot propose chaque semaine des mises à jour des actions et des paquets, à approuver.</td>
+</tr>
+<tr>
+<td>Jeton expiré ou divulgué</td>
+<td>Les jetons sont limités à un seul dépôt ; le contrôle hebdomadaire signale un jeton défaillant ; le remplacer dans Settings &gt; Secrets.</td>
+</tr>
+</tbody>
+</table>
+<h2>Compte GitHub : au-delà de la connexion à deux facteurs</h2>
+<p>La connexion à deux facteurs est la mesure la plus importante. Les mesures suivantes la complètent (github.com &gt; Settings) :</p>
+<ul>
+<li><strong>Clés d'accès</strong> (Password and authentication) : ajouter une clé d'accès sur votre téléphone ou votre ordinateur. Elle ne peut pas être hameçonnée comme un code.</li>
+<li><strong>Codes de récupération</strong> : les télécharger à nouveau si ce n'est pas fait, et les conserver hors ligne. Ils sont le seul moyen de récupérer l'accès si vous perdez votre téléphone.</li>
+<li><strong>Une seconde méthode à deux facteurs</strong> (par exemple une application d'authentification et une clé d'accès), afin que la perte d'un appareil ne vous bloque pas.</li>
+<li><strong>Sessions</strong> (Sessions) : vous déconnecter des appareils que vous ne reconnaissez pas ; vérifier une fois par an.</li>
+<li><strong>Applications et jetons</strong> (Applications ; Developer settings &gt; Personal access tokens) : supprimer ce que vous n'utilisez plus ; donner à chaque jeton une date d'expiration et l'accès à un seul dépôt.</li>
+<li><strong>Sécurité du dépôt</strong> (Settings du dépôt &gt; Code security) : activer les alertes Dependabot ; activer l'analyse des secrets et la protection à l'envoi, gratuites pour un dépôt public, afin qu'un mot de passe ou une clé collé par erreur soit bloqué.</li>
+<li><strong>Courriel</strong> : utiliser une adresse personnelle protégée par sa propre connexion à deux facteurs ; quiconque contrôle cette adresse peut réinitialiser le mot de passe GitHub.</li>
+</ul>
+<h2>Liste de contrôle pour la personne responsable (une fois, puis chaque année)</h2>
+<p>Programme : un navigateur, sur github.com.</p>
+<ol>
+<li><strong>Sécurité du compte</strong> (Settings &gt; Password and authentication) : activer l'authentification à deux facteurs ; ajouter une clé d'accès ; télécharger les codes de récupération et les conserver hors ligne (gestionnaire de mots de passe ou version imprimée en lieu sûr).</li>
+<li><strong>Protection de branche</strong> (Settings du dépôt &gt; Rules &gt; Rulesets &gt; New branch ruleset) : cibler <code>main</code> ; activer « Restrict deletions » et « Block force pushes ». Ne pas exiger de demandes de fusion (pull requests), car les processus automatiques font leurs commits directement. Vérification : la règle s'affiche comme Active.</li>
+<li><strong>Autorisations des Actions</strong> (Settings &gt; Actions &gt; General) : « Workflow permissions: Read repository contents » par défaut (chaque processus demande ce dont il a besoin) ; autoriser GitHub Actions à créer des demandes de fusion : désactivé.</li>
+<li><strong>Notifications</strong> : suivre le dépôt (All activity) pour que les tickets du contrôle de santé et les dépôts arrivent sur votre courriel personnel.</li>
+<li><strong>Secrets</strong> : noter dans votre agenda les dates d'expiration de <code>AOA_PRIVATE_TOKEN</code> et, s'il est utilisé, de <code>AOA_METRICS_TOKEN</code> ; revoir la liste des secrets une fois par an.</li>
+<li><strong>Sauvegardes</strong> : lancer <code>bash run/backup.sh</code> chaque mois et copier le fichier le plus récent sur un disque externe.</li>
+</ol></div></main>
+<footer class="site-footer"><div class="wrap"><p class="footer-invite"><strong>Contribute:</strong> <a href="../deposit.html">Add your study</a> <span aria-hidden="true">·</span> <a href="../facilities.html#register">List your laboratory</a> <span aria-hidden="true">·</span> <a href="../get-involved.html#interest">Join as a curator</a></p> African Omics Atlas. Founded by Oluwaseun O. Ajayi. <span data-needs-contact hidden>Contact: <a data-contact href="#"></a>.</span> <a href="#" data-needs-contact hidden data-mail-subject="Suggestion for the Atlas" data-mail-body="What would make the Atlas more useful to you?\n\nPage or record (if any):\n">Suggestions and feedback</a> <a href="../docs/privacy.html">Privacy</a>.</div></footer></body></html>
