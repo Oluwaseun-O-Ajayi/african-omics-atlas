@@ -76,6 +76,14 @@
    "url": "records/AOA000180.json"
   },
   {
+   "id": "AOA000182",
+   "status": "withdrawn",
+   "title": "Metabolomic and chemometric profiles of Tribulus terrestris L. from three different locations in Mpumalanga province, South Africa",
+   "year": 2024,
+   "doi": "10.4102/jomped.v8i1.184",
+   "url": "records/AOA000182.json"
+  },
+  {
    "id": "AOA000196",
    "status": "withdrawn",
    "title": "Metabolites of Endophytic Fungus Isolated from Stevia rebaudiana as Inhibitors of β-lactamase Multidrug Resistant Staphylococcus aureus",
@@ -1730,14 +1738,6 @@
    "year": 2024,
    "doi": "10.20884/1.jap.2024.26.3.328",
    "url": "records/AOA000181.json"
-  },
-  {
-   "id": "AOA000182",
-   "status": "indexed",
-   "title": "Metabolomic and chemometric profiles of Tribulus terrestris L. from three different locations in Mpumalanga province, South Africa",
-   "year": 2024,
-   "doi": "10.4102/jomped.v8i1.184",
-   "url": "records/AOA000182.json"
   },
   {
    "id": "AOA000183",

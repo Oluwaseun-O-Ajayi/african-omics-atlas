@@ -11,6 +11,7 @@ AOA000155,1,metabolomics,LC-MS,,,,rplc,,positive,,,,,,,inferred
 AOA000171,1,proteomics,LC-MS,,,,,,,,,dia,label_free,,Spectronaut;Perseus,inferred
 AOA000180,1,metabolomics,GC-MS,,,,,maldi,,,,,,,,inferred
 AOA000180,2,metabolomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
+AOA000182,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000237,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,Mascot,inferred
 AOA000301,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000429,1,proteomics,LC-MS,,,,,,,,,,,,,inferred
@@ -215,7 +216,6 @@ AOA000178,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000178,2,metabolomics,GC-MS,,,,,,,,,,,,,inferred
 AOA000179,1,proteomics,MALDI-MS,,,,,maldi,,,,,,,,inferred
 AOA000181,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
-AOA000182,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000183,1,metabolomics,LC-MS,,,,,,,,,,,,MetaboAnalyst,inferred
 AOA000183,2,metabolomics,GC-MS,,,,,,,,,,,,MetaboAnalyst,inferred
 AOA000183,3,metabolomics,NMR,,,,,,,,,,,,MetaboAnalyst,inferred

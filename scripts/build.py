@@ -164,8 +164,7 @@ def absolutize_social(site: Path, base: str) -> None:
     import re as _re
     if not base:
         return
-    for name in ("index.html", "deposit.html"):
-        p = site / name
+    for p in sorted(site.glob("*.html")):
         t = p.read_text(encoding="utf-8")
         t2 = _re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{base}/brand/social-card.png">', t)
         if t2 != t:
@@ -245,9 +244,12 @@ def write_doc_pages(out: Path, name: str, repo: str = "") -> None:
         import re as _re
         body = _re.sub(r'href="((?!https?:|#|mailto:)[^"]+)"', fix, body)
         title = text.splitlines()[0].lstrip("# ").strip()
+        first_para = next((ln.strip() for ln in text.splitlines()[1:] if ln.strip() and not ln.lstrip().startswith(("#", "|", "-", "*", ">", "<"))), title)
+        desc = _re.sub(r"[*_`]|\[([^\]]*)\]\([^)]*\)", lambda m: m.group(1) or "", first_para)
+        desc = __import__("textwrap").shorten(desc, 200, placeholder="...")
         page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{_html.escape(title)} · {_html.escape(name)}</title><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"><script src="../contact.js" defer></script></head>
+<title>{_html.escape(title)} · {_html.escape(name)}</title><meta name="description" content="{_html.escape(desc, quote=True)}"><link rel="icon" href="../brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../brand/favicon-180.png"><meta name="theme-color" content="#174a7c"><link rel="stylesheet" href="../styles.css"><script src="../contact.js" defer></script></head>
 <body><header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><img src="../brand/aoa-mark-small.svg" alt="" width="26" height="26"> {_html.escape(name)}</a>
 {pages.SUB_NAV}</div></header>
 <main><div class="wrap narrow prose doc">{body}</div></main>

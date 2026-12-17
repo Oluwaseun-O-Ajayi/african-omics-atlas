@@ -117,10 +117,17 @@ def display_journal(name: str) -> str:
     Names that already carry capitals after the first letter (PLoS ONE, eLife, Journal of Proteome Research) are kept."""
     j = clean_title(name or "").split(" : ")[0].strip().rstrip(".")
     j = re.sub(r"\s*\([^()]*,[^()]*\)$", "", j)  # NLM place qualifier: "Molecules (Basel, Switzerland)"
-    if not j or any(c.isupper() for c in j[1:]):
+    if not j:
         return j
     words = j.split(" ")
-    return " ".join(w if (i and w.lower() in SMALL_WORDS) else (w[:1].upper() + w[1:]) for i, w in enumerate(words))
+    brand_first = words[0].islower() and any(c.isupper() for c in j)  # npj Science of Food, eLife
+    out = []
+    for i, w in enumerate(words):
+        if not w.islower() or (i == 0 and brand_first) or (i and w in SMALL_WORDS):
+            out.append(w)  # keeps PLoS, ONE, eLife, and "of", "and" inside the name
+        else:
+            out.append(w[:1].upper() + w[1:])
+    return " ".join(out)
 
 
 def dump_record(record: dict, path: Path) -> None:

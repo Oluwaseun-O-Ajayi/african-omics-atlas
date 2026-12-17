@@ -265,7 +265,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-04"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -1264,6 +1264,139 @@
   "indicators": null,
   "atlas_countries": [
    "EGY"
+  ]
+ },
+ {
+  "id": "AOA000182",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Metabolomic and chemometric profiles of Tribulus terrestris L. from three different locations in Mpumalanga province, South Africa",
+  "year": 2024,
+  "journal": "Journal of Medicinal Plants for Economic Development",
+  "identifiers": {
+   "doi": "10.4102/jomped.v8i1.184",
+   "openalex": "W4391144401"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Ngwatshipane Madonna Mashabela",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-3348-7092",
+    "institution": "University of Mpumalanga"
+   },
+   "senior_author": {
+    "name": "Wilfred Otang-Mbeng",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0002-5705-6449",
+    "institution": "University of Mpumalanga"
+   },
+   "corresponding_authors": [],
+   "author_count": 3,
+   "authors_with_african_affiliation": 3,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [
+    "ZAF"
+   ],
+   "funders": [
+    "National Research Foundation",
+    "University of Mpumalanga"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  },
+  "provenance": {
+   "source": "openalex_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-27"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-17",
+   "reason": "duplicate",
+   "superseded_by": "AOA000175",
+   "note": "Same article registered twice by the publisher (10.4102/jomped.v7i1.184 and 10.4102/jomped.v8i1.184)."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-MS"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of Mpumalanga",
+    "ror": "https://ror.org/02vxcq142",
+    "ror_name": "University of Mpumalanga",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of Mpumalanga",
+    "ror": "https://ror.org/02vxcq142",
+    "ror_name": "University of Mpumalanga",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "National Research Foundation"
+   },
+   {
+    "role": "funder",
+    "name": "University of Mpumalanga",
+    "ror": "https://ror.org/02vxcq142",
+    "ror_name": "University of Mpumalanga",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
   ]
  },
  {
@@ -2890,7 +3023,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-04"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -10002,7 +10135,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -32854,7 +32987,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -37149,164 +37282,6 @@
   ]
  },
  {
-  "id": "AOA000182",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Metabolomic and chemometric profiles of Tribulus terrestris L. from three different locations in Mpumalanga province, South Africa",
-  "year": 2024,
-  "journal": "Journal of Medicinal Plants for Economic Development",
-  "identifiers": {
-   "doi": "10.4102/jomped.v8i1.184",
-   "openalex": "W4391144401"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "LC-MS"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [
-    "ZAF"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Ngwatshipane Madonna Mashabela",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0002-3348-7092",
-    "institution": "University of Mpumalanga"
-   },
-   "senior_author": {
-    "name": "Wilfred Otang-Mbeng",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0002-5705-6449",
-    "institution": "University of Mpumalanga"
-   },
-   "corresponding_authors": [],
-   "author_count": 3,
-   "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [
-    "ZAF"
-   ],
-   "funders": [
-    "National Research Foundation",
-    "University of Mpumalanga"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
-  },
-  "provenance": {
-   "source": "openalex_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "LC-MS",
-    "evidence": "inferred"
-   }
-  ],
-  "completeness": {
-   "percent": 14,
-   "filled": 3,
-   "total": 21,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
-    "Assay 1: Quantification",
-    "Assay 1: Highest metabolite identification level reported",
-    "Assay 1: Database or library searched",
-    "Assay 1: Software used for processing and identification",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "LC-MS"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "University of Mpumalanga",
-    "ror": "https://ror.org/02vxcq142",
-    "ror_name": "University of Mpumalanga",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "University of Mpumalanga",
-    "ror": "https://ror.org/02vxcq142",
-    "ror_name": "University of Mpumalanga",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "National Research Foundation"
-   },
-   {
-    "role": "funder",
-    "name": "University of Mpumalanga",
-    "ror": "https://ror.org/02vxcq142",
-    "ror_name": "University of Mpumalanga",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "ZAF"
-  ]
- },
- {
   "id": "AOA000183",
   "schema_version": "1.3",
   "status": "indexed",
@@ -40665,7 +40640,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -41044,7 +41019,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -53264,7 +53239,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-28"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -84730,7 +84705,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-   "last_modified": "2026-12-10"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -90447,7 +90422,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -91525,7 +91500,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -92441,7 +92416,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-   "last_modified": "2026-12-04"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -103183,7 +103158,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"
@@ -108923,7 +108898,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-12-07"
+   "last_modified": "2026-12-17"
   },
   "tags": [
    "auto-indexed"

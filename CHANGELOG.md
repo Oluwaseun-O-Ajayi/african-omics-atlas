@@ -4,6 +4,12 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- AOA000182 withdrawn as a duplicate of AOA000175: the publisher registered the same article under two DOIs.
+- A branded "Page not found" page replaces GitHub's default.
+- Guide pages carry a description for search engines; every page's link preview uses the Atlas domain.
+- Journal names: lower-case words are capitalised even when the name has a brand prefix (PLoS Neglected Tropical Diseases; npj and eLife kept).
+- Phones: the menu fits on two lines; the theme switch shows its icon only.
+
 - Curation sheet: run/make_curation_sheet.py writes every indexed record to a spreadsheet with its current values; run/apply_curation_sheet.py turns rows marked Verify into verified records after checking each value.
 - Stored titles no longer carry publisher markup, and repeated spaces in names were removed (14 records).
 

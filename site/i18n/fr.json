@@ -1008,5 +1008,7 @@
   "Who funded it": "Qui l'a financée",
   "Funders named in the article, and their countries.": "Financeurs nommés dans l'article, et leurs pays.",
   "What every record shows": "Ce que montre chaque fiche",
-  "Browse the catalog": "Parcourir le catalogue"
+  "Browse the catalog": "Parcourir le catalogue",
+  "Page not found": "Page introuvable",
+  "This address does not lead to a page of the Atlas. A study's page is at /s/ followed by its AOA identifier, for example": "Cette adresse ne mène à aucune page de l'Atlas. La page d'une étude se trouve à /s/ suivi de son identifiant AOA, par exemple"
 }
