@@ -4,6 +4,9 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Curation sheet: run/make_curation_sheet.py writes every indexed record to a spreadsheet with its current values; run/apply_curation_sheet.py turns rows marked Verify into verified records after checking each value.
+- Stored titles no longer carry publisher markup, and repeated spaces in names were removed (14 records).
+
 - Footer follow links now include X and Instagram.
 - Light and dark theme switch in the menu on every page; the choice is kept on the reader's device, and the site follows the device setting until then.
 - Menu items in bold; on phones the menu wraps onto extra lines instead of hiding items off screen.

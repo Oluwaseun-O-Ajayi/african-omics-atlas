@@ -14,3 +14,4 @@ private/
 *.pem
 aoa-keys/
 candidates/verify/
+candidates/curation/
