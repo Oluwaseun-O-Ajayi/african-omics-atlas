@@ -1,7 +1,9 @@
-"""Write the curation sheet: one row per indexed record, ready to check against the article.
+"""Write the curation sheet: one row per live record (indexed first, then verified for rechecking), ready to
+check against the article.
 
 Every field is filled in with what the record says now, so the curator corrects only what the article
-contradicts. Rows marked Verify are applied with run/apply_curation_sheet.py.
+contradicts. Rows marked Verify are applied with run/apply_curation_sheet.py: an indexed record becomes
+verified; a verified record is rechecked, and only the fields the curator changed are rewritten.
 
 Run:  python run/make_curation_sheet.py
 Out:  candidates/curation/curation_sheet.xlsx  (open it in Excel; candidates/ is not published)
@@ -22,9 +24,9 @@ TERMS = __import__("json").loads((ROOT / "schema" / "vocab" / "terms.json").read
 
 COLUMNS = [
     # (header, width, filled by curator?)
-    ("ID", 11, False), ("Title", 48, False), ("Journal", 22, False), ("Year", 6, False),
+    ("ID", 11, False), ("Status", 9, False), ("Title", 48, False), ("Journal", 22, False), ("Year", 6, False),
     ("Article", 30, False), ("Open full text", 30, False),
-    ("Decision", 10, True),
+    ("Decision", 10, True), ("Checked by", 16, True),
     ("First author countries", 12, True), ("Last author countries", 12, True),
     ("Number of authors", 8, True), ("Authors with an African affiliation", 10, True),
     ("Sample origin countries", 12, True), ("Sample sites", 28, True),
@@ -36,7 +38,9 @@ COLUMNS = [
     ("Assays", 26, True), ("Notes", 34, True),
 ]
 HELP = [
-    ("Decision", "Verify (every field checked against the relevant article sections) or Hold (leave the record as it is). Blank rows are skipped."),
+    ("Decision", "Verify (every field checked against the relevant article sections) or Hold (leave the record as it is). Blank rows are skipped. "
+                 "For a verified record, Verify records a recheck: only the fields you change are rewritten."),
+    ("Checked by", "Your curator ID in lower case with hyphens (for example a-b-surname). Leave blank if the founder checked the row."),
     ("Countries", "Three-letter codes (NGA, ZAF, KEN, GBR, USA...), several separated by ; . See the Countries tab."),
     ("First/last author countries", "Countries of the first and last authors' affiliations, as printed in the article."),
     ("Measured in", "Country codes of the instrument location, only if the article says where (acknowledgements count; say so in Notes). Otherwise: not stated."),
@@ -56,10 +60,47 @@ def j(xs):
     return "; ".join(x for x in (xs or []) if x)
 
 
+def sheet_values(r):
+    """The sheet row for a record, as the record stands; apply_curation_sheet.py compares against it."""
+    ids = r.get("identifiers") or {}
+    au = r.get("authorship") or {}
+    so, ms, d, fu, et = (r.get(k) or {} for k in ("sample_origin", "measurement", "data", "funding", "ethics"))
+    deps = d.get("deposits") or []
+    if fu.get("evidence") == "stated" and not fu.get("countries"):
+        fc = "none"
+    elif fu.get("countries"):
+        fc = j(fu["countries"])
+    elif fu.get("funders"):
+        fc = "unknown"
+    else:
+        fc = "not stated"
+    aps = et.get("approvals") or []
+    assays = j(f"{a['omics_type']}/{a['platform']}" for a in r.get("assays") or []) or (
+        j(f"{o}/{p}" for o in r.get("omics_types") or [] for p in (r.get("platforms") or [])[:1]))
+    doi = ids.get("doi")
+    return [
+        r["id"], r["status"], lib.clean_title(r.get("title") or ""), lib.display_journal(r.get("journal") or ""), r.get("year"),
+        f"https://doi.org/{doi}" if doi else "",
+        f"https://europepmc.org/article/PMC/{ids['pmcid']}" if ids.get("pmcid") else "",
+        "", "",
+        j((au.get("first_author") or {}).get("countries")), j((au.get("senior_author") or {}).get("countries")),
+        au.get("author_count"), au.get("authors_with_african_affiliation"),
+        j(so.get("countries")), j(so.get("sites")),
+        "" if ms.get("evidence") in (None, "not_reviewed") else (j(ms.get("countries")) or "not stated"), j(ms.get("facilities")),
+        d.get("status") if d.get("status") not in (None, "not_reviewed") else "",
+        j(x.get("repository") for x in deps), j(x.get("accession") for x in deps), j(x.get("operator_country") for x in deps),
+        fc, j(fu.get("funders")),
+        et.get("approval") if et.get("evidence") != "not_reviewed" else "", et.get("consent", ""),
+        j(a.get("body") for a in aps), j(a.get("country") for a in aps), "; ".join(a.get("reference", "") for a in aps),
+        et.get("benefit_sharing", ""),
+        assays, "",
+    ]
+
+
 def main():
     import pycountry
-    records = [r for r in lib.load_records() if r.get("status") == "indexed"]
-    records.sort(key=lambda r: (0 if (r.get("identifiers") or {}).get("pmcid") else 1, -(r.get("year") or 0), r["id"]))
+    records = [r for r in lib.load_records() if r.get("status") in ("indexed", "verified") and "retracted" not in (r.get("tags") or [])]
+    records.sort(key=lambda r: (r["status"] == "verified", 0 if (r.get("identifiers") or {}).get("pmcid") else 1, -(r.get("year") or 0), r["id"]))
     wb = Workbook()
     ws = wb.active
     ws.title = "Curate"
@@ -71,46 +112,14 @@ def main():
         cell.alignment = Alignment(wrap_text=True, vertical="top")
         ws.column_dimensions[cell.column_letter].width = width
     for r in records:
-        ids = r.get("identifiers") or {}
-        au = r.get("authorship") or {}
-        so, ms, d, fu, et = (r.get(k) or {} for k in ("sample_origin", "measurement", "data", "funding", "ethics"))
-        deps = d.get("deposits") or []
-        if fu.get("evidence") == "stated" and not fu.get("countries"):
-            fc = "none"
-        elif fu.get("countries"):
-            fc = j(fu["countries"])
-        elif fu.get("funders"):
-            fc = "unknown"
-        else:
-            fc = "not stated"
-        aps = et.get("approvals") or []
-        assays = j(f"{a['omics_type']}/{a['platform']}" for a in r.get("assays") or []) or (
-            j(f"{o}/{p}" for o in r.get("omics_types") or [] for p in (r.get("platforms") or [])[:1]))
-        doi = ids.get("doi")
-        ws.append([
-            r["id"], lib.clean_title(r.get("title") or ""), lib.display_journal(r.get("journal") or ""), r.get("year"),
-            f"https://doi.org/{doi}" if doi else "",
-            f"https://europepmc.org/article/PMC/{ids['pmcid']}" if ids.get("pmcid") else "",
-            "",
-            j((au.get("first_author") or {}).get("countries")), j((au.get("senior_author") or {}).get("countries")),
-            au.get("author_count"), au.get("authors_with_african_affiliation"),
-            j(so.get("countries")), j(so.get("sites")),
-            "" if ms.get("evidence") in (None, "not_reviewed") else (j(ms.get("countries")) or "not stated"), j(ms.get("facilities")),
-            d.get("status") if d.get("status") not in (None, "not_reviewed") else "",
-            j(x.get("repository") for x in deps), j(x.get("accession") for x in deps), j(x.get("operator_country") for x in deps),
-            fc, j(fu.get("funders")),
-            et.get("approval") if et.get("evidence") != "not_reviewed" else "", et.get("consent", ""),
-            j(a.get("body") for a in aps), j(a.get("country") for a in aps), "; ".join(a.get("reference", "") for a in aps),
-            et.get("benefit_sharing", ""),
-            assays, "",
-        ])
+        ws.append(sheet_values(r))
     last = ws.max_row
     for i, (_, _, editable) in enumerate(COLUMNS, start=1):
         if editable:
             for row in range(2, last + 1):
                 ws.cell(row=row, column=i).fill = edit_fill
     for row in range(2, last + 1):
-        for col in (5, 6):
+        for col in (6, 7):
             c = ws.cell(row=row, column=col)
             if c.value:
                 c.hyperlink, c.style = c.value, "Hyperlink"
@@ -127,7 +136,7 @@ def main():
         dv = DataValidation(type="list", formula1='"' + ",".join(options) + '"', allow_blank=True)
         ws.add_data_validation(dv)
         dv.add(f"{col}2:{col}{max(last, 2)}")
-    ws.freeze_panes = "C2"
+    ws.freeze_panes = "D2"
     ws.auto_filter.ref = f"A1:{ws.cell(row=1, column=len(COLUMNS)).column_letter}{last}"
 
     hp = wb.create_sheet("How to fill")
@@ -148,7 +157,8 @@ def main():
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     wb.save(OUT)
-    print(f"{len(records)} indexed records written to {OUT.relative_to(ROOT)}")
+    n_idx = sum(r["status"] == "indexed" for r in records)
+    print(f"{len(records)} records written to {OUT.relative_to(ROOT)} ({n_idx} indexed, {len(records) - n_idx} verified for rechecking)")
 
 
 if __name__ == "__main__":

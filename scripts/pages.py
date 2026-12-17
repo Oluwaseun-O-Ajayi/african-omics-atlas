@@ -53,7 +53,8 @@ RELEASE = {"version": "", "doi": "", "year": ""}  # set by build.py from CITATIO
 
 def _release_parts():
     year = RELEASE.get("year") or ""
-    version = f" (Version {RELEASE['version']})" if RELEASE.get("version") else ""
+    # The version is cited only once a release is archived with a DOI; before that it names nothing a reader can retrieve.
+    version = f" (Version {RELEASE['version']})" if RELEASE.get("version") and RELEASE.get("doi") else ""
     return year, version
 
 

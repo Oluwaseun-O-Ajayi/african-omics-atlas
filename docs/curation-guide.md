@@ -150,7 +150,7 @@ Authors may ask for any field in a record about their work to be amended, from t
 
 A curator changes a record from `indexed` to `verified` after checking every field against the relevant article sections, and is named in the record's history with the date. When a second curator confirms the record, the second check is recorded with their name and date and shown on the record page. Records with a second check are counted separately in the accuracy report. A curator does not verify, or give a second check to, a study on which they are an author.
 
-Until the curator team is formed, records are verified by one curator (the founder). This rule took effect on 7 December 2026, before the public launch, and replaced the earlier requirement of a second curator for every verification.
+Each record is verified by one curator. This rule took effect on 7 December 2026, before the public launch, and replaced the earlier requirement of a second curator for every verification.
 
 ## 7. Author-declared and machine-suggested values
 

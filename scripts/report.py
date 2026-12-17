@@ -29,7 +29,7 @@ T = {
     "en": {
         "lang": "en", "title": "Omics research involving Africa: what the Atlas shows", "page_title": "{name} report",
         "meta": "What the {name} shows about who leads, measures, holds and funds omics research involving Africa. Generated {gen}.",
-        "generated": "Generated {gen} from the current records. The figures update as the Atlas grows; cite the release you used.",
+        "generated": "Generated {gen} from the current records. The figures update as the Atlas grows; cite the date shown here.",
         "empty": "The report appears once the Atlas holds studies.",
         "span2": "from {y0} to {y1}", "span1": "in {y0}",
         "intro": ("The Atlas holds <strong>{n}</strong> omics studies involving <strong>{nc}</strong> of the {nall} African countries and territories it searches. "
@@ -73,7 +73,7 @@ T = {
     "fr": {
         "lang": "fr", "title": "La recherche omique impliquant l'Afrique : ce que montre l'Atlas", "page_title": "Rapport de l'{name}",
         "meta": "Ce que montre l'{name} sur qui dirige, mesure, conserve et finance la recherche omique impliquant l'Afrique. Produit le {gen}.",
-        "generated": "Produit le {gen} à partir des fiches actuelles. Les chiffres évoluent avec l'Atlas ; citez la version utilisée.",
+        "generated": "Produit le {gen} à partir des fiches actuelles. Les chiffres évoluent avec l'Atlas ; citez la date indiquée ici.",
         "empty": "Le rapport apparaîtra lorsque l'Atlas contiendra des études.",
         "span2": "de {y0} à {y1}", "span1": "en {y0}",
         "intro": ("L'Atlas compte <strong>{n}</strong> études omiques impliquant <strong>{nc}</strong> des {nall} pays et territoires africains qu'il couvre. "

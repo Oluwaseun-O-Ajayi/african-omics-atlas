@@ -150,7 +150,7 @@ Les auteurs peuvent demander la modification de tout champ d'une fiche concernan
 
 Un curateur fait passer une fiche de `indexed` à `verified` après avoir vérifié chaque champ sur les sections pertinentes de l'article, et il est nommé dans l'historique de la fiche avec la date. Lorsqu'un second curateur confirme la fiche, la seconde vérification est consignée avec son nom et la date, et affichée sur la page de la fiche. Les fiches ayant une seconde vérification sont comptées à part dans le rapport d'exactitude. Un curateur ne vérifie pas, et ne contre-vérifie pas, une étude dont il est l'un des auteurs.
 
-Jusqu'à la constitution de l'équipe de curation, les fiches sont vérifiées par une seule curatrice (la fondatrice). Cette règle a pris effet le 7 décembre 2026, avant le lancement public, et a remplacé l'exigence antérieure d'un second curateur pour chaque vérification.
+Chaque fiche est vérifiée par un seul curateur. Cette règle a pris effet le 7 décembre 2026, avant le lancement public, et a remplacé l'exigence antérieure d'un second curateur pour chaque vérification.
 
 ## 7. Valeurs déclarées par les auteurs et proposées par la machine
 

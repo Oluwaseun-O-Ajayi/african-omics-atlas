@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use the African Omics Atlas, please cite the release you used."
+message: "If you use the African Omics Atlas, please cite it as below, with the date you accessed it."
 title: "African Omics Atlas"
-abstract: "An open, global reference for omics research involving Africa. Each record states who led the study, where samples were collected and measured, where the data are held and who funded the work, with the evidence for each, and is marked as verified against the full text or indexed."
+abstract: "An open, global reference for omics research involving Africa. Each record states who led the study, where samples were collected and measured, where the data are held and who funded the work, with the evidence for each, and is marked as verified against the relevant article sections or indexed."
 type: dataset
 authors:
   - family-names: Ajayi

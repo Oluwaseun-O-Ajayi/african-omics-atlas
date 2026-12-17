@@ -4,6 +4,8 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Citation: no version number is cited until a release is archived with a DOI; the About page and the report say to cite the date of access until then.
+- Curation sheet: now lists every live record, indexed first and verified after, so verified records can be rechecked. A recheck rewrites only the fields the curator changed, keeps method details, permits and notes, and records the curator and date. A Checked by column names the curator of each row.
 - Report: each finding also gives the share among verified records alone, so values taken from publisher metadata can be compared with checked ones; the method section says where indexed values come from.
 - About page: states that the completeness of the harvest has not yet been measured against an independent reference list.
 - Records: 125 verified records now carry their verification date as last modified; three titles and two author names published in capitals are written in normal case; AOA000241 records its last named author (Thomas J. Scriba) instead of a cohort study group. Group authors named in the plural are now recognised by the pipeline.

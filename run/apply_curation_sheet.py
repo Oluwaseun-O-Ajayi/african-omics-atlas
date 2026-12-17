@@ -1,9 +1,11 @@
 """Apply the rows marked Verify in candidates/curation/curation_sheet.xlsx.
 
-Each Verify row becomes a verified record: every field as written in the sheet, evidence "stated",
-curator and review date recorded. Rows with a problem (unknown country code, missing value, unlisted
-repository without a country) are listed and left unchanged; fix them in the sheet and run again.
-Rows already verified are skipped, so the script can be run as often as needed.
+An indexed record marked Verify becomes verified: every field as written in the sheet, evidence "stated",
+curator and review date recorded. A verified record marked Verify is rechecked: only the groups of fields the
+curator changed are rewritten, and the recheck is recorded. Method details, permits and notes already in a
+record are kept wherever the sheet does not change them. Rows with a problem (unknown country code, missing
+value, unlisted repository without a country) are listed and left unchanged; fix them in the sheet and run
+again. A row already applied today is skipped, so the script can be run as often as needed.
 
 Run:  python run/apply_curation_sheet.py          (checks the sheet, changes nothing)
       python run/apply_curation_sheet.py --apply  (writes the records)
@@ -19,11 +21,25 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import atlas_lib as lib  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from make_curation_sheet import COLUMNS, sheet_values  # noqa: E402
+
 SHEET = ROOT / "candidates" / "curation" / "curation_sheet.xlsx"
 TODAY = dt.date.today().isoformat()
 CURATOR = "oluwaseun-o-ajayi"
 TERMS = json.loads((ROOT / "schema" / "vocab" / "terms.json").read_text(encoding="utf-8"))
 REPOS = {r["key"].lower() for r in json.loads((ROOT / "schema" / "vocab" / "repositories.json").read_text(encoding="utf-8"))["repositories"]}
+GROUPS = {
+    "authors": ["First author countries", "Last author countries", "Number of authors", "Authors with an African affiliation"],
+    "sample origin": ["Sample origin countries", "Sample sites"],
+    "measurement": ["Measured in", "Measurement facility"],
+    "data": ["Data status", "Repository", "Accession", "Repository country (if new)"],
+    "funding": ["Funder countries", "Funders"],
+    "ethics": ["Ethics approval", "Consent", "Approving bodies", "Approval countries", "Approval references", "Permits (non-human material)"],
+    "assays": ["Assays"],
+}
+SECTIONS = "author list and affiliations, methods, data availability, funding, ethics and acknowledgements"
+CURATOR_ID = __import__("re").compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 OMICS_NAMES = {"proteomics": "Proteomics", "metabolomics": "Metabolomics", "lipidomics": "Lipidomics", "glycomics": "Glycomics"}
 
 
@@ -50,10 +66,19 @@ def main():
             problems.append((rid, "no such record"))
             continue
         rec = lib.load_record(path)
-        if rec.get("status") != "indexed":
+        prov0 = rec.get("provenance") or {}
+        if rec.get("status") not in ("indexed", "verified") or (rec.get("status") == "verified" and prov0.get("last_reviewed") == TODAY):
             skipped.append(rid)
             continue
         errs = []
+        curator = str(row.get("Checked by") or "").strip().lower() or CURATOR
+        if not CURATOR_ID.match(curator):
+            errs.append("Checked by: use lower case letters, digits and hyphens, for example a-b-surname")
+        before = dict(zip([c[0] for c in COLUMNS], sheet_values(rec)))
+        norm = lambda v: "; ".join(x.lower() for x in split(v)) if not isinstance(v, (int, float)) or isinstance(v, bool) else str(int(v))  # noqa: E731
+        changed = [g for g, cols in GROUPS.items() if any(norm(row.get(c)) != norm(before.get(c)) for c in cols)]
+        recheck = rec["status"] == "verified"
+        use = lambda g: (not recheck) or g in changed  # noqa: E731
 
         def countries(col, allow=()):
             raw = split(row.get(col))
@@ -130,59 +155,91 @@ def main():
             continue
 
         note = str(row.get("Notes") or "").strip()
-        au = rec["authorship"]
-        au["first_author"]["countries"], au["senior_author"]["countries"] = first, last
-        au["author_count"], au["authors_with_african_affiliation"], au["evidence"] = n_auth, n_afr, "stated"
-        old_so = rec.get("sample_origin") or {}
-        rec["sample_origin"] = {"countries": so, "evidence": "stated" if so else "not_stated"}
-        if split(row.get("Sample sites")):
-            rec["sample_origin"]["sites"] = split(row.get("Sample sites"))
-        if old_so.get("material_origin"):
-            rec["sample_origin"]["material_origin"] = old_so["material_origin"]
-        if ms_raw == "not stated":
-            rec["measurement"] = {"countries": [], "evidence": "not_stated", "note": "The article does not say where the instrument is located."}
-        else:
-            rec["measurement"] = {"countries": ms_raw, "evidence": "stated"}
-            if split(row.get("Measurement facility")):
-                rec["measurement"]["facilities"] = split(row.get("Measurement facility"))
-        rec["data"] = {"status": status, "evidence": "stated"}
-        if deposits:
-            rec["data"]["deposits"] = deposits
-        if fc == "none":
-            rec["funding"] = {"countries": [], "evidence": "stated", "note": "The article states that the work received no external funding."}
-        elif fc in ("not stated", "unknown") or not fc:
-            rec["funding"] = {"countries": [], "evidence": "not_stated",
-                              "note": "Funders are named but their countries are not clear." if fc == "unknown" else "The article has no funding statement."}
-        else:
-            rec["funding"] = {"countries": fc, "evidence": "stated"}
-        if funders:
-            rec["funding"]["funders"] = funders
-        rec["ethics"] = {"approval": approval, "consent": consent, "benefit_sharing": permits, "evidence": "stated"}
-        if approvals:
-            rec["ethics"]["approvals"] = approvals
-        rec["assays"] = assays
-        rec["omics_types"] = sorted({a["omics_type"] for a in assays} | set(rec.get("omics_types") or []))
-        rec["platforms"] = sorted({a["platform"] for a in assays} | set(rec.get("platforms") or []))
+        old = repr(rec)
+        if use("authors"):
+            au = rec["authorship"]
+            au["first_author"]["countries"], au["senior_author"]["countries"] = first, last
+            au["author_count"], au["authors_with_african_affiliation"], au["evidence"] = n_auth, n_afr, "stated"
+        if use("sample origin"):
+            so_d = dict(rec.get("sample_origin") or {})
+            so_d["countries"], so_d["evidence"] = so, ("stated" if so else "not_stated")
+            if split(row.get("Sample sites")):
+                so_d["sites"] = split(row.get("Sample sites"))
+            else:
+                so_d.pop("sites", None)
+            rec["sample_origin"] = so_d
+        if use("measurement"):
+            if ms_raw == "not stated":
+                rec["measurement"] = {"countries": [], "evidence": "not_stated", "note": "The article does not say where the instrument is located."}
+            else:
+                ms_d = {k: v for k, v in (rec.get("measurement") or {}).items() if k != "note" or "does not say" not in str(v)}
+                ms_d["countries"], ms_d["evidence"] = ms_raw, "stated"
+                if split(row.get("Measurement facility")):
+                    ms_d["facilities"] = split(row.get("Measurement facility"))
+                else:
+                    ms_d.pop("facilities", None)
+                rec["measurement"] = ms_d
+        if use("data"):
+            d_d = dict(rec.get("data") or {})
+            d_d["status"], d_d["evidence"] = status, "stated"
+            same_deposits = all(norm(row.get(c)) == norm(before.get(c)) for c in ("Repository", "Accession", "Repository country (if new)"))
+            if deposits and not same_deposits:
+                d_d["deposits"] = deposits
+            elif not deposits:
+                d_d.pop("deposits", None)
+            rec["data"] = d_d
+        if use("funding"):
+            if fc == "none":
+                rec["funding"] = {"countries": [], "evidence": "stated", "note": "The article states that the work received no external funding."}
+            elif fc in ("not stated", "unknown") or not fc:
+                rec["funding"] = {"countries": [], "evidence": "not_stated",
+                                  "note": "Funders are named but their countries are not clear." if fc == "unknown" else "The article has no funding statement."}
+            else:
+                rec["funding"] = {"countries": fc, "evidence": "stated"}
+            if funders:
+                rec["funding"]["funders"] = funders
+        if use("ethics"):
+            old_et = rec.get("ethics") or {}
+            et = {"approval": approval, "consent": consent, "benefit_sharing": permits, "evidence": "stated"}
+            if approvals:
+                et["approvals"] = approvals
+            if permits == "permits_held" and old_et.get("permits"):
+                et["permits"] = old_et["permits"]
+            if old_et.get("note") and "ethics" not in changed:
+                et["note"] = old_et["note"]
+            rec["ethics"] = et
+        if use("assays"):
+            kept = {(a["omics_type"], a["platform"]): a for a in rec.get("assays") or []}
+            rec["assays"] = [dict(kept.get((a["omics_type"], a["platform"]), a), evidence="stated") for a in assays]
+            rec["omics_types"] = sorted({a["omics_type"] for a in assays})
+            rec["platforms"] = sorted({a["platform"] for a in assays})
         rec["tags"] = [t for t in (rec.get("tags") or []) if t != "auto-indexed"]
         if not rec["tags"]:
             rec.pop("tags")
-        rec["status"] = "verified"
         prov = rec.setdefault("provenance", {})
-        prov["last_reviewed"], prov["curators"] = TODAY, [CURATOR]
-        prov["note"] = (f"Verified on {TODAY} against the relevant article sections (author list and affiliations, methods, data availability, funding, ethics and acknowledgements): every field checked.") + (f" {note}" if note else "")
-        done.append(rid)
+        if repr(rec) != old or not recheck:
+            prov["last_modified"] = TODAY
+        prov["last_reviewed"] = TODAY
+        prov["curators"] = list(dict.fromkeys((prov.get("curators") or []) + [curator])) if recheck else [curator]
+        if recheck:
+            what = ("fields changed: " + ", ".join(changed)) if changed else "no changes"
+            prov["note"] = (prov.get("note") or "").rstrip() + f" Rechecked on {TODAY} against the relevant article sections ({what})." + (f" {note}" if note else "")
+        else:
+            prov["note"] = f"Verified on {TODAY} against the relevant article sections ({SECTIONS}): every field checked." + (f" {note}" if note else "")
+        rec["status"] = "verified"
+        done.append((rid, "rechecked" + (f" ({', '.join(changed)})" if changed else ", no changes") if recheck else "verified"))
         if apply:
             lib.dump_record(rec, path)
 
-    for rid in done:
-        print(f"{rid}: verified")
+    for rid, what in done:
+        print(f"{rid}: {what}")
     if skipped:
-        print(f"\nAlready verified, skipped: {', '.join(skipped)}")
+        print(f"\nAlready applied today, skipped: {', '.join(skipped)}")
     if problems:
         print("\nNot applied (fix in the sheet and run again):")
         for rid, why in problems:
             print(f"  {rid}: {why}")
-    print(f"\n{len(done)} records {'verified' if apply else 'ready to verify'}." + ("" if apply else " Add --apply to write them."))
+    print(f"\n{len(done)} records {'written' if apply else 'ready'}." + ("" if apply else " Add --apply to write them."))
 
 
 if __name__ == "__main__":
