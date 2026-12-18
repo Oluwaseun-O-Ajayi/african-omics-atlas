@@ -427,3 +427,5 @@ main input, main select { max-width: 100%; }
 .stat .value { color: var(--accent); }
 @media (max-width: 700px) { #theme-switch span { display: none; } #theme-switch { padding: 5px 7px; } .site-header nav ul { gap: 4px 12px; } .site-header nav a { font-size: 14px; } nav li.nav-cta a { padding: 5px 10px; } }
 #what p { max-width: 72ch; }
+.more-list summary { cursor: pointer; color: var(--accent); font-size: 14px; padding: 6px 0; min-height: 44px; display: flex; align-items: center; }
+.more-list[open] summary { margin-bottom: 4px; }

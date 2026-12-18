@@ -31,8 +31,8 @@
       ? `Par rapport à ${r.name} (${r.reference_size} études, ${r.date}) : ${pct(r.recall_harvest)} trouvées par la collecte (IC à 95 % : ${pct(r.ci95_harvest[0])} à ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} déjà dans l'Atlas.`
       : `Against ${r.name} (${r.reference_size} studies, ${r.date}): ${pct(r.recall_harvest)} found by the harvest (95% CI ${pct(r.ci95_harvest[0])} to ${pct(r.ci95_harvest[1])}), ${pct(r.recall_atlas)} already in the Atlas.`));
     if (accParts.length && !(acc.recall || []).length) accParts.push(FR
-      ? "La complétude de la collecte n'a pas encore été mesurée par rapport à une liste de référence indépendante."
-      : "The completeness of the harvest has not yet been measured against an independent reference list.");
+      ? "Une mesure de la couverture de la collecte par rapport à des listes de référence indépendantes est en préparation."
+      : "A measure of how completely the harvest covers the published literature, against independent reference lists, is in preparation.");
     if (accParts.length) $("#accuracy").textContent = accParts.join(" ");
     $("#build-info").textContent = `Data built ${summary.generated} from revision ${summary.revision}: ${summary.totals.studies} studies (${summary.totals.verified} verified, ${summary.totals.indexed} indexed).`;
     const state = { summary };

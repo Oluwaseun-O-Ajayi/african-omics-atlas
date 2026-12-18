@@ -4,6 +4,7 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Home page: "and N more" under each contribution card now opens the rest of the list. About page: wording on curators and second checks; the harvest's completeness measure is described as in preparation.
 - Release 1.0.0 archived on Zenodo (concept DOI 10.5281/zenodo.25362048, community african-omics-atlas); the citation, About page and site data carry the DOI.
 - Home page: a section saying what the Atlas is and what it holds.
 - Headline figures, latest studies, chart titles and the contact address are now in the pages themselves, so search engines and readers without JavaScript see them.
