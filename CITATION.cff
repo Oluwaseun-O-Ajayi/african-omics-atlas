@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use the African Omics Atlas, please cite it as below, with the date you accessed it."
+message: "If you use the African Omics Atlas, please cite the release you used."
 title: "African Omics Atlas"
 abstract: "An open, global reference for omics research involving Africa. Each record states who led the study, where samples were collected and measured, where the data are held and who funded the work, with the evidence for each, and is marked as verified against the relevant article sections or indexed."
 type: dataset
@@ -10,8 +10,9 @@ authors:
 contact:
   - name: "African Omics Atlas"
     email: africanomicsatlas@gmail.com
+doi: "10.5281/zenodo.25362048"
 version: "1.0.0"
-date-released: "2026-12-15"
+date-released: "2026-12-18"
 repository-code: "https://github.com/Oluwaseun-O-Ajayi/african-omics-atlas"
 url: "https://africanomicsatlas.org"
 license: CC-BY-4.0

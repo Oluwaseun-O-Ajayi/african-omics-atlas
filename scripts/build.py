@@ -218,6 +218,53 @@ def write_catalog_jsonld(site: Path, config: dict, summary: dict) -> None:
         p.write_text(t2, encoding="utf-8")
 
 
+def prerender_index(site: Path, summary: dict, records: list) -> None:
+    """Write the headline figures and the latest studies into index.html itself, so they are in the page
+    that search engines and readers without JavaScript receive; app.js redraws both when it runs."""
+    import html as _h
+    import re as _re
+    p = site / "index.html"
+    t = p.read_text(encoding="utf-8")
+    tot = summary["totals"]
+    lead = summary["groups"].get("all", {}).get("all", {}).get("dimensions", {}).get("leadership", {})
+    share = f"{round(100 * (lead.get('counts') or {}).get('african_led', 0) / lead['assessed'])}%" if lead.get("assessed") else "n/a"
+    tiles = [(tot["studies"], "studies in the Atlas"),
+             (tot["countries"], f"of the {tot['countries_searched']} African countries and territories represented"
+              if tot.get("countries_searched") else "African countries represented"),
+             (tot["verified"], "records verified against the relevant article sections"),
+             (share, "African-led (first and last author)")]
+    stats = "".join(f'<div class="stat"><div class="value">{_h.escape(str(v))}</div><div class="label">{_h.escape(l)}</div></div>'
+                    for v, l in tiles)
+    latest = sorted(records, key=lambda r: r["id"], reverse=True)[:5]
+    recent = "".join(
+        f'<li><a href="s/{r["id"]}.html">{_h.escape(lib.clean_title(r.get("title") or ""))}</a>'
+        f'<span class="meta">{_h.escape(" ".join(str(x) for x in (lib.display_journal(r.get("journal") or ""), r.get("year") or "") if x))}</span></li>'
+        for r in latest)
+    t2 = _re.sub(r'(<div class="stats" id="stats" aria-live="polite">).*?(</div>\s*</section>)',
+                 lambda m: m.group(1) + stats + m.group(2), t, count=1, flags=_re.S)
+    t2 = _re.sub(r'(<ul class="recent" id="recent-list">).*?(</ul>)', lambda m: m.group(1) + recent + m.group(2), t2, count=1, flags=_re.S)
+    if t2 != t:
+        p.write_text(t2, encoding="utf-8")
+
+
+def fill_contact(site: Path, email: str) -> None:
+    """Put the contact address into every page's footer link, so it shows without JavaScript too."""
+    import html as _h
+    import re as _re
+    if not email:
+        return
+    href = "mailto:" + _h.escape(email, quote=True)
+    pat = _re.compile(r'<a data-contact href="[^"]*">[^<]*</a>')
+    new = f'<a data-contact href="{href}">{_h.escape(email)}</a>'
+    for p in site.rglob("*.html"):
+        t = p.read_text(encoding="utf-8")
+        if "data-contact" not in t:
+            continue
+        t2 = pat.sub(new, t)
+        if t2 != t:
+            p.write_text(t2, encoding="utf-8")
+
+
 DOC_PAGES = ["accuracy", "translation", "governance", "contributor-terms", "privacy", "curation-guide", "deposit-guide", "ownership-and-continuity", "critique", "sustainability", "security", "research-use"]
 
 
@@ -512,6 +559,7 @@ def main() -> int:
     elif cname_file.exists():
         cname_file.unlink()
     write_catalog_jsonld(lib.ROOT / "site", config, summary)
+    prerender_index(lib.ROOT / "site", summary, records)
     # Facility registry: linked studies are recomputed at every build, so new studies attach themselves.
     import facilities as fac_mod
     facs = [f for f in fac_mod.load_all() if f.get("status") != "withdrawn"]
@@ -544,6 +592,7 @@ def main() -> int:
     pages.write_feeds(lib.ROOT / "site", site_records, config.get("site_url", ""),
                       config.get("name", "African Omics Atlas"), names, summary["generated"])
 
+    fill_contact(lib.ROOT / "site", (config.get("contact_email") or "").strip())
     stamp_assets(lib.ROOT / "site")
     t = summary["totals"]
     print(f"Built {t['studies']} studies ({t['verified']} verified, {t['indexed']} indexed) "

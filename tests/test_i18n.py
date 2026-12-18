@@ -39,10 +39,21 @@ def test_get_involved_page_is_fully_translated():
 
         def handle_data(self, data):
             t = re.sub(r"\s+", " ", data).strip()
-            if t and not self.skip and re.search(r"[a-z]{3}", t) and t not in ("African Omics Atlas", "beta"):
+            if t and not self.skip and re.search(r"[a-z]{3}", t) and t not in ("African Omics Atlas", "beta") and not re.fullmatch(r"[^@\s]+@[^@\s]+", t):
                 self.out.append(t)
 
     p = Texts()
     p.feed((SITE / "get-involved.html").read_text(encoding="utf-8"))
     missing = [t for t in p.out if t not in d]
     assert not missing, missing
+
+
+def test_new_home_and_about_text_is_translated():
+    import json
+    d = json.loads((SITE / "i18n" / "fr.json").read_text(encoding="utf-8"))
+    for page, start, end in (("index.html", 'id="what"', "</section>"),):
+        t = (SITE / page).read_text(encoding="utf-8")
+        block = t[t.index(start):t.index(end, t.index(start))]
+        texts = [re.sub(r"\s+", " ", x).strip() for x in re.findall(r">([^<]+)<", block)]
+        missing = [x for x in texts if x and re.search(r"[a-z]{3}", x) and x not in d]
+        assert not missing, missing

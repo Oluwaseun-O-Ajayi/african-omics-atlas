@@ -4,6 +4,9 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+- Release 1.0.0 archived on Zenodo (concept DOI 10.5281/zenodo.25362048, community african-omics-atlas); the citation, About page and site data carry the DOI.
+- Home page: a section saying what the Atlas is and what it holds.
+- Headline figures, latest studies, chart titles and the contact address are now in the pages themselves, so search engines and readers without JavaScript see them.
 - Citation: no version number is cited until a release is archived with a DOI; the About page and the report say to cite the date of access until then.
 - Curation sheet: now lists every live record, indexed first and verified after, so verified records can be rechecked. A recheck rewrites only the fields the curator changed, keeps method details, permits and notes, and records the curator and date. A Checked by column names the curator of each row.
 - Report: each finding also gives the share among verified records alone, so values taken from publisher metadata can be compared with checked ones; the method section says where indexed values come from.
