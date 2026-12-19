@@ -7,7 +7,7 @@
 Records already verified are skipped, so a batch that was applied before is safe to include.
 A record whose author check fails is listed and left as it is, exactly as in the batch script.
 
-Run:  python run/apply_all.py            (batches 10 to 16)
+Run:  python run/apply_all.py            (batches 10 to 17)
       python run/apply_all.py 12 13 14   (only those batches)
 """
 import ast
@@ -20,7 +20,7 @@ RUN = ROOT / "run"
 sys.path.insert(0, str(ROOT / "scripts"))
 import atlas_lib as lib  # noqa: E402
 
-nums = [a for a in sys.argv[1:] if a.isdigit()] or ["10", "11", "12", "13", "14", "15", "16"]
+nums = [a for a in sys.argv[1:] if a.isdigit()] or ["10", "11", "12", "13", "14", "15", "16", "17"]
 LOOP = '\napply = "--apply" in sys.argv\n'
 PAUSE = "\n    time.sleep(2)\n"
 
