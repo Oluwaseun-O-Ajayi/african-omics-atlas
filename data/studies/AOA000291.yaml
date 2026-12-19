@@ -1,6 +1,6 @@
 id: AOA000291
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomics-based profiling of 4 avocado varieties using HPLC–MS/MS and GC/MS and evaluation of
   their antidiabetic activity
 year: 2022
@@ -27,7 +27,8 @@ sample_origin:
   - ZAF
   evidence: stated
   sites:
-  - Avocado from Egypt, Kenya, Lebanon, Morocco, South Africa and the USA
+  - Commercial avocados of Egyptian, South African, Kenyan, Lebanese, US and Moroccan origin, purchased
+    in June 2016
 authorship:
   first_author:
     name: Inas Youssef Younis
@@ -54,33 +55,45 @@ authorship:
     institution: Université Mohammed VI Polytechnique
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary information.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Cairo University
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: The funding statement names only open-access publication support (STDF with the Egyptian Knowledge
+    Bank); no research funder is named.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8943142):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: HPLC-MS/MS of avocado seed and pulp
+  evidence: stated
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS of saponified and unsaponified seed fractions
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: other
+    country: EGY
+  note: Fruits collected and identified with permission from the Agriculture Research Center, Giza.

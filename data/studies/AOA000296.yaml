@@ -1,6 +1,6 @@
 id: AOA000296
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic Profiling, In Vitro Antimalarial Investigation and In Silico Modeling of the Marine
   Actinobacterium Strain Rhodococcus sp. UR111 Associated with the Soft Coral Nephthea sp.
 year: 2022
@@ -17,8 +17,11 @@ platforms:
 - LC-MS
 organism_group: microbe
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Soft coral off the coast of Hurghada, Red Sea
 authorship:
   first_author:
     name: Noha M. Gamaleldin
@@ -45,35 +48,40 @@ authorship:
     orcid: 0000-0002-1014-6922
     institution: Deraya University
   author_count: 11
-  authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  authors_with_african_affiliation: 7
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - Princess Nourah Bint Abdulrahman University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Princess Nourah bint Abdulrahman University (PNURSP2022R15)
+  note: The funding statement says no external funding; the acknowledgements name this support.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9686727):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - MetaboAnalyst
+  label: LC-HRMS dereplication of extracts from three media
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
