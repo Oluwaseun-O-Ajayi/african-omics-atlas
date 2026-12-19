@@ -1,6 +1,6 @@
 id: AOA000031
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Feature-Based Molecular Networking for the Exploration of the Metabolome Diversity of Common Egyptian
   Centaurea Species in Relation to Their Cytotoxic Activity
 year: 2023
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Collection sites listed in the article (Table 1)
 authorship:
   first_author:
     name: Eman H. Reda
@@ -46,32 +47,39 @@ authorship:
     institution: National Research Centre
   author_count: 14
   authors_with_african_affiliation: 11
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: The molecular network is shared as a GNPS job link; the raw data are not deposited in a repository.
 funding:
   countries:
   - DEU
+  evidence: stated
   funders:
-  - Alexander von Humboldt-Stiftung
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Alexander von Humboldt Foundation (Georg Forster Research Fellowship)
+  note: The funding statement says no external funding; the acknowledgements name this support.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9862008):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS/MS feature-based molecular networking of Centaurea extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

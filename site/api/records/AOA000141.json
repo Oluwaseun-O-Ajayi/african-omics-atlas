@@ -1,7 +1,7 @@
 {
  "id": "AOA000141",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolic Profiling and In Vitro Assessment of the Immunomodulatory Effects of Hydrodistillation-Derived Extracts from the Fruticose Lichen Pseudevernia furfuracea (L.) Zopf. on Human Lymphocytes",
  "year": 2025,
  "journal": "Journal of Xenobiotics",
@@ -18,13 +18,16 @@
  "platforms": [
   "LC-MS"
  ],
- "organism_group": "human",
+ "organism_group": "microbe",
  "sample_origin": {
   "countries": [
    "MAR"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "High Atlas near Marrakech",
+   "Middle Atlas near Azrou"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,66 +58,76 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [],
-  "note": ""
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo Q Exactive."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Included in the article."
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "Ministerio de Ciencia, Innovación y Universidades",
-   "European Commission",
-   "Universitat de València",
-   "Ministerio de Ciencia e Innovación",
-   "Horizon 2020 Framework Programme",
-   "Agencia Estatal de Investigación",
-   "Ministerio de Universidades"
+  "countries": [
+   "BEL",
+   "ESP"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "MICIU/AEI and FEDER (PID2023-147444OB-I00)",
+   "European Union Horizon 2020 TOXICROP (823860)",
+   "Spanish Ministry of Science and Innovation (PRE2020-094412)",
+   "Spanish Ministry of Universities (FPU2019-01247)"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12733720): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "UHPLC-Q Exactive MS/MS profiling of lichen extracts",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "permits_held",
+  "evidence": "stated",
+  "permits": [
+   {
+    "kind": "research_or_collection_permit",
+    "country": "MAR"
+   }
+  ],
+  "note": "Collection permission from the Direction Provinciale des Eaux et Forêts, Azrou; lichen extract tested on a commercial cell line."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -162,60 +175,28 @@
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia, Innovación y Universidades",
-   "ror": "https://ror.org/05r0vyz12",
-   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
-   "ror_country": "ES",
-   "ror_source": "ror_affiliation"
+   "name": "MICIU/AEI and FEDER (PID2023-147444OB-I00)"
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
+   "name": "European Union Horizon 2020 TOXICROP (823860)"
   },
   {
    "role": "funder",
-   "name": "Universitat de València",
-   "ror": "https://ror.org/043nxc105",
-   "ror_name": "Universitat de València",
-   "ror_country": "ES",
-   "ror_source": "ror_affiliation"
+   "name": "Spanish Ministry of Science and Innovation (PRE2020-094412)"
   },
   {
    "role": "funder",
-   "name": "Ministerio de Ciencia e Innovación",
-   "ror": "https://ror.org/05r0vyz12",
-   "ror_name": "Ministerio de Ciencia, Innovación y Universidades",
-   "ror_country": "ES",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Horizon 2020 Framework Programme"
-  },
-  {
-   "role": "funder",
-   "name": "Agencia Estatal de Investigación",
-   "ror": "https://ror.org/003x0zc53",
-   "ror_name": "Agencia Estatal de Investigación",
-   "ror_country": "ES",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Ministerio de Universidades"
+   "name": "Spanish Ministry of Universities (FPU2019-01247)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "external",
+  "ethics": "not_required",
+  "benefit_sharing": "permits_held"
  },
  "atlas_countries": [
   "MAR"

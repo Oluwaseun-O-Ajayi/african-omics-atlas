@@ -1,6 +1,6 @@
 id: AOA000080
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Geographic Influence on Secondary Metabolite Profiles in Leaves of the Endemic Agathosma betulina
   (P.J. Bergius) Pillans. in the Western Cape Province, South Africa
 year: 2026
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Cederberg, Citrusdal and Groot Winterhoek, Western Cape
 authorship:
   first_author:
     name: N. M. L. Mnisi
@@ -42,33 +43,42 @@ authorship:
     institution: Institute for Deciduous Fruit, Vines and Wine
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
   facilities:
-  - RIKEN Centre for Sustainable Resource Science
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
+  - Central Analytical Facilities, Stellenbosch University
+  note: From the acknowledgements, which thank the Stellenbosch Central Analytical Facilities.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary materials.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - Tshwane University of Technology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Department of Agriculture (VIM012403000094)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13206881):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  note: Collected under CapeNature's harvesting protocols.
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-QTOF-MS (MSE) of leaves from three sites
+  evidence: stated

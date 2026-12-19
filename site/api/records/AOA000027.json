@@ -1,7 +1,7 @@
 {
  "id": "AOA000027",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Morphological, Molecular and Metabolic Characterization of the Pigmented Fungus Subramaniula asteroids",
  "year": 2022,
  "journal": "Journal of Fungi",
@@ -24,8 +24,10 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Wadi Om Nefa'a, Hurghada, Red Sea Governorate (soil)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -56,62 +58,75 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [],
-  "note": ""
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Bruker Avance III 700 MHz and Thermo TRACE GC Ultra ISQ."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "All data are included in the article."
  },
  "funding": {
   "countries": [
    "SAU"
   ],
+  "evidence": "stated",
   "funders": [
-   "Princess Nourah Bint Abdulrahman University"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Princess Nourah bint Abdulrahman University (PNURSP2022R83)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9699277): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H and 2D NMR of the polar fungal extract",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS of the non-polar extract",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
   "percent": 16,
-  "filled": 3,
-  "total": 19,
+  "filled": 5,
+  "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -122,11 +137,25 @@
    "Assay 1: Nuclei observed",
    "Assay 1: NMR experiments",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
+   "GC-MS",
    "NMR"
   ]
  },
@@ -149,20 +178,16 @@
   },
   {
    "role": "funder",
-   "name": "Princess Nourah Bint Abdulrahman University",
-   "ror": "https://ror.org/05b0cyh02",
-   "ror_name": "Princess Nourah bint Abdulrahman University",
-   "ror_country": "SA",
-   "ror_source": "ror_affiliation"
+   "name": "Princess Nourah bint Abdulrahman University (PNURSP2022R83)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

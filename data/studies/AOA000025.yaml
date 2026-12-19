@@ -1,6 +1,6 @@
 id: AOA000025
 schema_version: '1.3'
-status: indexed
+status: verified
 title: The diagnostic significance of circulating miRNAs and metabolite profiling in early prediction
   of breast cancer in Egyptian women
 year: 2022
@@ -14,13 +14,14 @@ publication_type: research_article
 omics_types:
 - metabolomics
 platforms:
-- LC-MS
+- DI-MS
 organism_group: human
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Baheya Hospital, Giza
 authorship:
   first_author:
     name: Safinaz Ebrahim El-Toukhy
@@ -42,35 +43,42 @@ authorship:
     institution: National Research Centre
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located. AB Sciex 4000 QTRAP.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: All data are in the article.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - National Research Centre
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Centre (E120504)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10349790):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
+  platform: DI-MS
+  label: Direct-injection MS serum metabolite profiling (AB Sciex 4000 QTRAP)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Bioethical Committee, National Research Centre
+    country: EGY
+    reference: '19382'

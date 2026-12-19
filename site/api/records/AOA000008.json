@@ -1,7 +1,7 @@
 {
  "id": "AOA000008",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "A hypothetical astrocyte–microglia lactate shuttle derived from a 1H NMR metabolomics analysis of cerebrospinal fluid from a cohort of South African children with tuberculous meningitis",
  "year": 2014,
  "journal": "Metabolomics",
@@ -21,10 +21,14 @@
  "organism_group": "human",
  "sample_origin": {
   "countries": [
+   "NLD",
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Tygerberg Hospital, Cape Town (patients)",
+   "Radboud University Medical Centre, Nijmegen (second control group)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -53,64 +57,75 @@
   ],
   "author_count": 7,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Radboud University Medical Centre in Nijmegen"
+  "countries": [
+   "NLD"
   ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "stated",
+  "facilities": [
+   "NMR facility, Laboratory for Genetic, Endocrine and Metabolic Diseases, Radboud University Medical Centre, Nijmegen"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "North-West University"
+   "Technological Innovation Agency, Department of Science and Technology"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "The first author held a Desmond Tutu-NRF-VU doctoral fellowship (South Africa and the Netherlands)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC4475545): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H NMR of cerebrospinal fluid (Bruker DRX Avance 500 MHz)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_stated",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Human Research Ethics Committee, Stellenbosch University",
+    "country": "ZAF"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 16,
-  "filled": 3,
+  "percent": 26,
+  "filled": 5,
   "total": 19,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -156,24 +171,20 @@
   },
   {
    "role": "facility",
-   "name": "Radboud University Medical Centre in Nijmegen"
+   "name": "NMR facility, Laboratory for Genetic, Endocrine and Metabolic Diseases, Radboud University Medical Centre, Nijmegen"
   },
   {
    "role": "funder",
-   "name": "North-West University",
-   "ror": "https://ror.org/010f1sq29",
-   "ror_name": "North-West University",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "Technological Innovation Agency, Department of Science and Technology"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"

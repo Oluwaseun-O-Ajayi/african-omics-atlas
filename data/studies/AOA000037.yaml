@@ -1,6 +1,6 @@
 id: AOA000037
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Distinguishing features of Lycium L. species (family Solanaceae) distributed in Egypt based on
   their anatomical, metabolic, molecular, and ecological characteristics
 year: 2023
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Wild populations including Wadi Hagul and Alkom Alakhdar Island, El Burullus
 authorship:
   first_author:
     name: Osama G. Ragab
@@ -47,26 +48,35 @@ authorship:
     institution: Al-Azhar University
   author_count: 12
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo GC-TSQ.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10213676):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of volatile leaf components
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

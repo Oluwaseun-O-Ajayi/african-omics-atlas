@@ -1,6 +1,6 @@
 id: AOA000127
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic profiling and enzyme inhibitory activity of the essential oil of citrus aurantium fruit
   peel
 year: 2024
@@ -15,12 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
-organism_group: microbe
+organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Private garden, Shibin Al Kawm, Minufiyah
 authorship:
   first_author:
     name: Naglaa S. Ashmawy
@@ -42,28 +43,36 @@ authorship:
     orcid: 0000-0002-0972-0560
     institution: Ain Shams University
   author_count: 4
-  authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  authors_with_african_affiliation: 2
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Shimadzu GC/MS-QP2010.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions. Affiliation countries of the first author set in the article's order by the
-    curator (2026-12-04).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11238441):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of peel essential oils from three isolation methods
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

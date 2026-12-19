@@ -1,6 +1,6 @@
 id: AOA000075
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Computational metabolomics reveals flavonoid architectures underlying species-specific chemical
   identity in medicinal Plectranthus
 year: 2026
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Random Harvest Nursery, Krugersdorp
 authorship:
   first_author:
     name: Akhona Myoli
@@ -47,38 +48,45 @@ authorship:
     orcid: 0000-0001-8172-6599
     institution: University of Johannesburg
   author_count: 5
-  authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  authors_with_african_affiliation: 5
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Biochemistry Department, University of Venda
+  note: From the acknowledgements, which thank the department for access to its Shimadzu LCMS-9030.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Processing files and results on Zenodo (10.5281/zenodo.20112661); spectral data shared as a GNPS
+    job link in the supplementary files.
 funding:
   countries:
-  - LUX
   - ZAF
+  evidence: stated
   funders:
-  - Fonds National de la Recherche Luxembourg
-  - University of Johannesburg
-  - University of Venda
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (bursary)
+  note: The funding statement names only open-access support from the University of Johannesburg; the
+    acknowledgements name the NRF bursary.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13696593):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - GNPS
+  label: LC-MS/MS computational metabolomics of Plectranthus leaves (Shimadzu LCMS-9030)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

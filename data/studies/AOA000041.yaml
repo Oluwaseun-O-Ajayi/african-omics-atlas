@@ -1,6 +1,6 @@
 id: AOA000041
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Proteomic analysis identifies dysregulated proteins and associated molecular pathways in a cohort
   of gallbladder cancer patients of African ancestry
 year: 2023
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Chris Hani Baragwanath Academic Hospital, Johannesburg
 authorship:
   first_author:
     name: Pavan Baichan
@@ -42,32 +43,45 @@ authorship:
     institution: University of the Witwatersrand
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Evosep One with SWATH acquisition.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD029877
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - Council for Scientific and Industrial Research, South Africa
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Council for Scientific and Industrial Research
+  - Faculty Research Council, University of the Witwatersrand
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9976386):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
+  label: SWATH proteomics of gallbladder tissue and plasma
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Human Research Ethics Committee, University of the Witwatersrand
+    country: ZAF
+    reference: M190555; M160640

@@ -1,7 +1,7 @@
 {
  "id": "AOA000075",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Computational metabolomics reveals flavonoid architectures underlying species-specific chemical identity in medicinal Plectranthus",
  "year": 2026,
  "journal": "Metabolomics",
@@ -23,8 +23,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Random Harvest Nursery, Krugersdorp"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -63,67 +65,71 @@
    }
   ],
   "author_count": 5,
-  "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 5,
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Biochemistry Department, University of Venda"
+  ],
+  "note": "From the acknowledgements, which thank the department for access to its Shimadzu LCMS-9030."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Processing files and results on Zenodo (10.5281/zenodo.20112661); spectral data shared as a GNPS job link in the supplementary files."
  },
  "funding": {
   "countries": [
-   "LUX",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "Fonds National de la Recherche Luxembourg",
-   "University of Johannesburg",
-   "University of Venda"
+   "National Research Foundation (bursary)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "The funding statement names only open-access support from the University of Johannesburg; the acknowledgements name the NRF bursary."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13696593): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "LC-MS/MS computational metabolomics of Plectranthus leaves (Shimadzu LCMS-9030)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "software": [
-    "GNPS"
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 19,
-  "filled": 4,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -134,6 +140,7 @@
    "Assay 1: Quantification",
    "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
    "Assay 1: Quality control"
   ]
@@ -141,9 +148,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "software": [
-   "GNPS"
   ]
  },
  "organisations": [
@@ -180,37 +184,21 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Fonds National de la Recherche Luxembourg",
-   "ror": "https://ror.org/039z13y21",
-   "ror_name": "National Research Fund Luxembourg",
-   "ror_country": "LU",
-   "ror_source": "ror_affiliation"
+   "role": "facility",
+   "name": "Biochemistry Department, University of Venda"
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg",
-   "ror": "https://ror.org/04z6c2n17",
-   "ror_name": "University of Johannesburg",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "University of Venda",
-   "ror": "https://ror.org/0338xea48",
-   "ror_name": "University of Venda",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "National Research Foundation (bursary)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "in_africa",
+  "data_custody": "not_deposited",
+  "funding": "african",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

@@ -1,6 +1,6 @@
 id: AOA000046
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparative metabolomics analysis of Citrus medica var. sarcodactylis Swingle and Limonia acidissima
   Linn. Fruits and leaves cultivated in Egypt in context to their antiviral effects
 year: 2024
@@ -19,8 +19,10 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Mareii farm, Gamgara, Banha, Qalyubia
+  - Zoo Garden, Giza
 authorship:
   first_author:
     name: Abeer Mohamed El Sayed
@@ -42,26 +44,35 @@ authorship:
     institution: Cairo University
   author_count: 8
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. AB Sciex TripleTOF 5600+.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states that no funding was received.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11200356):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-ESI-MS/MS of fruit and leaf extracts (TripleTOF 5600+)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

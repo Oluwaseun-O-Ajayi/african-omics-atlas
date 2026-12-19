@@ -1,6 +1,6 @@
 id: AOA000091
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Genomic and Proteomic Characterization of Bacteriocin-ProducingLeuconostoc mesenteroidesStrains
   Isolated from Raw Camel Milk in Two Southwest Algerian Arid Zones
 year: 2014
@@ -19,8 +19,10 @@ organism_group: microbe
 sample_origin:
   countries:
   - DZA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Naâma
+  - Abadla, Béchar (raw camel milk)
 authorship:
   first_author:
     name: Zineb Benmechernene
@@ -42,34 +44,39 @@ authorship:
     institution: Université Oran 1 Ahmed Ben Bella
   author_count: 7
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Applied Biosystems Voyager DE STR MALDI-TOF.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - ESP
+  evidence: stated
   funders:
-  - Ministerio de Ciencia e Innovación
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Spanish Ministry of Science and Innovation (AGL2010-19646; INNPACTO IPT-2011-1290-010000)
+  - Spanish Agency for International Development Cooperation (A1/0338133/11)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC3997938):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: MALDI-MS
-  evidence: inferred
-  ionization:
-  - maldi
+  label: MALDI-TOF MS phyloproteomic profiling of Leuconostoc isolates
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

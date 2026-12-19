@@ -1,6 +1,6 @@
 id: AOA000066
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Integrated metabolomic profiling of olive oil, olive mill wastewater, and pomace from Egyptian
   cultivars based on UHPLC-MS/MS and NMR coupled with chemometrics
 year: 2025
@@ -20,8 +20,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Marsa Matruh
 authorship:
   first_author:
     name: Hamdy A. Zahran
@@ -43,38 +44,45 @@ authorship:
     institution: Cairo University
   author_count: 8
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Bruker Avance III 600 MHz.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
-  countries: []
+  countries:
+  - BEL
+  - EGY
+  evidence: stated
   funders:
-  - European Commission
-  - Science and Technology Development Fund
-  - Chinese Academy of Agricultural Sciences
-  - Horizon 2020 Framework Programme
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - Science, Technology & Innovation Funding Authority (STDF) (47051)
+  - PRIMA Programme, European Union Horizon 2020 (Oli4food, 1854)
+  note: European Union funds are recorded under Belgium (European Commission, Brussels).
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12869296):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UHPLC-MS/MS of olive oil, mill wastewater and pomace
+  evidence: stated
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: NMR profiling (Bruker Avance III 600)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

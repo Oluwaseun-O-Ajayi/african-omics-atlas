@@ -1,6 +1,6 @@
 id: AOA000048
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic profiling, antimicrobial, anticancer, and in vitro and in silico immunomodulatory investigation
   of Aspergillus niger OR730979 isolated from the Western Desert, Egypt
 year: 2024
@@ -19,8 +19,10 @@ organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Western Desert
+  - Wadi El-Natrun, Beheira Governorate (soil)
 authorship:
   first_author:
     name: Amira Baz
@@ -41,35 +43,37 @@ authorship:
     institution: Capital University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo TRACE GC Ultra with ISQ.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: All data are in the article.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Science and Technology Development Fund
-  - Helwan University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: The funding statement names only open-access publication support (STDF with the Egyptian Knowledge
+    Bank); no research funder is named.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11611972):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of fungal extract
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Morocco</title>
   <id>https://africanomicsatlas.org/feeds/c/MAR.xml</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/MAR.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -110,12 +110,5 @@
     <link href="https://africanomicsatlas.org/s/AOA000079.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Antioxidants 2026; AOA000079</summary>
-  </entry>
-  <entry>
-    <title>Defence-related metabolic changes in wheat (Triticum aestivum L.) seedlings in response to infection by Puccinia graminis f. sp. tritici</title>
-    <id>https://africanomicsatlas.org/s/AOA000043.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000043.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Frontiers in Plant Science 2023; AOA000043</summary>
   </entry>
 </feed>

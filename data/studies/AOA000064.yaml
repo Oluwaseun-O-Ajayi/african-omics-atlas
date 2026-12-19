@@ -1,6 +1,6 @@
 id: AOA000064
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Integrated Proteomic and Molecular Identification of Thermophilic Geobacillus Strains from Algerian
   Desert Sands and Their Enzymatic Potential
 year: 2025
@@ -19,8 +19,9 @@ organism_group: microbe
 sample_origin:
   countries:
   - DZA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Sand dunes, Algerian Sahara (32°44′ N, 0°35′ W)
 authorship:
   first_author:
     name: Amaria Ilhem Hammadi
@@ -48,36 +49,41 @@ authorship:
     institution: Sechenov University
   author_count: 9
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - DZA
+  evidence: stated
+  facilities:
+  - Genomics Technology Platform, Higher School of Biological Sciences of Oran
+  note: The acknowledgements state that all the work was performed there.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary materials.
 funding:
   countries:
   - DZA
-  - USA
+  evidence: stated
   funders:
-  - Directorate for Biological Sciences
-  - Direction Générale de la Recherche Scientifique et du Développement Technologique
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Directorate General for Scientific Research and Technological Development (DGRSDT)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12387256):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: MALDI-MS
-  evidence: inferred
-  ionization:
-  - maldi
+  label: MALDI-TOF MS protein profiling of isolates (Bruker Biotyper)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

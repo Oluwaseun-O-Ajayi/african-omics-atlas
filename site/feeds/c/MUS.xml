@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies, Mauritius</title>
   <id>https://africanomicsatlas.org/feeds/c/MUS.xml</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/c/MUS.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -25,7 +25,7 @@
     <id>https://africanomicsatlas.org/s/AOA000042.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000042.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Marine Drugs 2023; AOA000042</summary>
+    <summary>Metabolomics, Metagenomics; Marine Drugs 2023; AOA000042</summary>
   </entry>
   <entry>
     <title>Antiproliferative activity of Syzygium coriaceum, an endemic plant of Mauritius, with its UPLC-MS metabolite fingerprint: A mechanistic study</title>

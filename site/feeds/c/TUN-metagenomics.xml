@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added metagenomics studies, Tunisia</title>
+  <id>https://africanomicsatlas.org/feeds/c/TUN-metagenomics.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/TUN-metagenomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>Genotype-Dependent Response of Root Microbiota and Leaf Metabolism in Olive Seedlings Subjected to Drought Stress</title>
+    <id>https://africanomicsatlas.org/s/AOA000132.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000132.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Plants 2024; AOA000132</summary>
+  </entry>
+</feed>

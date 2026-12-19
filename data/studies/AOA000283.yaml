@@ -1,6 +1,6 @@
 id: AOA000283
 schema_version: '1.3'
-status: indexed
+status: verified
 title: A Metabolomics and Molecular Networking Approach to Elucidate the Structures of Secondary Metabolites
   Produced by Serratia marcescens Strains
 year: 2021
@@ -18,7 +18,9 @@ platforms:
 organism_group: microbe
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Strains isolated earlier from an oil refinery effluent and a river water sample; the article text
+    does not give the country.
 authorship:
   first_author:
     name: Tanya Clements
@@ -39,47 +41,41 @@ authorship:
     institution: Stellenbosch University
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - LCMS unit, Central Analytical Facility, Stellenbosch University
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - Water Research Commission
-  - Universiteit Stellenbosch
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Water Research Commission (K5/2728//3)
+  - National Research Foundation (113849)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8007976):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  acquisition:
-  - dia
-  separation: rplc
-- omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  separation: rplc
+  label: UPLC-MSE molecular networking of Serratia marcescens metabolites (Waters Synapt G2)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

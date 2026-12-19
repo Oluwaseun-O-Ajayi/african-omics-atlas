@@ -1,7 +1,7 @@
 {
  "id": "AOA000015",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Application of a comprehensive metabolomics approach for the selection of flaxseed varieties with the highest nutritional and medicinal attributes",
  "year": 2021,
  "journal": "Journal of Food and Drug Analysis",
@@ -17,15 +17,18 @@
   "metabolomics"
  ],
  "platforms": [
-  "GC-MS"
+  "GC-MS",
+  "LC-MS"
  ],
  "organism_group": "plant",
  "sample_origin": {
   "countries": [
    "EGY"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Qaliubiya, Sharkia, Gharbia, Kafr El-Sheikh and Giza Governorates"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,65 +58,82 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Orbitrap XL and Exactive (Thermo)."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article has no funding statement."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9261819): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-19",
   "last_modified": "2026-11-26"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
-   "omics_type": "metabolomics",
-   "platform": "GC-MS",
+   "omics_type": "lipidomics",
+   "platform": "LC-MS",
+   "label": "LC-MS lipid profiling of flaxseed",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   },
   {
-   "omics_type": "lipidomics",
+   "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "GC-MS of polar metabolites",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "LC-MS of semi-polar metabolites",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 6,
-  "filled": 2,
-  "total": 35,
+  "percent": 10,
+  "filled": 5,
+  "total": 48,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -122,10 +142,11 @@
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
-   "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Lipid extraction",
+   "Assay 1: Lipid annotation level",
    "Assay 1: Quality control",
    "Assay 2: How many samples were run in this assay?",
    "Assay 2: Instrument",
@@ -135,17 +156,30 @@
    "Assay 2: Mass analyzer(s)",
    "Assay 2: Acquisition mode",
    "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
    "Assay 2: Database or library searched",
    "Assay 2: Software used for processing and identification",
    "Assay 2: Sample preparation in one or two lines",
-   "Assay 2: Lipid extraction",
-   "Assay 2: Lipid annotation level",
-   "Assay 2: Quality control"
+   "Assay 2: Quality control",
+   "Assay 3: How many samples were run in this assay?",
+   "Assay 3: Instrument",
+   "Assay 3: Separation before detection",
+   "Assay 3: Ion source",
+   "Assay 3: Ion polarity",
+   "Assay 3: Mass analyzer(s)",
+   "Assay 3: Acquisition mode",
+   "Assay 3: Quantification",
+   "Assay 3: Highest metabolite identification level reported",
+   "Assay 3: Database or library searched",
+   "Assay 3: Software used for processing and identification",
+   "Assay 3: Sample preparation in one or two lines",
+   "Assay 3: Quality control"
   ]
  },
  "facets": {
   "platform": [
-   "GC-MS"
+   "GC-MS",
+   "LC-MS"
   ]
  },
  "organisations": [
@@ -176,11 +210,11 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "unknown",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

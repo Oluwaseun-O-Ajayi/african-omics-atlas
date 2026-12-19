@@ -1,6 +1,6 @@
 id: AOA000034
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Acetylcholine Esterase Inhibitory Effect, Antimicrobial, Antioxidant, Metabolomic Profiling, and
   an In Silico Study of Non-Polar Extract of The Halotolerant Marine Fungus Penicillium chrysogenum MZ945518
 year: 2023
@@ -19,8 +19,9 @@ organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Mediterranean coast, Alexandria (fungal isolate)
 authorship:
   first_author:
     name: Heba El-Sayed
@@ -41,33 +42,39 @@ authorship:
     orcid: 0000-0001-7074-5444
     institution: Princess Nourah bint Abdulrahman University
   author_count: 5
-  authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  authors_with_african_affiliation: 4
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo TRACE GC Ultra with ISQ.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: All data are included in the article.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - Princess Nourah Bint Abdulrahman University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Princess Nourah bint Abdulrahman University (PNURSP2023R83)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10054823):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of the non-polar fungal extract
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

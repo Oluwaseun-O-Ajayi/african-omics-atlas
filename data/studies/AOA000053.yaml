@@ -1,6 +1,6 @@
 id: AOA000053
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Effects of seasonal variation on phytochemicals contributing to the antimalarial and antitrypanosomal
   activities of Breonadia salicina using a metabolomic approach
 year: 2024
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Fondwe village, Limpopo
 authorship:
   first_author:
     name: Dorcas B. Tlhapi
@@ -42,42 +43,42 @@ authorship:
     institution: University of Venda
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Data will be made available on request.
 funding:
   countries:
-  - AUS
-  - ETH
   - KEN
   - ZAF
+  evidence: stated
   funders:
-  - auDA Foundation
   - National Research Foundation
-  - Sasol
-  - University of Venda
-  - New Partnership for Africa's Development
-  - African Academy of Sciences
-  - African Union
-  - Alliance for Accelerating Excellence in Science in Africa
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Sasol Foundation
+  - University of Venda Research and Publications Committee
+  - Grand Challenges Africa, African Academy of Sciences (GCA/DD/rnd3/032)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10827688):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-MS profiling of seasonal leaf, stem bark and root extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000077
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomics-guided identification of bioactive phytometabolites from South African plants targeting
   neuroblastoma
 year: 2026
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Hartbeespoort, North West Province
 authorship:
   first_author:
     name: Mmei Cheryl Motshudi
@@ -40,36 +41,45 @@ authorship:
     institution: Sefako Makgatho Health Sciences University
   author_count: 7
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo UPLC-MS/MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries:
-  - GBR
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - South African Medical Research Council
-  - Medical Research Council
-  - Division of Research Capacity Development
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (MND210524603403)
+  - Sefako Makgatho Health Sciences University
+  - South African Medical Research Council, Division of Research Capacity Development
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13001226):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-MS/MS metabolomics of plant extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: research_or_collection_permit
+    country: ZAF
+  note: Collected under permit CF6-0234 (Department of Agriculture and Rural Development, Nature Conservation);
+    commercial cell lines only.

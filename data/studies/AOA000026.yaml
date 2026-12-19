@@ -1,6 +1,6 @@
 id: AOA000026
 schema_version: '1.3'
-status: indexed
+status: verified
 title: The Antioxidant and Enzyme Inhibitory Potential of n-Hexane-Extracted Oils Obtained from Three
   Egyptian Cultivars of the Golden Dewdrop Duranta erecta Linn. Supported by Their GC-MS Metabolome Analysis
   and Docking Studies
@@ -20,8 +20,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Botanical garden, Nasr City, Cairo
 authorship:
   first_author:
     name: Shaimaa Fayez
@@ -48,32 +49,38 @@ authorship:
     institution: Ain Shams University
   author_count: 7
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - King Saud University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - King Saud University (RSP-2021/103)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9598879):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of n-hexane leaf oils
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

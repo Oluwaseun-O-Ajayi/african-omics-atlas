@@ -1,6 +1,6 @@
 id: AOA000058
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Urinary metabolic characterization of advanced tuberculous meningitis cases in a South African
   paediatric population
 year: 2024
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Tygerberg Hospital, Cape Town
 authorship:
   first_author:
     name: Simon Isaiah
@@ -42,38 +43,52 @@ authorship:
     institution: North-West University
   author_count: 8
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-  facilities:
-  - Centre for Human Metabolomics
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
-data:
-  status: not_reviewed
-  evidence: not_reviewed
-funding:
   countries:
   - ZAF
+  evidence: stated
+  facilities:
+  - Centre for Human Metabolomics, North-West University, Potchefstroom
+  note: Samples were sent to the Centre for Human Metabolomics, which the acknowledgements thank for assistance.
+data:
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
+funding:
+  countries:
+  - NLD
+  - ZAF
+  evidence: stated
   funders:
+  - Mr Willem Backhuys Roozeboomstichting
   - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Dutch Organisation for Internationalisation in Education (NUFFIC) (UID 120209)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10978807):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
-  software:
-  - MetaboAnalyst
+  label: 1H NMR urine metabolomics (Bruker Avance III HD 500)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Health Research Ethics Committee, Stellenbosch University
+    country: ZAF
+    reference: N16/11/142; N11/03/061
+  - body: Health Research Ethics Committee, North-West University
+    country: ZAF
+    reference: NWU-00063-18-A1-01
+  note: Written consent from parents and assent from children older than 7.

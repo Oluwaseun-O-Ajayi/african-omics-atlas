@@ -1,6 +1,6 @@
 id: AOA000059
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'The association between HIV-1 Tat and Vif amino acid sequence variation, inflammation and Trp-Kyn
   metabolism: an exploratory investigation'
 year: 2024
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - PURE study, rural and urban North West province
 authorship:
   first_author:
     name: Monray Edward Williams
@@ -42,33 +43,43 @@ authorship:
     institution: North-West University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 6470 triple quadrupole.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the supplementary material; viral sequences in GenBank.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - Poliomyelitis Research Foundation
-  - North-West University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (Thuthuka TTK22031652; Postgraduate Scholarship 140524)
+  - Poliomyelitis Research Foundation (23/84; 23/24)
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11385500):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Targeted LC-MS/MS of tryptophan-kynurenine metabolites in plasma
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Health Research Ethics Committee, North-West University
+    country: ZAF
+    reference: NWU-00106-22-A1

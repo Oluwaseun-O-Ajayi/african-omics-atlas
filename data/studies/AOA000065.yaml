@@ -1,6 +1,6 @@
 id: AOA000065
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomics and databases driven approach of identification of phytochemicals from seed of Salvia
   schimperi using high-performance liquid chromatography tandem mass spectrometry
 year: 2025
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ETH
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Menz Mama Midir district, North Shewa Zone
 authorship:
   first_author:
     name: Meseret Azene
@@ -42,39 +43,43 @@ authorship:
     institution: Sefako Makgatho Health Sciences University
   author_count: 10
   authors_with_african_affiliation: 10
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Sefako Makgatho Health Sciences University
+  - University of Venda
+  note: From the acknowledgements, which thank these universities for technical and facility support.
+    Thermo Q Exactive.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - ETH
-  - ZAF
+  evidence: stated
   funders:
-  - Addis Ababa University
-  - University of Venda
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Addis Ababa University Thematic Research Grant (TR/025/2021)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12582500):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - XCMS
-  - MZmine
-  - MetaboAnalyst
-  - SIRIUS
+  label: Untargeted UPLC-MS/MS of raw and roasted seed extracts (Q Exactive)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

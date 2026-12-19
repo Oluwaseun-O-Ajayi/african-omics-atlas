@@ -1,6 +1,6 @@
 id: AOA000042
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic Profiling, Antiviral Activity and the Microbiome of Some Mauritian Soft Corals
 year: 2023
 journal: Marine Drugs
@@ -12,14 +12,18 @@ identifiers:
 publication_type: research_article
 omics_types:
 - metabolomics
+- metagenomics
 platforms:
 - LC-MS
-organism_group: microbe
+- sequencing
+organism_group: animal
 sample_origin:
   countries:
   - MUS
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Pereybere
+  - Flic en Flac
 authorship:
   first_author:
     name: Deeya Jahajeeah
@@ -44,34 +48,57 @@ authorship:
     institution: International Centre for Genetic Engineering and Biotechnology
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Division of Chemical and Systems Biology, University of Cape Town
+  - Inqaba Biotechnology, Pretoria (16S sequencing)
+  note: LC-MS site from the acknowledgements, which thank UCT staff for assistance with the metabolic
+    profiling.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request.
 funding:
   countries:
-  - GBR
+  - ITA
   - NLD
   - ZAF
+  evidence: stated
   funders:
-  - University of Cape Town
+  - National Research Foundation
   - Medical Research Council
-  - European and Developing Countries Clinical Trials Partnership
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Poliomyelitis Research Foundation
+  - ICGEB WE-STAR fellowship (WS/MUS22-01)
+  - EDCTP2 programme (TMA2018SF-2446)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions. Affiliation countries of the first author set in the article's order by the
-    curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator
-    (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10672535):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: research_or_collection_permit
+    country: MUS
+  note: Collection permission from the Albion Fisheries Research Centre, Mauritius (acknowledgements).
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-MS of soft coral extracts (Q Exactive Plus)
+  evidence: stated
+- omics_type: metagenomics
+  platform: sequencing
+  label: 16S rRNA amplicon sequencing of the coral microbiome (Illumina)
+  evidence: stated

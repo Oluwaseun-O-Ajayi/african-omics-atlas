@@ -1,6 +1,6 @@
 id: AOA000132
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Genotype-Dependent Response of Root Microbiota and Leaf Metabolism in Olive Seedlings Subjected
   to Drought Stress
 year: 2024
@@ -13,14 +13,17 @@ identifiers:
 publication_type: research_article
 omics_types:
 - metabolomics
+- metagenomics
 platforms:
 - GC-MS
+- sequencing
 organism_group: plant
 sample_origin:
   countries:
   - TUN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Chetoui olive grove, northern Tunisia (36°41′ N, 10°18′ E) (soil consortia)
 authorship:
   first_author:
     name: Rahma Azri
@@ -40,28 +43,48 @@ authorship:
     institution: University of Carthage
   author_count: 7
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - DEU
+  evidence: stated
+  facilities:
+  - GenXPro, Frankfurt am Main (sequencing)
+  note: Location of the GC-MS instrument not given.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: SRA
+    accession: PRJNA986119
+  note: Sequences in SRA; other data in the article.
 funding:
   countries:
   - ESP
+  evidence: stated
   funders:
-  - Consejo Superior de Investigaciones Científicas
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Spanish Research Council (CSIC)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10974243):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: Untargeted GC-MS of olive leaves under drought
+  evidence: stated
+- omics_type: metagenomics
+  platform: sequencing
+  label: 16S amplicon sequencing of root and soil microbiota (MiSeq)
+  evidence: stated

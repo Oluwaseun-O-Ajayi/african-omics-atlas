@@ -1,6 +1,6 @@
 id: AOA000015
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Application of a comprehensive metabolomics approach for the selection of flaxseed varieties with
   the highest nutritional and medicinal attributes
 year: 2021
@@ -16,12 +16,14 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
+- LC-MS
 organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Qaliubiya, Sharkia, Gharbia, Kafr El-Sheikh and Giza Governorates
 authorship:
   first_author:
     name: Mohamed A. Salem
@@ -42,29 +44,43 @@ authorship:
     institution: Cairo University
   author_count: 5
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Orbitrap XL and Exactive (Thermo).
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9261819):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
+- omics_type: lipidomics
+  platform: LC-MS
+  label: LC-MS lipid profiling of flaxseed
+  evidence: stated
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-- omics_type: lipidomics
-  platform: GC-MS
-  evidence: inferred
+  label: GC-MS of polar metabolites
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-MS of semi-polar metabolites
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

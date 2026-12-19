@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added metagenomics studies, Mauritius</title>
+  <id>https://africanomicsatlas.org/feeds/c/MUS-metagenomics.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/MUS-metagenomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>Metabolic Profiling, Antiviral Activity and the Microbiome of Some Mauritian Soft Corals</title>
+    <id>https://africanomicsatlas.org/s/AOA000042.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000042.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Marine Drugs 2023; AOA000042</summary>
+  </entry>
+</feed>

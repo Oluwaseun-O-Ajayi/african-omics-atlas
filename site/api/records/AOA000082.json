@@ -1,7 +1,7 @@
 {
  "id": "AOA000082",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Exploratory Cohort Study of Depressive Symptoms in South Africans with HIV-1 Subtype C: Associations with Kynurenine Pathway Metabolites and Inflammatory Markers",
  "year": 2026,
  "journal": "Journal of Neuroimmune Pharmacology",
@@ -23,8 +23,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "PURE-SA study, rural and urban North West province"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,68 +57,78 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent 6470 triple quadrupole."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Available from the corresponding author on reasonable request and with ethical approval."
  },
  "funding": {
   "countries": [
    "CAN",
+   "NLD",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "Hamilton Health Sciences",
-   "McMaster University",
+   "South Africa-Netherlands Research Programme on Alternatives in Development (SANPAD)",
    "National Research Foundation",
    "South African Medical Research Council",
-   "Poliomyelitis Research Foundation",
-   "South Africa Netherlands research Programme on Alternatives in Development",
    "North-West University",
-   "Division of Research Capacity Development"
+   "Population Health Research Institute, Canada"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "SANPAD is a South Africa-Netherlands programme, recorded under both countries."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12830437): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Targeted LC-MS/MS of kynurenine pathway metabolites",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Health Research Ethics Committee, North-West University",
+    "country": "ZAF",
+    "reference": "NWU-00016-10-A1; NWU-00002-07-A2; NWU-00106-22-A1"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -164,19 +176,7 @@
   },
   {
    "role": "funder",
-   "name": "Hamilton Health Sciences",
-   "ror": "https://ror.org/02dqdxm48",
-   "ror_name": "Hamilton Health Sciences",
-   "ror_country": "CA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "McMaster University",
-   "ror": "https://ror.org/02fa3aq29",
-   "ror_name": "McMaster University",
-   "ror_country": "CA",
-   "ror_source": "ror_affiliation"
+   "name": "South Africa-Netherlands Research Programme on Alternatives in Development (SANPAD)"
   },
   {
    "role": "funder",
@@ -192,18 +192,6 @@
   },
   {
    "role": "funder",
-   "name": "Poliomyelitis Research Foundation",
-   "ror": "https://ror.org/02d540t02",
-   "ror_name": "Poliomyelitis Research Foundation",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "South Africa Netherlands research Programme on Alternatives in Development"
-  },
-  {
-   "role": "funder",
    "name": "North-West University",
    "ror": "https://ror.org/010f1sq29",
    "ror_name": "North-West University",
@@ -212,16 +200,16 @@
   },
   {
    "role": "funder",
-   "name": "Division of Research Capacity Development"
+   "name": "Population Health Research Institute, Canada"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added metagenomics studies</title>
   <id>https://africanomicsatlas.org/feeds/o/metagenomics.xml</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/o/metagenomics.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
@@ -42,10 +42,24 @@
     <summary>Metabolomics, Metagenomics; Metabolites 2020; AOA000255</summary>
   </entry>
   <entry>
+    <title>Genotype-Dependent Response of Root Microbiota and Leaf Metabolism in Olive Seedlings Subjected to Drought Stress</title>
+    <id>https://africanomicsatlas.org/s/AOA000132.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000132.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Plants 2024; AOA000132</summary>
+  </entry>
+  <entry>
     <title>Microbial Diversity and Metabolite Profile of Fermenting Millet in the Production of Hausa koko, a Ghanaian Fermented Cereal Porridge</title>
     <id>https://africanomicsatlas.org/s/AOA000107.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000107.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics, Metagenomics; Frontiers in Microbiology 2021; AOA000107</summary>
+  </entry>
+  <entry>
+    <title>Metabolic Profiling, Antiviral Activity and the Microbiome of Some Mauritian Soft Corals</title>
+    <id>https://africanomicsatlas.org/s/AOA000042.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000042.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Marine Drugs 2023; AOA000042</summary>
   </entry>
 </feed>

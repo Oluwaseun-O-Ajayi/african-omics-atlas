@@ -1,7 +1,7 @@
 {
  "id": "AOA000055",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Targeted metabolomics investigation of metabolic markers of Mycobacterium tuberculosis in the cerebrospinal fluid of paediatric patients with tuberculous meningitis",
  "year": 2024,
  "journal": "PLoS ONE",
@@ -24,8 +24,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Tygerberg Hospital, Cape Town (paediatric CSF)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,92 +57,105 @@
   ],
   "author_count": 3,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Within the article and its supporting information."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "stated",
+  "note": "The article states that the work received no specific funding."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11651539): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-19",
   "last_modified": "2026-11-26"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
-   "platform": "GC-MS",
+   "platform": "NMR",
+   "label": "1H NMR of CSF",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "separation": [
-    {
-     "value": "gcxgc",
-     "label": "Comprehensive two-dimensional GC (GC×GC)"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   },
   {
    "omics_type": "metabolomics",
-   "platform": "NMR",
+   "platform": "GC-MS",
+   "label": "GCxGC-TOFMS of CSF (reprocessed with a new library)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Health Research Ethics Committee, Stellenbosch University",
+    "country": "ZAF",
+    "reference": "N16/11/142"
+   },
+   {
+    "body": "Health Research Ethics Committee, North-West University",
+    "country": "ZAF"
+   }
+  ],
+  "note": "Written informed consent and/or assent; also approved by the Western Cape Provincial Government."
+ },
  "completeness": {
-  "percent": 9,
-  "filled": 3,
+  "percent": 16,
+  "filled": 5,
   "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
-   "Assay 1: Ion source",
-   "Assay 1: Ion polarity",
-   "Assay 1: Mass analyzer(s)",
-   "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
    "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
+   "Assay 1: Spectrometer frequency (1H, MHz)",
+   "Assay 1: Nuclei observed",
+   "Assay 1: NMR experiments",
    "Assay 1: Sample preparation in one or two lines",
    "Assay 1: Quality control",
    "Assay 2: How many samples were run in this assay?",
    "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
    "Assay 2: Quantification",
    "Assay 2: Highest metabolite identification level reported",
    "Assay 2: Database or library searched",
    "Assay 2: Software used for processing and identification",
-   "Assay 2: Spectrometer frequency (1H, MHz)",
-   "Assay 2: Nuclei observed",
-   "Assay 2: NMR experiments",
    "Assay 2: Sample preparation in one or two lines",
    "Assay 2: Quality control"
   ]
@@ -149,9 +164,6 @@
   "platform": [
    "GC-MS",
    "NMR"
-  ],
-  "separation": [
-   "gcxgc"
   ]
  },
  "organisations": [
@@ -182,11 +194,11 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "none",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"
