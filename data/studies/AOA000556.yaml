@@ -1,6 +1,6 @@
 id: AOA000556
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Venom proteomic analysis of medically important Nigerian viper Echis ocellatus and Bitis arietans
   snake species
 year: 2021
@@ -19,8 +19,10 @@ organism_group: animal
 sample_origin:
   countries:
   - NGA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Southern and Northern Nigeria (snake capture)
+  - Serpentarium, Ahmadu Bello University, Zaria
 authorship:
   first_author:
     name: Emeka John Dingwoke
@@ -42,47 +44,40 @@ authorship:
     institution: Ahmadu Bello University
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Orbitrap.
 data:
   status: public_repository
+  evidence: stated
   deposits:
   - repository: PRIDE
     accession: PXD024638
-  evidence: inferred
-  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
 funding:
-  countries:
-  - CRI
-  - NGA
-  funders:
-  - Ahmadu Bello University
-  - Universidad de Costa Rica
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: stated
+  note: The article states that the work received no external funding.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8571701):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  quantification:
-  - label_free
-  - spectral_counting
-  digestion_enzyme:
-  - trypsin
-  polarity: positive
-  software:
-  - Proteome Discoverer
-  - Scaffold
+  label: Bottom-up LC-MS/MS venom proteomics
+  evidence: stated
+ethics:
+  approval: not_stated
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  note: Snake handling followed the Ahmadu Bello University Committee on Animal Use and Care protocols;
+    no approval reference is given.

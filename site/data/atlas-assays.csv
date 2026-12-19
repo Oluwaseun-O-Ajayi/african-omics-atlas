@@ -295,7 +295,7 @@ AOA000240,1,glycomics,MALDI-MS,,,,,,,,,,,,,stated
 AOA000241,1,proteomics,affinity_proteomics,,,,,,,,,,,,,stated
 AOA000242,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000243,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
-AOA000244,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000244,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000245,1,metabolomics,NMR,,,,,,,,,,,,,stated
 AOA000245,2,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000245,3,metabolomics,GC-MS,,,,,,,,,,,,,stated
@@ -307,7 +307,7 @@ AOA000250,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000251,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000252,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000253,1,metabolomics,GC-MS,,,,,,,,,,,,,inferred
-AOA000254,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
+AOA000254,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000255,1,metabolomics,NMR,,,,,,,,,,,,,stated
 AOA000255,2,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000255,3,metagenomics,sequencing,,,,,,,,,,,,,stated
@@ -623,8 +623,8 @@ AOA000553,2,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000554,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000554,2,metabolomics,GC-MS,,,,,,,,,,,,,stated
 AOA000555,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
-AOA000556,1,proteomics,LC-MS,,,,,,positive,,,,label_free;spectral_counting,,Proteome Discoverer;Scaffold,inferred
-AOA000557,1,proteomics,LC-MS,,,,rplc,esi,positive,,,,,,,inferred
+AOA000556,1,proteomics,LC-MS,,,,,,,,,,,,,stated
+AOA000557,1,proteomics,LC-MS,,,,,,,,,,,,,stated
 AOA000558,1,proteomics,LC-MS,,,,,,,,,,,,,stated
 AOA000559,1,proteomics,LC-MS,,,,,nano_esi,,,,,,,,inferred
 AOA000560,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
@@ -648,7 +648,7 @@ AOA000582,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000583,1,proteomics,LC-MS,,,,,,,,,,,,,stated
 AOA000587,1,proteomics,microarray,,,,,,,,,,,,,stated
 AOA000592,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
-AOA000597,1,metabolomics,NMR,,,,,,,,,,,,,inferred
+AOA000597,1,metabolomics,NMR,,,,,,,,,,,,,stated
 AOA000598,1,metabolomics,GC-MS,,,,,,,,,,,,,stated
 AOA000599,1,metabolomics,GC-MS,,,,,,,,,,,,,stated
 AOA000602,1,metabolomics,GC-MS,,,,,,,,,,,,,stated

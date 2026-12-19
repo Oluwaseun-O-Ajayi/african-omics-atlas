@@ -1,6 +1,6 @@
 id: AOA000254
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolite Fingerprinting of Kersting's Groundnut [Macrotyloma geocarpum (Harms) Maréchal & Baudet]
   Seeds Using UPLC-qTOF-MS Reveals the Nutraceutical and Antioxidant Potentials of the Orphan Legume
 year: 2020
@@ -21,13 +21,14 @@ sample_origin:
   - GHA
   evidence: stated
   sites:
-  - Upper West region, Ghana
+  - Upper West Region (landrace collection)
+  - Field experiments, Nyankpala, Northern Region
 authorship:
   first_author:
     name: Armelle Tontsa Tsamo
     countries:
-    - ZAF
     - CMR
+    - ZAF
     orcid: 0000-0001-5672-046X
     institution: Université de Yaoundé I
   senior_author:
@@ -44,33 +45,40 @@ authorship:
     institution: Tshwane University of Technology
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and its supplementary materials; further inquiries to the corresponding authors.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
+  - South African Research Chair in Agrochemurgy and Plant Symbioses
   - National Research Foundation
   - Tshwane University of Technology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC7770220):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-qTOF-MS fingerprinting of Kersting's groundnut seeds
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

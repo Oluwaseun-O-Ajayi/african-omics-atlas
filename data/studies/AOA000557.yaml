@@ -1,6 +1,6 @@
 id: AOA000557
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Mass spectrometry‐based top‐down and bottom‐up approaches for proteomic analysis of the Moroccan
   Buthus occitanus scorpion venom
 year: 2021
@@ -19,8 +19,9 @@ organism_group: animal
 sample_origin:
   countries:
   - MAR
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Oualidia
 authorship:
   first_author:
     name: Khadija Daoudi
@@ -42,32 +43,37 @@ authorship:
     institution: Institut Pasteur du Maroc
   author_count: 9
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Orbitrap Fusion Lumos.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: All data generated are included in the article.
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - FRA
+  evidence: stated
+  funders:
+  - French government (grant 870634D)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8255848):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  separation: rplc
-  digestion_enzyme:
-  - trypsin
-  polarity: positive
+  label: Top-down and bottom-up LC-MS/MS scorpion venom proteomics
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
