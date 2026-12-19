@@ -1,6 +1,6 @@
 id: AOA000380
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic and chemometric profiling of crimson grapes during drying and its impact on antidiabetic
   activity
 year: 2025
@@ -17,11 +17,9 @@ platforms:
 - LC-MS
 organism_group: food
 sample_origin:
-  countries:
-  - EGY
-  evidence: stated
-  sites:
-  - Wholesale market, Shibin El-Kom, Menoufia
+  countries: []
+  evidence: not_stated
+  note: Crimson Seedless grapes purchased; the article does not say where.
 authorship:
   first_author:
     name: Doaa M. Abo‐Atya
@@ -42,34 +40,39 @@ authorship:
     institution: Alexandria University
   author_count: 7
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding authors on request.
 funding:
   countries:
-  - EGY
   - SAU
+  evidence: stated
   funders:
-  - King Saud University
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Ongoing Research Funding Program, King Saud University (ORF-2025-214)
+  note: From the acknowledgements.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12284023):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS metabolomics and molecular networking of grapes during drying
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

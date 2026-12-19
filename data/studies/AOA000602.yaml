@@ -1,6 +1,6 @@
 id: AOA000602
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Exploring the volatile metabolites of three Chorisia species: Comparative headspace GC-MS, multivariate
   chemometrics, chemotaxonomic significance, and anti-SARS-CoV-2 potential'
 year: 2023
@@ -21,7 +21,7 @@ sample_origin:
   - EGY
   evidence: stated
   sites:
-  - Minia University campus
+  - Campus of Minia University
 authorship:
   first_author:
     name: John Refaat Fahim
@@ -49,36 +49,38 @@ authorship:
     institution: University of Iowa
   author_count: 7
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - Umm Al-Qura University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's
-    funding statement has not yet been checked by a curator.
+  - Deanship of Scientific Research, Umm Al-Qura University (23UQU4290565DSR123)
 provenance:
   source: europepmc_harvest
   created: '2026-12-02'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10172601):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-06'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  ionization:
-  - ei
-  software:
-  - MetaboAnalyst
+  label: Headspace GC-MS of flowers of three Chorisia species
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

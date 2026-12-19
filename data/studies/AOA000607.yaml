@@ -1,6 +1,6 @@
 id: AOA000607
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Isolation, Identification, and Pathogenicity of Entomopathogenic Fungal Strains and Their Secondary
   Metabolites Against Spodoptera frugiperda (Lepidoptera: Noctuidae)'
 year: 2026
@@ -21,7 +21,7 @@ sample_origin:
   - EGY
   evidence: stated
   sites:
-  - Giza Governorate soils
+  - Soil from two sites in Giza Governorate
 authorship:
   first_author:
     name: Fatmaalzahraa A. Senousy
@@ -41,38 +41,37 @@ authorship:
     institution: Cairo University
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on reasonable request.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Cairo University
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: The funding statement names only open-access publication support (STDF with the Egyptian Knowledge
+    Bank); no research funder is named.
 provenance:
   source: europepmc_harvest
   created: '2026-12-02'
   curators:
-  - atlas-auto
-  note: 'Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule
-    in the curation guide. GC-MS profiles of three fungal isolates; full compound lists are in Supplementary
-    Tables S3 to S5 and the count is still to be confirmed. Sample origin read from the article''s Methods
-    by the curator (2026-12-10).'
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12916973):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-06'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  ionization:
-  - ei
+  label: GC-MS of entomopathogenic fungal metabolites
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

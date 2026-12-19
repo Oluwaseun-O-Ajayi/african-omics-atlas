@@ -1,6 +1,6 @@
 id: AOA000457
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Linking Metabolomic Diversity to Pharmacological Potency in Anonidium mannii Leaf Extracts
 year: 2026
 journal: Chemistry & Biodiversity
@@ -21,7 +21,7 @@ sample_origin:
   - NGA
   evidence: stated
   sites:
-  - Ofatedo Village, Ibadan
+  - Ofatedo Village, Lagelu LGA, Ibadan
 authorship:
   first_author:
     name: Olusesan Ojo
@@ -48,32 +48,43 @@ authorship:
     institution: University of South Africa
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - University of Johannesburg (Waters SYNAPT XS HDMS)
+  note: Location of the LECO Pegasus GC-TOF-MS not given.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on reasonable request.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The funding statement reads 'The authors have nothing to report'.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12935168):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-HDMS of leaf extracts
+  evidence: stated
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-TOF-MS of leaf extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

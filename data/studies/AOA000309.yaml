@@ -1,6 +1,6 @@
 id: AOA000309
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Profiling of Volatile Organic Compounds from Four Plant Growth-Promoting Rhizobacteria by SPME–GC–MS:
   A Metabolomics Study'
 year: 2022
@@ -15,10 +15,11 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
-organism_group: plant
+organism_group: microbe
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Bacterial strains from a PGPR culture collection; no field sampling.
 authorship:
   first_author:
     name: Msizi Innocent Mhlongo
@@ -40,33 +41,42 @@ authorship:
     institution: University of Johannesburg
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - LECO South Africa
+  note: The acknowledgements thank LECO (SA) for supplying the analytical infrastructure and assisting
+    with the volatile analyses.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary materials; more data on request.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - University of Johannesburg
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (95818)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9414699):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: SPME-GC-MS of bacterial volatile organic compounds
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

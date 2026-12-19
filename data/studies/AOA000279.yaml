@@ -1,6 +1,6 @@
 id: AOA000279
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Transcriptome and proteome of the corm, leaf and flower of Hypoxis hemerocallidea (African potato)
 year: 2021
 journal: PLoS ONE
@@ -12,15 +12,17 @@ identifiers:
 publication_type: research_article
 omics_types:
 - proteomics
+- transcriptomics
 platforms:
 - LC-MS
+- sequencing
 organism_group: plant
 sample_origin:
   countries:
   - ZAF
   evidence: stated
   sites:
-  - Pretoria National Botanical Garden
+  - Pretoria National Botanical Gardens
 authorship:
   first_author:
     name: Silviu Tomescu
@@ -42,31 +44,51 @@ authorship:
     institution: University of the Witwatersrand
   author_count: 10
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. AB Sciex 6600 TripleTOF and Thermo Orbitrap
+    Velos Pro.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: SRA
+    accession: PRJNA627587
+  - repository: PRIDE
+    accession: PXD019784
+  note: RNA-seq reads in SRA; proteomics data in PRIDE.
 funding:
   countries:
   - AUT
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - Department of Science and Technology, Republic of South Africa
-  - Austrian Centre of Industrial Biotechnology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Department of Science and Technology, Biocatalysis Initiative
+  - National Research Foundation (102123)
+  - Omics Center Graz, BioTechMed and ACIB GmbH (salaries)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8291589):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  label: LC-MS/MS proteomics of corm, leaf and flower
+  evidence: stated
+- omics_type: transcriptomics
+  platform: sequencing
+  label: RNA-seq de novo transcriptome
+  evidence: stated

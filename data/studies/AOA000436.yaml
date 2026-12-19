@@ -1,6 +1,6 @@
 id: AOA000436
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Gut microbiota-driven remodeling of fresh and oxidized edible oils revealed by integrated GC-MS
   and UPLC-HRMS/MS metabolomics
 year: 2026
@@ -16,13 +16,13 @@ omics_types:
 platforms:
 - GC-MS
 - LC-MS
-organism_group: human
+organism_group: food
 sample_origin:
   countries:
   - EGY
   evidence: stated
   sites:
-  - Oils from National Research Centre, Cairo
+  - Oil Center, National Research Centre, Cairo (edible oils)
 authorship:
   first_author:
     name: Sherine El‐Shamy
@@ -44,35 +44,44 @@ authorship:
     institution: Cairo University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement says that no data were generated or analysed.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - STDF, PRIMA project (47051)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13144732):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of oils after ex vivo gut microbiota fermentation
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-HRMS/MS of fermented oils
+  evidence: stated
+ethics:
+  approval: not_stated
+  consent: not_stated
+  benefit_sharing: not_applicable
+  evidence: stated
+  note: Faecal sample from one adult donor in a previously established cohort; no approval is stated in
+    the article text.

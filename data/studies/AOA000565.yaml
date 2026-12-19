@@ -1,6 +1,6 @@
 id: AOA000565
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metagenomic insights into the taxonomic and metabolic diversity of the microbiome of Lake Karum
   in the Danakil Depression, Ethiopia
 year: 2026
@@ -18,8 +18,9 @@ organism_group: microbe
 sample_origin:
   countries:
   - ETH
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Lake Karum, Danakil Depression, Afar
 authorship:
   first_author:
     name: Macey MC
@@ -34,34 +35,48 @@ authorship:
   corresponding_authors: []
   author_count: 11
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
   status: public_repository
+  evidence: stated
   deposits:
   - repository: SRA
     accession: PRJNA1371326
-  evidence: inferred
-  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
 funding:
-  countries: []
+  countries:
+  - BEL
+  - GBR
+  evidence: stated
   funders:
-  - European Commission
-  - Natural Environment Research Council
-  - Research England
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - Research England, Expanding Excellence in England (124.18)
+  - NERC CENTA doctoral training partnership (NE/S007350/1)
+  - Europlanet 2020 and 2024 RI, European Union (654208; 871149)
+  note: European Union funds are recorded under Belgium (European Commission, Brussels).
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13595746):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: research_or_collection_permit
+    country: ETH
+  note: Research permits from the Afar regional state mine resource development bureau.
+assays:
+- omics_type: metagenomics
+  platform: sequencing
+  label: Amplicon and metagenomic sequencing of lake water and sediment
+  evidence: stated

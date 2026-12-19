@@ -1,7 +1,7 @@
 {
  "id": "AOA000331",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Urine-HILIC: Automated Sample Preparation for Bottom-Up Urinary Proteome Profiling in Clinical Proteomics",
  "year": 2023,
  "journal": "Proteomes",
@@ -20,8 +20,14 @@
  ],
  "organism_group": "human",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Tshepong Hospital, Klerksdorp",
+   "Healthy adult volunteers"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -52,86 +58,94 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Dionex UltiMate 3000 nanoflow with SWATH-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD043925"
+   }
+  ]
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation",
-   "Council for Scientific and Industrial Research, South Africa"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "CSIR Parliamentary grant (V1YHM02)",
+   "DIPLOMICS, Department of Science and Innovation",
+   "National Research Foundation (PDP PhD scholarship)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10594433): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Automated urine-HILIC sample preparation with SWATH-MS proteomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "acquisition": [
-    {
-     "value": "dia",
-     "label": "Data-independent acquisition (DIA, SWATH, MSE)",
-     "cv": "MS:1003215"
-    }
-   ],
-   "separation": [
-    {
-     "value": "hilic",
-     "label": "HILIC"
-    }
-   ],
-   "fdr_percent": 1,
-   "software": [
-    "Spectronaut"
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "CSIR Research Ethics Committee",
+    "country": "ZAF",
+    "reference": "58/2013; 271/2018"
+   },
+   {
+    "body": "Human Research Ethics Committee, University of the Witwatersrand",
+    "country": "ZAF",
+    "reference": "120612"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 27,
-  "filled": 6,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
    "Assay 1: Digestion enzyme",
    "Assay 1: Quality control"
@@ -140,15 +154,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "separation": [
-   "hilic"
-  ],
-  "acquisition": [
-   "dia"
-  ],
-  "software": [
-   "Spectronaut"
   ]
  },
  "organisations": [
@@ -166,20 +171,24 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation"
+   "name": "CSIR Parliamentary grant (V1YHM02)"
   },
   {
    "role": "funder",
-   "name": "Council for Scientific and Industrial Research, South Africa"
+   "name": "DIPLOMICS, Department of Science and Innovation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation (PDP PhD scholarship)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"

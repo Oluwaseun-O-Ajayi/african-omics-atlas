@@ -1,6 +1,6 @@
 id: AOA000396
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Eco-friendly fabrication of ZnO quantum dots using Brassica rapa (L.): metabolomic profiling and
   antimicrobial efficacy against foodborne pathogens supported by in-silico insights'
 year: 2025
@@ -15,7 +15,8 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
-organism_group: microbe
+- LC-MS
+organism_group: plant
 sample_origin:
   countries:
   - EGY
@@ -39,30 +40,43 @@ authorship:
     - EGY
   author_count: 9
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 7890B/5977A and Sciex TripleTOF
+    5600+.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary information.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - King Khalid University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12329021):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-ESI-TOF-MS of the root extract
+  evidence: stated
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS of root volatiles
+  evidence: stated

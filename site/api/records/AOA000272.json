@@ -1,7 +1,7 @@
 {
  "id": "AOA000272",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Urine metabolites for the identification of Onchocerca volvulus infections in patients from Cameroon",
  "year": 2021,
  "journal": "Parasites & Vectors",
@@ -23,8 +23,10 @@
   "countries": [
    "CMR"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Archived urine from the RADIO project, Cameroon"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -71,68 +73,76 @@
   ],
   "author_count": 12,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Scripps Institute"
-  ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent 6530 Q-TOF."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and its additional files."
  },
  "funding": {
   "countries": [
    "DEU",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Bill and Melinda Gates Foundation",
-   "Deutsches Zentrum für Infektionsforschung",
-   "Deutsche Forschungsgemeinschaft",
-   "Rheinische Friedrich-Wilhelms-Universität Bonn"
+   "Bill & Melinda Gates Foundation (OPP1083888)",
+   "German Center for Infection Research (TI 03.907)",
+   "Deutsche Forschungsgemeinschaft (TRR 261)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "Open access through Projekt DEAL."
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-12-17"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8359580): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-17",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "LC-QTOF-MS urine metabolomics for Onchocerca volvulus infection",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "National Ethics Committee for Human Health Research",
+    "country": "CMR",
+    "reference": "2015/09/641/CE/CNERSH/S"
+   }
+  ],
+  "note": "Administrative authorisation from the Ministry of Public Health."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -195,49 +205,25 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "facility",
-   "name": "Scripps Institute"
+   "role": "funder",
+   "name": "Bill & Melinda Gates Foundation (OPP1083888)"
   },
   {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation",
-   "ror": "https://ror.org/0456r8d26",
-   "ror_name": "Gates Foundation",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "German Center for Infection Research (TI 03.907)"
   },
   {
    "role": "funder",
-   "name": "Deutsches Zentrum für Infektionsforschung",
-   "ror": "https://ror.org/028s4q594",
-   "ror_name": "German Center for Infection Research",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft",
-   "ror": "https://ror.org/018mejw64",
-   "ror_name": "Deutsche Forschungsgemeinschaft",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Rheinische Friedrich-Wilhelms-Universität Bonn",
-   "ror": "https://ror.org/041nas322",
-   "ror_name": "University of Bonn",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
+   "name": "Deutsche Forschungsgemeinschaft (TRR 261)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "CMR"

@@ -1,7 +1,7 @@
 {
  "id": "AOA000469",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Soursop-Derived Gut Metabolites Restore Adipose Metabolic Homeostasis and Attenuate Fructose-Induced Adipotoxicity: Mechanistic Insights into the Soursop–Gut–Adipose Axis",
  "year": 2026,
  "journal": "Antioxidants",
@@ -20,8 +20,13 @@
  ],
  "organism_group": "food",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Fruit vendors, Johannesburg (soursop)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -52,64 +57,72 @@
   ],
   "author_count": 2,
   "authors_with_african_affiliation": 2,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [],
-  "note": ""
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent 6890/5973 GC-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Included in the article."
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation",
-   "Inyuvesi Yakwazulu-Natali"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Research Foundation, Incentives for Rated Researchers"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13603091): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "GC-MS of gut microbiota-derived metabolites from soursop extracts",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Animal Ethics Committee, University of KwaZulu-Natal",
+    "country": "ZAF",
+    "reference": "AREC/00002347/2021"
+   }
+  ],
+  "note": "Animal study."
+ },
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -157,20 +170,16 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation"
-  },
-  {
-   "role": "funder",
-   "name": "Inyuvesi Yakwazulu-Natali"
+   "name": "National Research Foundation, Incentives for Rated Researchers"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

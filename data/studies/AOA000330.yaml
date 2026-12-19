@@ -1,6 +1,6 @@
 id: AOA000330
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Tracking the effect of roasting and fermentation on the metabolites of licorice root (Glycyrrhiza
   glabra L.) using UPLC-MS analysis combined with multivariate statistical analysis
 year: 2023
@@ -17,8 +17,11 @@ platforms:
 - LC-MS
 organism_group: food
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Local market, Alexandria
 authorship:
   first_author:
     name: Sarah S. Takla
@@ -39,33 +42,41 @@ authorship:
     institution: Alexandria University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request, after ethical requirements are met.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Science and Technology Development Fund
-  - Alexandria University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: The funding statement names only open-access publication support (STDF with the Egyptian Knowledge
+    Bank); no research funder is named.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10662527):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-MS profiling of raw, roasted and fermented licorice
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Bioethics Committee, Faculty of Pharmacy, Alexandria University
+    country: EGY
+    reference: AU06202211937

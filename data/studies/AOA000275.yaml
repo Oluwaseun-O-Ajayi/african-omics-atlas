@@ -1,6 +1,6 @@
 id: AOA000275
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Metabolomics for Biomarker Discovery: Key Signatory Metabolic Profiles for the Identification
   and Discrimination of Oat Cultivars'
 year: 2021
@@ -21,7 +21,7 @@ sample_origin:
   - ZAF
   evidence: stated
   sites:
-  - Oat cultivars grown in South Africa
+  - Greenhouse cultivation of seed from Agricol, Pretoria and the ARC Small Grain Institute, Bethlehem
 authorship:
   first_author:
     name: Chanel J. Pretorius
@@ -43,22 +43,38 @@ authorship:
     institution: University of Johannesburg
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: MetaboLights
+    accession: MTBLS2478
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states that the research received no external funding; a SACTA bursary to the first
+    author is acknowledged.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8001698):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UHPLC-MSE metabolomics of five oat cultivars
+  evidence: stated

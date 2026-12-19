@@ -1,7 +1,7 @@
 {
  "id": "AOA000111",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomic Profiling of Antioxidant Compounds in Five Vachellia Species",
  "year": 2021,
  "journal": "Molecules",
@@ -24,8 +24,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Campus of the University of Pretoria"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -56,72 +58,75 @@
   ],
   "author_count": 3,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "University of Johannesburg"
+  ],
+  "note": "The acknowledgements thank University of Johannesburg staff for performing the UHPLC-qTOF-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "Mendeley Data",
+    "accession": "10.17632/ghn8ffzsnc.1"
+   }
+  ]
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "University of Pretoria",
-   "University of Johannesburg",
-   "University of South Africa"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "University of South Africa Institutional Research Fund",
+   "Department of Life and Consumer Sciences Output Incentive Fund, UNISA"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8539452): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "UHPLC-qTOF-MS of five Vachellia species (Waters SYNAPT G1)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ]
-  },
-  {
-   "omics_type": "metabolomics",
-   "platform": "NMR",
-   "evidence": [
-    {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 9,
-  "filled": 3,
-  "total": 32,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -134,24 +139,12 @@
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control",
-   "Assay 2: How many samples were run in this assay?",
-   "Assay 2: Instrument",
-   "Assay 2: Quantification",
-   "Assay 2: Highest metabolite identification level reported",
-   "Assay 2: Database or library searched",
-   "Assay 2: Software used for processing and identification",
-   "Assay 2: Spectrometer frequency (1H, MHz)",
-   "Assay 2: Nuclei observed",
-   "Assay 2: NMR experiments",
-   "Assay 2: Sample preparation in one or two lines",
-   "Assay 2: Quality control"
+   "Assay 1: Quality control"
   ]
  },
  "facets": {
   "platform": [
-   "LC-MS",
-   "NMR"
+   "LC-MS"
   ]
  },
  "organisations": [
@@ -180,15 +173,7 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "University of Pretoria",
-   "ror": "https://ror.org/00g0p6g84",
-   "ror_name": "University of Pretoria",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
+   "role": "facility",
    "name": "University of Johannesburg",
    "ror": "https://ror.org/04z6c2n17",
    "ror_name": "University of Johannesburg",
@@ -197,20 +182,20 @@
   },
   {
    "role": "funder",
-   "name": "University of South Africa",
-   "ror": "https://ror.org/048cwvf49",
-   "ror_name": "University of South Africa",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "University of South Africa Institutional Research Fund"
+  },
+  {
+   "role": "funder",
+   "name": "Department of Life and Consumer Sciences Output Incentive Fund, UNISA"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "in_africa",
+  "data_custody": "abroad",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

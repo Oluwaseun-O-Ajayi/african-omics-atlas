@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added transcriptomics studies, South Africa</title>
+  <id>https://africanomicsatlas.org/feeds/c/ZAF-transcriptomics.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/ZAF-transcriptomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>Transcriptome and proteome of the corm, leaf and flower of Hypoxis hemerocallidea (African potato)</title>
+    <id>https://africanomicsatlas.org/s/AOA000279.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000279.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Proteomics, Transcriptomics; PLoS ONE 2021; AOA000279</summary>
+  </entry>
+</feed>

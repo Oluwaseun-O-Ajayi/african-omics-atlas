@@ -1,6 +1,6 @@
 id: AOA000371
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Bioactivity and metabolic profiling of crude extracts from endophytic bacteria linked to Solanum
   mauritianum scope: Discovery of antibacterial and anticancer properties'
 year: 2024
@@ -18,8 +18,11 @@ platforms:
 - LC-MS
 organism_group: microbe
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Doornfontein Campus, University of Johannesburg (host plant)
 authorship:
   first_author:
     name: Abraham Goodness Ogofure
@@ -46,35 +49,42 @@ authorship:
     institution: University of Johannesburg
   author_count: 2
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. LECO GC-HRTOF-MS and LC-QTOF-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on reasonable request.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - University of Johannesburg
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - University Research Committee, University of Johannesburg (075432)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11786630):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-HRTOF-MS of endophyte extracts
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-QTOF-MS of endophyte extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

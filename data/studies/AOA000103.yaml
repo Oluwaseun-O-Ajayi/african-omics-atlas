@@ -1,6 +1,6 @@
 id: AOA000103
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Differences in plasma proteomes for active tuberculosis, latent tuberculosis and non-tuberculosis
   mycobacterial lung disease patients with and without ESAT-6/CFP10 stimulation
 year: 2020
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - ETH
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Clinics in South Omo Zone
 authorship:
   first_author:
     name: Takele Teklu
@@ -42,37 +43,47 @@ authorship:
     institution: Addis Ababa University
   author_count: 13
   authors_with_african_affiliation: 10
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Q Exactive.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD012412
 funding:
   countries:
-  - DEU
   - USA
+  evidence: stated
   funders:
-  - Deutscher Akademischer Austauschdienst
-  - National Institutes of Health
-  - National Human Genome Research Institute
-  - Fogarty International Center
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Institutes of Health, H3Africa (U01HG007472-01)
+  note: DAAD in-country scholarships are also acknowledged.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC7603755):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  fdr_percent: 5.0
+  label: Label-free LC-MS/MS plasma proteomics (Q Exactive)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Research and Ethics Committee, Aklilu Lemma Institute of Pathobiology, Addis Ababa University
+    country: ETH
+  - body: National Research Ethics Committee of Ethiopia
+    country: ETH
+    reference: 3.10/785/07

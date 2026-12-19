@@ -1,7 +1,7 @@
 {
  "id": "AOA000565",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metagenomic insights into the taxonomic and metabolic diversity of the microbiome of Lake Karum in the Danakil Depression, Ethiopia",
  "year": 2026,
  "journal": "Environmental microbiome",
@@ -22,8 +22,10 @@
   "countries": [
    "ETH"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Lake Karum, Danakil Depression, Afar"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -43,58 +45,95 @@
   "corresponding_authors": [],
   "author_count": 11,
   "authors_with_african_affiliation": 2,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
   "status": "public_repository",
+  "evidence": "stated",
   "deposits": [
    {
     "repository": "SRA",
     "accession": "PRJNA1371326"
    }
-  ],
-  "evidence": "inferred",
-  "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+  ]
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "European Commission",
-   "Natural Environment Research Council",
-   "Research England"
+  "countries": [
+   "BEL",
+   "GBR"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "Research England, Expanding Excellence in England (124.18)",
+   "NERC CENTA doctoral training partnership (NE/S007350/1)",
+   "Europlanet 2020 and 2024 RI, European Union (654208; 871149)"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13595746): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "permits_held",
+  "evidence": "stated",
+  "permits": [
+   {
+    "kind": "research_or_collection_permit",
+    "country": "ETH"
+   }
+  ],
+  "note": "Research permits from the Afar regional state mine resource development bureau."
+ },
+ "assays": [
+  {
+   "omics_type": "metagenomics",
+   "platform": "sequencing",
+   "label": "Amplicon and metagenomic sequencing of lake water and sediment",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 38,
-  "filled": 3,
-  "total": 8,
+  "percent": 31,
+  "filled": 5,
+  "total": 16,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Sequencing technology",
+   "Assay 1: Library or assay type",
+   "Assay 1: Reference genome, database or annotation",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "sequencing"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -106,39 +145,26 @@
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
+   "name": "Research England, Expanding Excellence in England (124.18)"
   },
   {
    "role": "funder",
-   "name": "Natural Environment Research Council",
-   "ror": "https://ror.org/02b5d8509",
-   "ror_name": "Natural Environment Research Council",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "NERC CENTA doctoral training partnership (NE/S007350/1)"
   },
   {
    "role": "funder",
-   "name": "Research England",
-   "ror": "https://ror.org/02wxr8x18",
-   "ror_name": "Research England",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "Europlanet 2020 and 2024 RI, European Union (654208; 871149)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
+  "measurement": "unknown",
   "data_custody": "abroad",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "funding": "external",
+  "ethics": "not_required",
+  "benefit_sharing": "permits_held"
  },
  "atlas_countries": [
   "ETH"
- ],
- "assays": []
+ ]
 }

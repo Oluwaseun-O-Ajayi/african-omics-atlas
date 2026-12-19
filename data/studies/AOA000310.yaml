@@ -1,6 +1,6 @@
 id: AOA000310
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Untargeted Metabolomics Profiling of Arabidopsis WT, lbr-2-2 and bak1-4 Mutants Following Treatment
   with Two LPS Chemotypes
 year: 2022
@@ -18,7 +18,9 @@ platforms:
 organism_group: plant
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Arabidopsis lines from the Arabidopsis Biological Resource Center grown in growth rooms; no field
+    sampling.
 authorship:
   first_author:
     name: Benedict C. Offor
@@ -40,33 +42,41 @@ authorship:
     institution: University of Johannesburg
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Waters SYNAPT G1.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: MetaboLights
+    accession: MTBLS4468
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - University of Johannesburg
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (113313)
+  - University of Johannesburg (2020URC00211)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9146344):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UHPLC-qTOF-MS untargeted leaf metabolomics
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

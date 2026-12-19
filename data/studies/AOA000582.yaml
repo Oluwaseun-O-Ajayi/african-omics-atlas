@@ -1,6 +1,6 @@
 id: AOA000582
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolites from chia seed (Salvia Hispanica L.) exert antioxidant effects through activation of
   the DAF-16 pathway and neuroprotective activity in the Caenorhabditis elegans model of Huntington’s
   disease
@@ -19,7 +19,8 @@ platforms:
 organism_group: plant
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the chia seeds were obtained.
 authorship:
   first_author:
     name: Sara Thabit
@@ -39,29 +40,38 @@ authorship:
     institution: German University in Cairo
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - Science and Technology Development Fund
-  - German University in Cairo
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Science, Technology & Innovation Funding Authority (STDF) (43260)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12930708):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-MS/MS DDA profiling of chia seed extract
+  evidence: stated

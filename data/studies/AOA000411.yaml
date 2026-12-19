@@ -1,6 +1,6 @@
 id: AOA000411
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolite Profiling of the Resurrection Grass Eragrostis nindensis During Desiccation and Recovery
 year: 2025
 journal: Plants
@@ -20,7 +20,7 @@ sample_origin:
   - ZAF
   evidence: stated
   sites:
-  - Aggeneys, Northern Cape
+  - Near Aggeneys, Northern Cape (seed)
 authorship:
   first_author:
     name: Erikan Baluku
@@ -42,34 +42,43 @@ authorship:
     institution: University of Cape Town
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the supplementary materials.
 funding:
   countries:
-  - GBR
   - ZAF
+  evidence: stated
   funders:
-  - Wellcome Trust
-  - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Department of Science and Innovation-National Research Foundation South African Research Chair (98406)
+  note: The first author's Mastercard scholarship is also named; its country is not stated.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11859761):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS metabolite profiling during desiccation and recovery
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: other
+    country: ZAF
+  note: Seed collected with permission from the land manager.

@@ -1,7 +1,7 @@
 {
  "id": "AOA000448",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "LC-QTOF-MS metabolic profiling and anti-MRSA activity of Asparagus officinalis L. spear methanolic extract in a skin infection mouse model",
  "year": 2026,
  "journal": "RSC Advances",
@@ -18,14 +18,14 @@
  "platforms": [
   "LC-MS"
  ],
- "organism_group": "microbe",
+ "organism_group": "plant",
  "sample_origin": {
   "countries": [
    "EGY"
   ],
   "evidence": "stated",
   "sites": [
-   "Al-Qanatir Al-Khayriyyah, Qalyubia"
+   "Commercial farm, Al-Qanatir Al-Khayriyyah, Qalyubia"
   ]
  },
  "authorship": {
@@ -57,55 +57,68 @@
   ],
   "author_count": 7,
   "authors_with_african_affiliation": 7,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Sciex TripleTOF 5600+."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and its supplementary information."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article text that was checked has no funding statement."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13367281): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-19",
   "last_modified": "2026-12-10"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "LC-QTOF-MS profiling of the spear extract",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Research Ethics Committee, Faculty of Pharmacy, Cairo University",
+    "country": "EGY",
+    "reference": "MI (3694)"
+   }
+  ],
+  "note": "Animal study."
+ },
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -154,11 +167,11 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "unknown",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

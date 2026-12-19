@@ -1,6 +1,6 @@
 id: AOA000553
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolites profiling of Mimusops caffra leaf via multiplex GC-MS and UPLC-MS/MS approaches in
   relation to its antioxidant and anti-inflammatory activities
 year: 2025
@@ -44,32 +44,44 @@ authorship:
     institution: Egyptian Russian University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-  facilities:
-  - Regional Center for Mycology and Biotechnology
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
-data:
-  status: not_reviewed
-  evidence: not_reviewed
-funding:
   countries:
   - EGY
-  funders:
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  evidence: stated
+  facilities:
+  - Pharmacognosy Department, Faculty of Pharmacy, Ain Shams University (GC-MS)
+  note: Location of the UPLC-MS/MS instrument not given.
+data:
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary information.
+funding:
+  countries: []
+  evidence: not_stated
+  note: The funding statement names only open-access publication support (STDF with the Egyptian Knowledge
+    Bank); no research funder is named.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12041594):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS of leaf volatiles
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-MS/MS of leaf extract
+  evidence: stated

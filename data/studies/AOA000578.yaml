@@ -1,6 +1,6 @@
 id: AOA000578
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Quorum sensing inhibition by South African medicinal plants species: an in vitro and an untargeted
   metabolomics study'
 year: 2025
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Plant extract repository, Biodiscovery Center, University of Pretoria
 authorship:
   first_author:
     name: Phanankosi Moyo
@@ -47,38 +48,38 @@ authorship:
     institution: University of Pretoria
   author_count: 10
   authors_with_african_affiliation: 10
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities:
-  - Biodiscovery Center
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on reasonable request.
 funding:
   countries:
-  - IND
   - ZAF
+  evidence: stated
   funders:
-  - Department of Science and Innovation, South Africa
-  - Department of Science and Technology, Ministry of Science and Technology, India
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Department of Science and Innovation (DST/CON 0061/2020)
 provenance:
   source: openalex_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11994000):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Untargeted UPLC-HRMS of plant fractions with quorum sensing inhibition
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

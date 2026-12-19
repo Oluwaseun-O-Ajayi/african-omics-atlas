@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added epigenomics studies, South Africa</title>
+  <id>https://africanomicsatlas.org/feeds/c/ZAF-epigenomics.xml</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/ZAF-epigenomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>DNA Methylation of PGC-1α Is Associated With Elevated mtDNA Copy Number and Altered Urinary Metabolites in Autism Spectrum Disorder</title>
+    <id>https://africanomicsatlas.org/s/AOA000518.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000518.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Metabolomics, Epigenomics; Frontiers in Cell and Developmental Biology 2021; AOA000518</summary>
+  </entry>
+</feed>

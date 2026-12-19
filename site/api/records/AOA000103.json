@@ -1,7 +1,7 @@
 {
  "id": "AOA000103",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Differences in plasma proteomes for active tuberculosis, latent tuberculosis and non-tuberculosis mycobacterial lung disease patients with and without ESAT-6/CFP10 stimulation",
  "year": 2020,
  "journal": "Proteome Science",
@@ -23,8 +23,10 @@
   "countries": [
    "ETH"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Clinics in South Omo Zone"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,65 +57,81 @@
   ],
   "author_count": 13,
   "authors_with_african_affiliation": 10,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo Q Exactive."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD012412"
+   }
+  ]
  },
  "funding": {
   "countries": [
-   "DEU",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Deutscher Akademischer Austauschdienst",
-   "National Institutes of Health",
-   "National Human Genome Research Institute",
-   "Fogarty International Center"
+   "National Institutes of Health, H3Africa (U01HG007472-01)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "DAAD in-country scholarships are also acknowledged."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC7603755): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Label-free LC-MS/MS plasma proteomics (Q Exactive)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "fdr_percent": 5.0
+   ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Research and Ethics Committee, Aklilu Lemma Institute of Pathobiology, Addis Ababa University",
+    "country": "ETH"
+   },
+   {
+    "body": "National Research Ethics Committee of Ethiopia",
+    "country": "ETH",
+    "reference": "3.10/785/07"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -122,6 +140,7 @@
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
@@ -161,40 +180,16 @@
   },
   {
    "role": "funder",
-   "name": "Deutscher Akademischer Austauschdienst",
-   "ror": "https://ror.org/039djdh30",
-   "ror_name": "German Academic Exchange Service",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "National Human Genome Research Institute",
-   "ror": "https://ror.org/00baak391",
-   "ror_name": "National Human Genome Research Institute",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Fogarty International Center",
-   "ror": "https://ror.org/02xey9a22",
-   "ror_name": "Fogarty International Center",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "National Institutes of Health, H3Africa (U01HG007472-01)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ETH"

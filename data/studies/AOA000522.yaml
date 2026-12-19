@@ -1,6 +1,6 @@
 id: AOA000522
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Serum Metabolome Signatures Characterizing Co-Infection of Plasmodium falciparum and HBV in Pregnant
   Women
 year: 2023
@@ -20,8 +20,9 @@ organism_group: human
 sample_origin:
   countries:
   - GHA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Tamale Teaching, Tamale West and Tamale Central hospitals and Bilpella Health Centre, northern Ghana
 authorship:
   first_author:
     name: Gloria Asantewaa
@@ -43,59 +44,56 @@ authorship:
     institution: University of Ghana
   author_count: 7
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - DEU
+  evidence: stated
+  facilities:
+  - Department of Clinical Chemistry and Laboratory Medicine, Jena University Hospital
+  note: From the acknowledgements, which thank staff there for technical assistance with the metabolome
+    analysis.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary information; datasets on request.
 funding:
   countries:
   - DEU
   - GBR
   - KEN
   - ZAF
+  evidence: stated
   funders:
-  - Wellcome Trust
-  - Government of the United Kingdom
-  - Bundesministerium für Forschung, Technologie und Raumfahrt
-  - Universitätsklinikum Jena
-  - New Partnership for Africa's Development
-  - African Academy of Sciences
-  - Center for Sepsis Control and Care
-  - Alliance for Accelerating Excellence in Science in Africa
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - DELTAS Africa Initiative, African Academy of Sciences (DEL-15-007)
+  - NEPAD Agency
+  - Wellcome Trust (107755/Z/15/Z)
+  - UK Government
+  - German Ministry of Education and Research (01 EO 1002)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10366841):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  acquisition:
-  - srm_mrm
-  separation: rplc
-  qc:
-  - internal_standards
-  instrument_vendor: SCIEX
-  instrument_model: API 4000
-- omics_type: metabolomics
-  platform: DI-MS
-  evidence: inferred
-  acquisition:
-  - srm_mrm
-  separation: rplc
-  qc:
-  - internal_standards
-  instrument_vendor: SCIEX
-  instrument_model: API 4000
+  label: Targeted serum metabolomics with the AbsoluteIDQ p180 kit (LC-MS/MS and FIA)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Tamale Teaching Hospital Ethical Committee
+    country: GHA
+    reference: TTHERC/21/04/16/02
+  - body: Navrongo Health Research Centre Institutional Review Board
+    country: GHA
+    reference: NHRCIRB4O2

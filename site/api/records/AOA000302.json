@@ -1,7 +1,7 @@
 {
  "id": "AOA000302",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Green Biosynthesis of Silver Nanoparticles Using Annona glabra and Annona squamosa Extracts with Antimicrobial, Anticancer, Apoptosis Potentials, Assisted by In Silico Modeling, and Metabolic Profiling",
  "year": 2022,
  "journal": "Pharmaceuticals",
@@ -18,14 +18,14 @@
  "platforms": [
   "LC-MS"
  ],
- "organism_group": "microbe",
+ "organism_group": "plant",
  "sample_origin": {
   "countries": [
    "EGY"
   ],
   "evidence": "stated",
   "sites": [
-   "Giza"
+   "Mazhar Botanic Garden, Giza"
   ]
  },
  "authorship": {
@@ -64,61 +64,70 @@
    }
   ],
   "author_count": 11,
-  "authors_with_african_affiliation": 7,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 8,
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Faculty of Pharmacy, Fayoum University"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and supplementary material."
  },
  "funding": {
   "countries": [
    "SAU"
   ],
+  "evidence": "stated",
   "funders": [
-   "King Khalid University"
+   "Deanship of Scientific Research, King Khalid University (R.G.P. 2/161/43)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "The funding statement says no external funding; the acknowledgements name this support."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-  "last_modified": "2026-12-10"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9692630): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-10",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "UPLC-QTOF-MS/MS of Annona fruit extracts (Agilent 6530)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -165,21 +174,21 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Faculty of Pharmacy, Fayoum University"
+  },
+  {
    "role": "funder",
-   "name": "King Khalid University",
-   "ror": "https://ror.org/052kwzs30",
-   "ror_name": "King Khalid University",
-   "ror_country": "SA",
-   "ror_source": "ror_affiliation"
+   "name": "Deanship of Scientific Research, King Khalid University (R.G.P. 2/161/43)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "in_africa",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

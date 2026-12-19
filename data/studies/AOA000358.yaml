@@ -1,6 +1,6 @@
 id: AOA000358
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Induction of antimicrobial, antioxidant metabolites production by co-cultivation of two red-sea-sponge-associated
   Aspergillus sp. CO2 and Bacillus sp. COBZ21
 year: 2024
@@ -21,7 +21,7 @@ sample_origin:
   - EGY
   evidence: stated
   sites:
-  - Hurghada, Red Sea
+  - Sponge collected off Hurghada, Red Sea
 authorship:
   first_author:
     name: Ahmed Abdelghani Hamed
@@ -48,33 +48,36 @@ authorship:
     institution: Theodor Bilharz Research Institute
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Trace GC Ultra/ISQ.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement covers only the isolates' GenBank sequences.
 funding:
-  countries:
-  - EGY
-  funders:
-  - Theodor Bilharz Research Institute
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: The funding statement reads 'Not applicable'; open-access support from STDF with EKB only.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10795289):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of mono- and co-culture extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

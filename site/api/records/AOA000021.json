@@ -1,7 +1,7 @@
 {
  "id": "AOA000021",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteome Mapping of South African Cassava Mosaic Virus-Infected Susceptible and Tolerant Landraces of Cassava",
  "year": 2021,
  "journal": "Proteomes",
@@ -20,11 +20,9 @@
  ],
  "organism_group": "plant",
  "sample_origin": {
-  "countries": [
-   "ZAF"
-  ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "countries": [],
+  "evidence": "not_stated",
+  "note": "Infection trials with cassava landraces T200 and TME3; the article text does not give the growing site."
  },
  "authorship": {
   "first_author": {
@@ -55,60 +53,66 @@
   ],
   "author_count": 2,
   "authors_with_african_affiliation": 2,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Available from the corresponding author on request."
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation"
+   "National Research Foundation (104829)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "Bursaries from the NRF and the Agricultural Research Council are also named."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8628908): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Label-free LC-MS/MS proteomics of virus-infected cassava leaves",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 18,
+  "filled": 4,
   "total": 22,
   "missing": [
+   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -157,16 +161,16 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation"
+   "name": "National Research Foundation (104829)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

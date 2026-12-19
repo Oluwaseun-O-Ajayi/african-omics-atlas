@@ -1,7 +1,7 @@
 {
  "id": "AOA000553",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolites profiling of Mimusops caffra leaf via multiplex GC-MS and UPLC-MS/MS approaches in relation to its antioxidant and anti-inflammatory activities",
  "year": 2025,
  "journal": "Scientific Reports",
@@ -58,56 +58,110 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Regional Center for Mycology and Biotechnology"
-  ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
- },
- "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
- },
- "funding": {
   "countries": [
    "EGY"
   ],
-  "funders": [
-   "Science and Technology Development Fund"
+  "evidence": "stated",
+  "facilities": [
+   "Pharmacognosy Department, Faculty of Pharmacy, Ain Shams University (GC-MS)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "Location of the UPLC-MS/MS instrument not given."
+ },
+ "data": {
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and supplementary information."
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_stated",
+  "note": "The funding statement names only open-access publication support (STDF with the Egyptian Knowledge Bank); no research funder is named."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-  "last_modified": "2026-12-10"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12041594): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-10",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS of leaf volatiles",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "UPLC-MS/MS of leaf extract",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 15,
+  "filled": 5,
+  "total": 34,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS",
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -127,23 +181,18 @@
   },
   {
    "role": "facility",
-   "name": "Regional Center for Mycology and Biotechnology"
-  },
-  {
-   "role": "funder",
-   "name": "Science and Technology Development Fund"
+   "name": "Pharmacognosy Department, Faculty of Pharmacy, Ain Shams University (GC-MS)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "in_africa",
+  "data_custody": "not_deposited",
+  "funding": "unknown",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

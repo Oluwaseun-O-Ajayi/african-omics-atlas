@@ -1,6 +1,6 @@
 id: AOA000325
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Fingerprinting Chemical Markers in the Mediterranean Orange Blossom Honey: UHPLC-HRMS Metabolomics
   Study Integrating Melissopalynological Analysis, GC-MS and HPLC-PDA-ESI/MS'
 year: 2023
@@ -20,8 +20,11 @@ organism_group: food
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  - GRC
+  - ITA
+  evidence: stated
+  sites:
+  - Orange blossom honey and honeycomb from Greece, Italy and Egypt, plus Italian market samples
 authorship:
   first_author:
     name: Konstantinos M. Kasiotis
@@ -43,39 +46,43 @@ authorship:
     institution: Benaki Phytopathological Institute
   author_count: 17
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. LTQ Orbitrap.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: All data are in the article.
 funding:
-  countries: []
+  countries:
+  - BEL
+  evidence: stated
   funders:
-  - European Commission
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - PRIMA programme, European Union (1812/PLANT-B)
+  note: European Union funds are recorded under Belgium (European Commission, Brussels).
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10180536):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
+  label: UHPLC-HRMS honey metabolomics
+  evidence: stated
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  ionization:
-  - esi
+  label: GC-MS of honey volatiles
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

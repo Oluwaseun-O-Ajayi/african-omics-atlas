@@ -1,6 +1,6 @@
 id: AOA000028
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Profiling of Primary Metabolites and Volatiles in Apricot (Prunus armeniaca L.) Seed Kernels and
   Fruits in the Context of Its Different Cultivars and Soil Type as Analyzed Using Chemometric Tools
 year: 2022
@@ -19,8 +19,11 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Manshiet Al-Ammar
+  - Al-Amar Al-Kubra
+  - Nubaria
 authorship:
   first_author:
     name: Mohamed Ali Farag
@@ -42,34 +45,43 @@ authorship:
     institution: Cairo University
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  facilities:
+  - Cairo University
+  note: The acknowledgements thank the Alexander von Humboldt Foundation for the purchase of the SPME
+    GC-MS at Cairo University.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available on request from the corresponding author.
 funding:
   countries:
   - DEU
-  - EGY
+  evidence: stated
   funders:
-  - Alexander von Humboldt-Stiftung
-  - Cairo University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Alexander von Humboldt Foundation (financial support and SPME GC-MS purchase)
+  note: The funding statement says no external funding; the acknowledgements name this support.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9104916):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS primary metabolites and SPME-GC-MS volatiles of apricot fruits and kernels
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

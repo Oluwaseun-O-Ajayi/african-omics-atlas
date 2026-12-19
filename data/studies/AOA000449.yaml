@@ -1,6 +1,6 @@
 id: AOA000449
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Chemical composition of Callistemon subulatus essential oils and the protective effects against
   cyclophosphamide-induced lung toxicity: GC/MS metabolic profiling with in vivo and in silico experimental
   studies'
@@ -47,32 +47,43 @@ authorship:
     institution: Ain Shams University
   author_count: 8
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - King Khalid University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Deanship of Research and Graduate Studies, King Khalid University (RGP1/132/46)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13121127):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of essential oils from four plant organs
+  evidence: stated
+ethics:
+  approval: approved
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  approvals:
+  - body: Ethical committee, Faculty of Pharmacy, Ain Shams University
+    country: EGY
+    reference: ENREC-ASU-133
+  note: Animal study.

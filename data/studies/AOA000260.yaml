@@ -1,6 +1,6 @@
 id: AOA000260
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Screening of microalgae liquid extracts for their bio stimulant properties on plant growth, nutrient
   uptake and metabolite profile of Solanum lycopersicum L.
 year: 2020
@@ -18,7 +18,9 @@ platforms:
 organism_group: plant
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Microalgae from the MAScIR culture collection and tomato plants grown in pots; the growing site
+    is not stated.
 authorship:
   first_author:
     name: Mutale joan Chanda
@@ -39,26 +41,38 @@ authorship:
     institution: Moroccan Foundation for Advanced Science, Innovation and Research
   author_count: 8
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on reasonable request.
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - MAR
+  evidence: stated
+  funders:
+  - OCP
+  note: From the acknowledgements.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC7028939):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS metabolite profiling of tomato leaves treated with microalgae extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000115
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic Profiling and In Vitro Assessment of the Biological Activities of the Ethyl Acetate Extract
   of Penicillium chrysogenum “Endozoic of Cliona sp. Marine Sponge” from the Red Sea (Egypt)
 year: 2022
@@ -14,13 +14,14 @@ publication_type: research_article
 omics_types:
 - metabolomics
 platforms:
-- NMR
+- LC-MS
 organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Red Sea, about 20 km from Sharm el-Sheikh
 authorship:
   first_author:
     name: Muneera S. M. Al‐Saleem
@@ -46,37 +47,39 @@ authorship:
     orcid: 0000-0001-9475-6121
     institution: Zagazig University
   author_count: 7
-  authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Waters XEVO TQD and Bruker 400 MHz NMR.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement reads 'Not applicable'.
 funding:
   countries:
-  - EGY
   - SAU
+  evidence: stated
   funders:
-  - Princess Nourah Bint Abdulrahman University
-  - Zagazig University
-  - Faculty of Science, Zagazig University
-  - Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Princess Nourah bint Abdulrahman University Researchers Supporting Project (PNURSP2022R80)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9143181):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
-  platform: NMR
-  evidence: inferred
+  platform: LC-MS
+  label: UPLC-ESI-MS/MS profiling of a sponge-derived Penicillium chrysogenum extract
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

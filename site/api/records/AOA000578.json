@@ -1,7 +1,7 @@
 {
  "id": "AOA000578",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Quorum sensing inhibition by South African medicinal plants species: an in vitro and an untargeted metabolomics study",
  "year": 2025,
  "journal": "BMC Complementary Medicine and Therapies",
@@ -23,8 +23,10 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Plant extract repository, Biodiscovery Center, University of Pretoria"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -63,66 +65,64 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 10,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Biodiscovery Center"
-  ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Available from the corresponding author on reasonable request."
  },
  "funding": {
   "countries": [
-   "IND",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "Department of Science and Innovation, South Africa",
-   "Department of Science and Technology, Ministry of Science and Technology, India"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Department of Science and Innovation (DST/CON 0061/2020)"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11994000): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Untargeted UPLC-HRMS of plant fractions with quorum sensing inhibition",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -177,29 +177,17 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "facility",
-   "name": "Biodiscovery Center"
-  },
-  {
    "role": "funder",
-   "name": "Department of Science and Innovation, South Africa",
-   "ror": "https://ror.org/048kh7197",
-   "ror_name": "Department of Science,Technology and Innovation",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Department of Science and Technology, Ministry of Science and Technology, India"
+   "name": "Department of Science and Innovation (DST/CON 0061/2020)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "african",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

@@ -1,6 +1,6 @@
 id: AOA000021
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Proteome Mapping of South African Cassava Mosaic Virus-Infected Susceptible and Tolerant Landraces
   of Cassava
 year: 2021
@@ -17,10 +17,10 @@ platforms:
 - LC-MS
 organism_group: plant
 sample_origin:
-  countries:
-  - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  countries: []
+  evidence: not_stated
+  note: Infection trials with cassava landraces T200 and TME3; the article text does not give the growing
+    site.
 authorship:
   first_author:
     name: Elelwani Ramulifho
@@ -42,32 +42,39 @@ authorship:
     institution: University of the Witwatersrand
   author_count: 2
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (104829)
+  note: Bursaries from the NRF and the Agricultural Research Council are also named.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8628908):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
+  label: Label-free LC-MS/MS proteomics of virus-infected cassava leaves
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000314
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic Circuits in Sap Extracts Reflect the Effects of a Microbial Biostimulant on Maize Metabolism
   under Drought Conditions
 year: 2022
@@ -21,7 +21,7 @@ sample_origin:
   - ZAF
   evidence: stated
   sites:
-  - Sasolburg, Free State
+  - Greenhouse, Omnia facilities, Sasolburg, Free State
 authorship:
   first_author:
     name: Kgalaletso Othibeng
@@ -43,26 +43,43 @@ authorship:
     institution: University of Johannesburg
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Shimadzu South Africa, Johannesburg
+  note: The acknowledgements thank Shimadzu South Africa for access to its LCMS-8050 system.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: MetaboLights
+    accession: MTBLS2955
+  note: Being deposited in MetaboLights.
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  funders:
+  - Omnia Group Ltd
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8877938):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS metabolomics of maize sap under drought with a biostimulant
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

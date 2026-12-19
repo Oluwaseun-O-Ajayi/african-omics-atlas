@@ -1,6 +1,6 @@
 id: AOA000456
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic Profiling of Medicinal Plant-Based Soft Porridge and Evaluation of Cytotoxicity
 year: 2026
 journal: Metabolites
@@ -16,8 +16,13 @@ platforms:
 - LC-MS
 organism_group: plant
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Tshakhuma
+  - Ha-Masia
+  - University of Venda, Limpopo
 authorship:
   first_author:
     name: Phato Avheani Matsheketsheke
@@ -38,34 +43,38 @@ authorship:
     institution: University of Venda
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on reasonable request.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation, Thuthuka (TTK22052313694)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13609092):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - SIRIUS
+  label: LC-QTOF-MS of plant-based soft porridge
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

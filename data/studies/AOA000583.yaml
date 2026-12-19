@@ -1,6 +1,6 @@
 id: AOA000583
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Analysis of the Differentially Expressed Proteins and Metabolic Pathways of Honeybush (Cyclopia
   subternata) in Response to Water Deficit Stress
 year: 2023
@@ -17,8 +17,12 @@ platforms:
 - LC-MS
 organism_group: plant
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Napier farm, Cape Agulhas
+  - Glasshouse experiment
 authorship:
   first_author:
     name: Mary-Jane S. Mahlare
@@ -50,42 +54,42 @@ authorship:
     institution: Stellenbosch University
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Central Analytical Facility, Stellenbosch University
+  note: The acknowledgements credit the facility with the LC-MS/MS analysis.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding authors on request.
 funding:
   countries:
-  - IND
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - Department of Science and Technology, Ministry of Science and Technology, India
-  - Universiteit Stellenbosch
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Department of Science and Technology (DST/CON 00029/2019)
+  - National Research Foundation (137990)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10255181):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  digestion_enzyme:
-  - trypsin
-  polarity: positive
-  fdr_percent: 1
-  software:
-  - Proteome Discoverer
-  - Scaffold
+  label: LC-MS/MS proteomics of honeybush leaves under water deficit
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

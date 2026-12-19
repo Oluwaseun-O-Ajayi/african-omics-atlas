@@ -1,6 +1,6 @@
 id: AOA000331
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Urine-HILIC: Automated Sample Preparation for Bottom-Up Urinary Proteome Profiling in Clinical
   Proteomics'
 year: 2023
@@ -17,8 +17,12 @@ platforms:
 - LC-MS
 organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Tshepong Hospital, Klerksdorp
+  - Healthy adult volunteers
 authorship:
   first_author:
     name: Ireshyn S. Govender
@@ -40,39 +44,49 @@ authorship:
     institution: Council for Scientific and Industrial Research
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Dionex UltiMate 3000 nanoflow with SWATH-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD043925
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - Council for Scientific and Industrial Research, South Africa
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - CSIR Parliamentary grant (V1YHM02)
+  - DIPLOMICS, Department of Science and Innovation
+  - National Research Foundation (PDP PhD scholarship)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10594433):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  acquisition:
-  - dia
-  separation: hilic
-  fdr_percent: 1
-  software:
-  - Spectronaut
+  label: Automated urine-HILIC sample preparation with SWATH-MS proteomics
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: CSIR Research Ethics Committee
+    country: ZAF
+    reference: 58/2013; 271/2018
+  - body: Human Research Ethics Committee, University of the Witwatersrand
+    country: ZAF
+    reference: '120612'

@@ -1,6 +1,6 @@
 id: AOA000272
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Urine metabolites for the identification of Onchocerca volvulus infections in patients from Cameroon
 year: 2021
 journal: Parasites & Vectors
@@ -18,8 +18,9 @@ organism_group: human
 sample_origin:
   countries:
   - CMR
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Archived urine from the RADIO project, Cameroon
 authorship:
   first_author:
     name: Vera Wewer
@@ -51,40 +52,47 @@ authorship:
     institution: University of Bonn
   author_count: 12
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities:
-  - Scripps Institute
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 6530 Q-TOF.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and its additional files.
 funding:
   countries:
   - DEU
   - USA
+  evidence: stated
   funders:
-  - Bill and Melinda Gates Foundation
-  - Deutsches Zentrum für Infektionsforschung
-  - Deutsche Forschungsgemeinschaft
-  - Rheinische Friedrich-Wilhelms-Universität Bonn
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Bill & Melinda Gates Foundation (OPP1083888)
+  - German Center for Infection Research (TI 03.907)
+  - Deutsche Forschungsgemeinschaft (TRR 261)
+  note: Open access through Projekt DEAL.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8359580):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-QTOF-MS urine metabolomics for Onchocerca volvulus infection
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: National Ethics Committee for Human Health Research
+    country: CMR
+    reference: 2015/09/641/CE/CNERSH/S
+  note: Administrative authorisation from the Ministry of Public Health.

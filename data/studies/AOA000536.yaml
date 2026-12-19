@@ -1,6 +1,6 @@
 id: AOA000536
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomics-guided discovery of cytotoxic anthraquinones from the Red Sea-derived fungus Aspergillus
   amstelodami associated with Sargassum aquifolium
 year: 2026
@@ -21,8 +21,9 @@ organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Red Sea coast, Hurghada (seaweed host)
 authorship:
   first_author:
     name: Ebtisam T. Badawy
@@ -44,49 +45,40 @@ authorship:
     institution: Tanta University
   author_count: 7
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary information.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article text that was checked has no funding statement.
 provenance:
   source: openalex_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13729387):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  separation: rplc
-  qc:
-  - internal_standards
-  polarity: both_separate
-  software:
-  - MZmine
-  - GNPS
-  - SIRIUS
+  label: LC-MS molecular networking of fungal extracts
+  evidence: stated
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
-  qc:
-  - internal_standards
-  nmr_field_mhz: 100.6
-  software:
-  - MZmine
-  - GNPS
-  - SIRIUS
+  label: NMR of isolated compounds
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000114
 schema_version: '1.3'
-status: indexed
+status: verified
 title: HR-LC-ESI-Orbitrap-MS-Based Metabolic Profiling Coupled with Chemometrics for the Discrimination
   of Different Echinops spinosus Organs and Evaluation of Their Antioxidant Activity
 year: 2022
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - DZA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - El Tarf district, north-eastern Algeria
 authorship:
   first_author:
     name: Amel Bouzabata
@@ -52,28 +53,38 @@ authorship:
     institution: University of Cagliari
   author_count: 9
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. HR-LC-ESI-Orbitrap-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Data are in the article.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - King Saud University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - King Saud University (RSP-2021/294)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8944760):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: HR-LC-ESI-Orbitrap-MS profiling of plant organs
+  evidence: stated

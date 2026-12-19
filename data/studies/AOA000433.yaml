@@ -1,6 +1,6 @@
 id: AOA000433
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Plasma small-extracellular vesicles’ proteomic signature in neoadjuvant chemotherapy–naïve breast
   cancer patients
 year: 2026
@@ -17,8 +17,11 @@ platforms:
 - LC-MS
 organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Baheya Centre for Early Detection and Treatment of Breast Cancer, Giza
 authorship:
   first_author:
     name: Amr Ahmed WalyEldeen
@@ -45,34 +48,42 @@ authorship:
     institution: Cairo University
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Sciex TripleTOF 5600+.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the article and its supporting information.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - Cairo University
-  - Science and Technology Development Fund
-  - Faculty of Science, Cairo University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Science, Technology & Innovation Funding Authority (STDF) (46282)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13143105):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
+  label: DDA proteomics of plasma small extracellular vesicles
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Baheya Research Ethics Committee
+    country: EGY
+    reference: '202204260017'

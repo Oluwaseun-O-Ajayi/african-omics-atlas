@@ -1,6 +1,6 @@
 id: AOA000484
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Untargeted metabolomics analysis of four date palm (Phoenix dactylifera L.) cultivars using MS
   and NMR
 year: 2023
@@ -19,9 +19,11 @@ platforms:
 organism_group: plant
 sample_origin:
   countries:
+  - SAU
   - TUN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Local markets and farms in Saudi Arabia (Medina, Qassim, Hail) and Tunisia
 authorship:
   first_author:
     name: Alsuhaymi S
@@ -36,38 +38,54 @@ authorship:
   corresponding_authors: []
   author_count: 10
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - SAU
+  evidence: stated
+  facilities:
+  - Core Labs, King Abdullah University of Science and Technology
+  note: From the acknowledgements, which thank KAUST for access to its Core Labs.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: MetaboLights
+    accession: MTBLS5988
+  - repository: MetaboLights
+    accession: MTBLS6437
+  note: LC-MS and GC-MS data in MetaboLights.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - King Abdullah University of Science and Technology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - KAUST Smart Health Initiative (SHI REI 4447) and baseline funds
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10593664):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
+  platform: NMR
+  label: 1H NMR of date flesh and seeds
+  evidence: stated
+- omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UHPLC-MS of dates
+  evidence: stated
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-- omics_type: metabolomics
-  platform: NMR
-  evidence: inferred
+  label: GC-MS of date volatiles
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

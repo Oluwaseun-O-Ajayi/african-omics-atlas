@@ -1,7 +1,7 @@
 {
  "id": "AOA000445",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Comprehensive Profiling of Antioxidant, Antidiabetic, and Cytotoxic Compounds from Morinda lucida Benth Using 1H-NMR- and UHPLC-Q Exactive Orbitrap MS-Based Metabolomics Combined with Molecular Networking and Molecular Docking",
  "year": 2026,
  "journal": "Metabolites",
@@ -26,7 +26,7 @@
   ],
   "evidence": "stated",
   "sites": [
-   "Condo Benza, Uige Province"
+   "Condo Benza, Uíge Province"
   ]
  },
  "authorship": {
@@ -58,64 +58,78 @@
   ],
   "author_count": 7,
   "authors_with_african_affiliation": 7,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Bruker Avance III HD 500 and Thermo Q Exactive Plus."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and supplementary materials."
  },
  "funding": {
   "countries": [
    "DEU",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
+   "German Federal Ministry of Education and Research (BMBF), SASSCAL",
    "National Research Foundation",
-   "Bundesministerium für Forschung, Technologie und Raumfahrt",
-   "Central University of Technology",
-   "Southern African Science Service Centre for Climate Change and Adaptive Land Management"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Central University of Technology"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-  "last_modified": "2026-12-17"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13515774): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-17",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H NMR of leaf, root and stem bark extracts",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "UHPLC-Q Exactive Orbitrap MS",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
   "percent": 16,
-  "filled": 3,
-  "total": 19,
+  "filled": 5,
+  "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -126,11 +140,25 @@
    "Assay 1: Nuclei observed",
    "Assay 1: NMR experiments",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
+   "LC-MS",
    "NMR"
   ]
  },
@@ -161,15 +189,11 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation"
+   "name": "German Federal Ministry of Education and Research (BMBF), SASSCAL"
   },
   {
    "role": "funder",
-   "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
-   "ror": "https://ror.org/04pz7b180",
-   "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
+   "name": "National Research Foundation"
   },
   {
    "role": "funder",
@@ -178,23 +202,15 @@
    "ror_name": "Central University of Technology",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Southern African Science Service Centre for Climate Change and Adaptive Land Management",
-   "ror": "https://ror.org/03jpb1072",
-   "ror_name": "Southern African Science Service Centre for Climate Change and Adaptive Land Management",
-   "ror_country": "NA",
-   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "AGO"

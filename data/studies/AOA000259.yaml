@@ -1,6 +1,6 @@
 id: AOA000259
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 1H-NMR Metabolomics and LC-MS Analysis to Determine Seasonal Variation in a Cosmeceutical Plant
   Leucosidea sericea
 year: 2020
@@ -22,7 +22,7 @@ sample_origin:
   - ZAF
   evidence: stated
   sites:
-  - Clearwater Florida region, South Africa
+  - Clearwater, Florida region, Gauteng
 authorship:
   first_author:
     name: Phophi Freda Sehlakgwe
@@ -43,29 +43,44 @@ authorship:
     institution: University of South Africa
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. The acknowledgements thank laboratory
+    assistants and a named professor for help with the LC-MS and NMR analyses.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: Mendeley Data
+    accession: 10.17632/pyfh5ykgrw.1
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  funders:
+  - Department of Science and Technology
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC7066304):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR of leaves across four seasons
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-MS annotation of seasonal markers
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

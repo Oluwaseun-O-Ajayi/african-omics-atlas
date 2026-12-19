@@ -1,6 +1,6 @@
 id: AOA000302
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Green Biosynthesis of Silver Nanoparticles Using Annona glabra and Annona squamosa Extracts with
   Antimicrobial, Anticancer, Apoptosis Potentials, Assisted by In Silico Modeling, and Metabolic Profiling
 year: 2022
@@ -15,13 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - LC-MS
-organism_group: microbe
+organism_group: plant
 sample_origin:
   countries:
   - EGY
   evidence: stated
   sites:
-  - Giza
+  - Mazhar Botanic Garden, Giza
 authorship:
   first_author:
     name: Fatma Alzahraa Mokhtar
@@ -47,33 +47,42 @@ authorship:
     orcid: 0000-0001-6252-000X
     institution: Cairo University
   author_count: 11
-  authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  authors_with_african_affiliation: 8
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  facilities:
+  - Faculty of Pharmacy, Fayoum University
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - King Khalid University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Deanship of Scientific Research, King Khalid University (R.G.P. 2/161/43)
+  note: The funding statement says no external funding; the acknowledgements name this support.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9692630):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-QTOF-MS/MS of Annona fruit extracts (Agilent 6530)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

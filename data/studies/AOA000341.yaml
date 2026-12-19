@@ -1,6 +1,6 @@
 id: AOA000341
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Cannabis sativa L. modulates altered metabolic pathways involved in key metabolisms in human breast
   cancer (MCF-7) cells: A metabolomics study'
 year: 2023
@@ -15,13 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - LC-MS
-organism_group: human
+organism_group: plant
 sample_origin:
   countries:
   - LSO
   evidence: stated
   sites:
-  - Mohale's Hoek District, Lesotho
+  - Mohale's Hoek District
 authorship:
   first_author:
     name: Ochuko Lucky Erukainure
@@ -43,36 +43,48 @@ authorship:
     institution: University of the Free State
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries:
-  - IND
   - ZAF
+  evidence: stated
   funders:
-  - Department of Science and Innovation, South Africa
-  - National Research Foundation
-  - Department of Science and Technology, Ministry of Science and Technology, India
-  - Universiteit van die Vrystaat
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - IKS Based Technology Innovation Unit, Department of Science and Innovation (DST/CON 0162/201; DST/CON
+    0206/2019/2020)
+  - University of the Free State (Incentives for Rated Researchers 2019060769)
+  - National Research Foundation Scarce Skills Postdoctoral Grant (132822)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10196869):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS metabolomics of MCF-7 cells treated with a cannabis infusion
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: research_or_collection_permit
+    country: LSO
+  - kind: other
+    country: ZAF
+  note: Collected under Lesotho permit 01/LS/2019/10/02-01; SAHPRA permit POS 248/2019/2020 to possess
+    and study cannabis; commercial cell line.

@@ -1,7 +1,7 @@
 {
  "id": "AOA000387",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Clinicobiochemical and gas chromatography-mass spectrometry-based serum metabolomics for determining the therapeutic efficacy of silymarin in pneumonic Barki sheep",
  "year": 2025,
  "journal": "Open Veterinary Journal",
@@ -20,8 +20,13 @@
  ],
  "organism_group": "animal",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Private farm, Sadat City (Barki sheep)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -51,56 +56,72 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 9,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article; raw data on reasonable request."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "stated",
+  "funders": [
+   "Postgraduate Studies and Research Sector, University of Sadat City (grant 22)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13314366): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-19",
   "last_modified": "2026-11-26"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "GC-MS serum metabolomics of pneumonic sheep",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Animal Ethics Committee, Faculty of Veterinary Medicine, University of Sadat City",
+    "country": "EGY",
+    "reference": "VUSC-028-1-22"
+   }
+  ],
+  "note": "Written consent from the farm owner."
+ },
  "completeness": {
-  "percent": 5,
-  "filled": 1,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -145,15 +166,19 @@
    "ror_name": "National Research Centre",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Postgraduate Studies and Research Sector, University of Sadat City (grant 22)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "african",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

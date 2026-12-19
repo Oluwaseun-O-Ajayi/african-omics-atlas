@@ -1,6 +1,6 @@
 id: AOA000598
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Desiccation-Driven Senescence in the Resurrection Plant Xerophyta schlechteri (Baker) N.L. Menezes:
   Comparison of Anatomical, Ultrastructural, and Metabolic Responses Between Senescent and Non-Senescent
   Tissues'
@@ -43,41 +43,44 @@ authorship:
     institution: University of Cape Town
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary material.
 funding:
   countries:
-  - AUS
-  - IND
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - Department of Science and Technology, Ministry of Science and Technology, India
-  - Queensland University of Technology
-  - University of Cape Town
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's
-    funding statement has not yet been checked by a curator.
+  - DST-NRF South African Research Chair (98406)
+  - National Research Foundation (Innovation PhD scholarship)
+  note: A Harold Crossley scholarship is also named.
 provenance:
   source: europepmc_harvest
   created: '2026-12-02'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC6831622):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-06'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  qc:
-  - internal_standards
-  software:
-  - MetaboAnalyst
+  label: GC-MS of leaves during desiccation-driven senescence
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: other
+    country: ZAF
+  note: Collected with permission from the reserve's owner and managers.

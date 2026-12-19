@@ -1,6 +1,6 @@
 id: AOA000514
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Untargeted analysis of the airway proteomes of children with respiratory infections using mass
   spectrometry based proteomics
 year: 2018
@@ -19,8 +19,9 @@ organism_group: human
 sample_origin:
   countries:
   - KEN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Kilifi County Hospital and homes in coastal Kenya
 authorship:
   first_author:
     name: Charles Sande
@@ -41,29 +42,46 @@ authorship:
     orcid: 0000-0002-8364-6063
     institution: Kenya Medical Research Institute
   author_count: 6
-  authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Q Exactive.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD009403
+  note: The article gives the ProteomeXchange accession as 'PDX009403'.
 funding:
   countries:
   - GBR
+  evidence: stated
   funders:
-  - Wellcome Trust
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Wellcome Trust fellowship (WT105882MA)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC6138648):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: KEMRI Scientific and Ethical Review Unit
+    country: KEN
+  note: Written consent from parents or guardians.
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  label: TMT 10-plex airway proteomics of nasal and oropharyngeal samples
+  evidence: stated

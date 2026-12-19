@@ -1,6 +1,6 @@
 id: AOA000376
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic analysis reveals key changes in amino acid metabolism in colorectal cancer patients
 year: 2025
 journal: Amino Acids
@@ -41,32 +41,45 @@ authorship:
     institution: Suez Canal University
   author_count: 9
   authors_with_african_affiliation: 9
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: MetaboLights
+    accession: MTBLS11640
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Armed Force College of Medicine
+  - Science, Technology & Innovation Funding Authority (STDF) (AI 42547)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12048468):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Faecal metabolomics of colorectal cancer
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Ethical board, Armed Force College of Medicine
+    country: EGY
+    reference: 91, 2021

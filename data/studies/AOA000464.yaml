@@ -1,6 +1,6 @@
 id: AOA000464
 schema_version: '1.3'
-status: indexed
+status: verified
 title: GC–MS‐Based Metabolomic Insights Into Fermentation‐Induced Bioactive Compounds and Metabolic Health‐Related
   Activities of White Corn Steep Liquor
 year: 2026
@@ -17,8 +17,11 @@ platforms:
 - GC-MS
 organism_group: food
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Local market, Durban (white corn)
 authorship:
   first_author:
     name: Lemohang Gumenku
@@ -39,36 +42,38 @@ authorship:
     institution: University of KwaZulu-Natal
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request; not public.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - Inyuvesi Yakwazulu-Natali
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - University of KwaZulu-Natal Research Office (224198855)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13239151):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  software:
-  - MetaboAnalyst
+  label: GC-MS of fermented white corn steep liquor
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

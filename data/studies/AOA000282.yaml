@@ -1,6 +1,6 @@
 id: AOA000282
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Serum Metabolomic and Lipoprotein Profiling of Pancreatic Ductal Adenocarcinoma Patients of African
   Ancestry
 year: 2021
@@ -18,8 +18,11 @@ platforms:
 - NMR
 organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Chris Hani Baragwanath Academic Hospital, Johannesburg
 authorship:
   first_author:
     name: Nnenna Elebo
@@ -41,37 +44,43 @@ authorship:
     institution: University of the Witwatersrand
   author_count: 11
   authors_with_african_affiliation: 11
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary materials.
 funding:
   countries:
-  - GBR
-  - ITA
   - ZAF
+  evidence: stated
   funders:
-  - South African Medical Research Council
-  - International Centre for Genetic Engineering and Biotechnology
-  - University of Johannesburg
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - South African Medical Research Council Self-Initiated Research Grant
+  - International Centre for Genetic Engineering and Biotechnology, Cape Town
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8540259):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR serum metabolite and lipoprotein profiling
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Human Research Ethics Committee (Medical), University of the Witwatersrand
+    country: ZAF
+    reference: M190681

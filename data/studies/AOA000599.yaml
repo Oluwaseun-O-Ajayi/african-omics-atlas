@@ -1,6 +1,6 @@
 id: AOA000599
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Photorhabdus sp. ETL Antimicrobial Properties and Characterization of Its Secondary Metabolites
   by Gas Chromatography-Mass Spectrometry
 year: 2021
@@ -18,7 +18,8 @@ platforms:
 organism_group: microbe
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Bacterial strain from laboratory culture; its isolation site is not stated in the article text.
 authorship:
   first_author:
     name: Tshikala Eddie Lulamba
@@ -40,40 +41,39 @@ authorship:
     institution: University of Johannesburg
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. LECO GC-HRTOF-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement reads 'None'.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - University of Johannesburg
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation, Thuthuka (TTK170405225920)
+  note: The APC was paid by the University of Johannesburg.
 provenance:
   source: europepmc_harvest
   created: '2026-12-02'
   curators:
-  - atlas-auto
-  note: 'Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions. Withdrawn and reinstated on 2026-12-03: it meets the extract-profiling rule
-    in the curation guide. Non-targeted GC-HRTOFMS profiling of the strain''s secondary metabolites; meets
-    the untargeted line.'
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8401408):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-06'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  ionization:
-  - ei
-  software:
-  - XCMS
-  - ChromaTOF
+  label: GC-HRTOF-MS of Photorhabdus secondary metabolites
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

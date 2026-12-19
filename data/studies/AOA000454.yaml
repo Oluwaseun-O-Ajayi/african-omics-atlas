@@ -1,6 +1,6 @@
 id: AOA000454
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparative Metabolite Profiling of Different Solvent Extracts of Argemone ochroleuca Sweet and
   Argemone mexicana Linn Shoots and Roots Using Liquid Chromatography–Mass Spectrometry-Based Metabolomics
   and Molecular Networking
@@ -22,7 +22,8 @@ sample_origin:
   - ZAF
   evidence: stated
   sites:
-  - Mpumalanga
+  - ARC, Mbombela
+  - Mkhuhlu, Bushbuckridge, Mpumalanga
 authorship:
   first_author:
     name: Nezelo Trizer Mlombo
@@ -44,32 +45,40 @@ authorship:
     institution: University of Pretoria
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Centre of Excellence in Mass Spectrometry for Southern Africa (CEMSSA), University of Venda
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Included in the article.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (scholarship PMDS22062728217)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13468039):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-QTOF-MS (Shimadzu LCMS-9030) with molecular networking
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

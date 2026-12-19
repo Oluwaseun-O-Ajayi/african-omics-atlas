@@ -1,6 +1,6 @@
 id: AOA000535
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic Changes Underpinning Permethrin Resistance in the Anopheles gambiae Vector from Cameroon
 year: 2026
 journal: ACS Measurement Science Au
@@ -18,8 +18,9 @@ organism_group: animal
 sample_origin:
   countries:
   - CMR
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Nkolondom, near Yaoundé (mosquito larvae)
 authorship:
   first_author:
     name: Steve Valdi Djova
@@ -32,7 +33,6 @@ authorship:
     name: Charles Sinclair Wondji
     countries:
     - CMR
-    - GBR
     orcid: 0000-0003-0791-3673
     institution: University of Liverpool
   corresponding_authors:
@@ -49,42 +49,39 @@ authorship:
     institution: University of Liverpool
   author_count: 7
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Q Exactive.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - USA
+  evidence: stated
   funders:
-  - Bill and Melinda Gates Foundation
-  - National Institutes of Health
-  - National Institute of Allergy and Infectious Diseases
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Institutes of Health (U19AI181594)
+  - Bill & Melinda Gates Foundation (INV-006003)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions. Affiliation countries of the first author set in the article's order by the
-    curator (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13495491):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  separation: rplc
-  polarity: both_separate
-  software:
-  - MZmine
-  - MetaboAnalyst
+  label: Untargeted UHPLC-HRMS of permethrin-resistant mosquitoes
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

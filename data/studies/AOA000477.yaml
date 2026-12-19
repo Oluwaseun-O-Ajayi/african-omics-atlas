@@ -1,6 +1,6 @@
 id: AOA000477
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Identification and Quantification of Bioactive Molecules Inhibiting Pro-inflammatory Cytokine Production
   in Spent Coffee Grounds Using Metabolomics Analyses
 year: 2020
@@ -18,9 +18,13 @@ platforms:
 organism_group: plant
 sample_origin:
   countries:
+  - CRI
   - ETH
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  - USA
+  evidence: stated
+  sites:
+  - Commercial ground roast coffee (Ethiopian Yirgacheffe, Costa Rican Tarrazu, Hawaiian Kona) bought
+    from Lakota Coffee Company
 authorship:
   first_author:
     name: Khanh‐Van Ho
@@ -41,37 +45,41 @@ authorship:
     institution: University of Missouri
   author_count: 8
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available on request to the corresponding author.
 funding:
   countries:
   - USA
+  evidence: stated
   funders:
-  - National Science Foundation
-  - U.S. Department of Agriculture
-  - Samuel Roberts Noble Foundation
-  - University of Missouri
-  - Agricultural Research Service
-  - Division of Molecular and Cellular Biosciences
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Center for Agroforestry, University of Missouri
+  - USDA/ARS Dale Bumpers Small Farm Research Center
+  - Missouri Department of Agriculture Specialty Crop Block Grant Program
+  note: From the acknowledgements.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC7073796):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UHPLC-MS metabolomics of spent coffee grounds
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

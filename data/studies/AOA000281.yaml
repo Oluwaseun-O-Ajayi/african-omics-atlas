@@ -1,6 +1,6 @@
 id: AOA000281
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Elucidating the Antimycobacterial Mechanism of Action of Decoquinate Derivative RMB041 Using Metabolomics
 year: 2021
 journal: Antibiotics
@@ -18,7 +18,7 @@ organism_group: microbe
 sample_origin:
   countries: []
   evidence: not_stated
-  note: Laboratory strain M. tuberculosis H37Rv. No sampling country applies.
+  note: Laboratory culture of Mycobacterium tuberculosis H37Rv; no field sampling.
 authorship:
   first_author:
     name: Kirsten E. Knoll
@@ -40,27 +40,35 @@ authorship:
     institution: North-West University
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement says that data sharing is not applicable.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states that the research received no external funding.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8228794):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  separation: gcxgc
+  label: GCxGC-TOFMS metabolomics of drug-treated M. tuberculosis
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000441
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Machine learning-based identification of targeted metabolomic biomarkers for early diagnosis and
   fibrosis-stage discrimination in metabolic dysfunction-associated steatotic liver disease
 year: 2026
@@ -21,7 +21,7 @@ sample_origin:
   - EGY
   evidence: stated
   sites:
-  - National Liver Institute and Menoufia University
+  - National Liver Institute and Faculty of Medicine, Menoufia University
 authorship:
   first_author:
     name: Shimaa Abdelsattar
@@ -41,34 +41,41 @@ authorship:
     orcid: 0000-0002-3993-5378
     institution: National Liver Institute
   author_count: 17
-  authors_with_african_affiliation: 14
-  evidence: structured_metadata
+  authors_with_african_affiliation: 15
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Processed data in the supplementary tables; data and code from the corresponding author.
 funding:
-  countries:
-  - USA
-  funders:
-  - Texas Tech University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: stated
+  note: The article states that no financial support was received.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13547064):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  separation: gc
+  label: Targeted GC-MS of urinary organic acids with blood amino acids and acylcarnitines
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Ethics Committee, Faculty of Medicine, Menoufia University
+    country: EGY
+    reference: 6/2025 INT

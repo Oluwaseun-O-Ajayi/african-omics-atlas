@@ -1,7 +1,7 @@
 {
  "id": "AOA000396",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Eco-friendly fabrication of ZnO quantum dots using Brassica rapa (L.): metabolomic profiling and antimicrobial efficacy against foodborne pathogens supported by in-silico insights",
  "year": 2025,
  "journal": "Scientific Reports",
@@ -16,9 +16,10 @@
   "metabolomics"
  ],
  "platforms": [
-  "GC-MS"
+  "GC-MS",
+  "LC-MS"
  ],
- "organism_group": "microbe",
+ "organism_group": "plant",
  "sample_origin": {
   "countries": [
    "EGY"
@@ -53,54 +54,109 @@
   ],
   "author_count": 9,
   "authors_with_african_affiliation": 7,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [],
-  "note": ""
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent 7890B/5977A and Sciex TripleTOF 5600+."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and supplementary information."
  },
  "funding": {
   "countries": [
    "SAU"
   ],
+  "evidence": "stated",
   "funders": [
-   "King Khalid University"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-  "last_modified": "2026-12-10"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12329021): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-10",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "LC-ESI-TOF-MS of the root extract",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS of root volatiles",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 15,
+  "filled": 5,
+  "total": 34,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS",
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "senior_author",
@@ -112,7 +168,7 @@
   },
   {
    "role": "funder",
-   "name": "King Khalid University",
+   "name": "Deanship of Research and Graduate Studies, King Khalid University (RGP1/68/46)",
    "ror": "https://ror.org/052kwzs30",
    "ror_name": "King Khalid University",
    "ror_country": "SA",
@@ -121,14 +177,13 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

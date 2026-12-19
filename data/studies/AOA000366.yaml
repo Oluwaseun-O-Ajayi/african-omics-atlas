@@ -1,6 +1,6 @@
 id: AOA000366
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparative Metabolomic Profiling of Eggs from 3 Diverse Chicken Breeds Using GC-MS Analysis
 year: 2024
 journal: Poultry Science
@@ -14,13 +14,13 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
-organism_group: microbe
+organism_group: animal
 sample_origin:
   countries:
   - TGO
   evidence: stated
   sites:
-  - CERSA poultry unit, University of Lome
+  - Experimental poultry unit, CERSA, University of Lomé
 authorship:
   first_author:
     name: Affo Dermane
@@ -42,26 +42,35 @@ authorship:
     institution: University of Kara
   author_count: 8
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available from the corresponding author on request.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10966296):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of egg white and yolk from three breeds
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

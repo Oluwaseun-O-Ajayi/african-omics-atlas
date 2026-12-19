@@ -1,7 +1,7 @@
 {
  "id": "AOA000291",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomics-based profiling of 4 avocado varieties using HPLC–MS/MS and GC/MS and evaluation of their antidiabetic activity",
  "year": 2022,
  "journal": "Scientific Reports",
@@ -31,7 +31,7 @@
   ],
   "evidence": "stated",
   "sites": [
-   "Avocado from Egypt, Kenya, Lebanon, Morocco, South Africa and the USA"
+   "Commercial avocados of Egyptian, South African, Kenyan, Lebanese, US and Moroccan origin, purchased in June 2016"
   ]
  },
  "authorship": {
@@ -71,61 +71,78 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 6,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and supplementary information."
  },
  "funding": {
-  "countries": [
-   "EGY"
-  ],
-  "funders": [
-   "Cairo University",
-   "Science and Technology Development Fund"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "countries": [],
+  "evidence": "not_stated",
+  "note": "The funding statement names only open-access publication support (STDF with the Egyptian Knowledge Bank); no research funder is named."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-  "last_modified": "2026-12-10"
+  "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8943142): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-19",
+  "last_reviewed": "2026-12-19"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "HPLC-MS/MS of avocado seed and pulp",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS of saponified and unsaponified seed fractions",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "permits_held",
+  "evidence": "stated",
+  "permits": [
+   {
+    "kind": "other",
+    "country": "EGY"
+   }
+  ],
+  "note": "Fruits collected and identified with permission from the Agriculture Research Center, Giza."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
-  "total": 21,
+  "percent": 15,
+  "filled": 5,
+  "total": 34,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -138,11 +155,25 @@
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
+   "GC-MS",
    "LC-MS"
   ]
  },
@@ -178,27 +209,15 @@
    "ror_name": "Université Mohammed VI Polytechnique",
    "ror_country": "MA",
    "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Cairo University",
-   "ror": "https://ror.org/03q21mh05",
-   "ror_name": "Cairo University",
-   "ror_country": "EG",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Science and Technology Development Fund"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "unknown",
+  "ethics": "not_required",
+  "benefit_sharing": "permits_held"
  },
  "atlas_countries": [
   "EGY",

@@ -1,6 +1,6 @@
 id: AOA000353
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Uncovering the therapeutic potential of green pea waste in breast cancer: a multi-target approach
   utilizing LC-MS/MS metabolomics, molecular networking, and network pharmacology'
 year: 2024
@@ -43,40 +43,42 @@ authorship:
     institution: Cairo University
   author_count: 9
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 6546 LC/QTOF; the acknowledgements
+    mention a postdoctoral stay at the University of Barcelona Bioanalysis group.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Data will be made available on reasonable request.
 funding:
   countries:
   - EGY
   - ESP
-  - IND
+  evidence: stated
   funders:
-  - Indian National Science Academy
-  - Cairo University
-  - Science and Technology Development Fund
-  - Universitat de Barcelona
-  - Agencia Estatal de Investigación
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Ministry of Higher Education, Egypt (postdoctoral stay)
+  - INSA-UB Maria de Maeztu Unit of Excellence (CEX2021-001234-M), MCIN/AEI/FEDER
+  note: From the acknowledgements; the article has no separate funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11526710):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
+  label: LC-QTOF-MS/MS metabolomics and molecular networking of pea waste
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

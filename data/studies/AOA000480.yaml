@@ -1,6 +1,6 @@
 id: AOA000480
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Sponge-associated sp. RM66 metabolome induction with N-acetylglucosamine: Antibacterial, antifungal
   and anti-trypanosomal activities'
 year: 2021
@@ -19,8 +19,9 @@ organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Sponge collected north of Hurghada, Red Sea
 authorship:
   first_author:
     name: Dalal Hussien M. Alkhalifah
@@ -42,33 +43,39 @@ authorship:
     institution: Princess Nourah bint Abdulrahman University
   author_count: 1
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - Princess Nourah Bint Abdulrahman University
-  - Deanship of Scientific Research, Princess Nourah Bint Abdulrahman University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Deanship of Scientific Research, Princess Nourah bint Abdulrahman University (Fast-track Research
+    Funding Program)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8324951):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-HRMS metabolomics of the actinomycete with N-acetylglucosamine induction
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

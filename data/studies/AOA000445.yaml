@@ -1,6 +1,6 @@
 id: AOA000445
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comprehensive Profiling of Antioxidant, Antidiabetic, and Cytotoxic Compounds from Morinda lucida
   Benth Using 1H-NMR- and UHPLC-Q Exactive Orbitrap MS-Based Metabolomics Combined with Molecular Networking
   and Molecular Docking
@@ -23,7 +23,7 @@ sample_origin:
   - AGO
   evidence: stated
   sites:
-  - Condo Benza, Uige Province
+  - Condo Benza, Uíge Province
 authorship:
   first_author:
     name: Dorcas B. Tlhapi
@@ -45,36 +45,46 @@ authorship:
     institution: Central University of Technology
   author_count: 7
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Bruker Avance III HD 500 and Thermo
+    Q Exactive Plus.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary materials.
 funding:
   countries:
   - DEU
   - ZAF
+  evidence: stated
   funders:
+  - German Federal Ministry of Education and Research (BMBF), SASSCAL
   - National Research Foundation
-  - Bundesministerium für Forschung, Technologie und Raumfahrt
   - Central University of Technology
-  - Southern African Science Service Centre for Climate Change and Adaptive Land Management
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13515774):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR of leaf, root and stem bark extracts
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UHPLC-Q Exactive Orbitrap MS
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

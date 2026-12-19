@@ -1,6 +1,6 @@
 id: AOA000592
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Genome reshaping by Helitron transposons in Fusarium oxysporum TR4 affects secondary metabolism
   but not virulence
 year: 2026
@@ -19,8 +19,10 @@ organism_group: microbe
 sample_origin:
   countries:
   - MOZ
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Fusarium strains M1 and M2 isolated in Mozambique
+  note: The reference strain II5 is also used; its origin is not stated in the article text.
 authorship:
   first_author:
     name: Jelmer Dijkstra
@@ -48,51 +50,42 @@ authorship:
     institution: Wageningen University & Research
   author_count: 9
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: public_repository
-  deposits:
-  - repository: SRA
-    accession: PRJNA979975
-  evidence: inferred
-  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
+  status: supplement_only
+  evidence: stated
+  note: In the article and supplementary data; genome assemblies in SRA.
 funding:
   countries:
   - CHN
   - NLD
   - USA
+  evidence: stated
   funders:
-  - Bill and Melinda Gates Foundation
+  - Bill & Melinda Gates Foundation (AG-4425)
   - China Scholarship Council
-  - Stichting Dioraphte
-  - Wageningen University and Research
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's
-    funding statement has not yet been checked by a curator.
+  - Dioraphte Foundation (20 04 04 02)
 provenance:
   source: europepmc_harvest
   created: '2026-12-02'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13342296):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-06'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  separation: rplc
-  instrument_vendor: Varian
-  instrument_model: OMEGA
-  polarity: both_separate
-  software:
-  - MZmine
-  - GNPS
-  - SIRIUS
+  label: Untargeted LC-MS exometabolomics of Fusarium strains
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

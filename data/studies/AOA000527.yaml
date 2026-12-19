@@ -1,6 +1,6 @@
 id: AOA000527
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Diet changes due to urbanization in South Africa are linked to microbiome and metabolome signatures
   of Westernization and colorectal cancer
 year: 2024
@@ -13,16 +13,20 @@ identifiers:
 publication_type: research_article
 omics_types:
 - metabolomics
+- metagenomics
 platforms:
-- NMR
-- LC-MS
 - GC-MS
-organism_group: microbe
+- LC-MS
+- NMR
+- sequencing
+organism_group: human
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Khayelitsha, Cape Town (urban)
+  - Zithulele Hospital, Eastern Cape (rural)
 authorship:
   first_author:
     name: Matsepo C. Ramaboli
@@ -34,7 +38,6 @@ authorship:
     name: Stephen J. O’Keefe
     countries:
     - ZAF
-    - USA
     orcid: 0000-0003-4422-3145
     institution: University of Pittsburgh
   corresponding_authors:
@@ -46,46 +49,63 @@ authorship:
     institution: University of Pittsburgh
   author_count: 27
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: SRA
+    accession: PRJNA1066974
+  - repository: ENA
+    accession: PRJEB67451
+  note: Sequencing data in SRA and ENA; metabolomics data in the supplementary file.
 funding:
   countries:
-  - AUS
-  - CAN
   - DEU
-  - GBR
   - USA
   - ZAF
+  evidence: stated
   funders:
-  - U.S. Department of Health and Human Services
-  - University of Pittsburgh
-  - University of Alberta
-  - Imperial College London
-  - Bundesministerium für Forschung, Technologie und Raumfahrt
-  - University of the Western Cape
-  - Universiteit Stellenbosch
-  - Technische Universität München
-  - University of South Africa
-  - National Institutes of Health
-  - Directorate for Biological Sciences
-  - Faculty of Medicine and Health, University of Sydney
-  - National Cancer Institute
-  - Division of Cancer Epidemiology and Genetics
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (SRG210331591524)
+  - Stellenbosch University Rector's Strategic Research Fund
+  - National Institutes of Health (R01 CA204403)
+  - German Federal Ministry of Education and Research (01KA2103)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11032404):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-19'
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Health Research Ethics Committee, Stellenbosch University
+    country: ZAF
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  label: 1H NMR of urine and faecal water
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-MS/MS of faecal amino acids and food
+  evidence: stated
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS of faecal short-chain fatty acids
+  evidence: stated
+- omics_type: metagenomics
+  platform: sequencing
+  label: Faecal bacteriome and virome sequencing
+  evidence: stated
