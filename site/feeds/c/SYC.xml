@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added studies, Seychelles</title>
+  <id>https://africanomicsatlas.org/feeds/c/SYC.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/SYC.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>NMR-based metabolic profiling and discrimination of wild tropical tunas by species, size category, geographic origin, and on-board storage condition</title>
+    <id>https://africanomicsatlas.org/s/AOA000483.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000483.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Food Chemistry 2022; AOA000483</summary>
+  </entry>
+</feed>

@@ -1,6 +1,6 @@
 id: AOA000094
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: Metabolite profiling and isolation of biologically active compounds from Scadoxus puniceus, a highly
   traded South African medicinal plant
 year: 2017
@@ -74,3 +74,8 @@ assays:
 - omics_type: metabolomics
   platform: NMR
   evidence: inferred
+withdrawal:
+  date: '2026-12-20'
+  reason: out_of_scope
+  note: UHPLC-MS/MS quantifies 13 phenolic acids against standards; the rest of the study isolates three
+    alkaloids. Below the 20-analyte omics threshold.

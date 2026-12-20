@@ -49,7 +49,7 @@
     if (key === "data_status") return [r.data.status];
     if (key === "ethics") return [r.indicators.ethics || "not_reviewed"];
     if (key === "benefit_sharing") return [r.indicators.benefit_sharing || "not_reviewed"];
-    if (key === "tags") return r.tags && r.tags.length ? r.tags : ["curated"];
+    if (key === "tags") { const route = (r.tags || []).filter((t) => t === "author-submitted" || t === "auto-indexed"); return route.length ? route : ["curated"]; }
     return (r.facets || {})[key] || [];
   }
   function termLabel(field, v) {

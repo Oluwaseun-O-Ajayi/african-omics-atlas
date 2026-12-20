@@ -1,6 +1,6 @@
 id: AOA000173
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomics and Biological Activities of Residual Parts from some Egyptian Green Vegetables
 year: 2023
 journal: Egyptian Journal of Botany
@@ -16,8 +16,9 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Agricultural Research Center fields, Giza
 authorship:
   first_author:
     name: Emad A. Shalaby
@@ -39,22 +40,37 @@ authorship:
     institution: Cairo University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Agilent 7890B GC with triple-quadrupole MS; the article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article names no funder; the author contributions credit funding acquisition to all four authors.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  note: The article states that ethics approval is not applicable.
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS profiling of Corchorus olitorius (18 compounds) and Portulaca oleracea (15 compounds) extracts
+  evidence: stated

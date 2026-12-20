@@ -516,6 +516,158 @@
   ]
  },
  {
+  "id": "AOA000094",
+  "schema_version": "1.3",
+  "status": "withdrawn",
+  "title": "Metabolite profiling and isolation of biologically active compounds from Scadoxus puniceus, a highly traded South African medicinal plant",
+  "year": 2017,
+  "journal": "Phytotherapy Research",
+  "identifiers": {
+   "doi": "10.1002/ptr.6000",
+   "pmid": "29226479",
+   "openalex": "W2771754619"
+  },
+  "publication_type": "research_article",
+  "omics_types": [
+   "metabolomics"
+  ],
+  "platforms": [
+   "LC-MS",
+   "NMR"
+  ],
+  "organism_group": "plant",
+  "sample_origin": {
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "inferred",
+   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  },
+  "authorship": {
+   "first_author": {
+    "name": "Devashan Naidoo",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-5843-1362",
+    "institution": "University of KwaZulu-Natal"
+   },
+   "senior_author": {
+    "name": "Jeffrey Franklin Finnie",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-5010-587X",
+    "institution": "University of KwaZulu-Natal"
+   },
+   "corresponding_authors": [
+    {
+     "name": "Johannes Van Staden",
+     "countries": [
+      "ZAF"
+     ],
+     "orcid": "0000-0003-0515-1281",
+     "institution": "University of KwaZulu-Natal"
+    }
+   ],
+   "author_count": 8,
+   "authors_with_african_affiliation": 4,
+   "evidence": "structured_metadata"
+  },
+  "measurement": {
+   "countries": [],
+   "evidence": "not_reviewed"
+  },
+  "data": {
+   "status": "not_reviewed",
+   "evidence": "not_reviewed"
+  },
+  "funding": {
+   "countries": [
+    "CZE"
+   ],
+   "funders": [
+    "Grantová Agentura České Republiky"
+   ],
+   "evidence": "structured_metadata",
+   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  },
+  "provenance": {
+   "source": "europepmc_harvest",
+   "created": "2026-11-26",
+   "curators": [
+    "atlas-auto"
+   ],
+   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "last_modified": "2026-11-27"
+  },
+  "tags": [
+   "auto-indexed"
+  ],
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "evidence": "inferred"
+   },
+   {
+    "omics_type": "metabolomics",
+    "platform": "NMR",
+    "evidence": "inferred"
+   }
+  ],
+  "withdrawal": {
+   "date": "2026-12-20",
+   "reason": "out_of_scope",
+   "note": "UHPLC-MS/MS quantifies 13 phenolic acids against standards; the rest of the study isolates three alkaloids. Below the 20-analyte omics threshold."
+  },
+  "completeness": null,
+  "facets": {
+   "platform": [
+    "LC-MS",
+    "NMR"
+   ]
+  },
+  "organisations": [
+   {
+    "role": "first_author",
+    "name": "University of KwaZulu-Natal",
+    "ror": "https://ror.org/04qzfn040",
+    "ror_name": "University of KwaZulu-Natal",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "senior_author",
+    "name": "University of KwaZulu-Natal",
+    "ror": "https://ror.org/04qzfn040",
+    "ror_name": "University of KwaZulu-Natal",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "corresponding_author",
+    "name": "University of KwaZulu-Natal",
+    "ror": "https://ror.org/04qzfn040",
+    "ror_name": "University of KwaZulu-Natal",
+    "ror_country": "ZA",
+    "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Grantová Agentura České Republiky",
+    "ror": "https://ror.org/01pv73b02",
+    "ror_name": "Czech Science Foundation",
+    "ror_country": "CZ",
+    "ror_source": "ror_affiliation"
+   }
+  ],
+  "indicators": null,
+  "atlas_countries": [
+   "ZAF"
+  ]
+ },
+ {
   "id": "AOA000133",
   "schema_version": "1.3",
   "status": "withdrawn",
@@ -1385,7 +1537,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "tags": [
    "auto-indexed"
@@ -1792,7 +1944,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "tags": [
    "auto-indexed"
@@ -1924,7 +2076,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "tags": [
    "auto-indexed"
@@ -3386,7 +3538,7 @@
  {
   "id": "AOA000476",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "withdrawn",
   "title": "Proteomic analysis of microparticles isolated from malaria positive blood samples",
   "year": 2016,
   "journal": "Proteome science",
@@ -3472,32 +3624,12 @@
     "evidence": "inferred"
    }
   ],
-  "completeness": {
-   "percent": 14,
-   "filled": 3,
-   "total": 22,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
-    "Assay 1: Quantification",
-    "Assay 1: False discovery rate threshold (%)",
-    "Assay 1: Database or library searched",
-    "Assay 1: Software used for processing and identification",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Digestion enzyme",
-    "Assay 1: Quality control"
-   ]
+  "withdrawal": {
+   "date": "2026-12-20",
+   "reason": "retracted",
+   "note": "Retracted by Proteome Science; the publisher page for 10.1186/s12953-017-0113-5 titles it RETRACTED ARTICLE."
   },
+  "completeness": null,
   "facets": {
    "platform": [
     "LC-MS"
@@ -3763,7 +3895,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 70.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "tags": [
    "auto-indexed"
@@ -14649,7 +14781,7 @@
  {
   "id": "AOA000040",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Candida parapsilosis Cell Wall Proteome Characterization and Effectiveness against Hematogenously Disseminated Candidiasis in a Murine Model",
   "year": 2023,
   "journal": "Vaccines",
@@ -14671,8 +14803,10 @@
    "countries": [
     "ZAF"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Clinical isolate collection, Department of Clinical Microbiology and Infectious Diseases, University of the Witwatersrand"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -14703,58 +14837,73 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed",
-   "facilities": [],
-   "note": ""
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "The article says the proteomics data were deposited in PRIDE via ProteomeXchange but gives no accession number."
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "University of the Witwatersrand, Johannesburg",
-    "National Research Foundation"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "National Research Foundation Research Development Grant for Y-Rated Researchers (116339)",
+    "University Research Committee, University of the Witwatersrand (Friedel Sellschop Award)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 95.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-28"
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_modified": "2026-11-28",
+   "last_reviewed": "2026-12-20"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "proteomics",
     "platform": "LC-MS",
-    "evidence": "inferred"
+    "label": "LC-MS/MS cell wall proteomics of Candida parapsilosis",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Animal Research Ethics Committee, University of the Witwatersrand",
+     "country": "ZAF",
+     "reference": "AREC-2022/01/01/C"
+    },
+    {
+     "body": "Institutional Biosafety Committee, University of the Witwatersrand",
+     "country": "ZAF",
+     "reference": "20210502Lab"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 23,
+   "filled": 5,
    "total": 22,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -14803,24 +14952,20 @@
    },
    {
     "role": "funder",
-    "name": "University of the Witwatersrand, Johannesburg",
-    "ror": "https://ror.org/03rp50x72",
-    "ror_name": "University of the Witwatersrand",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
+    "name": "National Research Foundation Research Development Grant for Y-Rated Researchers (116339)"
    },
    {
     "role": "funder",
-    "name": "National Research Foundation"
+    "name": "University Research Committee, University of the Witwatersrand (Friedel Sellschop Award)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -23730,7 +23875,7 @@
  {
   "id": "AOA000089",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Evaluation of Protein Extraction Methods for Vitis vinifera Leaf and Root Proteome Analysis by Two‐Dimensional Electrophoresis",
   "year": 2010,
   "journal": "Journal of Integrative Plant Biology",
@@ -23751,8 +23896,8 @@
    "countries": [
     "TUN"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "note": "Cuttings of the Tunisian grapevine cultivar Razegui, rooted and grown in a greenhouse."
   },
   "authorship": {
    "first_author": {
@@ -23796,50 +23941,56 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "2-DE gels imaged on a Bio-Rad VersaDoc and analysed in PDQuest; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_reviewed": "2026-12-20",
    "last_modified": "2026-11-26"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "proteomics",
     "platform": "gel_based",
-    "evidence": "inferred"
+    "label": "2-DE protein profiling of grapevine leaf and root extracts, two extraction methods compared",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 12,
-   "filled": 2,
+   "percent": 29,
+   "filled": 5,
    "total": 17,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Quantification",
@@ -23900,11 +24051,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "TUN"
@@ -23998,7 +24149,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -24625,195 +24776,6 @@
   ]
  },
  {
-  "id": "AOA000094",
-  "schema_version": "1.3",
-  "status": "indexed",
-  "title": "Metabolite profiling and isolation of biologically active compounds from Scadoxus puniceus, a highly traded South African medicinal plant",
-  "year": 2017,
-  "journal": "Phytotherapy Research",
-  "identifiers": {
-   "doi": "10.1002/ptr.6000",
-   "pmid": "29226479",
-   "openalex": "W2771754619"
-  },
-  "publication_type": "research_article",
-  "omics_types": [
-   "metabolomics"
-  ],
-  "platforms": [
-   "LC-MS",
-   "NMR"
-  ],
-  "organism_group": "plant",
-  "sample_origin": {
-   "countries": [
-    "ZAF"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
-  },
-  "authorship": {
-   "first_author": {
-    "name": "Devashan Naidoo",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0001-5843-1362",
-    "institution": "University of KwaZulu-Natal"
-   },
-   "senior_author": {
-    "name": "Jeffrey Franklin Finnie",
-    "countries": [
-     "ZAF"
-    ],
-    "orcid": "0000-0001-5010-587X",
-    "institution": "University of KwaZulu-Natal"
-   },
-   "corresponding_authors": [
-    {
-     "name": "Johannes Van Staden",
-     "countries": [
-      "ZAF"
-     ],
-     "orcid": "0000-0003-0515-1281",
-     "institution": "University of KwaZulu-Natal"
-    }
-   ],
-   "author_count": 8,
-   "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
-  },
-  "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
-  },
-  "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
-  },
-  "funding": {
-   "countries": [
-    "CZE"
-   ],
-   "funders": [
-    "Grantová Agentura České Republiky"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
-  },
-  "provenance": {
-   "source": "europepmc_harvest",
-   "created": "2026-11-26",
-   "curators": [
-    "atlas-auto"
-   ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
-  },
-  "tags": [
-   "auto-indexed"
-  ],
-  "assays": [
-   {
-    "omics_type": "metabolomics",
-    "platform": "LC-MS",
-    "evidence": "inferred"
-   },
-   {
-    "omics_type": "metabolomics",
-    "platform": "NMR",
-    "evidence": "inferred"
-   }
-  ],
-  "completeness": {
-   "percent": 9,
-   "filled": 3,
-   "total": 32,
-   "missing": [
-    "Study design",
-    "Sample types",
-    "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Assay 1: How many samples were run in this assay?",
-    "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
-    "Assay 1: Quantification",
-    "Assay 1: Highest metabolite identification level reported",
-    "Assay 1: Database or library searched",
-    "Assay 1: Software used for processing and identification",
-    "Assay 1: Sample preparation in one or two lines",
-    "Assay 1: Quality control",
-    "Assay 2: How many samples were run in this assay?",
-    "Assay 2: Instrument",
-    "Assay 2: Quantification",
-    "Assay 2: Highest metabolite identification level reported",
-    "Assay 2: Database or library searched",
-    "Assay 2: Software used for processing and identification",
-    "Assay 2: Spectrometer frequency (1H, MHz)",
-    "Assay 2: Nuclei observed",
-    "Assay 2: NMR experiments",
-    "Assay 2: Sample preparation in one or two lines",
-    "Assay 2: Quality control"
-   ]
-  },
-  "facets": {
-   "platform": [
-    "LC-MS",
-    "NMR"
-   ]
-  },
-  "organisations": [
-   {
-    "role": "first_author",
-    "name": "University of KwaZulu-Natal",
-    "ror": "https://ror.org/04qzfn040",
-    "ror_name": "University of KwaZulu-Natal",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "senior_author",
-    "name": "University of KwaZulu-Natal",
-    "ror": "https://ror.org/04qzfn040",
-    "ror_name": "University of KwaZulu-Natal",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "corresponding_author",
-    "name": "University of KwaZulu-Natal",
-    "ror": "https://ror.org/04qzfn040",
-    "ror_name": "University of KwaZulu-Natal",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Grantová Agentura České Republiky",
-    "ror": "https://ror.org/01pv73b02",
-    "ror_name": "Czech Science Foundation",
-    "ror_country": "CZ",
-    "ror_source": "ror_affiliation"
-   }
-  ],
-  "indicators": {
-   "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
-  },
-  "atlas_countries": [
-   "ZAF"
-  ]
- },
- {
   "id": "AOA000095",
   "schema_version": "1.3",
   "status": "verified",
@@ -24898,7 +24860,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -25062,7 +25024,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -25696,7 +25658,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -26096,7 +26058,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -26191,7 +26153,7 @@
  {
   "id": "AOA000102",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Comparative analyses of albumin/globulin grain proteome fraction in differentially salt‐tolerant Tunisian barley landraces reveals genotype‐specific and defined abundant proteins",
   "year": 2019,
   "journal": "Plant Biology",
@@ -26205,16 +26167,20 @@
    "proteomics"
   ],
   "platforms": [
-   "MALDI-MS",
-   "gel_based"
+   "gel_based",
+   "MALDI-MS"
   ],
-  "organism_group": "environmental",
+  "organism_group": "plant",
   "sample_origin": {
    "countries": [
     "TUN"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "El Kef (Boulifa)",
+    "near Beja (Testour)"
+   ],
+   "note": "Barley landrace grains collected in 2013, provided by the Biotechnology Center of Borj Cedria."
   },
   "authorship": {
    "first_author": {
@@ -26244,69 +26210,71 @@
    ],
    "author_count": 11,
    "authors_with_african_affiliation": 8,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "2-DE imaged on a Bio-Rad ChemiDoc MP; MALDI-TOF/TOF on a Bruker Ultraflextreme; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "Supporting information is on the publisher site; no repository deposit is named."
   },
   "funding": {
    "countries": [
+    "TUN",
     "DEU"
    ],
+   "evidence": "stated",
    "funders": [
-    "Bundesministerium für Forschung, Technologie und Raumfahrt"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "Tunisian-German Joint Research programme TUNGER (019-0004-06619)",
+    "Ministry of Higher Education and Scientific Research, Tunisia",
+    "Federal Ministry of Education and Research, Germany (FKZ 01DH13018)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-20"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "proteomics",
-    "platform": "MALDI-MS",
-    "evidence": "inferred",
-    "ionization": [
-     "maldi"
-    ]
+    "platform": "gel_based",
+    "label": "2-DE of the albumin/globulin grain fraction",
+    "evidence": "stated"
    },
    {
     "omics_type": "proteomics",
-    "platform": "gel_based",
-    "evidence": "inferred"
+    "platform": "MALDI-MS",
+    "label": "MALDI-TOF/TOF identification of differentially abundant spots",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 13,
-   "filled": 4,
+   "percent": 16,
+   "filled": 5,
    "total": 31,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
     "Assay 1: Quantification",
     "Assay 1: False discovery rate threshold (%)",
     "Assay 1: Database or library searched",
@@ -26316,6 +26284,11 @@
     "Assay 1: Quality control",
     "Assay 2: How many samples were run in this assay?",
     "Assay 2: Instrument",
+    "Assay 2: Separation before detection",
+    "Assay 2: Ion source",
+    "Assay 2: Ion polarity",
+    "Assay 2: Mass analyzer(s)",
+    "Assay 2: Acquisition mode",
     "Assay 2: Quantification",
     "Assay 2: False discovery rate threshold (%)",
     "Assay 2: Database or library searched",
@@ -26329,9 +26302,6 @@
    "platform": [
     "MALDI-MS",
     "gel_based"
-   ],
-   "ionization": [
-    "maldi"
    ]
   },
   "organisations": [
@@ -26361,20 +26331,24 @@
    },
    {
     "role": "funder",
-    "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
-    "ror": "https://ror.org/04pz7b180",
-    "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
-    "ror_country": "DE",
-    "ror_source": "ror_affiliation"
+    "name": "Tunisian-German Joint Research programme TUNGER (019-0004-06619)"
+   },
+   {
+    "role": "funder",
+    "name": "Ministry of Higher Education and Scientific Research, Tunisia"
+   },
+   {
+    "role": "funder",
+    "name": "Federal Ministry of Education and Research, Germany (FKZ 01DH13018)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "mixed",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "TUN"
@@ -26654,7 +26628,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -26981,7 +26955,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -29000,7 +28974,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -29402,7 +29376,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -29758,7 +29732,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -29927,7 +29901,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -30112,7 +30086,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -30481,7 +30455,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -30658,7 +30632,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -30850,7 +30824,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -32214,7 +32188,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -32566,7 +32540,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -33119,7 +33093,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -33289,7 +33263,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -33653,7 +33627,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_stated",
@@ -33806,7 +33780,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -33972,7 +33946,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -34307,7 +34281,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -34477,7 +34451,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -34869,7 +34843,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-17",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -34963,7 +34937,7 @@
  {
   "id": "AOA000151",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Functional metabolite signatures reveal biochemical recovery trajectories in oil-polluted soils undergoing bioremediation",
   "year": 2026,
   "journal": "Biodegradation",
@@ -34984,8 +34958,10 @@
    "countries": [
     "NGA"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Gokana Local Government Area, Ogoniland, Rivers State"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -35017,50 +34993,56 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "UHPLC with a Waters SYNAPT XS mass spectrometer; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "All data supporting the findings are in the paper and its Supplementary Information."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Neither the preprint nor the published article page states a funder."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+   "note": "Verified on 2026-12-20 against the Research Square preprint text (methods, sampling, funding) and the published Biodegradation article page (authors, affiliations, data availability).",
+   "last_reviewed": "2026-12-20",
    "last_modified": "2026-11-26"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "LC-MS",
-    "evidence": "inferred"
+    "label": "Untargeted UHPLC-qTOF-MS metabolomics of polluted, remediating and remediated soils",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -35109,11 +35091,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "NGA"
@@ -35410,7 +35392,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -35580,7 +35562,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "ethics": {
@@ -35774,7 +35756,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-04",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -35959,7 +35941,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -36271,7 +36253,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -36463,7 +36445,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-12-17"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -36633,7 +36615,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -36812,7 +36794,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -36984,7 +36966,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "ethics": {
@@ -37145,7 +37127,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -37309,7 +37291,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -37473,7 +37455,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-17",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "ethics": {
@@ -37567,7 +37549,7 @@
  {
   "id": "AOA000169",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Bioactivity and metabolomics fingerprinting characterization of different organic solvents extracts of Padina pavonica collected from Abu Qir Bay, Egypt",
   "year": 2022,
   "journal": "Egyptian Journal of Chemistry",
@@ -37582,13 +37564,16 @@
   "platforms": [
    "GC-MS"
   ],
-  "organism_group": "microbe",
+  "organism_group": "plant",
   "sample_origin": {
    "countries": [
     "EGY"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Abu Qir Bay, Alexandria"
+   ],
+   "note": "Brown alga Padina pavonica collected in July 2018 and identified at the National Institute of Oceanography and Fisheries."
   },
   "authorship": {
    "first_author": {
@@ -37619,50 +37604,56 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "GC-MS on a DB5MS column; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "The data are stated to be available within the article."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "openalex_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_reviewed": "2026-12-20",
    "last_modified": "2026-11-26"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "GC-MS",
-    "evidence": "inferred"
+    "label": "GC-MS profiling of three solvent extracts (20 peaks in the acetone extract)",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 10,
-   "filled": 2,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -37711,11 +37702,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -37802,7 +37793,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -37965,7 +37956,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -38050,7 +38041,7 @@
  {
   "id": "AOA000173",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Metabolomics and Biological Activities of Residual Parts from some Egyptian Green Vegetables",
   "year": 2023,
   "journal": "Egyptian Journal of Botany",
@@ -38070,8 +38061,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Agricultural Research Center fields, Giza"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -38102,47 +38095,77 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Agilent 7890B GC with triple-quadrupole MS; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article names no funder; the author contributions credit funding acquisition to all four authors."
   },
   "provenance": {
    "source": "openalex_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_reviewed": "2026-12-20",
    "last_modified": "2026-11-26"
   },
-  "tags": [
-   "auto-indexed"
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "note": "The article states that ethics approval is not applicable."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS profiling of Corchorus olitorius (18 compounds) and Portulaca oleracea (15 compounds) extracts",
+    "evidence": "stated"
+   }
   ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -38171,11 +38194,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -38258,7 +38281,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -38418,7 +38441,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -38590,7 +38613,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -38749,7 +38772,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -38826,7 +38849,7 @@
  {
   "id": "AOA000178",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Metabolomic Profiling of Streptomyces griseorubens with the Evaluation of their Antioxidant and Anticancer Potentialities",
   "year": 2024,
   "journal": "Egyptian Journal of Chemistry",
@@ -38847,12 +38870,15 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "evidence": "stated",
+   "sites": [
+    "Awlad Saqr, Alsharkia governorate"
+   ],
+   "note": "Streptomyces griseorubens AUMC B-519 isolated from soil."
   },
   "authorship": {
    "first_author": {
-    "name": "Mahmoud Nazeh",
+    "name": "Mahmoud Nazeeh",
     "countries": [
      "EGY"
     ],
@@ -38878,55 +38904,62 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Thermo Trace GC-TSQ and UPLC-QTOF-MS; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement; only the 16S rRNA sequence is deposited (GenBank OQ909101)."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "openalex_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04).",
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_reviewed": "2026-12-20",
    "last_modified": "2026-12-04"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
-    "platform": "LC-MS",
-    "evidence": "inferred"
+    "platform": "GC-MS",
+    "label": "GC-MS of the non-polar fraction (21 compounds)",
+    "evidence": "stated"
    },
    {
     "omics_type": "metabolomics",
-    "platform": "GC-MS",
-    "evidence": "inferred"
+    "platform": "LC-MS",
+    "label": "UPLC-QTOF-MS of the polar fraction (44 compounds)",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 6,
-   "filled": 2,
+   "percent": 15,
+   "filled": 5,
    "total": 34,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -38977,11 +39010,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -39069,7 +39102,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -39240,7 +39273,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-17",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -39469,7 +39502,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -39642,7 +39675,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -39805,7 +39838,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -39976,7 +40009,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -40130,7 +40163,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -40296,7 +40329,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -40482,7 +40515,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -40669,7 +40702,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_stated",
@@ -40842,7 +40875,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -41010,7 +41043,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -41181,7 +41214,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -41349,7 +41382,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -41506,7 +41539,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -41716,7 +41749,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -41927,7 +41960,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -42107,7 +42140,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -42283,7 +42316,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-17",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -42464,7 +42497,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -42644,7 +42677,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-17",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -42834,7 +42867,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -43020,7 +43053,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -43199,7 +43232,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -43398,7 +43431,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -43573,7 +43606,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -43733,7 +43766,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "ethics": {
@@ -43889,7 +43922,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -45967,7 +46000,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -46758,7 +46791,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-04",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -49039,7 +49072,7 @@
  {
   "id": "AOA000242",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Metabolomic Profiling of the Host Response of Tomato (Solanum lycopersicum) Following Infection by Ralstonia solanacearum",
   "year": 2019,
   "journal": "International Journal of Molecular Sciences",
@@ -49062,9 +49095,7 @@
     "ZAF"
    ],
    "evidence": "stated",
-   "sites": [
-    "Tomato plants grown in South Africa"
-   ]
+   "note": "Tomato cultivars from the Starke Ayres breeding programme, grown in a greenhouse and infected with Ralstonia solanacearum BD 261 (University of Pretoria collection)."
   },
   "authorship": {
    "first_author": {
@@ -49094,56 +49125,61 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "Waters UHPLC-MS; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "Supplementary materials are on the publisher site; no repository deposit is named."
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "National Research Foundation",
-    "University of Johannesburg"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+    "National Research Foundation (grant 95818)",
+    "University of Johannesburg (fellowships)"
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-   "last_modified": "2026-12-10"
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_modified": "2026-12-10",
+   "last_reviewed": "2026-12-20"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "LC-MS",
-    "evidence": "inferred"
+    "label": "Untargeted UHPLC-qTOF-MS profiling of tomato stem tissue after Ralstonia infection",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 14,
-   "filled": 3,
+   "percent": 24,
+   "filled": 5,
    "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Separation before detection",
@@ -49191,24 +49227,20 @@
    },
    {
     "role": "funder",
-    "name": "National Research Foundation"
+    "name": "National Research Foundation (grant 95818)"
    },
    {
     "role": "funder",
-    "name": "University of Johannesburg",
-    "ror": "https://ror.org/04z6c2n17",
-    "ror_name": "University of Johannesburg",
-    "ror_country": "ZA",
-    "ror_source": "ror_affiliation"
+    "name": "University of Johannesburg (fellowships)"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -50154,7 +50186,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -56984,7 +57016,7 @@
  {
   "id": "AOA000284",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "1H-NMR and LC-MS Based Metabolomics Analysis of Wild and Cultivated Amaranthus spp.",
   "year": 2021,
   "journal": "Molecules",
@@ -56999,8 +57031,8 @@
    "metabolomics"
   ],
   "platforms": [
-   "LC-MS",
-   "NMR"
+   "NMR",
+   "LC-MS"
   ],
   "organism_group": "plant",
   "sample_origin": {
@@ -57009,7 +57041,8 @@
    ],
    "evidence": "stated",
    "sites": [
-    "KwaZulu-Natal"
+    "Mothong, Gauteng (open field and shade net)",
+    "Wild collection, KwaZulu-Natal"
    ]
   },
   "authorship": {
@@ -57039,83 +57072,96 @@
    ],
    "author_count": 2,
    "authors_with_african_affiliation": 2,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "600 MHz 1H NMR and a Waters UPLC with SYNAPT G1 HDMS; the article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "on_request",
+   "evidence": "stated",
+   "note": "Datasets are available from the corresponding author on reasonable request."
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "National Research Foundation",
+    "National Research Foundation (grant 102504)",
     "University of South Africa"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   ]
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-   "last_modified": "2026-12-10"
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_modified": "2026-12-10",
+   "last_reviewed": "2026-12-20"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
-    "platform": "LC-MS",
-    "evidence": "inferred"
+    "platform": "NMR",
+    "label": "1H NMR metabolomics of Amaranthus leaf extracts",
+    "evidence": "stated"
    },
    {
     "omics_type": "metabolomics",
-    "platform": "NMR",
-    "evidence": "inferred"
+    "platform": "LC-MS",
+    "label": "UPLC-MS profiling of Amaranthus leaf extracts",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Ethics Committee, College of Agriculture and Environmental Sciences, University of South Africa",
+     "country": "ZAF",
+     "reference": "2016/CAES/097"
+    }
+   ]
+  },
   "completeness": {
-   "percent": 9,
-   "filled": 3,
+   "percent": 16,
+   "filled": 5,
    "total": 32,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
-    "Assay 1: Separation before detection",
-    "Assay 1: Ion source",
-    "Assay 1: Ion polarity",
-    "Assay 1: Mass analyzer(s)",
-    "Assay 1: Acquisition mode",
     "Assay 1: Quantification",
     "Assay 1: Highest metabolite identification level reported",
     "Assay 1: Database or library searched",
     "Assay 1: Software used for processing and identification",
+    "Assay 1: Spectrometer frequency (1H, MHz)",
+    "Assay 1: Nuclei observed",
+    "Assay 1: NMR experiments",
     "Assay 1: Sample preparation in one or two lines",
     "Assay 1: Quality control",
     "Assay 2: How many samples were run in this assay?",
     "Assay 2: Instrument",
+    "Assay 2: Separation before detection",
+    "Assay 2: Ion source",
+    "Assay 2: Ion polarity",
+    "Assay 2: Mass analyzer(s)",
+    "Assay 2: Acquisition mode",
     "Assay 2: Quantification",
     "Assay 2: Highest metabolite identification level reported",
     "Assay 2: Database or library searched",
     "Assay 2: Software used for processing and identification",
-    "Assay 2: Spectrometer frequency (1H, MHz)",
-    "Assay 2: Nuclei observed",
-    "Assay 2: NMR experiments",
     "Assay 2: Sample preparation in one or two lines",
     "Assay 2: Quality control"
    ]
@@ -57153,7 +57199,7 @@
    },
    {
     "role": "funder",
-    "name": "National Research Foundation"
+    "name": "National Research Foundation (grant 102504)"
    },
    {
     "role": "funder",
@@ -57166,11 +57212,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -70501,7 +70547,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -85875,7 +85921,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -88454,7 +88500,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-04",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "ethics": {
@@ -93391,7 +93437,7 @@
  {
   "id": "AOA000483",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "NMR-based metabolic profiling and discrimination of wild tropical tunas by species, size category, geographic origin, and on-board storage condition",
   "year": 2022,
   "journal": "Food chemistry",
@@ -93408,11 +93454,9 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [
-    "MOZ"
-   ],
-   "evidence": "inferred",
-   "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+   "countries": [],
+   "evidence": "not_stated",
+   "note": "Tunas caught by purse seiners in the Mozambique Channel and the western-central Indian Ocean, handled through Indian Ocean Tuna Ltd, Seychelles."
   },
   "authorship": {
    "first_author": {
@@ -93432,55 +93476,67 @@
    "corresponding_authors": [],
    "author_count": 9,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated",
+   "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "FRA"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "MetaToul-AXIOM platform (MetaboHUB), Toxalim, INRAE, Toulouse"
+   ]
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "FRA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Agence Nationale de la Recherche"
+    "Thai Union Europe Group (formerly MW Brands)",
+    "MetaboHUB national infrastructure (ANR-11-INBS-0010)"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "note": "Thai Union Europe is the group's European headquarters in France."
   },
   "provenance": {
    "source": "europepmc_harvest",
    "created": "2026-11-26",
    "curators": [
-    "atlas-auto"
+    "oluwaseun-o-ajayi"
    ],
-   "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+   "last_modified": "2026-11-27",
+   "last_reviewed": "2026-12-20"
   },
-  "tags": [
-   "auto-indexed"
-  ],
   "assays": [
    {
     "omics_type": "metabolomics",
     "platform": "NMR",
-    "evidence": "inferred"
+    "label": "High-resolution 1H NMR profiling of tuna muscle",
+    "evidence": "stated"
    }
   ],
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
   "completeness": {
-   "percent": 16,
-   "filled": 3,
+   "percent": 21,
+   "filled": 4,
    "total": 19,
    "missing": [
+    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
     "Assay 1: How many samples were run in this assay?",
     "Assay 1: Instrument",
     "Assay 1: Quantification",
@@ -93517,24 +93573,28 @@
     "ror_source": "ror_affiliation"
    },
    {
+    "role": "facility",
+    "name": "MetaToul-AXIOM platform (MetaboHUB), Toxalim, INRAE, Toulouse"
+   },
+   {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche",
-    "ror": "https://ror.org/00rbzpz17",
-    "ror_name": "Agence Nationale de la Recherche",
-    "ror_country": "FR",
-    "ror_source": "ror_affiliation"
+    "name": "Thai Union Europe Group (formerly MW Brands)"
+   },
+   {
+    "role": "funder",
+    "name": "MetaboHUB national infrastructure (ANR-11-INBS-0010)"
    }
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "abroad",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
-   "MOZ"
+   "SYC"
   ]
  },
  {
@@ -94722,7 +94782,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -94896,7 +94956,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -95215,7 +95275,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -95383,7 +95443,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -95562,7 +95622,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -95752,7 +95812,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -95937,7 +95997,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -96133,7 +96193,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -96325,7 +96385,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -102783,7 +102843,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-04",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "ethics": {
@@ -102975,7 +103035,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -103295,7 +103355,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -103672,7 +103732,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -103827,7 +103887,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-12-17"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -105043,7 +105103,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -105212,7 +105272,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-17",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -105383,7 +105443,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -109205,7 +109265,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -109361,7 +109421,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -109725,7 +109785,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -109879,7 +109939,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-12-03"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -110244,7 +110304,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-07",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "ethics": {

@@ -100,8 +100,8 @@ Online submission uses a free GitHub account because that gives an automatic, pu
 <h2>7. Limits that remain</h2>
 <ul>
 <li><strong>ORCID ownership</strong> is checked by name, not by ORCID sign-in, which requires a server. Misuse is deterred by the public issue history and reversed by withdrawal.</li>
-<li><strong>Live services</strong> (OpenAlex, Europe PMC, PubMed, EBI Search, ORCID, Crossref) are tested with recorded responses. Run <code>python scripts/run_pipeline.py check</code> before the first full harvest.</li>
-<li><strong>Verification</strong> needs people. Until country curators join, most harvested records will be "indexed", and the site says so on every record and in every statistic.</li>
+<li><strong>Live services</strong> (OpenAlex, Europe PMC, PubMed, EBI Search, ORCID, Crossref) are tested with recorded responses, and the daily harvest reports any service that fails.</li>
+<li><strong>Verification</strong> needs people. Newly harvested records stay "indexed" until a curator checks them, and the site says so on every record and in every statistic.</li>
 <li><strong>Scale.</strong> One file per study works comfortably into the tens of thousands of records. The website loads the whole catalog in one file, which stays quick for several thousand studies; well before it slows, the build will split it by country and load parts on demand, with the same identifiers and pages.</li>
 <li><strong>Embargo tokens</strong> expire. The private-repository token must be renewed before its expiry date (<code>private-intake/README.md</code>).</li>
 </ul>

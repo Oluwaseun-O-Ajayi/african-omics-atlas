@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SEED_IDS = {f"AOA{i:06d}" for i in range(1, 7)}
-SKIP_CANDIDATES = shutil.ignore_patterns("*.sqlite", "*.sqlite-*", "sheets", ".cache")
+SKIP_CANDIDATES = shutil.ignore_patterns("*.sqlite", "*.sqlite-*", "sheets", ".cache", "verify", "curation")
 
 
 def copy_seed_repo(tmp_path: Path, parts=("data", "schema", "candidates")) -> Path:

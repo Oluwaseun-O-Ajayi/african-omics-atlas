@@ -12,7 +12,7 @@ The website is in English and French. A visitor switches with the **Français / 
 
 ## Review
 
-The French text was written for the Atlas and has not yet been reviewed by a native French-speaking scientist. Ask a francophone colleague (ideally from West or Central Africa) to read the home page, the deposit form, the report and the guides in French and send corrections.
+The French text was written for the Atlas and has not yet been reviewed by a scientist whose first language is French. Corrections are welcome by email, and the French-language reviewer role is open on the Get involved page.
 
 ## Correcting or adding a translation
 

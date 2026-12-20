@@ -1,6 +1,6 @@
 id: AOA000102
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparative analyses of albumin/globulin grain proteome fraction in differentially salt‐tolerant
   Tunisian barley landraces reveals genotype‐specific and defined abundant proteins
 year: 2019
@@ -13,14 +13,17 @@ publication_type: research_article
 omics_types:
 - proteomics
 platforms:
-- MALDI-MS
 - gel_based
-organism_group: environmental
+- MALDI-MS
+organism_group: plant
 sample_origin:
   countries:
   - TUN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - El Kef (Boulifa)
+  - near Beja (Testour)
+  note: Barley landrace grains collected in 2013, provided by the Biotechnology Center of Borj Cedria.
 authorship:
   first_author:
     name: Jawaher Riahi
@@ -41,37 +44,47 @@ authorship:
     institution: Center of Biotechnogy of Borj Cédria
   author_count: 11
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: 2-DE imaged on a Bio-Rad ChemiDoc MP; MALDI-TOF/TOF on a Bruker Ultraflextreme; the article does
+    not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Supporting information is on the publisher site; no repository deposit is named.
 funding:
   countries:
+  - TUN
   - DEU
+  evidence: stated
   funders:
-  - Bundesministerium für Forschung, Technologie und Raumfahrt
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Tunisian-German Joint Research programme TUNGER (019-0004-06619)
+  - Ministry of Higher Education and Scientific Research, Tunisia
+  - Federal Ministry of Education and Research, Germany (FKZ 01DH13018)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: proteomics
-  platform: MALDI-MS
-  evidence: inferred
-  ionization:
-  - maldi
-- omics_type: proteomics
   platform: gel_based
-  evidence: inferred
+  label: 2-DE of the albumin/globulin grain fraction
+  evidence: stated
+- omics_type: proteomics
+  platform: MALDI-MS
+  label: MALDI-TOF/TOF identification of differentially abundant spots
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

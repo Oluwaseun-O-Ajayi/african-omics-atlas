@@ -33,4 +33,3 @@ L'Atlas décrit la science africaine ; les personnes qui décident de sa curatio
 - **Reconnaissance.** La participation est bénévole et mentionnée sur le site, dans le rapport annuel et dans les remerciements de l'article de données de l'Atlas. La qualité d'auteur des articles sur l'Atlas suit les critères des revues, et non l'appartenance au conseil.
 - **Départ.** Un membre peut se retirer à tout moment par courriel. La fondatrice peut mettre fin à un mandat en cas de conflit d'intérêts non déclaré ou après un an sans participation.
 
-Un modèle de lettre d'invitation figure dans `docs/advisory-board-invitation.md`.

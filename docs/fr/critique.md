@@ -106,8 +106,8 @@ L'envoi en ligne utilise un compte GitHub gratuit, car il permet une réponse au
 ## 7. Limites qui demeurent
 
 - **La propriété d'un identifiant ORCID** est contrôlée par le nom, et non par une connexion ORCID, qui exigerait un serveur. Les abus sont dissuadés par l'historique public des tickets et annulés par un retrait.
-- **Les services en ligne** (OpenAlex, Europe PMC, PubMed, EBI Search, ORCID, Crossref) sont testés avec des réponses enregistrées. Lancer `python scripts/run_pipeline.py check` avant la première collecte complète.
-- **La vérification** demande des personnes. Tant que des curateurs par pays n'ont pas rejoint l'Atlas, la plupart des fiches collectées resteront « indexées », et le site le signale sur chaque fiche et dans chaque statistique.
+- **Les services en ligne** (OpenAlex, Europe PMC, PubMed, EBI Search, ORCID, Crossref) sont testés avec des réponses enregistrées. La collecte quotidienne signale tout service en échec.
+- **La vérification** demande des personnes. Les fiches nouvellement collectées restent « indexées » jusqu'à leur vérification par un curateur, et le site le signale sur chaque fiche et dans chaque statistique.
 - **L'échelle.** Un fichier par étude fonctionne sans difficulté jusqu'à plusieurs dizaines de milliers de fiches. Le site charge tout le catalogue dans un seul fichier, ce qui reste rapide pour plusieurs milliers d'études ; bien avant tout ralentissement, la génération du site le découpera par pays et chargera les parties à la demande, avec les mêmes identifiants et les mêmes pages.
 - **Les jetons d'embargo** expirent. Le jeton du dépôt privé doit être renouvelé avant sa date d'expiration (`private-intake/README.md`).
 

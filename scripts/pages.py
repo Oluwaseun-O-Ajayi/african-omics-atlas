@@ -400,13 +400,13 @@ def page(r: dict, ind: dict | None, base: str, name: str, countries: dict, rel: 
         d = r.get("data")
         if d:
             deps = "; ".join(f"{x['repository']} {x['accession']}" for x in d.get("deposits") or [])
-            row("Data", e(d["status"].replace("_", " ").capitalize()) + (f": {e(deps)}" if deps else ""))
+            row("Data", e({"not_reviewed": "Not yet reviewed", "not_stated": "Not stated in the article"}.get(d["status"], d["status"].replace("_", " ").capitalize())) + (f": {e(deps)}" if deps else ""))
         f = r.get("funding")
         if f:
             none_stated = f.get("evidence") == "stated" and not f.get("countries") and not f.get("funders")
             row("Funding", "; ".join(e(x) + ror_link(r, "funder", x) for x in f.get("funders") or [])
                 or e(", ".join(cname(c) for c in f.get("countries", []))
-                     or ("No external funding stated in the article" if none_stated else f["evidence"].replace("_", " "))))
+                     or ("No external funding stated in the article" if none_stated else {"not_reviewed": "Not yet reviewed", "not_stated": "Not stated in the article"}.get(f["evidence"], f["evidence"].replace("_", " ").capitalize()))))
         eth = r.get("ethics")
         if eth:
             appr = "; ".join(f"{a['body']} ({cname(a['country'])})" + (f", {a['reference']}" if a.get("reference") else "")

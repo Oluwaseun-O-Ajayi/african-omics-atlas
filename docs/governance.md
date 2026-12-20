@@ -33,4 +33,3 @@ The Atlas describes African science, so the people who decide how it is curated 
 - **Recognition.** Membership is unpaid and acknowledged on the website, in the annual report and in the Atlas data paper's acknowledgements. Authorship of papers about the Atlas follows the journals' authorship criteria, not board membership.
 - **Leaving.** A member may step down at any time by email. The founder may end a membership for an undeclared conflict of interest or after a year without participation.
 
-An invitation letter template is in `docs/advisory-board-invitation.md`.

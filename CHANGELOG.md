@@ -4,6 +4,14 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+## 1.1.0 (2026-12-20)
+
+- Launch release: 553 studies from 37 African countries, 548 verified field by field against the relevant article sections.
+- Verification batches 10 to 22 completed; AOA000483 records its sampling site (Victoria, Seychelles).
+- Withdrawn after re-reading the articles: AOA000476 (retracted by the journal), and AOA000073, AOA000094, AOA000179, AOA000185, AOA000192, AOA000226, AOA000305, AOA000485, AOA000491 and AOA000524 as out of scope under the curation guide.
+- Catalog filter "How it entered the Atlas" lists only routes of entry; record pages say "Not yet reviewed" or "Not stated in the article" consistently.
+- Critique, translation and governance guides updated in English and French.
+
 - Home page: "and N more" under each contribution card now opens the rest of the list. About page: wording on curators and second checks; the harvest's completeness measure is described as in preparation.
 - Release 1.0.0 archived on Zenodo (concept DOI 10.5281/zenodo.25362048, community african-omics-atlas); the citation, About page and site data carry the DOI.
 - Home page: a section saying what the Atlas is and what it holds.

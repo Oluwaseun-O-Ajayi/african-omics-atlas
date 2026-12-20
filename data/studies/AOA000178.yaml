@@ -1,6 +1,6 @@
 id: AOA000178
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic Profiling of Streptomyces griseorubens with the Evaluation of their Antioxidant and
   Anticancer Potentialities
 year: 2024
@@ -18,11 +18,13 @@ organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Awlad Saqr, Alsharkia governorate
+  note: Streptomyces griseorubens AUMC B-519 isolated from soil.
 authorship:
   first_author:
-    name: Mahmoud Nazeh
+    name: Mahmoud Nazeeh
     countries:
     - EGY
     institution: Al-Azhar University
@@ -40,30 +42,40 @@ authorship:
     institution: Al-Azhar University
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Thermo Trace GC-TSQ and UPLC-QTOF-MS; the article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement; only the 16S rRNA sequence is deposited (GenBank OQ909101).
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions. Affiliation countries of the first author set in the article's order by the
-    curator (2026-12-04).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of the non-polar fraction (21 compounds)
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-QTOF-MS of the polar fraction (44 compounds)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

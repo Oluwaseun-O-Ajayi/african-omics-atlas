@@ -28,6 +28,14 @@
    "url": "records/AOA000073.json"
   },
   {
+   "id": "AOA000094",
+   "status": "withdrawn",
+   "title": "Metabolite profiling and isolation of biologically active compounds from Scadoxus puniceus, a highly traded South African medicinal plant",
+   "year": 2017,
+   "doi": "10.1002/ptr.6000",
+   "url": "records/AOA000094.json"
+  },
+  {
    "id": "AOA000133",
    "status": "withdrawn",
    "title": "Multicenter Untargeted Metabolomics Study of Dementia: Investigating Potential Biomarkers and Pathways",
@@ -197,7 +205,7 @@
   },
   {
    "id": "AOA000476",
-   "status": "indexed",
+   "status": "withdrawn",
    "title": "Proteomic analysis of microparticles isolated from malaria positive blood samples",
    "year": 2016,
    "doi": "10.1186/s12953-017-0113-5",
@@ -733,7 +741,7 @@
   },
   {
    "id": "AOA000040",
-   "status": "indexed",
+   "status": "verified",
    "title": "Candida parapsilosis Cell Wall Proteome Characterization and Effectiveness against Hematogenously Disseminated Candidiasis in a Murine Model",
    "year": 2023,
    "doi": "10.3390/vaccines11030674",
@@ -1117,7 +1125,7 @@
   },
   {
    "id": "AOA000089",
-   "status": "indexed",
+   "status": "verified",
    "title": "Evaluation of Protein Extraction Methods for Vitis vinifera Leaf and Root Proteome Analysis by Two‐Dimensional Electrophoresis",
    "year": 2010,
    "doi": "10.1111/j.1744-7909.2010.00973.x",
@@ -1154,14 +1162,6 @@
    "year": 2017,
    "doi": "10.3389/fpls.2017.02130",
    "url": "records/AOA000093.json"
-  },
-  {
-   "id": "AOA000094",
-   "status": "indexed",
-   "title": "Metabolite profiling and isolation of biologically active compounds from Scadoxus puniceus, a highly traded South African medicinal plant",
-   "year": 2017,
-   "doi": "10.1002/ptr.6000",
-   "url": "records/AOA000094.json"
   },
   {
    "id": "AOA000095",
@@ -1221,7 +1221,7 @@
   },
   {
    "id": "AOA000102",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparative analyses of albumin/globulin grain proteome fraction in differentially salt‐tolerant Tunisian barley landraces reveals genotype‐specific and defined abundant proteins",
    "year": 2019,
    "doi": "10.1111/plb.12965",
@@ -1597,7 +1597,7 @@
   },
   {
    "id": "AOA000151",
-   "status": "indexed",
+   "status": "verified",
    "title": "Functional metabolite signatures reveal biochemical recovery trajectories in oil-polluted soils undergoing bioremediation",
    "year": 2026,
    "doi": "10.1007/s10532-026-10355-1",
@@ -1717,7 +1717,7 @@
   },
   {
    "id": "AOA000169",
-   "status": "indexed",
+   "status": "verified",
    "title": "Bioactivity and metabolomics fingerprinting characterization of different organic solvents extracts of Padina pavonica collected from Abu Qir Bay, Egypt",
    "year": 2022,
    "doi": "10.21608/ejchem.2022.126649.5612",
@@ -1741,7 +1741,7 @@
   },
   {
    "id": "AOA000173",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomics and Biological Activities of Residual Parts from some Egyptian Green Vegetables",
    "year": 2023,
    "doi": "10.21608/ejbo.2023.155080.2078",
@@ -1781,7 +1781,7 @@
   },
   {
    "id": "AOA000178",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Profiling of Streptomyces griseorubens with the Evaluation of their Antioxidant and Anticancer Potentialities",
    "year": 2024,
    "doi": "10.21608/ejchem.2024.250016.8929",
@@ -2221,7 +2221,7 @@
   },
   {
    "id": "AOA000242",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Profiling of the Host Response of Tomato (Solanum lycopersicum) Following Infection by Ralstonia solanacearum",
    "year": 2019,
    "doi": "10.3390/ijms20163945",
@@ -2549,7 +2549,7 @@
   },
   {
    "id": "AOA000284",
-   "status": "indexed",
+   "status": "verified",
    "title": "1H-NMR and LC-MS Based Metabolomics Analysis of Wild and Cultivated Amaranthus spp.",
    "year": 2021,
    "doi": "10.3390/molecules26040795",
@@ -4093,7 +4093,7 @@
   },
   {
    "id": "AOA000483",
-   "status": "indexed",
+   "status": "verified",
    "title": "NMR-based metabolic profiling and discrimination of wild tropical tunas by species, size category, geographic origin, and on-board storage condition",
    "year": 2022,
    "doi": "10.1016/j.foodchem.2021.131094",

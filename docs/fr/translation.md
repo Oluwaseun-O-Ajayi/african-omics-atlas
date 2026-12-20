@@ -12,7 +12,7 @@ Le site est en anglais et en français. Le visiteur change de langue avec le lie
 
 ## Relecture
 
-Le texte français a été rédigé pour l'Atlas et n'a pas encore été relu par un ou une scientifique dont le français est la langue maternelle. Il est demandé à un ou une collègue francophone (de préférence d'Afrique de l'Ouest ou centrale) de lire en français la page d'accueil, le formulaire de dépôt, le rapport et les guides, puis d'envoyer ses corrections.
+Le texte français a été rédigé pour l'Atlas et n'a pas encore été relu par un ou une scientifique dont le français est la langue maternelle. Les corrections sont les bienvenues par courriel, et le rôle de relecteur ou relectrice de langue française est ouvert sur la page Participer.
 
 ## Corriger ou ajouter une traduction
 

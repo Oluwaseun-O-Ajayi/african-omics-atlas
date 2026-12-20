@@ -1,6 +1,6 @@
 id: AOA000476
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: Proteomic analysis of microparticles isolated from malaria positive blood samples
 year: 2016
 journal: Proteome science
@@ -67,3 +67,8 @@ assays:
 - omics_type: proteomics
   platform: LC-MS
   evidence: inferred
+withdrawal:
+  date: '2026-12-20'
+  reason: retracted
+  note: Retracted by Proteome Science; the publisher page for 10.1186/s12953-017-0113-5 titles it RETRACTED
+    ARTICLE.
