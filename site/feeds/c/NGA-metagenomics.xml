@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added metagenomics studies, Nigeria</title>
+  <id>https://africanomicsatlas.org/feeds/c/NGA-metagenomics.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/NGA-metagenomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>Impact Of gut microbiota-derived metabolites on chemical pathology markers</title>
+    <id>https://africanomicsatlas.org/s/AOA000142.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000142.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metagenomics; International Journal of Science and Research Archive 2025; AOA000142</summary>
+  </entry>
+</feed>

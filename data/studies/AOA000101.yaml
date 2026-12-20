@@ -1,6 +1,6 @@
 id: AOA000101
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Fungal metabolite and mycotoxins profile of cashew nut from selected locations in two African countries
 year: 2019
 journal: Food Additives & Contaminants Part A
@@ -18,8 +18,10 @@ sample_origin:
   countries:
   - NGA
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Fourteen locations in nine states, Nigeria
+  - Ten supermarkets, South Africa
 authorship:
   first_author:
     name: Modupeade C. Adetunji
@@ -43,32 +45,40 @@ authorship:
     institution: North-West University
   author_count: 6
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
   - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Food Safety Niche Area, North-West University
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS/MS multi-mycotoxin and fungal metabolite profiling of cashew nuts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

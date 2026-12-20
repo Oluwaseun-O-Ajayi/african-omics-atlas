@@ -1,7 +1,7 @@
 {
  "id": "AOA000559",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Abundance of Proteases in Nigerian Echis ocellatus Venom Revealed through Qualitative Proteomic Analysis",
  "year": 2025,
  "journal": "International Journal of Research and Innovation in Applied Science",
@@ -21,8 +21,8 @@
   "countries": [
    "NGA"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "note": "Echis ocellatus venom from snakes identified at Gombe State University."
  },
  "authorship": {
   "first_author": {
@@ -43,70 +43,77 @@
   "corresponding_authors": [],
   "author_count": 12,
   "authors_with_african_affiliation": 12,
-  "evidence": "structured_metadata"
+  "evidence": "stated",
+  "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
    "NGA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Tertiary Education Trust Fund"
+   "Tertiary Education Trust Fund (TETFund) experimental grant"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "IUBMB covered travel expenses."
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Qualitative LC-MS/MS venom proteomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "ionization": [
-    {
-     "value": "nano_esi",
-     "label": "Nano-electrospray",
-     "cv": "MS:1000398"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Animal Ethics Committee, National Veterinary Research Institute, Vom",
+    "country": "NGA",
+    "reference": "AEC/02/74"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
@@ -122,9 +129,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "ionization": [
-   "nano_esi"
   ]
  },
  "organisations": [
@@ -146,20 +150,16 @@
   },
   {
    "role": "funder",
-   "name": "Tertiary Education Trust Fund",
-   "ror": "https://ror.org/03p8jwd38",
-   "ror_name": "Tertiary Education Trust Fund",
-   "ror_country": "NG",
-   "ror_source": "ror_affiliation"
+   "name": "Tertiary Education Trust Fund (TETFund) experimental grant"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "NGA"

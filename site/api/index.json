@@ -76,6 +76,14 @@
    "url": "records/AOA000171.json"
   },
   {
+   "id": "AOA000179",
+   "status": "withdrawn",
+   "title": "Matrix-assisted laser desorption-ionization-time-of-flight mass spectrometry as an efficient proteomic approach for identification of Salmonella isolates recovered from food of animal origins",
+   "year": 2024,
+   "doi": "10.21608/bvmj.2024.287154.1820",
+   "url": "records/AOA000179.json"
+  },
+  {
    "id": "AOA000180",
    "status": "withdrawn",
    "title": "Isolation and Characterization of Some Potential Antibacterial Metabolites from Marine Microorganisms Collected in Egypt",
@@ -90,6 +98,22 @@
    "year": 2024,
    "doi": "10.4102/jomped.v8i1.184",
    "url": "records/AOA000182.json"
+  },
+  {
+   "id": "AOA000185",
+   "status": "withdrawn",
+   "title": "Molecular and Proteomic Identification of some Abortificient pathogens in cattle",
+   "year": 2025,
+   "doi": "10.5455/ajvs.237324",
+   "url": "records/AOA000185.json"
+  },
+  {
+   "id": "AOA000192",
+   "status": "withdrawn",
+   "title": "Targeted 1H qNMR Metabolomic Analysis of Betulinic Acid Variability in the Stem-Bark of Curtisia dentata (Burm.f.) C.A. Sm. Trees: Implications for Traditional Medicines",
+   "year": 2025,
+   "doi": "10.1007/s00723-025-01821-9",
+   "url": "records/AOA000192.json"
   },
   {
    "id": "AOA000196",
@@ -186,6 +210,14 @@
    "year": 2025,
    "doi": "10.3390/molecules30122518",
    "url": "records/AOA000485.json"
+  },
+  {
+   "id": "AOA000491",
+   "status": "withdrawn",
+   "title": "Pulmonary Nocardiosis; Similarity to Tuberculosis (A Bacteriological and Proteomics Study)",
+   "year": 2010,
+   "doi": "10.21608/eajbsg.2010.16704",
+   "url": "records/AOA000491.json"
   },
   {
    "id": "AOA000492",
@@ -1093,7 +1125,7 @@
   },
   {
    "id": "AOA000090",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling driven analysis of Salsola species and their anti-acetylcholinesterase potential",
    "year": 2013,
    "doi": "10.1080/14786419.2013.832676",
@@ -1133,7 +1165,7 @@
   },
   {
    "id": "AOA000095",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic fingerprint of Mentha rotundifolia L. Leaf tissues promotes this species as a potential candidate for sustainable production of biologically active molecules",
    "year": 2018,
    "doi": "10.1515/jcim-2018-0048",
@@ -1141,7 +1173,7 @@
   },
   {
    "id": "AOA000096",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic analysis of heat shock proteins in maize (Zea mays L.)",
    "year": 2019,
    "doi": "10.1186/s42269-019-0251-2",
@@ -1165,7 +1197,7 @@
   },
   {
    "id": "AOA000099",
-   "status": "indexed",
+   "status": "verified",
    "title": "Seed coat metabolite profiling of cowpea (Vigna unguiculata L. Walp.) accessions from Ghana using UPLC-PDA-QTOF-MS and chemometrics",
    "year": 2019,
    "doi": "10.1080/14786419.2018.1548463",
@@ -1181,7 +1213,7 @@
   },
   {
    "id": "AOA000101",
-   "status": "indexed",
+   "status": "verified",
    "title": "Fungal metabolite and mycotoxins profile of cashew nut from selected locations in two African countries",
    "year": 2019,
    "doi": "10.1080/19440049.2019.1662951",
@@ -1205,7 +1237,7 @@
   },
   {
    "id": "AOA000104",
-   "status": "indexed",
+   "status": "verified",
    "title": "Discrimination of common Iris species from Egypt based on their genetic and metabolic profiling",
    "year": 2020,
    "doi": "10.1002/pca.2945",
@@ -1221,7 +1253,7 @@
   },
   {
    "id": "AOA000106",
-   "status": "indexed",
+   "status": "verified",
    "title": "Time‐based investigation of urinary metabolic markers for Type 2 diabetes: Metabolomics approach for diabetes management",
    "year": 2021,
    "doi": "10.1002/biof.1731",
@@ -1301,7 +1333,7 @@
   },
   {
    "id": "AOA000116",
-   "status": "indexed",
+   "status": "verified",
    "title": "Paleoproteomic profiling for identification of animal skin species in ancient Egyptian archaeological leather using liquid chromatography coupled with tandem mass spectrometry (LC-MS/MS)",
    "year": 2022,
    "doi": "10.1186/s40494-022-00816-0",
@@ -1317,7 +1349,7 @@
   },
   {
    "id": "AOA000118",
-   "status": "indexed",
+   "status": "verified",
    "title": "Changes in leaf ecophysiological traits and proteome profile provide new insights into variability of salt response in the succulent halophyte Cakile maritima",
    "year": 2022,
    "doi": "10.1071/fp21151",
@@ -1333,7 +1365,7 @@
   },
   {
    "id": "AOA000120",
-   "status": "indexed",
+   "status": "verified",
    "title": "UPLC‐MS‐Based Metabolomics Profiling and Chemometric Analysis for Hypericum sinaicum Boiss and the Endophytic Aspergillus foetidus in Comparison to Hypericum perforatum L.",
    "year": 2023,
    "doi": "10.1002/cbdv.202301135",
@@ -1341,7 +1373,7 @@
   },
   {
    "id": "AOA000121",
-   "status": "indexed",
+   "status": "verified",
    "title": "A solid‐phase microextraction gas chromatography–mass spectrometry technique for urinary metabolomics of human samples infected with schistosomiasis—Case of the Okavango Delta, Botswana",
    "year": 2023,
    "doi": "10.1002/bmc.5718",
@@ -1349,7 +1381,7 @@
   },
   {
    "id": "AOA000122",
-   "status": "indexed",
+   "status": "verified",
    "title": "Antinutrients and metabolomic compounds of Bambara groundnut (Vigna subterranean) as affected by traditional processing by smallholder farmers",
    "year": 2023,
    "doi": "10.1111/1750-3841.16698",
@@ -1365,7 +1397,7 @@
   },
   {
    "id": "AOA000124",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomics Profiling of Tunisian Sonchus oleraceus L. Extracts and Their Antioxidant Activities",
    "year": 2023,
    "doi": "10.1002/cbdv.202300290",
@@ -1373,7 +1405,7 @@
   },
   {
    "id": "AOA000125",
-   "status": "indexed",
+   "status": "verified",
    "title": "Gas chromatography/mass spectrometry‐based metabolite profiling of chia and quinoa seeds in comparison with wheat and oat",
    "year": 2024,
    "doi": "10.1002/pca.3398",
@@ -1381,7 +1413,7 @@
   },
   {
    "id": "AOA000126",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolome classification of olive by‐products from different oil presses providing insights into its potential health benefits and valorization as analyzed via multiplex MS‐based techniques coupled to chemometrics",
    "year": 2024,
    "doi": "10.1002/pca.3385",
@@ -1437,7 +1469,7 @@
   },
   {
    "id": "AOA000134",
-   "status": "indexed",
+   "status": "verified",
    "title": "Exploratory Serum Metabolomic Profiling of Asymptomatic Malaria Children Infected with Plasmodium falciparum in Tanzania",
    "year": 2025,
    "doi": "10.1021/acs.jproteome.5c00742",
@@ -1453,7 +1485,7 @@
   },
   {
    "id": "AOA000136",
-   "status": "indexed",
+   "status": "verified",
    "title": "Fusarium antagonism potential and metabolomics analysis of endophytic bacteria isolated from Crotalaria retusa L., a traditional medicinal plant in Côte d’Ivoire",
    "year": 2025,
    "doi": "10.1093/femsle/fnaf056",
@@ -1477,7 +1509,7 @@
   },
   {
    "id": "AOA000139",
-   "status": "indexed",
+   "status": "verified",
    "title": "Mapping the Helichrysum metabolome: uncovering species-specific chemistry through an AI-guided LC-MS/MS workflow",
    "year": 2025,
    "doi": "10.1039/d5mo00118h",
@@ -1485,7 +1517,7 @@
   },
   {
    "id": "AOA000140",
-   "status": "indexed",
+   "status": "verified",
    "title": "Potential metabolite biomarkers of drought tolerance in contrasting Sideroxylon spinosum L. ecotypes using a metabolomic approach",
    "year": 2025,
    "doi": "10.1002/jsfa.70365",
@@ -1501,7 +1533,7 @@
   },
   {
    "id": "AOA000142",
-   "status": "indexed",
+   "status": "verified",
    "title": "Impact Of gut microbiota-derived metabolites on chemical pathology markers",
    "year": 2025,
    "doi": "10.30574/ijsra.2025.16.1.2262",
@@ -1509,7 +1541,7 @@
   },
   {
    "id": "AOA000144",
-   "status": "indexed",
+   "status": "verified",
    "title": "Integrated metabolomic and physiological profiling reveals mechanisms of drought tolerance in soybean",
    "year": 2026,
    "doi": "10.1002/jsfa.71086",
@@ -1517,7 +1549,7 @@
   },
   {
    "id": "AOA000145",
-   "status": "indexed",
+   "status": "verified",
    "title": "Molecular networking-enabled metabolomics of Reichardia tingitana (Asteraceae): extensive MS/MS annotation and NQO1 induction–linked chemoprotective activity",
    "year": 2026,
    "doi": "10.1080/14786419.2026.2759271",
@@ -1533,7 +1565,7 @@
   },
   {
    "id": "AOA000147",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic profile, structural identification and biological activity of bioactive compounds from marine penicillium sp. isolated from the Mediterranean Sea",
    "year": 2026,
    "doi": "10.1080/14786419.2026.2631178",
@@ -1541,7 +1573,7 @@
   },
   {
    "id": "AOA000148",
-   "status": "indexed",
+   "status": "verified",
    "title": "Identification of antigonorrhoeal phytochemical lead compounds using a metabolomics-guided approach",
    "year": 2026,
    "doi": "10.1007/s12223-026-01500-7",
@@ -1557,7 +1589,7 @@
   },
   {
    "id": "AOA000150",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling and a molecular networking approach for the quality control of elephant's root, Entada elephantina Burch. S.A. O'Donnell & G.P. Lewis",
    "year": 2026,
    "doi": "10.1016/j.phytochem.2026.114960",
@@ -1581,7 +1613,7 @@
   },
   {
    "id": "AOA000156",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic analysis on anti-HIV activity of selected Helichrysum species",
    "year": 2017,
    "doi": "10.1016/j.sajb.2017.01.201",
@@ -1589,7 +1621,7 @@
   },
   {
    "id": "AOA000157",
-   "status": "indexed",
+   "status": "verified",
    "title": "Nitrogen application influences quality, pharmacological activities and metabolite profiles ofAthrixia phylicoidesDC. (Bush tea) cultivated under greenhouse and field conditions",
    "year": 2017,
    "doi": "10.1080/09064710.2017.1412496",
@@ -1597,7 +1629,7 @@
   },
   {
    "id": "AOA000158",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic Profiling of Cultivated Bush Tea (Athrixia phylicoides DC.) in Response to Different Pruning Types",
    "year": 2018,
    "doi": "10.21273/hortsci13023-18",
@@ -1605,7 +1637,7 @@
   },
   {
    "id": "AOA000159",
-   "status": "indexed",
+   "status": "verified",
    "title": "Variations in the accumulation of three secondary metabolites in Euclea undulata Thunb. var. myrtina as a function of seasonal changes",
    "year": 2018,
    "doi": "10.1016/j.sajb.2018.04.016",
@@ -1621,7 +1653,7 @@
   },
   {
    "id": "AOA000161",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Analysis for Compositional Differences of Bush Tea (Athrixia phylicoides DC.) Subjected to Seasonal Dynamics",
    "year": 2020,
    "doi": "10.3390/agronomy10060892",
@@ -1629,7 +1661,7 @@
   },
   {
    "id": "AOA000162",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic profile assessment of phytochemicals in Ceiba pentandra (L.) Gaertn, from Zaria City, Nigeria",
    "year": 2020,
    "doi": "10.33003/fjs-2020-0403-410",
@@ -1637,7 +1669,7 @@
   },
   {
    "id": "AOA000163",
-   "status": "indexed",
+   "status": "verified",
    "title": "UPLC-MS based metabolomics analysis reveals metabolite compositional differences between Kenyan Commercial and NonCommercial black tea (Camellia sinensis L.) cultivars.",
    "year": 2021,
    "doi": "10.53365/nrfhh/140906",
@@ -1645,7 +1677,7 @@
   },
   {
    "id": "AOA000164",
-   "status": "indexed",
+   "status": "verified",
    "title": "SPME and solvent-based GC–MS metabolite profiling of Egyptian marketed Saussurea costus (Falc.) Lipsch. concerning its anticancer activity",
    "year": 2021,
    "doi": "10.1016/j.phyplu.2021.100209",
@@ -1653,7 +1685,7 @@
   },
   {
    "id": "AOA000165",
-   "status": "indexed",
+   "status": "verified",
    "title": "Antioxidant potential and LC/MS metabolic profile of anticancer fractions from Echium angustifolium Mill. aerial parts",
    "year": 2021,
    "doi": "10.7324/japs.2021.1101220",
@@ -1661,7 +1693,7 @@
   },
   {
    "id": "AOA000166",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite Profiling of Different Tissues of Barleria dinteri through the GC-MS Analysis",
    "year": 2021,
    "doi": "10.14233/ajchem.2021.23192",
@@ -1669,7 +1701,7 @@
   },
   {
    "id": "AOA000167",
-   "status": "indexed",
+   "status": "verified",
    "title": "Evaluation of GC × GC-TOF-MS untargeted metabolomics, cytotoxicity and antimicrobial activity of leaf extracts of Artemisia afra (Jacq.) purchased from three local vendors",
    "year": 2021,
    "doi": "10.1016/j.jksus.2021.101422",
@@ -1677,7 +1709,7 @@
   },
   {
    "id": "AOA000168",
-   "status": "indexed",
+   "status": "verified",
    "title": "Isolation of Talaromyces flavus from Roodeplaat Dam and screening of its secondary metabolites in artificial media",
    "year": 2021,
    "doi": "10.15666/aeer/1905_35053518",
@@ -1693,7 +1725,7 @@
   },
   {
    "id": "AOA000170",
-   "status": "indexed",
+   "status": "verified",
    "title": "Morphomolecular identification, metabolic profile, anticancer, and antioxidant capacities of Penicillium sp. NRC F1 and Penicillium sp. NRC F16 isolated from an Egyptian remote cave",
    "year": 2022,
    "doi": "10.4103/epj.epj_72_21",
@@ -1701,7 +1733,7 @@
   },
   {
    "id": "AOA000172",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling and potential antioxidant activity of sixteen fennel (Foeniculum vulgare Mill.) populations growing wild in Tunisia",
    "year": 2022,
    "doi": "10.1016/j.sajb.2022.05.021",
@@ -1717,7 +1749,7 @@
   },
   {
    "id": "AOA000174",
-   "status": "indexed",
+   "status": "verified",
    "title": "Pharmacognostic study and peptidomic analysis of the leaves of Nigerian Rauvolfia vomitoria Wennberg (Apocynaceae)",
    "year": 2023,
    "doi": "10.57046/cuoi3523",
@@ -1725,7 +1757,7 @@
   },
   {
    "id": "AOA000175",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic and chemometric profiles of Tribulus terrestris L. from three different locations in Mpumalanga province, South Africa",
    "year": 2023,
    "doi": "10.4102/jomped.v7i1.184",
@@ -1733,7 +1765,7 @@
   },
   {
    "id": "AOA000176",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling, antioxidant and antibacterial properties of four medicinal plants from Eswatini and their relevance in food preservation",
    "year": 2023,
    "doi": "10.1016/j.sajb.2023.10.008",
@@ -1741,7 +1773,7 @@
   },
   {
    "id": "AOA000177",
-   "status": "indexed",
+   "status": "verified",
    "title": "Antimicrobial properties and metabolite profiling of the ethyl acetate fractions of Sinularia polydactyla and Cespitularia simplex surrounding Mauritius Island",
    "year": 2023,
    "doi": "10.13057/oceanlife/o070202",
@@ -1756,16 +1788,8 @@
    "url": "records/AOA000178.json"
   },
   {
-   "id": "AOA000179",
-   "status": "indexed",
-   "title": "Matrix-assisted laser desorption-ionization-time-of-flight mass spectrometry as an efficient proteomic approach for identification of Salmonella isolates recovered from food of animal origins",
-   "year": 2024,
-   "doi": "10.21608/bvmj.2024.287154.1820",
-   "url": "records/AOA000179.json"
-  },
-  {
    "id": "AOA000181",
-   "status": "indexed",
+   "status": "verified",
    "title": "Phytochemical and Metabolomic Profiles of Ethanolic Extract of Curculigo pilosa Rhizomes for Animal Health",
    "year": 2024,
    "doi": "10.20884/1.jap.2024.26.3.328",
@@ -1773,7 +1797,7 @@
   },
   {
    "id": "AOA000183",
-   "status": "indexed",
+   "status": "verified",
    "title": "Exploring the chemogeographical variation of a commercially important medicinal tree (Prunus africana (Hook.f.) Kalkman) using a metabolomics approach",
    "year": 2024,
    "doi": "10.1016/j.jarmap.2024.100568",
@@ -1781,23 +1805,15 @@
   },
   {
    "id": "AOA000184",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling, phytochemical studies, heavy metal determination and health risk assessment of Entandrophragma delevoyi De Wild in Zambia",
    "year": 2024,
    "doi": "10.1016/j.sajb.2024.07.053",
    "url": "records/AOA000184.json"
   },
   {
-   "id": "AOA000185",
-   "status": "indexed",
-   "title": "Molecular and Proteomic Identification of some Abortificient pathogens in cattle",
-   "year": 2025,
-   "doi": "10.5455/ajvs.237324",
-   "url": "records/AOA000185.json"
-  },
-  {
    "id": "AOA000186",
-   "status": "indexed",
+   "status": "verified",
    "title": "VARIABILITY IN ALGERIAN Quercus suber POPULATIONS AS DETERMINED BY PROTEOMICS ANALYSIS OF ACORNS",
    "year": 2025,
    "doi": "10.17930/agl2025222",
@@ -1805,7 +1821,7 @@
   },
   {
    "id": "AOA000187",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comprehensive Metabolomic Profiling of Common Bean (Phaseolus vulgaris L.) Reveals Biomarkers Involved in Viral Disease Detection and Monitoring",
    "year": 2025,
    "doi": "10.3390/ijpb16020043",
@@ -1813,7 +1829,7 @@
   },
   {
    "id": "AOA000188",
-   "status": "indexed",
+   "status": "verified",
    "title": "Targeting multi-drug-resistant ESKAPE pathogens: antibacterial, antioxidant, cytotoxicity, and metabolic profiling of selected Cameroonian plants",
    "year": 2025,
    "doi": "10.1186/s43094-025-00799-2",
@@ -1821,7 +1837,7 @@
   },
   {
    "id": "AOA000189",
-   "status": "indexed",
+   "status": "verified",
    "title": "Impact of Cymbopogon citratus Stapf Essential Oil on the Metabolic Profile of Culex pipiens S L: A Vector of West Nile Virus",
    "year": 2025,
    "doi": "10.55446/ije.2025.3394",
@@ -1829,7 +1845,7 @@
   },
   {
    "id": "AOA000190",
-   "status": "indexed",
+   "status": "verified",
    "title": "In-depth analysis of Strychnos innocua Delile using UHPLC-MS/MS metabolomics tools consolidated with advanced separative techniques",
    "year": 2025,
    "doi": "10.1016/j.nexres.2025.101217",
@@ -1837,23 +1853,15 @@
   },
   {
    "id": "AOA000191",
-   "status": "indexed",
+   "status": "verified",
    "title": "Untargeted metabolomic profiling of Pseudocnella sykion from KwaZulu-Natal, South Africa using 1H-NMR and UPLC-QTOF-HR-MS",
    "year": 2025,
    "doi": "10.3389/fmars.2025.1609951",
    "url": "records/AOA000191.json"
   },
   {
-   "id": "AOA000192",
-   "status": "indexed",
-   "title": "Targeted 1H qNMR Metabolomic Analysis of Betulinic Acid Variability in the Stem-Bark of Curtisia dentata (Burm.f.) C.A. Sm. Trees: Implications for Traditional Medicines",
-   "year": 2025,
-   "doi": "10.1007/s00723-025-01821-9",
-   "url": "records/AOA000192.json"
-  },
-  {
    "id": "AOA000193",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite Profile and Ameliorative effects of Xeromphis nilotica on CCL4-induced Chemical Hepatitis. Using the Albino Mouse Model",
    "year": 2025,
    "doi": "10.64290/bima.v9i3b.1365",
@@ -1861,7 +1869,7 @@
   },
   {
    "id": "AOA000194",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling, cytotoxicity, liver ROS detoxifiers and acetylcholinesterase inhibitors from Trachyandra ciliata L.F. (Kunth) (wild cabbage)",
    "year": 2025,
    "doi": "10.1016/j.phyplu.2025.100908",
@@ -1869,7 +1877,7 @@
   },
   {
    "id": "AOA000195",
-   "status": "indexed",
+   "status": "verified",
    "title": "Fagonia glutinosa from Libya as a Potential Source of Lead Compounds: GC-MS Characterization of Metabolites with Antimicrobial and Anticancer Activities",
    "year": 2025,
    "doi": "10.69667/rmj.25326",
@@ -1877,7 +1885,7 @@
   },
   {
    "id": "AOA000197",
-   "status": "indexed",
+   "status": "verified",
    "title": "Edaphoclimatic Modulation of Nutritional Quality, Bioactivity, and Metabolomic Profiles of Grass Pea (Lathyrus sativus L.) Seeds",
    "year": 2026,
    "doi": "10.1002/leg3.70100",
@@ -1885,7 +1893,7 @@
   },
   {
    "id": "AOA000198",
-   "status": "indexed",
+   "status": "verified",
    "title": "comparative metabolite profiling, antioxidant, and antibacterial activities of three medicinal plants from Botswana",
    "year": 2026,
    "doi": "10.1007/s11696-026-05007-w",
@@ -1893,7 +1901,7 @@
   },
   {
    "id": "AOA000199",
-   "status": "indexed",
+   "status": "verified",
    "title": "Antimicrobial and Anti-Inflammatory Activities and Metabolomic Profiling Through Feature-Based Molecular Networking of Five Medicinal Plants Traditionally Used to Treat Dermatosis in Southern Benin",
    "year": 2026,
    "doi": "10.3390/app162110654",
@@ -1901,7 +1909,7 @@
   },
   {
    "id": "AOA000200",
-   "status": "indexed",
+   "status": "verified",
    "title": "GC–MS metabolite profiling, elemental composition, and molecular docking analysis of camel milk extracts: insights into antioxidant and antibacterial activities",
    "year": 2026,
    "doi": "10.1038/s41598-026-79150-5",
@@ -1909,7 +1917,7 @@
   },
   {
    "id": "AOA000201",
-   "status": "indexed",
+   "status": "verified",
    "title": "Probiotic characterization of Magnusiomyces capitatus OY151 from Egyptian cottage cheese and therapeutic evaluation of its postbiotic metabolites",
    "year": 2026,
    "doi": "10.1038/s41598-026-69132-y",
@@ -1917,7 +1925,7 @@
   },
   {
    "id": "AOA000202",
-   "status": "indexed",
+   "status": "verified",
    "title": "UPLC-MS chemical profiling and isolation of bioactive secondary metabolites from Ammi visnaga-derived endophyte Alternaria destruens assessed by in silico studies",
    "year": 2026,
    "doi": "10.1186/s43088-026-00793-4",
@@ -1925,7 +1933,7 @@
   },
   {
    "id": "AOA000203",
-   "status": "indexed",
+   "status": "verified",
    "title": "Digitized liquid chromatography-mass spectrometry metabolomics to explore chemical space of Acanthospermum glabratum (DC.) wild",
    "year": 2026,
    "doi": "10.1016/j.rechem.2026.103370",
@@ -1933,7 +1941,7 @@
   },
   {
    "id": "AOA000204",
-   "status": "indexed",
+   "status": "verified",
    "title": "Serum metabolomic dysregulation reveals systemic pathophysiology of type 2 diabetes mellitus in black South African ancestry",
    "year": 2026,
    "doi": "10.1016/j.insi.2026.100538",
@@ -1941,7 +1949,7 @@
   },
   {
    "id": "AOA000205",
-   "status": "indexed",
+   "status": "verified",
    "title": "Untargeted metabolomics reveals chemical variation and antimicrobial biomarkers in Dodonaea viscosa var. angustifolia (L.f.) Benth",
    "year": 2026,
    "doi": "10.1016/j.sajb.2026.08.056",
@@ -1949,7 +1957,7 @@
   },
   {
    "id": "AOA000206",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Profiling of Agathosma betulina Leaves, Under Wild, Field, and Glasshouse Conditions Using UPLC-QTOF-MS and Multivariate Analysis",
    "year": 2026,
    "doi": "10.3390/horticulturae12080962",
@@ -1957,7 +1965,7 @@
   },
   {
    "id": "AOA000207",
-   "status": "indexed",
+   "status": "verified",
    "title": "Secondary Metabolites Profile Diversity of Lobostemon fruticosus Leaves Across Geographical Locations in the Western Cape",
    "year": 2026,
    "doi": "10.3390/horticulturae12080957",
@@ -1965,7 +1973,7 @@
   },
   {
    "id": "AOA000208",
-   "status": "indexed",
+   "status": "verified",
    "title": "Integrated metabolite analysis of wild sour plum (Ximenia caffra Sond.) fruits collected from diverse geographical regions and its potential contribution to human nutrition",
    "year": 2026,
    "doi": "10.1007/s42452-026-08886-6",
@@ -1973,7 +1981,7 @@
   },
   {
    "id": "AOA000209",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic analysis of two wheat (Triticum aestivum L.) cultivars in response to Russian wheat aphid (Diuraphis noxia Kurdjumov) infestation",
    "year": 2026,
    "doi": "10.1007/s11829-026-10274-1",
@@ -1981,7 +1989,7 @@
   },
   {
    "id": "AOA000210",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite‐Mediated Nutritional and Agronomic Responses of Extra‐Early Biofortified Maize (Zea mays L.) to Fall Armyworm (Spodoptera frugiperda) Infestation",
    "year": 2026,
    "doi": "10.1111/pbr.70101",
@@ -1989,7 +1997,7 @@
   },
   {
    "id": "AOA000211",
-   "status": "indexed",
+   "status": "verified",
    "title": "Unravelling the differences in metabolite accumulation in Cassia abbreviata Oliv. subsp. beareana (Holmes) Brenan leaves through computational tools: A comparative study",
    "year": 2026,
    "doi": "10.1016/j.sajb.2026.04.048",
@@ -1997,7 +2005,7 @@
   },
   {
    "id": "AOA000213",
-   "status": "indexed",
+   "status": "verified",
    "title": "Volatile Metabolome of Camel Urine Concentrate (Camelus dromedarius): A Comprehensive GC-MS Analysis Revealing a Reservoir of Bioactive Compounds with Ethnopharmacological Relevance",
    "year": 2026,
    "doi": "10.5281/zenodo.18962986",
@@ -2085,7 +2093,7 @@
   },
   {
    "id": "AOA000224",
-   "status": "indexed",
+   "status": "verified",
    "title": "Soft Corals Biodiversity in the Egyptian Red Sea: A Comparative MS and NMR Metabolomics Approach of Wild and Aquarium Grown Species",
    "year": 2016,
    "doi": "10.1021/acs.jproteome.6b00002",
@@ -2117,7 +2125,7 @@
   },
   {
    "id": "AOA000229",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Tools to Assess the Chemistry and Bioactivity of Endophytic Aspergillus Strain",
    "year": 2017,
    "doi": "10.1002/cbdv.201700040",
@@ -2253,7 +2261,7 @@
   },
   {
    "id": "AOA000247",
-   "status": "indexed",
+   "status": "verified",
    "title": "GC-MS-based metabolomics, antibacterial and anti-inflammatory investigations to characterize the quality of essential oil obtained from dried Xylopia aethiopica fruits from Ghana and Nigeria",
    "year": 2019,
    "doi": "10.1111/jphp.13150",
@@ -3109,7 +3117,7 @@
   },
   {
    "id": "AOA000357",
-   "status": "indexed",
+   "status": "verified",
    "title": "Ziziphus spina-christi L. extract attenuates bleomycin-induced lung fibrosis in mice via regulating TGF-β1/SMAD pathway: LC-MS/MS Metabolic profiling, chemical composition, and histology studies",
    "year": 2024,
    "doi": "10.1016/j.biopha.2024.116823",
@@ -3757,7 +3765,7 @@
   },
   {
    "id": "AOA000440",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic analysis of heat stress response and population diversity in Zygophyllum coccineum using hierarchical clustering and superoxide dismutase as a molecular biomarker",
    "year": 2026,
    "doi": "10.1038/s41598-026-58208-4",
@@ -3869,7 +3877,7 @@
   },
   {
    "id": "AOA000455",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomics Using Draft Genomes: A Case Study in Spotted Hyena",
    "year": 2026,
    "doi": "10.1021/acs.jproteome.5c00873",
@@ -4140,16 +4148,8 @@
    "url": "records/AOA000490.json"
   },
   {
-   "id": "AOA000491",
-   "status": "indexed",
-   "title": "Pulmonary Nocardiosis; Similarity to Tuberculosis (A Bacteriological and Proteomics Study)",
-   "year": 2010,
-   "doi": "10.21608/eajbsg.2010.16704",
-   "url": "records/AOA000491.json"
-  },
-  {
    "id": "AOA000494",
-   "status": "indexed",
+   "status": "verified",
    "title": "Extraction and Solubilization Methods Suitable for Proteomic Analysis of Common Bean Seed of Ivory Coast",
    "year": 2016,
    "doi": "10.4236/fns.2016.714121",
@@ -4157,7 +4157,7 @@
   },
   {
    "id": "AOA000495",
-   "status": "indexed",
+   "status": "verified",
    "title": "Tuberculous meningitis in infants and children: Insights from nuclear magnetic resonance metabolomics",
    "year": 2016,
    "doi": "10.17159/sajs.2016/20150086",
@@ -4173,7 +4173,7 @@
   },
   {
    "id": "AOA000499",
-   "status": "indexed",
+   "status": "verified",
    "title": "Water deficit induced physiological and amino acid responses in some rice varieties using NMR‐metabolic analysis",
    "year": 2021,
    "doi": "10.1002/agj2.20846",
@@ -4181,7 +4181,7 @@
   },
   {
    "id": "AOA000501",
-   "status": "indexed",
+   "status": "verified",
    "title": "Impact of Drying Method and Solvent Extraction on Ethiopian Verbascum sinaiticum (Qetetina) Leaves: Metabolite Profiling and Evaluation of Antioxidant Capacity",
    "year": 2024,
    "doi": "10.3390/pr12050914",
@@ -4189,7 +4189,7 @@
   },
   {
    "id": "AOA000502",
-   "status": "indexed",
+   "status": "verified",
    "title": "Machine Learning-based Differentiation of Japanese Plum Cultivars Based on Metabolite Profiling",
    "year": 2024,
    "doi": "10.1007/s11483-024-09870-6",
@@ -4197,7 +4197,7 @@
   },
   {
    "id": "AOA000503",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic profiling of a dementia cohort in Egypt: a step towards a neuro-exposome model",
    "year": 2025,
    "doi": "10.1038/s44400-025-00021-3",
@@ -4205,7 +4205,7 @@
   },
   {
    "id": "AOA000504",
-   "status": "indexed",
+   "status": "verified",
    "title": "Functional lipidomics of Egyptian scorpions Androctonus amoreuxi and Androctonus bicolor venom reveals bioactive lipid signatures with translational potential in cancer and neuroimmune modulation",
    "year": 2025,
    "doi": "10.1080/15569543.2025.2597243",
@@ -4213,7 +4213,7 @@
   },
   {
    "id": "AOA000506",
-   "status": "indexed",
+   "status": "verified",
    "title": "GC-MS based metabolomic profiling of synbiotic action of probiotic lactobacilli with aqueous garlic extract against Salmonella spp.",
    "year": 2025,
    "doi": "10.1016/j.microb.2025.100494",
@@ -4221,7 +4221,7 @@
   },
   {
    "id": "AOA000507",
-   "status": "indexed",
+   "status": "verified",
    "title": "Volatilome and derivatized metabolome via GC-MS of Heliotropium europaeum: antioxidant potential and anti-inflammatory activity with in-silico study",
    "year": 2026,
    "doi": "10.1007/s11696-026-05635-2",
@@ -4485,7 +4485,7 @@
   },
   {
    "id": "AOA000542",
-   "status": "indexed",
+   "status": "verified",
    "title": "Headspace aroma and secondary metabolites profiling in 3 Pelargonium taxa using a multiplex approach of SPME ‐ GC / MS and high resolution ‐ UPLC / MS / MS coupled to chemometrics",
    "year": 2024,
    "doi": "10.1002/jsfa.13892",
@@ -4493,7 +4493,7 @@
   },
   {
    "id": "AOA000543",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite‐Profiling and DNA‐Fingerprinting of Some Selected Species of Family Zygophyllaceae With Assessment of Their Bioactive Potential",
    "year": 2025,
    "doi": "10.1002/cbdv.202402695",
@@ -4509,7 +4509,7 @@
   },
   {
    "id": "AOA000547",
-   "status": "indexed",
+   "status": "verified",
    "title": "Secondary metabolites profiling of Vernonia amygdalina Del. in response to copper-induced abiotic stress",
    "year": 2021,
    "doi": "10.4102/jomped.v5i1.91",
@@ -4525,7 +4525,7 @@
   },
   {
    "id": "AOA000550",
-   "status": "indexed",
+   "status": "verified",
    "title": "Antibacterial Potential of Endophytic Fungi from Xylopia aethiopica and Metabolites Profiling of Penicillium sp. XAFac2 and Aspergillus sp. XAFac4 by GC-MS",
    "year": 2023,
    "doi": "10.26538/tjnpr/v7i7.37",
@@ -4533,7 +4533,7 @@
   },
   {
    "id": "AOA000552",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolites profiling and the antibacterial activity of ethanol leaf extract of Jatropha curca",
    "year": 2025,
    "doi": "10.33003/fjs-2025-09(ahbsi)-3497",
@@ -4589,7 +4589,7 @@
   },
   {
    "id": "AOA000559",
-   "status": "indexed",
+   "status": "verified",
    "title": "Abundance of Proteases in Nigerian Echis ocellatus Venom Revealed through Qualitative Proteomic Analysis",
    "year": 2025,
    "doi": "10.51584/ijrias.2025.101100127",
@@ -4597,7 +4597,7 @@
   },
   {
    "id": "AOA000560",
-   "status": "indexed",
+   "status": "verified",
    "title": "Phenotypic, bioactive and metabolomic diversity among indigenous Southern African underutilised monkey orange (Strychnos spinosa Lam.) fruit accessions",
    "year": 2026,
    "doi": "10.1016/j.sajb.2026.10.018",
@@ -4605,7 +4605,7 @@
   },
   {
    "id": "AOA000561",
-   "status": "indexed",
+   "status": "verified",
    "title": "Snake venomics: Comparative analysis of the venom proteomes of the Tunisian snakes Cerastes cerastes, Cerastes vipera and Macrovipera lebetina",
    "year": 2005,
    "doi": "10.1002/pmic.200402024",
@@ -4749,7 +4749,7 @@
   },
   {
    "id": "AOA000584",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolites Fingerprinting Variations and Chemotaxonomy of Related South African Hypoxis Species",
    "year": 2025,
    "doi": "10.3390/d17100729",
@@ -4757,7 +4757,7 @@
   },
   {
    "id": "AOA000585",
-   "status": "indexed",
+   "status": "verified",
    "title": "UHPLC–MS/MS Metabolite Fingerprinting and Antimicrobial Mechanisms of Gymnocarpos sclerocephalus (syn. Sclerocephalus arabicus) from the Saharo–Arabian Desert, Libya",
    "year": 2026,
    "doi": "10.54361/ajmas.269121",
@@ -4773,7 +4773,7 @@
   },
   {
    "id": "AOA000589",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolites Proﬁling of Pouteria Campechiana (Kunth) Baehni Different Organs Using UPLC-PDA-MS and its Biological Activities",
    "year": 2022,
    "doi": "10.21608/ejchem.2022.167475.7065",
@@ -4781,7 +4781,7 @@
   },
   {
    "id": "AOA000590",
-   "status": "indexed",
+   "status": "verified",
    "title": "Isolation, characterization, and screening of secondary metabolites from endophytic fungi isolated from Nigerian Piliostigma thonningii for antimicrobial activities",
    "year": 2024,
    "doi": "10.22270/jddt.v14i6.6510",
@@ -4797,7 +4797,7 @@
   },
   {
    "id": "AOA000593",
-   "status": "indexed",
+   "status": "verified",
    "title": "Untargeted profiling of field cultivated bush tea (Athrixia phylicoides DC.) based on metabolite analysis",
    "year": 2020,
    "doi": "10.14715/cmb/2020.66.4.14",

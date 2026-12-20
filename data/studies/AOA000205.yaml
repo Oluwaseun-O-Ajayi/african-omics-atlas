@@ -1,6 +1,6 @@
 id: AOA000205
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Untargeted metabolomics reveals chemical variation and antimicrobial biomarkers in Dodonaea viscosa
   var. angustifolia (L.f.) Benth
 year: 2026
@@ -17,8 +17,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Ten wild populations, Western Cape
 authorship:
   first_author:
     name: Koketso Mothobi
@@ -40,36 +41,41 @@ authorship:
     institution: Tshwane University of Technology
   author_count: 8
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Raw data available from the authors on request.
 funding:
   countries:
-  - GBR
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - South African Medical Research Council
+  - National Research Foundation (86923)
+  - South African Medical Research Council (23015)
   - Tshwane University of Technology
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Untargeted LC-MS metabolomics of Dodonaea viscosa
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000095
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic fingerprint of Mentha rotundifolia L. Leaf tissues promotes this species as a potential
   candidate for sustainable production of biologically active molecules
 year: 2018
@@ -18,8 +18,10 @@ organism_group: plant
 sample_origin:
   countries:
   - TUN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Beja region
+  - Bizerte region
 authorship:
   first_author:
     name: Leila Riahi
@@ -41,26 +43,36 @@ authorship:
     institution: Center of Biotechnogy of Borj Cédria
   author_count: 6
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 7890A GC-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: 'The article states ''Research funding: None declared''.'
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS fingerprinting of leaf tissues
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

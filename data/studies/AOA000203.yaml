@@ -1,6 +1,6 @@
 id: AOA000203
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Digitized liquid chromatography-mass spectrometry metabolomics to explore chemical space of Acanthospermum
   glabratum (DC.) wild
 year: 2026
@@ -17,8 +17,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Nkundusi area, northern KwaZulu-Natal
 authorship:
   first_author:
     name: Siyanda Sifundo Mhlongo
@@ -39,36 +40,42 @@ authorship:
     institution: University of Johannesburg
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Research Centre for Plant Metabolomics, University of Johannesburg
+  note: Site from the acknowledgements, which credit the centre for the resources used.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Data will be made available on request.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - University of Johannesburg
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (doctoral bursary)
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - MS-DIAL
-  - GNPS
+  label: LC-MS metabolomics of wild Acanthospermum glabratum
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

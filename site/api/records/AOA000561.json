@@ -1,7 +1,7 @@
 {
  "id": "AOA000561",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Snake venomics: Comparative analysis of the venom proteomes of the Tunisian snakes Cerastes cerastes, Cerastes vipera and Macrovipera lebetina",
  "year": 2005,
  "journal": "PROTEOMICS",
@@ -22,8 +22,10 @@
   "countries": [
    "TUN"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Serpentarium, Institut Pasteur de Tunis"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -53,71 +55,70 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated",
+  "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ESP"
+  ],
+  "evidence": "stated",
+  "funders": [
+   "Ministerio de Educación y Ciencia, Madrid (BFU2004-01432/BMC)",
+   "Spanish-Tunisian Cooperation Programme, Agencia Española de Cooperación Internacional (29p/02)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
+  "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+  "last_reviewed": "2026-12-20",
   "last_modified": "2026-11-27"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "MALDI-MS",
+   "label": "Snake venomics: RP-HPLC, SDS-PAGE and MALDI-TOF/MS/MS",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "ionization": [
-    {
-     "value": "maldi",
-     "label": "MALDI",
-     "cv": "MS:1000075"
-    }
-   ],
-   "digestion_enzyme": [
-    {
-     "value": "trypsin",
-     "label": "Trypsin"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
@@ -126,18 +127,13 @@
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
    "Assay 1: Quality control"
   ]
  },
  "facets": {
   "platform": [
    "MALDI-MS"
-  ],
-  "ionization": [
-   "maldi"
-  ],
-  "digestion_enzyme": [
-   "trypsin"
   ]
  },
  "organisations": [
@@ -164,15 +160,23 @@
    "ror_name": "Consejo Superior de Investigaciones Científicas",
    "ror_country": "ES",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Ministerio de Educación y Ciencia, Madrid (BFU2004-01432/BMC)"
+  },
+  {
+   "role": "funder",
+   "name": "Spanish-Tunisian Cooperation Programme, Agencia Española de Cooperación Internacional (29p/02)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "external",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "TUN"

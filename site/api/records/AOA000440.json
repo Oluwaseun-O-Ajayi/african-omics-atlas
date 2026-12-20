@@ -1,7 +1,7 @@
 {
  "id": "AOA000440",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteomic analysis of heat stress response and population diversity in Zygophyllum coccineum using hierarchical clustering and superoxide dismutase as a molecular biomarker",
  "year": 2026,
  "journal": "Scientific Reports",
@@ -20,10 +20,14 @@
  "organism_group": "plant",
  "sample_origin": {
   "countries": [
-   "EGY"
+   "EGY",
+   "SAU"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Kom Oshim, Fayoum, Egypt",
+   "Al Kharj, Saudi Arabia"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -62,67 +66,65 @@
   ],
   "author_count": 3,
   "authors_with_african_affiliation": 1,
-  "evidence": "structured_metadata"
+  "evidence": "stated",
+  "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "All data are included in the published article."
  },
  "funding": {
   "countries": [
    "SAU"
   ],
+  "evidence": "stated",
   "funders": [
-   "King Saud University"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Ongoing Research Funding program, King Saud University (ORF-2026-931)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Proteomics of heat-stressed Zygophyllum populations",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "quantification": [
-    {
-     "value": "label_free",
-     "label": "Label-free (proteomics)",
-     "cv": "MS:1001834"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -130,6 +132,7 @@
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
@@ -141,9 +144,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "quantification": [
-   "label_free"
   ]
  },
  "organisations": [
@@ -181,20 +181,16 @@
   },
   {
    "role": "funder",
-   "name": "King Saud University",
-   "ror": "https://ror.org/02f81g417",
-   "ror_name": "King Saud University",
-   "ror_country": "SA",
-   "ror_source": "ror_affiliation"
+   "name": "Ongoing Research Funding program, King Saud University (ORF-2026-931)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

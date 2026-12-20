@@ -1,6 +1,6 @@
 id: AOA000202
 schema_version: '1.3'
-status: indexed
+status: verified
 title: UPLC-MS chemical profiling and isolation of bioactive secondary metabolites from Ammi visnaga-derived
   endophyte Alternaria destruens assessed by in silico studies
 year: 2026
@@ -13,13 +13,12 @@ omics_types:
 - metabolomics
 platforms:
 - LC-MS
-- NMR
 organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  note: Endophyte isolated from Ammi visnaga roots; collection site not named.
 authorship:
   first_author:
     name: Abdel Nasser B. Singab
@@ -41,32 +40,38 @@ authorship:
     institution: Ain Shams University
   author_count: 12
   authors_with_african_affiliation: 12
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data statement reads 'No datasets were generated or analysed during the current study'.
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  funders:
+  - Science, Technology & Innovation Funding Authority (STIFA/STDF), project 46667
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  polarity: negative
-- omics_type: metabolomics
-  platform: NMR
-  evidence: inferred
+  label: UPLC-MS chemical profiling of Alternaria destruens extract
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

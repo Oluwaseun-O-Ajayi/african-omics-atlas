@@ -1,6 +1,6 @@
 id: AOA000210
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolite‐Mediated Nutritional and Agronomic Responses of Extra‐Early Biofortified Maize (Zea
   mays L.) to Fall Armyworm (Spodoptera frugiperda) Infestation
 year: 2026
@@ -17,8 +17,8 @@ organism_group: plant
 sample_origin:
   countries:
   - NGA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  note: Biofortified maize lines from IITA, Ibadan, in field trials.
 authorship:
   first_author:
     name: O. B. Bello
@@ -34,26 +34,36 @@ authorship:
   corresponding_authors: []
   author_count: 10
   authors_with_african_affiliation: 10
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states the work was supported through institutional resources, with no external funding.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS metabolite profiling of maize under fall armyworm attack
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

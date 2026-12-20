@@ -1,6 +1,6 @@
 id: AOA000116
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Paleoproteomic profiling for identification of animal skin species in ancient Egyptian archaeological
   leather using liquid chromatography coupled with tandem mass spectrometry (LC-MS/MS)
 year: 2022
@@ -13,12 +13,13 @@ omics_types:
 - proteomics
 platforms:
 - LC-MS
-organism_group: human
+organism_group: animal
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  note: Ancient Egyptian archaeological leather, with reference leathers from the Leather Conservation
+    Centre, UK.
 authorship:
   first_author:
     name: Abdelrazek Elnaggar
@@ -45,37 +46,45 @@ authorship:
     institution: Suez Canal University
   author_count: 8
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. AB Sciex TripleTOF 5600+.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD033367
 funding:
   countries:
   - EGY
   - USA
+  evidence: stated
   funders:
-  - Andrew W. Mellon Foundation
-  - Ain Shams University
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Science, Technology & Innovation Funding Authority with the Egyptian Knowledge Bank (open access)
+  - Andrew W. Mellon Foundation (fellowship)
+  - Egyptian Cancer Network, USA
+  - Children's Cancer Hospital Egypt 57357
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - Proteome Discoverer
+  label: LC-MS/MS paleoproteomics of archaeological leather
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

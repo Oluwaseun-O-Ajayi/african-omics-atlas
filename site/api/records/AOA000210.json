@@ -1,7 +1,7 @@
 {
  "id": "AOA000210",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolite‐Mediated Nutritional and Agronomic Responses of Extra‐Early Biofortified Maize (Zea mays L.) to Fall Armyworm (Spodoptera frugiperda) Infestation",
  "year": 2026,
  "journal": "Plant Breeding",
@@ -21,8 +21,8 @@
   "countries": [
    "NGA"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "note": "Biofortified maize lines from IITA, Ibadan, in field trials."
  },
  "authorship": {
   "first_author": {
@@ -43,55 +43,61 @@
   "corresponding_authors": [],
   "author_count": 10,
   "authors_with_african_affiliation": 10,
-  "evidence": "structured_metadata"
+  "evidence": "stated",
+  "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "stated",
+  "note": "The article states the work was supported through institutional resources, with no external funding."
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
+  "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+  "last_reviewed": "2026-12-20",
   "last_modified": "2026-11-26"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "LC-MS metabolite profiling of maize under fall armyworm attack",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -132,11 +138,11 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "none",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "NGA"

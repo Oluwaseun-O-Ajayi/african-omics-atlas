@@ -1,6 +1,6 @@
 id: AOA000174
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Pharmacognostic study and peptidomic analysis of the leaves of Nigerian Rauvolfia vomitoria Wennberg
   (Apocynaceae)
 year: 2023
@@ -17,8 +17,9 @@ organism_group: plant
 sample_origin:
   countries:
   - NGA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Medicinal plant garden, Faculty of Pharmacy, Niger Delta University, Bayelsa State
 authorship:
   first_author:
     name: Gideon Oyewole Alade
@@ -35,37 +36,39 @@ authorship:
   corresponding_authors: []
   author_count: 2
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
-  - AUT
   - GBR
+  evidence: stated
   funders:
-  - Royal Society of Chemistry
-  - Universität Wien
-  - Medizinische Universität Wien
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Royal Society of Chemistry Research Fund
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: peptidomics
   platform: MALDI-MS
-  evidence: inferred
-  ionization:
-  - maldi
+  label: MALDI-TOF peptide profiling of leaves
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

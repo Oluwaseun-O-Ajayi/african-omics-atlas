@@ -1,6 +1,6 @@
 id: AOA000507
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Volatilome and derivatized metabolome via GC-MS of Heliotropium europaeum: antioxidant potential
   and anti-inflammatory activity with in-silico study'
 year: 2026
@@ -17,8 +17,9 @@ organism_group: plant
 sample_origin:
   countries:
   - DZA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Hammam Righa, Aïn Defla Province
 authorship:
   first_author:
     name: Roukia Zatout
@@ -45,32 +46,37 @@ authorship:
     institution: Sapienza University of Rome
   author_count: 5
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data statement reads 'No datasets were generated or analysed during the current study'.
 funding:
-  countries:
-  - ITA
-  funders:
-  - Sapienza Università di Roma
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: stated
+  note: The article states no specific grant; open access was funded by Sapienza University of Rome (CRUI-CARE).
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS volatilome and derivatised metabolome
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

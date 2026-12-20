@@ -1,6 +1,6 @@
 id: AOA000224
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Soft Corals Biodiversity in the Egyptian Red Sea: A Comparative MS and NMR Metabolomics Approach
   of Wild and Aquarium Grown Species'
 year: 2016
@@ -13,14 +13,17 @@ publication_type: research_article
 omics_types:
 - metabolomics
 platforms:
-- LC-MS
 - NMR
-organism_group: plant
+- LC-MS
+organism_group: animal
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Offshore El Gouna, north of Hurghada (Red Sea)
+  - Offshore Makadi, north of Safaga (Red Sea)
+  note: Wild corals compared with aquarium-grown specimens.
 authorship:
   first_author:
     name: Mohamed Ali Farag
@@ -47,35 +50,43 @@ authorship:
     institution: Leibniz Institute of Plant Biochemistry
   author_count: 8
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Science and Technology Development Fund (STDF), Egypt
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR metabolomics of soft corals
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-MS metabolomics of soft corals
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

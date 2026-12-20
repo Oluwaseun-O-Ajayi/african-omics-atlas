@@ -1,7 +1,7 @@
 {
  "id": "AOA000090",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolite profiling driven analysis of Salsola species and their anti-acetylcholinesterase potential",
  "year": 2013,
  "journal": "Natural Product Research",
@@ -23,8 +23,10 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Marsa Matrouh"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,76 +57,105 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated",
+  "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Waters Acquity UPLC-MS and Varian 600 NMR."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
    "DEU"
   ],
+  "evidence": "stated",
   "funders": [
-   "Alexander von Humboldt-Stiftung",
-   "Leibniz-Gemeinschaft"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Alexander von Humboldt Foundation"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
-   "platform": "NMR",
+   "platform": "LC-MS",
+   "label": "UPLC-MS profiling of Salsola species",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "NMR",
+   "label": "1H NMR profiling",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
   "percent": 16,
-  "filled": 3,
-  "total": 19,
+  "filled": 5,
+  "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
    "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
-   "Assay 1: Spectrometer frequency (1H, MHz)",
-   "Assay 1: Nuclei observed",
-   "Assay 1: NMR experiments",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Spectrometer frequency (1H, MHz)",
+   "Assay 2: Nuclei observed",
+   "Assay 2: NMR experiments",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
+   "LC-MS",
    "NMR"
   ]
  },
@@ -155,28 +186,20 @@
   },
   {
    "role": "funder",
-   "name": "Alexander von Humboldt-Stiftung",
+   "name": "Alexander von Humboldt Foundation",
    "ror": "https://ror.org/012kf4317",
    "ror_name": "Alexander von Humboldt Foundation",
-   "ror_country": "DE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Leibniz-Gemeinschaft",
-   "ror": "https://ror.org/01n6r0e97",
-   "ror_name": "Leibniz Association",
    "ror_country": "DE",
    "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

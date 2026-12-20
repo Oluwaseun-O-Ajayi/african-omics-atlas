@@ -637,13 +637,6 @@
     <summary>Proteomics; Food and Nutrition Sciences 2016; AOA000494</summary>
   </entry>
   <entry>
-    <title>Pulmonary Nocardiosis; Similarity to Tuberculosis (A Bacteriological and Proteomics Study)</title>
-    <id>https://africanomicsatlas.org/s/AOA000491.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000491.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Proteomics; Egyptian Academic Journal of Biological Sciences. G, Microbiology 2010; AOA000491</summary>
-  </entry>
-  <entry>
     <title>Dataset on the differential metabolite composition of ripe and green fruit coats of Solanum mauritianum</title>
     <id>https://africanomicsatlas.org/s/AOA000490.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000490.html"/>
@@ -705,5 +698,12 @@
     <link href="https://africanomicsatlas.org/s/AOA000481.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Metabolites 2021; AOA000481</summary>
+  </entry>
+  <entry>
+    <title>Sponge-associated sp. RM66 metabolome induction with N-acetylglucosamine: Antibacterial, antifungal and anti-trypanosomal activities</title>
+    <id>https://africanomicsatlas.org/s/AOA000480.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000480.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Saudi Journal of Biological Sciences 2021; AOA000480</summary>
   </entry>
 </feed>

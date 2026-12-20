@@ -1,7 +1,7 @@
 {
  "id": "AOA000125",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Gas chromatography/mass spectrometry‐based metabolite profiling of chia and quinoa seeds in comparison with wheat and oat",
  "year": 2024,
  "journal": "Phytochemical Analysis",
@@ -19,11 +19,9 @@
  ],
  "organism_group": "plant",
  "sample_origin": {
-  "countries": [
-   "EGY"
-  ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "countries": [],
+  "evidence": "not_stated",
+  "note": "Fourteen chia and quinoa cultivars compared with wheat and oat; no collection site is named."
  },
  "authorship": {
   "first_author": {
@@ -62,61 +60,71 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated",
+  "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Within the article and its supplementary material."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "BEL",
+   "EGY"
+  ],
+  "evidence": "stated",
+  "funders": [
+   "Science, Technology & Innovation Funding Authority (STDF), Egypt (47051)",
+   "European Union Horizon 2020 (PRIMA, 1854)"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
+  "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+  "last_reviewed": "2026-12-20",
   "last_modified": "2026-11-26"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "Untargeted GC-MS profiling of seeds",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "instrument_vendor": "Varian",
-   "instrument_model": {
-    "value": "OMEGA",
-    "cv": "MS:1000181"
-   }
+   ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 19,
+  "filled": 4,
   "total": 21,
   "missing": [
+   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
    "Assay 1: Separation before detection",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
@@ -133,12 +141,6 @@
  "facets": {
   "platform": [
    "GC-MS"
-  ],
-  "instrument_vendor": [
-   "Varian"
-  ],
-  "instrument_model": [
-   "OMEGA"
   ]
  },
  "organisations": [
@@ -173,15 +175,23 @@
    "ror_name": "Arab Academy for Science, Technology, and Maritime Transport",
    "ror_country": "EG",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Science, Technology & Innovation Funding Authority (STDF), Egypt (47051)"
+  },
+  {
+   "role": "funder",
+   "name": "European Union Horizon 2020 (PRIMA, 1854)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "mixed",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"

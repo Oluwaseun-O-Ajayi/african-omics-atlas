@@ -1,6 +1,6 @@
 id: AOA000170
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Morphomolecular identification, metabolic profile, anticancer, and antioxidant capacities of Penicillium
   sp. NRC F1 and Penicillium sp. NRC F16 isolated from an Egyptian remote cave
 year: 2022
@@ -17,8 +17,8 @@ organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  note: Penicillium strains isolated from a remote Egyptian cave; the cave is not named.
 authorship:
   first_author:
     name: Waill A. Elkhateeb
@@ -40,22 +40,36 @@ authorship:
     institution: National Research Centre
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
+  note: First and last authors confirmed by name in the article PDF; their affiliation countries and the
+    author counts are from the publisher's metadata.
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods,
+    data availability, funding, ethics and acknowledgements.'
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS metabolic profiling of Penicillium extracts
+  evidence: stated

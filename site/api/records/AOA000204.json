@@ -1,7 +1,7 @@
 {
  "id": "AOA000204",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Serum metabolomic dysregulation reveals systemic pathophysiology of type 2 diabetes mellitus in black South African ancestry",
  "year": 2026,
  "journal": "In Silico Research in Biomedicine",
@@ -21,8 +21,8 @@
   "countries": [
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "note": "Black South African patients with type 2 diabetes and controls; recruitment site not named in the text."
  },
  "authorship": {
   "first_author": {
@@ -63,64 +63,68 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 8,
-  "evidence": "structured_metadata"
+  "evidence": "stated",
+  "note": "First and last authors confirmed by name in the article PDF; their affiliation countries and the author counts are from the publisher's metadata."
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Data will be made available on request."
  },
  "funding": {
-  "countries": [
-   "IND",
-   "ITA",
-   "ZAF"
-  ],
-  "funders": [
-   "Department of Science and Innovation, South Africa",
-   "Department of Biotechnology, Ministry of Science and Technology, India",
-   "International Centre for Genetic Engineering and Biotechnology"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "countries": [],
+  "evidence": "stated",
+  "note": "The article states that the research received no external funding."
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 80.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H NMR serum metabolomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Research Ethics Committee, Sefako Makgatho Health Sciences University",
+    "country": "ZAF",
+    "reference": "SMUREC/S/346/2021:PG"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 16,
-  "filled": 3,
+  "percent": 26,
+  "filled": 5,
   "total": 19,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -167,31 +171,15 @@
   {
    "role": "corresponding_author",
    "name": "International Centre for Genetic Engineering and Biotechnology"
-  },
-  {
-   "role": "funder",
-   "name": "Department of Science and Innovation, South Africa",
-   "ror": "https://ror.org/048kh7197",
-   "ror_name": "Department of Science,Technology and Innovation",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Department of Biotechnology, Ministry of Science and Technology, India"
-  },
-  {
-   "role": "funder",
-   "name": "International Centre for Genetic Engineering and Biotechnology"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "none",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ZAF"
