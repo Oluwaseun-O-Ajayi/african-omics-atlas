@@ -1,7 +1,7 @@
 {
  "id": "AOA000317",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Gastrointestinal, vaginal, nasopharyngeal, and breast milk microbiota profiles and breast milk metabolomic changes in Gambian infants over the first two months of lactation: A prospective cohort study",
  "year": 2022,
  "journal": "Medicine",
@@ -13,19 +13,23 @@
  },
  "publication_type": "research_article",
  "omics_types": [
-  "metabolomics"
+  "metabolomics",
+  "metagenomics"
  ],
  "platforms": [
   "GC-MS",
-  "NMR"
+  "NMR",
+  "sequencing"
  ],
  "organism_group": "human",
  "sample_origin": {
   "countries": [
    "GMB"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Faji Kunda Hospital and public health centres, Banjul region"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -57,53 +61,144 @@
    }
   ],
   "author_count": 9,
-  "authors_with_african_affiliation": 0,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 3,
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "ENA",
+    "accession": "PRJEB41404"
+   }
+  ],
+  "note": "Sequence data in the European Nucleotide Archive."
  },
  "funding": {
   "countries": [
+   "GBR",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Thrasher Research Fund"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Wellcome Trust Clinical Research Training Fellowship (WT2015)",
+   "Thrasher Research Fund (12250)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC9678627): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Gambian Government/MRC Joint Ethics Committee",
+    "country": "GMB",
+    "reference": "SCC 1350.v4"
+   }
+  ],
+  "note": "Written consent from mothers."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "NMR",
+   "label": "1H NMR of breast milk",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS of breast milk",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metagenomics",
+   "platform": "sequencing",
+   "label": "16S rRNA microbiota profiling of swabs and breast milk",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 12,
+  "filled": 5,
+  "total": 40,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Spectrometer frequency (1H, MHz)",
+   "Assay 1: Nuclei observed",
+   "Assay 1: NMR experiments",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control",
+   "Assay 3: How many samples were run in this assay?",
+   "Assay 3: Instrument",
+   "Assay 3: Sequencing technology",
+   "Assay 3: Library or assay type",
+   "Assay 3: Reference genome, database or annotation",
+   "Assay 3: Software used for processing and identification",
+   "Assay 3: Sample preparation in one or two lines",
+   "Assay 3: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS",
+   "NMR",
+   "sequencing"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -131,23 +226,22 @@
   },
   {
    "role": "funder",
-   "name": "Thrasher Research Fund",
-   "ror": "https://ror.org/03hnrwx04",
-   "ror_name": "Thrasher Research Fund",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Wellcome Trust Clinical Research Training Fellowship (WT2015)"
+  },
+  {
+   "role": "funder",
+   "name": "Thrasher Research Fund (12250)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "GMB"
- ],
- "assays": []
+ ]
 }

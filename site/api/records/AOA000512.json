@@ -1,7 +1,7 @@
 {
  "id": "AOA000512",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Infected erythrocytes and plasma proteomics reveal a specific protein signature of severe malaria",
  "year": 2024,
  "journal": "EMBO Molecular Medicine",
@@ -23,8 +23,12 @@
   "countries": [
    "BEN"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Lagune Mother and Child Hospital, Cotonou",
+   "Saint-Joseph Hospital, Sô-Ava",
+   "Calavi area hospital"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -36,9 +40,10 @@
    "institution": "Centre National de la Recherche Scientifique"
   },
   "senior_author": {
-   "name": "Bertin Vianou",
+   "name": "Claire Kamaliddin",
    "countries": [
-    "BEN"
+    "FRA",
+    "CAN"
    ],
    "orcid": "0009-0005-4740-674X",
    "institution": "Institut de Recherche Clinique du Bénin"
@@ -62,65 +67,117 @@
     "institution": "University of Calgary"
    }
   ],
-  "author_count": 38,
-  "authors_with_african_affiliation": 12,
-  "evidence": "structured_metadata"
+  "author_count": 12,
+  "authors_with_african_affiliation": 2,
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "FRA"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Proteom'IC core facility, Institut Cochin, Paris"
+  ],
+  "note": "From the acknowledgements, which thank the facility for technical help throughout the project."
  },
  "data": {
   "status": "public_repository",
+  "evidence": "stated",
   "deposits": [
    {
     "repository": "PRIDE",
-    "accession": "PXD042503"
+    "accession": "PXD043033"
    },
    {
     "repository": "PRIDE",
-    "accession": "PXD043033"
+    "accession": "PXD042503"
    }
-  ],
-  "evidence": "inferred",
-  "note": "Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator."
+  ]
  },
  "funding": {
   "countries": [
    "FRA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Infrastructures en Biologie Santé et Agronomie",
-   "Agence Nationale de la Recherche"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Agence Nationale de la Recherche (ANR-17-CE17-0001)",
+   "Mérieux Research Grant"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC10897182): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Institutional Ethics Committee, Faculty of Health Science, University of Abomey-Calavi",
+    "country": "BEN"
+   },
+   {
+    "body": "Comité National d'Ethique pour la recherche en santé",
+    "country": "BEN"
+   },
+   {
+    "body": "Comité d'Ethique Institutionnel du CREC",
+    "country": "BEN"
+   }
+  ],
+  "note": "Written consent from the children's guardians."
+ },
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "label": "LC-MS/MS proteomics of infected erythrocytes and plasma",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 38,
-  "filled": 3,
-  "total": 8,
+  "percent": 23,
+  "filled": 5,
+  "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -155,32 +212,31 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Infrastructures en Biologie Santé et Agronomie",
-   "ror": "https://ror.org/054q97b08",
-   "ror_name": "Infrastructures en Biologie Santé et Agronomie",
+   "role": "facility",
+   "name": "Proteom'IC core facility, Institut Cochin, Paris",
+   "ror": "https://ror.org/051sk4035",
+   "ror_name": "Institut Cochin",
    "ror_country": "FR",
    "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Agence Nationale de la Recherche",
-   "ror": "https://ror.org/00rbzpz17",
-   "ror_name": "Agence Nationale de la Recherche",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
+   "name": "Agence Nationale de la Recherche (ANR-17-CE17-0001)"
+  },
+  {
+   "role": "funder",
+   "name": "Mérieux Research Grant"
   }
  ],
  "indicators": {
-  "leadership": "co_led",
-  "measurement": "not_reviewed",
+  "leadership": "external",
+  "measurement": "abroad",
   "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "BEN"
- ],
- "assays": []
+ ]
 }

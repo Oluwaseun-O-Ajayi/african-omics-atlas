@@ -1,7 +1,7 @@
 {
  "id": "AOA000570",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Protein Profiling in Hepatocellular Carcinoma by Label-Free Quantitative Proteomics in Two West African Populations",
  "year": 2013,
  "journal": "PLoS ONE",
@@ -24,8 +24,13 @@
    "GMB",
    "NGA"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Royal Victoria Teaching Hospital",
+   "Bansang Hospital",
+   "MRC Unit, Fajara",
+   "Jos University Teaching Hospital, Plateau State"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -40,9 +45,8 @@
   "senior_author": {
    "name": "Maimuna E Mendy",
    "countries": [
-    "GMB",
-    "GBR",
-    "FRA"
+    "FRA",
+    "GMB"
    ],
    "institution": "MRC Unit the Gambia"
   },
@@ -57,59 +61,105 @@
    }
   ],
   "author_count": 15,
-  "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 5,
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Waters Q-TOF Premier."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "U.S. Department of Health and Human Services",
-   "American Cancer Society",
-   "Wellcome Trust",
-   "National Institute for Health and Care Research",
-   "Imperial College London",
-   "European Commission",
-   "National Institutes of Health",
-   "Medical Research Council",
-   "National Cancer Institute"
+  "countries": [
+   "BEL",
+   "GBR",
+   "USA"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "Medical Research Council (The Gambia)",
+   "European Union FP7 Prolifica (265994)",
+   "National Cancer Institute, NIH (N02CP40521)",
+   "American Cancer Society (MRSG-07-284-01-CCE)",
+   "NIHR Biomedical Research Centre, Oxford",
+   "NIHR Biomedical Facility, Imperial College London (infrastructure)"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels). The MRC Unit The Gambia was a unit of the UK Medical Research Council."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC3728326): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Joint Gambia Government/MRC Unit and LSHTM Scientific Coordinating and Ethics Committees",
+    "country": "GMB",
+    "reference": "1154"
+   },
+   {
+    "body": "Ethics committee, Jos University Teaching Hospital",
+    "country": "NGA"
+   }
+  ]
+ },
+ "assays": [
+  {
+   "omics_type": "proteomics",
+   "platform": "LC-MS",
+   "label": "Label-free nano-UPLC-MSE plasma proteomics",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 23,
+  "filled": 5,
+  "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -137,72 +187,39 @@
   },
   {
    "role": "funder",
-   "name": "U.S. Department of Health and Human Services"
+   "name": "Medical Research Council (The Gambia)"
   },
   {
    "role": "funder",
-   "name": "American Cancer Society",
-   "ror": "https://ror.org/02e463172",
-   "ror_name": "American Cancer Society",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "European Union FP7 Prolifica (265994)"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust",
-   "ror": "https://ror.org/029chgv08",
-   "ror_name": "Wellcome Trust",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "National Cancer Institute, NIH (N02CP40521)"
   },
   {
    "role": "funder",
-   "name": "National Institute for Health and Care Research",
-   "ror": "https://ror.org/0187kwz08",
-   "ror_name": "National Institute for Health and Care Research",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "American Cancer Society (MRSG-07-284-01-CCE)"
   },
   {
    "role": "funder",
-   "name": "Imperial College London",
-   "ror": "https://ror.org/041kmwe10",
-   "ror_name": "Imperial College London",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "NIHR Biomedical Research Centre, Oxford"
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "Medical Research Council"
-  },
-  {
-   "role": "funder",
-   "name": "National Cancer Institute"
+   "name": "NIHR Biomedical Facility, Imperial College London (infrastructure)"
   }
  ],
  "indicators": {
-  "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "leadership": "external",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "external",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "GMB",
   "NGA"
- ],
- "assays": []
+ ]
 }

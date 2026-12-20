@@ -1,6 +1,6 @@
 id: AOA000138
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Streptomyces zaomycetitus strain GH90: a source of violet pigment with metabolic profiling and
   potential application in textile: in vitro supported by in silico studies and molecular docking'
 year: 2025
@@ -14,16 +14,18 @@ publication_type: research_article
 omics_types:
 - metabolomics
 platforms:
+- GC-MS
 - LC-MS
 organism_group: microbe
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Agricultural soil, Egypt
 authorship:
   first_author:
-    name: G. H. Sayed
+    name: Gehad H. El Sayed
     countries:
     - EGY
     institution: National Research Centre
@@ -40,33 +42,44 @@ authorship:
     institution: National Research Centre
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. SCIEX Triple Quad 5500+ and Thermo GC-TSQ.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement gives only the GenBank accession of the isolate.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
   - National Research Centre
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  note: The funding statement names only open-access support (STDF with EKB); the acknowledgements thank
+    the National Research Centre for its financial contribution.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12492711):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS/MS of the violet pigment
+  evidence: stated
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS of the pigment extract
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

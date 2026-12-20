@@ -1,7 +1,7 @@
 {
  "id": "AOA000388",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Eco-physiological adaptations, metabolomic profiles and genetic diversity across varied habitats in four medicinal plant species",
  "year": 2025,
  "journal": "BMC Plant Biology",
@@ -20,12 +20,18 @@
  ],
  "organism_group": "plant",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "EGY"
+  ],
+  "evidence": "stated",
+  "sites": [
+   "Al Qalyubia",
+   "Suez"
+  ]
  },
  "authorship": {
   "first_author": {
-   "name": "Gamal Eldin A",
+   "name": "Gamal E.A.",
    "countries": [
     "EGY"
    ],
@@ -50,64 +56,72 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article and supplementary information."
  },
  "funding": {
   "countries": [
-   "EGY",
-   "KOR"
+   "EGY"
   ],
+  "evidence": "stated",
   "funders": [
-   "Ain Shams University",
-   "Science and Technology Development Fund",
-   "Ministry of Environment"
+   "Postgraduate Studies and Research Affairs, Faculty of Science, Ain Shams University"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "Open-access support from STDF with EKB is also named."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12616984): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "GC-MS leaf metabolomics of four species from two habitats",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "permits_held",
+  "evidence": "stated",
+  "permits": [
+   {
+    "kind": "other",
+    "country": "EGY"
+   }
+  ],
+  "note": "The article states that all necessary agreements and permissions were obtained."
+ },
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -155,28 +169,16 @@
   },
   {
    "role": "funder",
-   "name": "Ain Shams University",
-   "ror": "https://ror.org/00cb9w016",
-   "ror_name": "Ain Shams University",
-   "ror_country": "EG",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Science and Technology Development Fund"
-  },
-  {
-   "role": "funder",
-   "name": "Ministry of Environment"
+   "name": "Postgraduate Studies and Research Affairs, Faculty of Science, Ain Shams University"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "african",
+  "ethics": "not_required",
+  "benefit_sharing": "permits_held"
  },
  "atlas_countries": [
   "EGY"

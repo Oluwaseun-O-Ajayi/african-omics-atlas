@@ -1,7 +1,7 @@
 {
  "id": "AOA000221",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "LC‐MS/MS‐based serum proteomics for identification of candidate biomarkers for hepatocellular carcinoma",
  "year": 2015,
  "journal": "PROTEOMICS",
@@ -21,10 +21,14 @@
  "organism_group": "human",
  "sample_origin": {
   "countries": [
-   "EGY"
+   "EGY",
+   "USA"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Tanta University Hospital (TU cohort)",
+   "MedStar Georgetown University Hospital, Washington, DC (GU cohort)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,65 +59,75 @@
   ],
   "author_count": 13,
   "authors_with_african_affiliation": 1,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo LTQ Orbitrap Velos."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD001171"
+   },
+   {
+    "repository": "PeptideAtlas",
+    "accession": "PASS00542"
+   }
+  ]
  },
  "funding": {
   "countries": [
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Cancer Institute",
-   "National Institute of General Medical Sciences"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Institutes of Health (R01CA143420, R01GM086746)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC4490019): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Label-free LC-MS/MS serum proteomics with LC-MRM-MS verification",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "acquisition": [
-    {
-     "value": "srm_mrm",
-     "label": "SRM / MRM",
-     "cv": "MS:1000206"
-    }
-   ],
-   "quantification": [
-    {
-     "value": "label_free",
-     "label": "Label-free (proteomics)",
-     "cv": "MS:1001834"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_stated",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Institutional Review Board, Tanta University",
+    "country": "EGY"
+   },
+   {
+    "body": "Institutional Review Board, Georgetown University",
+    "country": "USA"
+   }
+  ]
+ },
  "completeness": {
   "percent": 23,
   "filled": 5,
@@ -122,14 +136,14 @@
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
@@ -141,12 +155,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "acquisition": [
-   "srm_mrm"
-  ],
-  "quantification": [
-   "label_free"
   ]
  },
  "organisations": [
@@ -176,24 +184,16 @@
   },
   {
    "role": "funder",
-   "name": "National Cancer Institute"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of General Medical Sciences",
-   "ror": "https://ror.org/04q48ey07",
-   "ror_name": "National Institute of General Medical Sciences",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "National Institutes of Health (R01CA143420, R01GM086746)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "EGY"

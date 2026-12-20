@@ -1,6 +1,6 @@
 id: AOA000606
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary
   relevance of tick microbiomes in northern Algeria
 year: 2026
@@ -20,8 +20,9 @@ organism_group: animal
 sample_origin:
   countries:
   - DZA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Ticks from dogs, camels, goats and tortoises across northern Algeria, including Algiers and Tipaza
 authorship:
   first_author:
     name: Tahar Kernif
@@ -55,30 +56,44 @@ authorship:
     institution: Centre de Coopération Internationale en Recherche Agronomique pour le Développement
   author_count: 11
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Exploris 480.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available on reasonable request.
 funding:
-  countries: []
+  countries:
+  - BEL
+  evidence: stated
   funders:
-  - Agence Nationale de la Recherche
-  - Horizon 2020 Framework Programme
-  - CHIST-ERA
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-06. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - LeiSHield-MATI RISE project, European Union Horizon 2020 (778298)
+  note: European Union funds are recorded under Belgium (European Commission, Brussels).
 provenance:
   source: europepmc_harvest
   created: '2026-12-02'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 70.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC13575237):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-06'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_stated
+  consent: not_applicable
+  benefit_sharing: permits_held
+  evidence: stated
+  permits:
+  - kind: export_or_import_permit
+    country: DZA
+  note: Verbal consent from animal owners; samples collected under the Pasteur Institute of Algeria; transport
+    authorised by the Algerian Ministry of Health.
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  label: Metaproteomics of tick microbiomes (nanoLC-MS/MS)
+  evidence: stated

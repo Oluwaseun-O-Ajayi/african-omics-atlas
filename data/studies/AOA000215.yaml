@@ -1,6 +1,6 @@
 id: AOA000215
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic Analysis of Methyl Jasmonate-Induced Triterpenoid Production in the Medicinal Herb
   Centella asiatica (L.) Urban
 year: 2013
@@ -18,7 +18,8 @@ platforms:
 organism_group: plant
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Centella asiatica cell suspension cultures in the laboratory; no field sampling.
 authorship:
   first_author:
     name: Jacinda T. James
@@ -40,26 +41,35 @@ authorship:
     institution: University of Johannesburg
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Waters SYNAPT G1.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6270148):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UHPLC-HDMS profiling of methyl jasmonate-treated cell cultures
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,7 +1,7 @@
 {
  "id": "AOA000214",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteomic Approach for Characterization of Immunodominant Membrane-Associated 30- to 36-Kilodalton Fraction Antigens ofLeishmania infantumPromastigotes, Reacting with Sera from Mediterranean Visceral Leishmaniasis Patients",
  "year": 2005,
  "journal": "Clinical and Vaccine Immunology",
@@ -21,8 +21,11 @@
  ],
  "organism_group": "microbe",
  "sample_origin": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "TUN"
+  ],
+  "evidence": "stated",
+  "note": "Leishmania infantum isolate MHOM/TN87/KA412 from a Tunisian patient, and sera from Tunisian patients; no collection sites are given."
  },
  "authorship": {
   "first_author": {
@@ -52,76 +55,84 @@
    }
   ],
   "author_count": 7,
-  "authors_with_african_affiliation": 7,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 4,
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Micromass Q-TOF 2. The acknowledgements say the work was performed at Institut Pasteur de Tunis; a mass spectrometry laboratory in Strasbourg is among the author affiliations."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "World Health Organization",
-   "European Commission",
-   "Materials and Energy Research Center",
-   "Institut Pasteur de Tunis",
-   "National Institutes of Health",
-   "U.S. Public Health Service",
-   "National Institute of Allergy and Infectious Diseases"
+  "countries": [
+   "BEL",
+   "CHE",
+   "TUN",
+   "USA"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "Tunisian State Secretariat for Scientific Research and Technology (SERST)",
+   "NIH-NIAID-MERC Program (N01A0-45183)",
+   "European Union DGXII INCO-MED Programme (IC18/CT97/0252)",
+   "UNDP/World Bank/WHO Special Programme TDR (RSG 890 266; PAG A 11032)"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the first author set in the article's order by the curator (2026-12-04). Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC549297): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Nano-LC-MS/MS identification of immunodominant membrane antigens",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   },
   {
    "omics_type": "proteomics",
    "platform": "gel_based",
+   "label": "2-DE immunoblotting of promastigote membrane fractions",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_stated",
+  "consent": "not_stated",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "note": "Patient sera were used; the article states no ethics approval or consent."
+ },
  "completeness": {
-  "percent": 6,
-  "filled": 2,
+  "percent": 16,
+  "filled": 5,
   "total": 31,
   "missing": [
-   "Countries where samples were collected",
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -180,60 +191,28 @@
   },
   {
    "role": "funder",
-   "name": "World Health Organization",
-   "ror": "https://ror.org/01f80g185",
-   "ror_name": "World Health Organization",
-   "ror_country": "CH",
-   "ror_source": "ror_affiliation"
+   "name": "Tunisian State Secretariat for Scientific Research and Technology (SERST)"
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
+   "name": "NIH-NIAID-MERC Program (N01A0-45183)"
   },
   {
    "role": "funder",
-   "name": "Materials and Energy Research Center",
-   "ror": "https://ror.org/02p3y5t84",
-   "ror_name": "Materials and Energy Research Center",
-   "ror_country": "IR",
-   "ror_source": "ror_affiliation"
+   "name": "European Union DGXII INCO-MED Programme (IC18/CT97/0252)"
   },
   {
    "role": "funder",
-   "name": "Institut Pasteur de Tunis",
-   "ror": "https://ror.org/04pwyer06",
-   "ror_name": "Institut Pasteur de Tunis",
-   "ror_country": "TN",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "U.S. Public Health Service"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "UNDP/World Bank/WHO Special Programme TDR (RSG 890 266; PAG A 11032)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "mixed",
+  "ethics": "not_stated",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "TUN"

@@ -1,7 +1,7 @@
 {
  "id": "AOA000220",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "GC-MS Based Plasma Metabolomics for Identification of Candidate Biomarkers for Hepatocellular Carcinoma in Egyptian Cohort",
  "year": 2015,
  "journal": "PLoS ONE",
@@ -23,12 +23,14 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Tanta University Hospital, Tanta"
+  ]
  },
  "authorship": {
   "first_author": {
-   "name": "Mohammad Ranjbar",
+   "name": "Mohammad R. Nezami Ranjbar",
    "countries": [
     "USA"
    ],
@@ -55,61 +57,76 @@
   ],
   "author_count": 12,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "MetaboLights",
+    "accession": "MTBLS105"
+   }
+  ]
  },
  "funding": {
   "countries": [
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Institutes of Health",
-   "National Cancer Institute"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Institutes of Health (R01CA143420)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC4452085): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "Untargeted GC-TOF-MS and targeted GC-qMS plasma metabolomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Tanta University Ethical Committee",
+    "country": "EGY",
+    "reference": "113/03/10"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -157,20 +174,16 @@
   },
   {
    "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "National Cancer Institute"
+   "name": "National Institutes of Health (R01CA143420)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "EGY"

@@ -1,6 +1,6 @@
 id: AOA000044
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolite profiling of four Tunisian Eucalyptus essential oils and assessment of their insecticidal
   and antifungal activities
 year: 2023
@@ -15,12 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
-organism_group: microbe
+organism_group: plant
 sample_origin:
   countries:
   - TUN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Hinchir Naam arboretum, Siliana
 authorship:
   first_author:
     name: Sana Khedhri
@@ -42,31 +43,36 @@ authorship:
     institution: National Research Institute of Rural Engineering, Water and Forests
   author_count: 9
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities:
-  - National Institute of Agronomic Research in Tunisia
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 7890B GC-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability section contains only the journal's template text.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states that the research received no specific grant.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC10731069):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS of Eucalyptus leaf essential oils
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

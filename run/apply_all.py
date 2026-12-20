@@ -1,28 +1,54 @@
 """Apply several verify batches in one go.
 
-1. Reads the author lists for every record still to verify, four at a time, and saves
-   them in candidates/verify/authors/ (the same saved copies the batch scripts use).
-2. Runs each batch with --apply, reading those saved copies, with no pause between records.
+0. Corrects first or last author names that differ from the article (run/author_fixes.py).
+1. Reads the author lists for every record still to verify, four at a time, and saves them in
+   candidates/verify/authors/ (the same saved copies the batch scripts use).
+2. Runs each batch with --apply from those saved copies, with no pause between records.
+   Names are compared without accents (Maïga = Maiga), and author lists read by hand from the
+   PDFs are used where Europe PMC gives none.
 
-Records already verified are skipped, so a batch that was applied before is safe to include.
-A record whose author check fails is listed and left as it is, exactly as in the batch script.
+Records already verified are skipped, so a batch applied before is safe to include. A record
+whose author check fails is listed and left as it is. Output is written as UTF-8, so it can be
+saved with Tee-Object.
 
 Run:  python run/apply_all.py            (batches 10 to 18)
       python run/apply_all.py 12 13 14   (only those batches)
 """
-import ast
 import concurrent.futures as cf
 import sys
 from pathlib import Path
 
+for stream in (sys.stdout, sys.stderr):
+    try:
+        stream.reconfigure(encoding="utf-8", errors="replace")
+    except AttributeError:
+        pass
+
 ROOT = Path(__file__).resolve().parents[1]
 RUN = ROOT / "run"
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(RUN))
 import atlas_lib as lib  # noqa: E402
+from author_fixes import BY_HAND as EXTRA_BY_HAND, NAME_FIXES  # noqa: E402
 
-nums = [a for a in sys.argv[1:] if a.isdigit()] or ["10", "11", "12", "13", "14", "15", "16", "17", "18"]
+nums = [a for a in sys.argv[1:] if a.isdigit()] or [str(n) for n in range(10, 19)]
 LOOP = '\napply = "--apply" in sys.argv\n'
 PAUSE = "\n    time.sleep(2)\n"
+OLD_SAME = '''def same_person(rec_name, a):
+    s = re.sub(r"[^a-z]", "", a["surname"].lower())
+    return bool(s) and s in re.sub(r"[^a-z]", "", (rec_name or "").lower())
+'''
+NEW_SAME = '''def _fold(x):
+    import unicodedata
+    x = (x or "").replace("\\u0131", "i").replace("\\u00f8", "o").replace("\\u00df", "ss")
+    x = "".join(ch for ch in unicodedata.normalize("NFKD", x) if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z]", "", x.lower())
+
+
+def same_person(rec_name, a):
+    s = _fold(a["surname"])
+    return bool(s) and s in _fold(rec_name)
+'''
 
 scripts = []
 for n in nums:
@@ -30,17 +56,37 @@ for n in nums:
     if not p.exists():
         sys.exit(f"Missing {p.name}. Copy that update into the project first, then run this again.")
     src = p.read_text(encoding="utf-8")
-    if LOOP not in src or PAUSE not in src:
+    if LOOP not in src or PAUSE not in src or OLD_SAME not in src:
         sys.exit(f"{p.name} is not in the expected format; run it on its own instead.")
+    src = src.replace(PAUSE, "\n    pass\n").replace(OLD_SAME, NEW_SAME)
+    src = src.replace(LOOP, "\nBY_HAND.update(EXTRA_BY_HAND)" + LOOP)
     scripts.append((n, p, src))
+
+# Step 0: author names corrected to the article
+for rid, fix in NAME_FIXES.items():
+    path = lib.STUDIES_DIR / f"{rid}.yaml"
+    if not path.exists():
+        continue
+    rec = lib.load_record(path)
+    if rec.get("status") != "indexed":
+        continue
+    changed = []
+    for key, name in fix.items():
+        old = rec["authorship"][key].get("name")
+        if old != name:
+            rec["authorship"][key]["name"] = name
+            changed.append(f"{key}: {old} -> {name}")
+    if changed:
+        lib.dump_record(rec, path)
+        print(f"{rid}: " + "; ".join(changed), flush=True)
 
 # Step 1: author lists for all records still indexed, fetched in parallel and saved
 todo = {}
 for n, p, src in scripts:
-    ns = {"__file__": str(p), "__name__": f"verify_batch_{n}"}
+    ns = {"__file__": str(p), "__name__": f"verify_batch_{n}", "EXTRA_BY_HAND": EXTRA_BY_HAND}
     exec(compile(src.split(LOOP)[0], str(p), "exec"), ns)  # definitions only, no changes
     for rid in ns["D"]:
-        if rid in ns["HOLD"]:
+        if rid in ns["HOLD"] or rid in EXTRA_BY_HAND:
             continue
         path = lib.STUDIES_DIR / f"{rid}.yaml"
         if not path.exists():
@@ -63,12 +109,12 @@ with cf.ThreadPoolExecutor(max_workers=4) as pool:
             failed.append(futs[f])
         print(f"  {i}/{len(todo)} {futs[f]}: {'ok' if authors else 'failed, ' + source}", flush=True)
 
-# Step 2: apply each batch from the saved copies
+# Step 2: apply each batch
 for n, p, src in scripts:
     print(f"\n===== verify_batch_{n}.py --apply =====", flush=True)
     sys.argv = [str(p), "--apply"]
-    ns = {"__file__": str(p), "__name__": "__main__"}
-    exec(compile(src.replace(PAUSE, "\n    pass\n"), str(p), "exec"), ns)
+    ns = {"__file__": str(p), "__name__": "__main__", "EXTRA_BY_HAND": EXTRA_BY_HAND}
+    exec(compile(src, str(p), "exec"), ns)
 
 print("\nAll batches done. Next: python scripts\\validate.py, python scripts\\build.py, python -m pytest -q")
 if failed:

@@ -1,7 +1,7 @@
 {
  "id": "AOA000369",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomic profiling and 16 S rRNA metabarcoding of endophytes of two Aloe species revealed diverse metabolites",
  "year": 2024,
  "journal": "AMB Express",
@@ -13,10 +13,12 @@
  },
  "publication_type": "research_article",
  "omics_types": [
-  "metabolomics"
+  "metabolomics",
+  "metagenomics"
  ],
  "platforms": [
-  "NMR"
+  "NMR",
+  "sequencing"
  ],
  "organism_group": "plant",
  "sample_origin": {
@@ -25,12 +27,13 @@
   ],
   "evidence": "stated",
   "sites": [
-   "Haenersburg and Makapanstad, Limpopo"
+   "Haenertsburg",
+   "Makapanstad, Limpopo"
   ]
  },
  "authorship": {
   "first_author": {
-   "name": "Cynthia Kwena Marokane",
+   "name": "Cynthia Marokane-Radebe",
    "countries": [
     "ZAF"
    ],
@@ -57,63 +60,87 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "SGP"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Novogene sequencing facility, Singapore"
+  ],
+  "note": "Location of the NMR instrument (Varian 600 MHz) not given."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "SRA",
+    "accession": "PRJNA1098075"
+   }
+  ],
+  "note": "Sequences in SRA."
  },
  "funding": {
   "countries": [
-   "USA",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
    "National Research Foundation",
-   "North-West University",
-   "Center for High Performance Computing"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Department of Agriculture, Land Reform and Rural Development"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-  "last_modified": "2026-12-10"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11549271): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-10",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H NMR of endophyte extracts",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metagenomics",
+   "platform": "sequencing",
+   "label": "16S rRNA metabarcoding of Aloe endophytes (MiSeq)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 16,
-  "filled": 3,
-  "total": 19,
+  "percent": 19,
+  "filled": 5,
+  "total": 27,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -124,12 +151,21 @@
    "Assay 1: Nuclei observed",
    "Assay 1: NMR experiments",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Sequencing technology",
+   "Assay 2: Library or assay type",
+   "Assay 2: Reference genome, database or annotation",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
-   "NMR"
+   "NMR",
+   "sequencing"
   ]
  },
  "organisations": [
@@ -158,33 +194,25 @@
    "ror_source": "ror_affiliation"
   },
   {
+   "role": "facility",
+   "name": "Novogene sequencing facility, Singapore"
+  },
+  {
    "role": "funder",
    "name": "National Research Foundation"
   },
   {
    "role": "funder",
-   "name": "North-West University",
-   "ror": "https://ror.org/010f1sq29",
-   "ror_name": "North-West University",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Center for High Performance Computing",
-   "ror": "https://ror.org/021f4v087",
-   "ror_name": "Center for High Performance Computing",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Department of Agriculture, Land Reform and Rural Development"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "abroad",
+  "data_custody": "abroad",
+  "funding": "african",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

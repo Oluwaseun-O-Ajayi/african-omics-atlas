@@ -1,6 +1,6 @@
 id: AOA000580
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolic and immune consequences of antibiotic related microbiome alterations during first-line
   tuberculosis treatment in Bamako, Mali
 year: 2025
@@ -13,14 +13,17 @@ identifiers:
 publication_type: research_article
 omics_types:
 - metabolomics
+- metagenomics
 platforms:
 - LC-MS
+- sequencing
 organism_group: human
 sample_origin:
   countries:
   - MLI
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - University Clinical Research Center and Point-G Teaching Hospital, Bamako
 authorship:
   first_author:
     name: Dramane Diallo
@@ -43,38 +46,51 @@ authorship:
     orcid: 0000-0001-7871-3973
     institution: Northwestern University
   author_count: 16
-  authors_with_african_affiliation: 11
-  evidence: structured_metadata
+  authors_with_african_affiliation: 12
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: SRA
+    accession: PRJNA1002577
+  note: Sequences in NCBI.
 funding:
   countries:
-  - CHN
   - USA
+  evidence: stated
   funders:
-  - Northwestern University
-  - Hebei North University
-  - National Institutes of Health
-  - National Cancer Institute
-  - National Institute of Allergy and Infectious Diseases
-  - Fogarty International Center
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Havey Institute for Global Health, Northwestern University
+  - National Institutes of Health (R21AI148033; D43TW010543; D43CA260658)
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Affiliation countries of the last author set in the article's order by the
-    curator (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12116645):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Ethics Committee, University of Sciences, Techniques and Technologies of Bamako
+    country: MLI
+    reference: 2014/04 CE/FMPOS
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: Plasma metabolomics during TB treatment
+  evidence: stated
+- omics_type: metagenomics
+  platform: sequencing
+  label: Shotgun stool metagenomics
+  evidence: stated

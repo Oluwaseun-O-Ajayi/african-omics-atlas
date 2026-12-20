@@ -1,6 +1,6 @@
 id: AOA000271
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Soybean‐associated endophytic fungi as potential source for anti‐COVID‐19 metabolites supported
   by docking analysis
 year: 2021
@@ -15,10 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - LC-MS
-organism_group: plant
+organism_group: microbe
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Botanical garden, Department of Botany and Microbiology, Faculty of Science, Minia University
 authorship:
   first_author:
     name: Seham S. El‐Hawary
@@ -40,34 +43,40 @@ authorship:
     institution: Deraya University
   author_count: 9
   authors_with_african_affiliation: 7
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Exactive Orbitrap.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - KOR
+  - SAU
+  evidence: stated
   funders:
-  - Korea Institute of Science and Technology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Deputyship for Research and Innovation, Ministry of Education, Saudi Arabia (375213500)
+  - Korea Institute of Science and Technology (2021 KIST School Partnership Project)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC8013715):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - MetaboAnalyst
+  label: LC-HRMS metabolomics of soybean endophytic fungal extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

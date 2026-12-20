@@ -1,6 +1,6 @@
 id: AOA000217
 schema_version: '1.3'
-status: indexed
+status: verified
 title: An Altered Mycobacterium tuberculosis Metabolome Induced by katG Mutations Resulting in Isoniazid
   Resistance
 year: 2014
@@ -18,7 +18,9 @@ platforms:
 organism_group: microbe
 sample_origin:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: Laboratory strains of Mycobacterium tuberculosis (a wild-type parent and two isoniazid-resistant
+    mutants) provided and cultured by the Royal Tropical Institute (KIT), Amsterdam; no field sampling.
 authorship:
   first_author:
     name: Du Toit Loots
@@ -40,34 +42,36 @@ authorship:
     institution: North-West University
   author_count: 1
   authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. LECO Pegasus 4D GCxGC-TOFMS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
-  countries:
-  - KOR
-  funders:
-  - Inha University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: 'Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Omics types: proteomics removed (cited as earlier work only). Corrected by
-    the curator from the article during the accuracy check (2026-12-04).'
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC4023710):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  separation: gcxgc
+  label: GCxGC-TOFMS metabolomics of isoniazid-resistant M. tuberculosis strains
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

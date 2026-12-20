@@ -1,7 +1,7 @@
 {
  "id": "AOA000219",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "A metabolic biosignature of early response to anti-tuberculosis treatment",
  "year": 2014,
  "journal": "BMC Infectious Diseases",
@@ -24,8 +24,11 @@
    "UGA",
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "NAA2m study cohort, Uganda",
+   "Action TB study cohort, Cape Town"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -54,66 +57,93 @@
    }
   ],
   "author_count": 11,
-  "authors_with_african_affiliation": 2,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 5,
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent LC-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
-   "USA",
-   "ZAF"
+   "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Universiteit Stellenbosch",
-   "National Institutes of Health",
-   "Centers for Disease Control and Prevention",
-   "U.S. Food and Drug Administration",
-   "National Institute of Allergy and Infectious Diseases"
+   "Tuberculosis Research Unit, US National Institute of Allergy and Infectious Diseases (HHSN266200700022C/NO1-AI-70022)",
+   "US Food and Drug Administration (1U18FD004038-01)",
+   "US Centers for Disease Control and Prevention, Tuberculosis Trials Consortium (200-2009-32598)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "The South African samples came from the GSK-funded Action TB Surrogate Marker project."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC3918231): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "LC-MS urine metabolomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Institutional Review Board B, US Centers for Disease Control and Prevention",
+    "country": "USA"
+   },
+   {
+    "body": "University Hospitals Case Medical Center IRB",
+    "country": "USA",
+    "reference": "FWA00003937"
+   },
+   {
+    "body": "Joint Clinical Research Centre Review Committee",
+    "country": "UGA",
+    "reference": "IRB00002647"
+   },
+   {
+    "body": "Health Research Ethics Committee, Stellenbosch University",
+    "country": "ZAF",
+    "reference": "99/039"
+   },
+   {
+    "body": "Cape Town City Health",
+    "country": "ZAF"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -161,44 +191,24 @@
   },
   {
    "role": "funder",
-   "name": "Universiteit Stellenbosch",
-   "ror": "https://ror.org/05bk57929",
-   "ror_name": "Stellenbosch University",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "Tuberculosis Research Unit, US National Institute of Allergy and Infectious Diseases (HHSN266200700022C/NO1-AI-70022)"
   },
   {
    "role": "funder",
-   "name": "National Institutes of Health"
+   "name": "US Food and Drug Administration (1U18FD004038-01)"
   },
   {
    "role": "funder",
-   "name": "Centers for Disease Control and Prevention"
-  },
-  {
-   "role": "funder",
-   "name": "U.S. Food and Drug Administration",
-   "ror": "https://ror.org/034xvzb47",
-   "ror_name": "United States Food and Drug Administration",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "US Centers for Disease Control and Prevention, Tuberculosis Trials Consortium (200-2009-32598)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "external",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "UGA",

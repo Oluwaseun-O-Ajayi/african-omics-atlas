@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added metagenomics studies, The Gambia</title>
+  <id>https://africanomicsatlas.org/feeds/c/GMB-metagenomics.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/GMB-metagenomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>Gastrointestinal, vaginal, nasopharyngeal, and breast milk microbiota profiles and breast milk metabolomic changes in Gambian infants over the first two months of lactation: A prospective cohort study</title>
+    <id>https://africanomicsatlas.org/s/AOA000317.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000317.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics, Metagenomics; Medicine 2022; AOA000317</summary>
+  </entry>
+</feed>

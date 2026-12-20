@@ -1,7 +1,7 @@
 {
  "id": "AOA000475",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Global metabolic changes induced by plant-derived pyrrolizidine alkaloids following a human poisoning outbreak and in a mouse model",
  "year": 2016,
  "journal": "Toxicology research",
@@ -23,8 +23,11 @@
   "countries": [
    "ETH"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Kiburto kabelle health post, Tigray",
+   "Kelakil kabelle health post, Tigray"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -56,66 +59,90 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 0,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "GBR"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Computational and Systems Medicine, Imperial College London"
+  ],
+  "note": "NMR site from the acknowledgements, which thank Imperial College London for access to its high-field NMR facilities."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
-   "GBR",
-   "USA"
+   "GBR"
   ],
+  "evidence": "stated",
   "funders": [
-   "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research",
-   "Imperial College London",
-   "Imperial College Healthcare NHS Trust",
-   "National Institutes of Health",
-   "Medical Research Council",
-   "Economic and Social Research Council"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "UK Economic and Social Research Council (studentship)",
+   "Medical Research Council integrative toxicology training partnership (fellowship)",
+   "National Institute for Health Research Biomedical Research Centre, Imperial College Healthcare"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation order of the first author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6060677): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H NMR urine metabolomics (human and mouse)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Imperial College Research Ethics Committee",
+    "country": "GBR"
+   },
+   {
+    "body": "Ministry of Health, Ethiopia",
+    "country": "ETH"
+   },
+   {
+    "body": "Tigray Health Bureau",
+    "country": "ETH"
+   },
+   {
+    "body": "UK Home Office (mouse work)",
+    "country": "GBR"
+   }
+  ],
+  "note": "Consent from participants or their parents."
+ },
  "completeness": {
-  "percent": 16,
-  "filled": 3,
+  "percent": 26,
+  "filled": 5,
   "total": 19,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -160,53 +187,29 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research",
-   "ror": "https://ror.org/014ktry78",
-   "ror_name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "role": "facility",
+   "name": "Computational and Systems Medicine, Imperial College London"
   },
   {
    "role": "funder",
-   "name": "Imperial College London",
-   "ror": "https://ror.org/041kmwe10",
-   "ror_name": "Imperial College London",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "UK Economic and Social Research Council (studentship)"
   },
   {
    "role": "funder",
-   "name": "Imperial College Healthcare NHS Trust",
-   "ror": "https://ror.org/056ffv270",
-   "ror_name": "Imperial College Healthcare NHS Trust",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "Medical Research Council integrative toxicology training partnership (fellowship)"
   },
   {
    "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "Medical Research Council"
-  },
-  {
-   "role": "funder",
-   "name": "Economic and Social Research Council",
-   "ror": "https://ror.org/03n0ht308",
-   "ror_name": "Economic and Social Research Council",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "National Institute for Health Research Biomedical Research Centre, Imperial College Healthcare"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ETH"

@@ -445,7 +445,7 @@
   },
   {
    "id": "AOA000011",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling for biomarkers in Schistosoma haematobium infection and associated bladder pathologies",
    "year": 2018,
    "doi": "10.1371/journal.pntd.0006452",
@@ -477,7 +477,7 @@
   },
   {
    "id": "AOA000016",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic profiling of threeAraucariaspecies, and their possible potential role against COVID-19",
    "year": 2021,
    "doi": "10.1080/07391102.2021.1885494",
@@ -693,7 +693,7 @@
   },
   {
    "id": "AOA000044",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profiling of four Tunisian Eucalyptus essential oils and assessment of their insecticidal and antifungal activities",
    "year": 2023,
    "doi": "10.1016/j.heliyon.2023.e22713",
@@ -1437,7 +1437,7 @@
   },
   {
    "id": "AOA000138",
-   "status": "indexed",
+   "status": "verified",
    "title": "Streptomyces zaomycetitus strain GH90: a source of violet pigment with metabolic profiling and potential application in textile: in vitro supported by in silico studies and molecular docking",
    "year": 2025,
    "doi": "10.1186/s12866-025-04329-1",
@@ -1517,7 +1517,7 @@
   },
   {
    "id": "AOA000149",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Profiling and Bioactivity Assessment of Moroccan Camel Urine: Antioxidant Activity and Preliminary Phage‐Based Screening",
    "year": 2026,
    "doi": "10.1002/cbdv.71347",
@@ -1973,7 +1973,7 @@
   },
   {
    "id": "AOA000214",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic Approach for Characterization of Immunodominant Membrane-Associated 30- to 36-Kilodalton Fraction Antigens ofLeishmania infantumPromastigotes, Reacting with Sera from Mediterranean Visceral Leishmaniasis Patients",
    "year": 2005,
    "doi": "10.1128/cdli.12.2.310-320.2005",
@@ -1981,7 +1981,7 @@
   },
   {
    "id": "AOA000215",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Analysis of Methyl Jasmonate-Induced Triterpenoid Production in the Medicinal Herb Centella asiatica (L.) Urban",
    "year": 2013,
    "doi": "10.3390/molecules18044267",
@@ -1997,7 +1997,7 @@
   },
   {
    "id": "AOA000217",
-   "status": "indexed",
+   "status": "verified",
    "title": "An Altered Mycobacterium tuberculosis Metabolome Induced by katG Mutations Resulting in Isoniazid Resistance",
    "year": 2014,
    "doi": "10.1128/aac.02344-13",
@@ -2013,7 +2013,7 @@
   },
   {
    "id": "AOA000219",
-   "status": "indexed",
+   "status": "verified",
    "title": "A metabolic biosignature of early response to anti-tuberculosis treatment",
    "year": 2014,
    "doi": "10.1186/1471-2334-14-53",
@@ -2021,7 +2021,7 @@
   },
   {
    "id": "AOA000220",
-   "status": "indexed",
+   "status": "verified",
    "title": "GC-MS Based Plasma Metabolomics for Identification of Candidate Biomarkers for Hepatocellular Carcinoma in Egyptian Cohort",
    "year": 2015,
    "doi": "10.1371/journal.pone.0127299",
@@ -2029,7 +2029,7 @@
   },
   {
    "id": "AOA000221",
-   "status": "indexed",
+   "status": "verified",
    "title": "LC‐MS/MS‐based serum proteomics for identification of candidate biomarkers for hepatocellular carcinoma",
    "year": 2015,
    "doi": "10.1002/pmic.201400364",
@@ -2421,7 +2421,7 @@
   },
   {
    "id": "AOA000271",
-   "status": "indexed",
+   "status": "verified",
    "title": "Soybean‐associated endophytic fungi as potential source for anti‐COVID‐19 metabolites supported by docking analysis",
    "year": 2021,
    "doi": "10.1111/jam.15031",
@@ -2773,7 +2773,7 @@
   },
   {
    "id": "AOA000317",
-   "status": "indexed",
+   "status": "verified",
    "title": "Gastrointestinal, vaginal, nasopharyngeal, and breast milk microbiota profiles and breast milk metabolomic changes in Gambian infants over the first two months of lactation: A prospective cohort study",
    "year": 2022,
    "doi": "10.1097/md.0000000000031419",
@@ -2981,7 +2981,7 @@
   },
   {
    "id": "AOA000343",
-   "status": "indexed",
+   "status": "verified",
    "title": "The metabolic consequences of HIV/TB co-infection",
    "year": 2023,
    "doi": "10.1186/s12879-023-08505-4",
@@ -3005,7 +3005,7 @@
   },
   {
    "id": "AOA000346",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic Analysis of Biomarkers Predicting Treatment Response in Patients with Head and Neck Cancers",
    "year": 2024,
    "doi": "10.3390/ijms252312513",
@@ -3189,7 +3189,7 @@
   },
   {
    "id": "AOA000369",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic profiling and 16 S rRNA metabarcoding of endophytes of two Aloe species revealed diverse metabolites",
    "year": 2024,
    "doi": "10.1186/s13568-024-01784-3",
@@ -3341,7 +3341,7 @@
   },
   {
    "id": "AOA000388",
-   "status": "indexed",
+   "status": "verified",
    "title": "Eco-physiological adaptations, metabolomic profiles and genetic diversity across varied habitats in four medicinal plant species",
    "year": 2025,
    "doi": "10.1186/s12870-025-07521-7",
@@ -4013,7 +4013,7 @@
   },
   {
    "id": "AOA000475",
-   "status": "indexed",
+   "status": "verified",
    "title": "Global metabolic changes induced by plant-derived pyrrolizidine alkaloids following a human poisoning outbreak and in a mouse model",
    "year": 2016,
    "doi": "10.1039/c6tx00221h",
@@ -4253,7 +4253,7 @@
   },
   {
    "id": "AOA000512",
-   "status": "indexed",
+   "status": "verified",
    "title": "Infected erythrocytes and plasma proteomics reveal a specific protein signature of severe malaria",
    "year": 2024,
    "doi": "10.1038/s44321-023-00010-0",
@@ -4645,7 +4645,7 @@
   },
   {
    "id": "AOA000570",
-   "status": "indexed",
+   "status": "verified",
    "title": "Protein Profiling in Hepatocellular Carcinoma by Label-Free Quantitative Proteomics in Two West African Populations",
    "year": 2013,
    "doi": "10.1371/journal.pone.0068381",
@@ -4717,7 +4717,7 @@
   },
   {
    "id": "AOA000580",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic and immune consequences of antibiotic related microbiome alterations during first-line tuberculosis treatment in Bamako, Mali",
    "year": 2025,
    "doi": "10.3389/fimmu.2025.1561459",
@@ -4845,7 +4845,7 @@
   },
   {
    "id": "AOA000606",
-   "status": "indexed",
+   "status": "verified",
    "title": "Pilot metaproteomic profiling reveals bacterial diversity and potential medical and veterinary relevance of tick microbiomes in northern Algeria",
    "year": 2026,
    "doi": "10.1038/s41598-026-58580-1",

@@ -1,6 +1,6 @@
 id: AOA000219
 schema_version: '1.3'
-status: indexed
+status: verified
 title: A metabolic biosignature of early response to anti-tuberculosis treatment
 year: 2014
 journal: BMC Infectious Diseases
@@ -19,8 +19,10 @@ sample_origin:
   countries:
   - UGA
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - NAA2m study cohort, Uganda
+  - Action TB study cohort, Cape Town
 authorship:
   first_author:
     name: Sebabrata Mahapatra
@@ -40,38 +42,56 @@ authorship:
     orcid: 0000-0002-2539-2798
     institution: Colorado State University
   author_count: 11
-  authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  authors_with_african_affiliation: 5
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent LC-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - USA
-  - ZAF
+  evidence: stated
   funders:
-  - Universiteit Stellenbosch
-  - National Institutes of Health
-  - Centers for Disease Control and Prevention
-  - U.S. Food and Drug Administration
-  - National Institute of Allergy and Infectious Diseases
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Tuberculosis Research Unit, US National Institute of Allergy and Infectious Diseases (HHSN266200700022C/NO1-AI-70022)
+  - US Food and Drug Administration (1U18FD004038-01)
+  - US Centers for Disease Control and Prevention, Tuberculosis Trials Consortium (200-2009-32598)
+  note: The South African samples came from the GSK-funded Action TB Surrogate Marker project.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC3918231):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-MS urine metabolomics
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Institutional Review Board B, US Centers for Disease Control and Prevention
+    country: USA
+  - body: University Hospitals Case Medical Center IRB
+    country: USA
+    reference: FWA00003937
+  - body: Joint Clinical Research Centre Review Committee
+    country: UGA
+    reference: IRB00002647
+  - body: Health Research Ethics Committee, Stellenbosch University
+    country: ZAF
+    reference: 99/039
+  - body: Cape Town City Health
+    country: ZAF

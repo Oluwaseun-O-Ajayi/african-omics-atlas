@@ -1,6 +1,6 @@
 id: AOA000512
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Infected erythrocytes and plasma proteomics reveal a specific protein signature of severe malaria
 year: 2024
 journal: EMBO Molecular Medicine
@@ -18,8 +18,11 @@ organism_group: human
 sample_origin:
   countries:
   - BEN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Lagune Mother and Child Hospital, Cotonou
+  - Saint-Joseph Hospital, Sô-Ava
+  - Calavi area hospital
 authorship:
   first_author:
     name: Jérémy Fraering
@@ -28,9 +31,10 @@ authorship:
     orcid: 0000-0001-6305-6800
     institution: Centre National de la Recherche Scientifique
   senior_author:
-    name: Bertin Vianou
+    name: Claire Kamaliddin
     countries:
-    - BEN
+    - FRA
+    - CAN
     orcid: 0009-0005-4740-674X
     institution: Institut de Recherche Clinique du Bénin
   corresponding_authors:
@@ -45,37 +49,56 @@ authorship:
     - FRA
     orcid: 0000-0001-8198-6235
     institution: University of Calgary
-  author_count: 38
-  authors_with_african_affiliation: 12
-  evidence: structured_metadata
+  author_count: 12
+  authors_with_african_affiliation: 2
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - FRA
+  evidence: stated
+  facilities:
+  - Proteom'IC core facility, Institut Cochin, Paris
+  note: From the acknowledgements, which thank the facility for technical help throughout the project.
 data:
   status: public_repository
+  evidence: stated
   deposits:
   - repository: PRIDE
-    accession: PXD042503
-  - repository: PRIDE
     accession: PXD043033
-  evidence: inferred
-  note: 'Dataset linked automatically: the article cites this accession. Not yet confirmed by a curator.'
+  - repository: PRIDE
+    accession: PXD042503
 funding:
   countries:
   - FRA
+  evidence: stated
   funders:
-  - Infrastructures en Biologie Santé et Agronomie
-  - Agence Nationale de la Recherche
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Agence Nationale de la Recherche (ANR-17-CE17-0001)
+  - Mérieux Research Grant
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC10897182):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Institutional Ethics Committee, Faculty of Health Science, University of Abomey-Calavi
+    country: BEN
+  - body: Comité National d'Ethique pour la recherche en santé
+    country: BEN
+  - body: Comité d'Ethique Institutionnel du CREC
+    country: BEN
+  note: Written consent from the children's guardians.
+assays:
+- omics_type: proteomics
+  platform: LC-MS
+  label: LC-MS/MS proteomics of infected erythrocytes and plasma
+  evidence: stated

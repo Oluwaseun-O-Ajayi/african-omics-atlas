@@ -1,6 +1,6 @@
 id: AOA000221
 schema_version: '1.3'
-status: indexed
+status: verified
 title: LC‐MS/MS‐based serum proteomics for identification of candidate biomarkers for hepatocellular carcinoma
 year: 2015
 journal: PROTEOMICS
@@ -18,8 +18,11 @@ organism_group: human
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  - USA
+  evidence: stated
+  sites:
+  - Tanta University Hospital (TU cohort)
+  - MedStar Georgetown University Hospital, Washington, DC (GU cohort)
 authorship:
   first_author:
     name: Tsung‐Heng Tsai
@@ -41,37 +44,47 @@ authorship:
     institution: Georgetown University Medical Center
   author_count: 13
   authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo LTQ Orbitrap Velos.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: PRIDE
+    accession: PXD001171
+  - repository: PeptideAtlas
+    accession: PASS00542
 funding:
   countries:
   - USA
+  evidence: stated
   funders:
-  - National Cancer Institute
-  - National Institute of General Medical Sciences
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Institutes of Health (R01CA143420, R01GM086746)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC4490019):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: proteomics
   platform: LC-MS
-  evidence: inferred
-  acquisition:
-  - srm_mrm
-  quantification:
-  - label_free
+  label: Label-free LC-MS/MS serum proteomics with LC-MRM-MS verification
+  evidence: stated
+ethics:
+  approval: approved
+  consent: not_stated
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Institutional Review Board, Tanta University
+    country: EGY
+  - body: Institutional Review Board, Georgetown University
+    country: USA

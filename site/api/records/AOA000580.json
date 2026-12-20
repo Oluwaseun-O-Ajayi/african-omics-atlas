@@ -1,7 +1,7 @@
 {
  "id": "AOA000580",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolic and immune consequences of antibiotic related microbiome alterations during first-line tuberculosis treatment in Bamako, Mali",
  "year": 2025,
  "journal": "Frontiers in Immunology",
@@ -13,18 +13,22 @@
  },
  "publication_type": "research_article",
  "omics_types": [
-  "metabolomics"
+  "metabolomics",
+  "metagenomics"
  ],
  "platforms": [
-  "LC-MS"
+  "LC-MS",
+  "sequencing"
  ],
  "organism_group": "human",
  "sample_origin": {
   "countries": [
    "MLI"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "University Clinical Research Center and Point-G Teaching Hospital, Bamako"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -56,61 +60,119 @@
    }
   ],
   "author_count": 16,
-  "authors_with_african_affiliation": 11,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 12,
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [],
-  "note": ""
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "SRA",
+    "accession": "PRJNA1002577"
+   }
+  ],
+  "note": "Sequences in NCBI."
  },
  "funding": {
   "countries": [
-   "CHN",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Northwestern University",
-   "Hebei North University",
-   "National Institutes of Health",
-   "National Cancer Institute",
-   "National Institute of Allergy and Infectious Diseases",
-   "Fogarty International Center"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Havey Institute for Global Health, Northwestern University",
+   "National Institutes of Health (R21AI148033; D43TW010543; D43CA260658)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Affiliation countries of the last author set in the article's order by the curator (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12116645): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Ethics Committee, University of Sciences, Techniques and Technologies of Bamako",
+    "country": "MLI",
+    "reference": "2014/04 CE/FMPOS"
+   }
+  ]
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "Plasma metabolomics during TB treatment",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metagenomics",
+   "platform": "sequencing",
+   "label": "Shotgun stool metagenomics",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 17,
+  "filled": 5,
+  "total": 29,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Sequencing technology",
+   "Assay 2: Library or assay type",
+   "Assay 2: Reference genome, database or annotation",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS",
+   "sequencing"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -130,51 +192,22 @@
   },
   {
    "role": "funder",
-   "name": "Northwestern University"
+   "name": "Havey Institute for Global Health, Northwestern University"
   },
   {
    "role": "funder",
-   "name": "Hebei North University",
-   "ror": "https://ror.org/03hqwnx39",
-   "ror_name": "Hebei North University",
-   "ror_country": "CN",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "National Cancer Institute"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Fogarty International Center",
-   "ror": "https://ror.org/02xey9a22",
-   "ror_name": "Fogarty International Center",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "National Institutes of Health (R21AI148033; D43TW010543; D43CA260658)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "abroad",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "MLI"
- ],
- "assays": []
+ ]
 }

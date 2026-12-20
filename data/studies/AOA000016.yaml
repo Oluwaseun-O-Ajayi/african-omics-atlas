@@ -1,6 +1,6 @@
 id: AOA000016
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic profiling of threeAraucariaspecies, and their possible potential role against COVID-19
 year: 2021
 journal: Journal of Biomolecular Structure and Dynamics
@@ -18,8 +18,8 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  note: The abstract says the trees were cultivated in Egypt; no collection site is given.
 authorship:
   first_author:
     name: Seham S. El‐Hawary
@@ -43,32 +43,42 @@ authorship:
     institution: Deraya University
   author_count: 11
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - DEU
+  evidence: stated
+  facilities:
+  - Institute of Pharmacy and Molecular Biotechnology, Heidelberg University
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - KOR
+  - SAU
+  evidence: stated
   funders:
-  - Korea Institute of Science and Technology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Deputyship for Research and Innovation, Ministry of Education, Saudi Arabia (375213500)
+  - Korea Institute of Science and Technology (2021 KIST School Partnership Project)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7899166):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: HPLC-PDA-MS/MS profiling of Araucaria leaf extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

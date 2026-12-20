@@ -1,7 +1,7 @@
 {
  "id": "AOA000346",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteomic Analysis of Biomarkers Predicting Treatment Response in Patients with Head and Neck Cancers",
  "year": 2024,
  "journal": "International Journal of Molecular Sciences",
@@ -23,7 +23,10 @@
   "countries": [
    "ETH"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Radiotherapy Center, College of Health Sciences, Addis Ababa University"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -35,7 +38,7 @@
    "institution": "Addis Ababa University"
   },
   "senior_author": {
-   "name": "Gurja Belay",
+   "name": "Gurja Belay Woldemichael",
    "countries": [
     "ETH"
    ],
@@ -54,65 +57,72 @@
   ],
   "author_count": 8,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. The acknowledgements thank the CROM laboratory, Istituto Nazionale Tumori IRCCS Fondazione G. Pascale, Naples, for support and collaboration."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "In the article; primary data from the corresponding author."
  },
  "funding": {
   "countries": [
-   "AUT",
-   "ETH"
+   "AUT"
   ],
+  "evidence": "stated",
   "funders": [
-   "International Atomic Energy Agency",
-   "Addis Ababa University"
+   "International Atomic Energy Agency technical cooperation project"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "note": "The IAEA is recorded under its seat in Vienna."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11641594): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Label-free quantitative serum proteomics before and after chemoradiotherapy",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
-   ],
-   "software": [
-    "Progenesis QI"
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Institutional Review Board, College of Health Sciences, Addis Ababa University",
+    "country": "ETH",
+    "reference": "009/20/IM"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -123,6 +133,7 @@
    "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
    "Assay 1: Digestion enzyme",
    "Assay 1: Quality control"
@@ -131,9 +142,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "software": [
-   "Progenesis QI"
   ]
  },
  "organisations": [
@@ -163,24 +171,16 @@
   },
   {
    "role": "funder",
-   "name": "International Atomic Energy Agency"
-  },
-  {
-   "role": "funder",
-   "name": "Addis Ababa University",
-   "ror": "https://ror.org/038b8e254",
-   "ror_name": "Addis Ababa University",
-   "ror_country": "ET",
-   "ror_source": "ror_affiliation"
+   "name": "International Atomic Energy Agency technical cooperation project"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "external",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "ETH"
