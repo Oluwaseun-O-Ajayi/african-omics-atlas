@@ -1,6 +1,6 @@
 id: AOA000515
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Unravelling the Antibacterial Activity of Terminalia sericea Root Bark through a Metabolomic Approach
 year: 2020
 journal: Molecules
@@ -19,8 +19,11 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Vhembe District, Limpopo
+  - Mopani District, Limpopo
+  - Waterberg District, Limpopo
 authorship:
   first_author:
     name: Chinedu P. Anokwuru
@@ -42,54 +45,44 @@ authorship:
     institution: Tshwane University of Technology
   author_count: 7
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
-  - GBR
-  - USA
   - ZAF
+  evidence: stated
   funders:
+  - Research and Publications Committee, University of Venda (SMNS/15/CHE/02)
   - National Research Foundation
   - South African Medical Research Council
-  - University of Venda
-  - Medical Research Council
-  - Division of Chemistry
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7464275):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  ionization:
-  - esi
-  separation: rplc
-  instrument_vendor: Waters
-  instrument_model: LCT Premier
-  polarity: both_separate
-  software:
-  - MetaboAnalyst
+  label: UPLC-MS profiling of root bark
+  evidence: stated
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
-  instrument_vendor: Waters
-  instrument_model: LCT Premier
-  nmr_field_mhz: 400
-  software:
-  - MetaboAnalyst
+  label: 1H NMR profiling of root bark
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000569
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Effect of Moist Cooking Blanching on Colour, Phenolic Metabolites and Glucosinolate Content in
   Chinese Cabbage (Brassica rapa L. subsp. chinensis)
 year: 2019
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Tshiombo irrigation scheme, Venda, Limpopo
 authorship:
   first_author:
     name: Gudani Millicent Managa
@@ -42,30 +43,39 @@ authorship:
     institution: Tshwane University of Technology
   author_count: 4
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Waters Synapt G2.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  - Universiteit Stellenbosch
-  - Tshwane University of Technology
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Department of Science and Technology and National Research Foundation (98352), Phytochemical Food
+    Network
 provenance:
   source: openalex_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 80.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6770643):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-QTOF-MS phenolic profiling of blanched cabbage
+  evidence: stated

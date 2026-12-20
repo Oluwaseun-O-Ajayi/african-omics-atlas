@@ -1,6 +1,6 @@
 id: AOA000234
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'The 1H-NMR-based metabolite profile of acute alcohol consumption: A metabolomics intervention
   study'
 year: 2018
@@ -17,8 +17,11 @@ platforms:
 - NMR
 organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Health Clinic, North-West University (Potchefstroom)
 authorship:
   first_author:
     name: Cindy Irwin
@@ -36,27 +39,42 @@ authorship:
     - ZAF
     institution: North-West University
   author_count: 7
-  authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the paper and its Supporting Information files.
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  funders:
+  - Technology Innovation Agency, Department of Science and Technology
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC5944960):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR urine metabolomics
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Health Sciences Ethical Committee, North-West University
+    country: ZAF
+    reference: NWU-00045-12-S1

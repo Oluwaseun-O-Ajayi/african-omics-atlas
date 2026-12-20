@@ -1,7 +1,7 @@
 {
  "id": "AOA000382",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Comparison of the composition and antiplasmodial activity of Artemisia annua teas using an untargeted metabolomic approach",
  "year": 2025,
  "journal": "PLoS ONE",
@@ -21,10 +21,14 @@
  "organism_group": "plant",
  "sample_origin": {
   "countries": [
-   "BEN"
+   "BEN",
+   "FRA"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Ten Artemisia annua plantations in Benin, including Banigbé",
+   "Conservatoire botanique de Soual, France"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -62,74 +66,82 @@
    }
   ],
   "author_count": 14,
-  "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 0,
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Dionex Ultimate 3000 UPLC-HRMS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "DataSuds (IRD)",
+    "accession": "10.23708/HZ6LA1",
+    "operator_country": "FRA"
+   }
+  ],
+  "note": "UPLC-HRMS chromatograms and metadata in the IRD institutional repository DataSuds."
  },
  "funding": {
-  "countries": [
-   "FRA"
-  ],
-  "funders": [
-   "Les Laboratories Pierre Fabre"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+  "countries": [],
+  "evidence": "stated",
+  "note": "The article states that the authors received no specific funding."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12373170): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Untargeted UPLC-HRMS metabolomics of A. annua teas",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "acquisition": [
-    {
-     "value": "srm_mrm",
-     "label": "SRM / MRM",
-     "cv": "MS:1000206"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Research Ethics Committee, Institute of Applied Biomedical Sciences (CER-ISBA)",
+    "country": "BEN",
+    "reference": "146"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 19,
-  "filled": 4,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
    "Assay 1: Ion source",
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
    "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
@@ -141,9 +153,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "acquisition": [
-   "srm_mrm"
   ]
  },
  "organisations": [
@@ -162,23 +171,15 @@
   {
    "role": "corresponding_author",
    "name": "Université Toulouse III - Paul Sabatier"
-  },
-  {
-   "role": "funder",
-   "name": "Les Laboratories Pierre Fabre",
-   "ror": "https://ror.org/04hdhz511",
-   "ror_name": "Pierre Fabre (France)",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "abroad",
+  "funding": "none",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "BEN"

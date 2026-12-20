@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "schema": "urn:african-omics-atlas:schema:study:1.3",
  "count": 608,
  "records": [
@@ -437,7 +437,7 @@
   },
   {
    "id": "AOA000010",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic Analysis of the Chlorophyta Dunaliella New Strain AL-1 Revealed Global Changes of Metabolism during High Carotenoid Production",
    "year": 2017,
    "doi": "10.3390/md15090293",
@@ -501,7 +501,7 @@
   },
   {
    "id": "AOA000019",
-   "status": "indexed",
+   "status": "verified",
    "title": "Antiproliferative activity of Syzygium coriaceum, an endemic plant of Mauritius, with its UPLC-MS metabolite fingerprint: A mechanistic study",
    "year": 2021,
    "doi": "10.1371/journal.pone.0252276",
@@ -1085,7 +1085,7 @@
   },
   {
    "id": "AOA000093",
-   "status": "indexed",
+   "status": "verified",
    "title": "Characterization of the Primary Metabolome of Brachystegia boehmii and Colophospermum mopane under Different Fire Regimes in Miombo and Mopane African Woodlands",
    "year": 2017,
    "doi": "10.3389/fpls.2017.02130",
@@ -1117,7 +1117,7 @@
   },
   {
    "id": "AOA000097",
-   "status": "indexed",
+   "status": "verified",
    "title": "Bioassay- and metabolomics-guided screening of bioactive soil actinomycetes from the ancient city of Ihnasia, Egypt",
    "year": 2019,
    "doi": "10.1371/journal.pone.0226959",
@@ -1245,7 +1245,7 @@
   },
   {
    "id": "AOA000113",
-   "status": "indexed",
+   "status": "verified",
    "title": "A Comparative Metabolomics Approach for Egyptian Mango Fruits Classification Based on UV and UPLC/MS and in Relation to Its Antioxidant Effect",
    "year": 2022,
    "doi": "10.3390/foods11142127",
@@ -2077,7 +2077,7 @@
   },
   {
    "id": "AOA000227",
-   "status": "indexed",
+   "status": "verified",
    "title": "Contribution towards a Metabolite Profile of the Detoxification of Benzoic Acid through Glycine Conjugation: An Intervention Study",
    "year": 2016,
    "doi": "10.1371/journal.pone.0167309",
@@ -2125,7 +2125,7 @@
   },
   {
    "id": "AOA000233",
-   "status": "indexed",
+   "status": "verified",
    "title": "Extensive alterations of blood metabolites in pediatric cerebral malaria",
    "year": 2017,
    "doi": "10.1371/journal.pone.0175686",
@@ -2133,7 +2133,7 @@
   },
   {
    "id": "AOA000234",
-   "status": "indexed",
+   "status": "verified",
    "title": "The 1H-NMR-based metabolite profile of acute alcohol consumption: A metabolomics intervention study",
    "year": 2018,
    "doi": "10.1371/journal.pone.0196850",
@@ -2165,7 +2165,7 @@
   },
   {
    "id": "AOA000239",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolic profile and hepatoprotective effect of Aeschynomene elaphroxylon (Guill. & Perr.)",
    "year": 2019,
    "doi": "10.1371/journal.pone.0210576",
@@ -2197,7 +2197,7 @@
   },
   {
    "id": "AOA000243",
-   "status": "indexed",
+   "status": "verified",
    "title": "Untargeted Metabolomic Profiling, Multivariate Analysis and Biological Evaluation of the True Mangrove (Rhizophora mucronata Lam.)",
    "year": 2019,
    "doi": "10.3390/antiox8100489",
@@ -2221,7 +2221,7 @@
   },
   {
    "id": "AOA000246",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Profiling of the Desiccation-Tolerant Medicinal Shrub Myrothamnus flabellifolia Indicates Phenolic Variability Across Its Natural Habitat: Implications for Tea and Cosmetics Production",
    "year": 2019,
    "doi": "10.3390/molecules24071240",
@@ -2261,7 +2261,7 @@
   },
   {
    "id": "AOA000251",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic Fingerprinting of Potato Cultivars Differing in Susceptibility to Spongospora subterranea f. sp. subterranea Root Infection",
    "year": 2020,
    "doi": "10.3390/ijms21113788",
@@ -2277,7 +2277,7 @@
   },
   {
    "id": "AOA000253",
-   "status": "indexed",
+   "status": "verified",
    "title": "Protective Mechanism of Acacia saligna Butanol Extract and Its Nano-Formulations against Ulcerative Colitis in Rats as Revealed via Biochemical and Metabolomic Assays",
    "year": 2020,
    "doi": "10.3390/biology9080195",
@@ -2301,7 +2301,7 @@
   },
   {
    "id": "AOA000256",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomic differences between invasive alien plants from native and invaded habitats",
    "year": 2020,
    "doi": "10.1038/s41598-020-66477-w",
@@ -2453,7 +2453,7 @@
   },
   {
    "id": "AOA000276",
-   "status": "indexed",
+   "status": "verified",
    "title": "Lipidomics of facial sebum in the comparison between acne and non-acne adolescents with dark skin",
    "year": 2021,
    "doi": "10.1038/s41598-021-96043-x",
@@ -2469,7 +2469,7 @@
   },
   {
    "id": "AOA000278",
-   "status": "indexed",
+   "status": "verified",
    "title": "Evaluation of microalgae polysaccharides as biostimulants of tomato plant defense using metabolomics and biochemical approaches",
    "year": 2021,
    "doi": "10.1038/s41598-020-78820-2",
@@ -2549,7 +2549,7 @@
   },
   {
    "id": "AOA000288",
-   "status": "indexed",
+   "status": "verified",
    "title": "Fecal Metabolic Profiling of Breast Cancer Patients during Neoadjuvant Chemotherapy Reveals Potential Biomarkers",
    "year": 2021,
    "doi": "10.3390/molecules26082266",
@@ -2741,7 +2741,7 @@
   },
   {
    "id": "AOA000313",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolite profile of African horned cucumber (Cucumis metuliferus E. May. Ex Naudin) fruit grown under differing environmental conditions",
    "year": 2022,
    "doi": "10.1038/s41598-022-07769-1",
@@ -2781,7 +2781,7 @@
   },
   {
    "id": "AOA000318",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparison of Balanites aegyptiaca parts: metabolome providing insights into plant health benefits and valorization purposes as analyzed using multiplex GC-MS, LC-MS, NMR-based metabolomics, and molecular networking",
    "year": 2023,
    "doi": "10.1039/d3ra03141a",
@@ -2957,7 +2957,7 @@
   },
   {
    "id": "AOA000340",
-   "status": "indexed",
+   "status": "verified",
    "title": "Proteomic analysis of peripheral blood mononuclear cells isolated from patients with pulmonary tuberculosis: A pilot study from Zanzibar, Tanzania",
    "year": 2023,
    "doi": "10.1371/journal.pone.0281757",
@@ -3197,7 +3197,7 @@
   },
   {
    "id": "AOA000370",
-   "status": "indexed",
+   "status": "verified",
    "title": "Urinary metabolomics signature of animal and plant protein intake and its association with 24-h blood pressure: the African-PREDICT study",
    "year": 2024,
    "doi": "10.1038/s41440-024-01767-8",
@@ -3229,7 +3229,7 @@
   },
   {
    "id": "AOA000374",
-   "status": "indexed",
+   "status": "verified",
    "title": "Exploring the metabolic changes of Ceratitis capitata Vienna 8 strain across three developmental stages through probiotic larval diet supplementation",
    "year": 2024,
    "doi": "10.1371/journal.pone.0313894",
@@ -3293,7 +3293,7 @@
   },
   {
    "id": "AOA000382",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparison of the composition and antiplasmodial activity of Artemisia annua teas using an untargeted metabolomic approach",
    "year": 2025,
    "doi": "10.1371/journal.pone.0330682",
@@ -3493,7 +3493,7 @@
   },
   {
    "id": "AOA000407",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomics profiling of hypervitaminosis A in South African preschoolers is characterised by modified serum lysophospholipids and oxylipins",
    "year": 2025,
    "doi": "10.1017/s0007114525103656",
@@ -3813,7 +3813,7 @@
   },
   {
    "id": "AOA000450",
-   "status": "indexed",
+   "status": "verified",
    "title": "Guazuma ulmifolia butanol extract protects against cadmium-induced hepatotoxicity via HO-1/Sirt-1 activation, miRNA–lncRNA modulation, and metabolic reprogramming",
    "year": 2026,
    "doi": "10.1371/journal.pone.0355464",
@@ -4125,7 +4125,7 @@
   },
   {
    "id": "AOA000490",
-   "status": "indexed",
+   "status": "verified",
    "title": "Dataset on the differential metabolite composition of ripe and green fruit coats of Solanum mauritianum",
    "year": 2026,
    "doi": "10.1016/j.dib.2026.112829",
@@ -4277,7 +4277,7 @@
   },
   {
    "id": "AOA000515",
-   "status": "indexed",
+   "status": "verified",
    "title": "Unravelling the Antibacterial Activity of Terminalia sericea Root Bark through a Metabolomic Approach",
    "year": 2020,
    "doi": "10.3390/molecules25163683",
@@ -4285,7 +4285,7 @@
   },
   {
    "id": "AOA000516",
-   "status": "indexed",
+   "status": "verified",
    "title": "SWATH-MS based proteomic profiling of pancreatic ductal adenocarcinoma tumours reveals the interplay between the extracellular matrix and related intracellular pathways",
    "year": 2020,
    "doi": "10.1371/journal.pone.0240453",
@@ -4637,7 +4637,7 @@
   },
   {
    "id": "AOA000569",
-   "status": "indexed",
+   "status": "verified",
    "title": "Effect of Moist Cooking Blanching on Colour, Phenolic Metabolites and Glucosinolate Content in Chinese Cabbage (Brassica rapa L. subsp. chinensis)",
    "year": 2019,
    "doi": "10.3390/foods8090399",

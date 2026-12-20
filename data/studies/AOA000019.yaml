@@ -1,6 +1,6 @@
 id: AOA000019
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Antiproliferative activity of Syzygium coriaceum, an endemic plant of Mauritius, with its UPLC-MS
   metabolite fingerprint: A mechanistic study'
 year: 2021
@@ -19,8 +19,9 @@ organism_group: plant
 sample_origin:
   countries:
   - MUS
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Gaulette serré, near Camp Thorel, Moka district
 authorship:
   first_author:
     name: Nawraj Rummun
@@ -47,34 +48,44 @@ authorship:
     institution: University of Mauritius
   author_count: 8
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the manuscript and its Supporting Information files.
 funding:
   countries:
   - DEU
   - MUS
+  evidence: stated
   funders:
-  - Alexander von Humboldt-Stiftung
-  - Mauritius Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Mauritius Research and Innovation Council (National Research and Innovation Chair studentship)
+  - Alexander von Humboldt Foundation
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC8168845):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-MS fingerprinting of leaf extract
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  permits:
+  - kind: research_or_collection_permit
+    country: MUS
+  note: Permission to collect from the Mauritius National Parks and Conservation Service.

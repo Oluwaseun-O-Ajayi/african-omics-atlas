@@ -1,7 +1,7 @@
 {
  "id": "AOA000233",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Extensive alterations of blood metabolites in pediatric cerebral malaria",
  "year": 2017,
  "journal": "PLoS ONE",
@@ -16,6 +16,7 @@
   "metabolomics"
  ],
  "platforms": [
+  "LC-MS",
   "GC-MS"
  ],
  "organism_group": "human",
@@ -23,8 +24,10 @@
   "countries": [
    "MWI"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Blantyre Malaria Project, Blantyre"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,65 +58,96 @@
   ],
   "author_count": 9,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "USA"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Metabolon, Durham, NC"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "Within the paper and its Supporting Information files."
  },
  "funding": {
   "countries": [
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Georgia Clinical and Translational Science Alliance",
-   "National Institutes of Health",
-   "National Cancer Institute",
-   "National Institute of Allergy and Infectious Diseases",
-   "National Institute of Diabetes and Digestive and Kidney Diseases",
-   "National Center for Advancing Translational Sciences"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Institute of Allergy and Infectious Diseases (1R011AI077623, 1RC1AI086224)",
+   "NIH National Center for Advancing Translational Sciences, Einstein-Montefiore CTSA (UL1TR001073)",
+   "Stable Isotope and Metabolomics Core Facility, Diabetes Research and Training Center, Albert Einstein College of Medicine"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC5398544): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
-   "platform": "GC-MS",
+   "platform": "LC-MS",
+   "label": "Untargeted UHPLC-MS/MS plasma metabolomics (Metabolon)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS plasma metabolomics (Metabolon)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "College of Medicine Research and Ethics Committee, University of Malawi",
+    "country": "MWI"
+   },
+   {
+    "body": "Institutional Review Board, Michigan State University",
+    "country": "USA"
+   },
+   {
+    "body": "Institutional Review Board, Albert Einstein College of Medicine",
+    "country": "USA"
+   }
+  ],
+  "note": "Written consent from a parent or guardian."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
-  "total": 21,
+  "percent": 15,
+  "filled": 5,
+  "total": 34,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -126,12 +160,26 @@
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
-   "GC-MS"
+   "GC-MS",
+   "LC-MS"
   ]
  },
  "organisations": [
@@ -160,53 +208,29 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Georgia Clinical and Translational Science Alliance",
-   "ror": "https://ror.org/034hw7m59",
-   "ror_name": "Georgia Clinical and Translational Science Alliance",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "role": "facility",
+   "name": "Metabolon, Durham, NC"
   },
   {
    "role": "funder",
-   "name": "National Institutes of Health"
+   "name": "National Institute of Allergy and Infectious Diseases (1R011AI077623, 1RC1AI086224)"
   },
   {
    "role": "funder",
-   "name": "National Cancer Institute"
+   "name": "NIH National Center for Advancing Translational Sciences, Einstein-Montefiore CTSA (UL1TR001073)"
   },
   {
    "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
-   "ror": "https://ror.org/00adh9b73",
-   "ror_name": "National Institute of Diabetes and Digestive and Kidney Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Center for Advancing Translational Sciences",
-   "ror": "https://ror.org/04pw6fb54",
-   "ror_name": "National Center for Advancing Translational Sciences",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Stable Isotope and Metabolomics Core Facility, Diabetes Research and Training Center, Albert Einstein College of Medicine"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "MWI"

@@ -1,6 +1,6 @@
 id: AOA000374
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Exploring the metabolic changes of Ceratitis capitata Vienna 8 strain across three developmental
   stages through probiotic larval diet supplementation
 year: 2024
@@ -15,13 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - GC-MS
-organism_group: microbe
+organism_group: animal
 sample_origin:
   countries:
   - TUN
   evidence: stated
   sites:
-  - Gut isolate from Tunisian wild medflies
+  - Medfly rearing facility, National Centre of Nuclear Sciences and Technologies
 authorship:
   first_author:
     name: Meriem Msaad Guerfali
@@ -43,26 +43,38 @@ authorship:
     institution: Centre National des Sciences et Technologies Nucléaires
   author_count: 9
   authors_with_african_affiliation: 9
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - TUN
+  evidence: stated
+  facilities:
+  - Analysis platform, Higher Institute of Biotechnology of Sidi Thabet
+  note: Site from the acknowledgements, which thank the platform's technical staff.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the manuscript and its Supporting Information files.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states that the authors received no specific funding.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11611148):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS metabolomics of medfly larvae, pupae and adults
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

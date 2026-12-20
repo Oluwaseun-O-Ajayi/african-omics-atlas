@@ -1,7 +1,7 @@
 {
  "id": "AOA000093",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Characterization of the Primary Metabolome of Brachystegia boehmii and Colophospermum mopane under Different Fire Regimes in Miombo and Mopane African Woodlands",
  "year": 2017,
  "journal": "Frontiers in Plant Science",
@@ -23,8 +23,11 @@
   "countries": [
    "MOZ"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Niassa National Reserve",
+   "Limpopo National Park"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -56,65 +59,73 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Biotecnology Center Lab of the Eduardo Mondlane University"
+  "countries": [
+   "DEU"
   ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "stated",
+  "facilities": [
+   "Max Planck Institute of Molecular Plant Physiology, Potsdam-Golm"
+  ],
+  "note": "Site from the acknowledgements, which thank the institute for access to its GC-TOF-MS platform."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
+   "MOZ",
    "PRT"
   ],
+  "evidence": "stated",
   "funders": [
-   "Fundação para a Ciência e a Tecnologia",
-   "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Ministry of Science and Technology and Higher Education of Mozambique",
+   "Camões Institute of Cooperation and Language",
+   "Fundação para a Ciência e a Tecnologia (IF/00376/2012/CP0165/CT0003)",
+   "ITQB NOVA R&D unit GreenIT"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC5735074): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "GC-MS",
+   "label": "GC-TOF-MS primary metabolite profiling of leaves",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -162,36 +173,32 @@
   },
   {
    "role": "facility",
-   "name": "Biotecnology Center Lab of the Eduardo Mondlane University",
-   "ror": "https://ror.org/05n8n9378",
-   "ror_name": "Eduardo Mondlane University",
-   "ror_country": "MZ",
-   "ror_source": "ror_affiliation"
+   "name": "Max Planck Institute of Molecular Plant Physiology, Potsdam-Golm"
   },
   {
    "role": "funder",
-   "name": "Fundação para a Ciência e a Tecnologia",
-   "ror": "https://ror.org/00snfqn58",
-   "ror_name": "Fundação para a Ciência e Tecnologia",
-   "ror_country": "PT",
-   "ror_source": "ror_affiliation"
+   "name": "Ministry of Science and Technology and Higher Education of Mozambique"
   },
   {
    "role": "funder",
-   "name": "Instituto de Tecnologia Química e Biológica, Universidade Nova de Lisboa",
-   "ror": "https://ror.org/02xankh89",
-   "ror_name": "Universidade Nova de Lisboa",
-   "ror_country": "PT",
-   "ror_source": "ror_affiliation"
+   "name": "Camões Institute of Cooperation and Language"
+  },
+  {
+   "role": "funder",
+   "name": "Fundação para a Ciência e a Tecnologia (IF/00376/2012/CP0165/CT0003)"
+  },
+  {
+   "role": "funder",
+   "name": "ITQB NOVA R&D unit GreenIT"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
+  "funding": "mixed",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "MOZ"

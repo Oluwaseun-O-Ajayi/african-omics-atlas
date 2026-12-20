@@ -1,6 +1,6 @@
 id: AOA000278
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Evaluation of microalgae polysaccharides as biostimulants of tomato plant defense using metabolomics
   and biochemical approaches
 year: 2021
@@ -17,11 +17,9 @@ platforms:
 - GC-MS
 organism_group: plant
 sample_origin:
-  countries:
-  - MAR
-  evidence: stated
-  sites:
-  - Tomato seed from Syngenta Morocco, grown in Morocco
+  countries: []
+  evidence: not_stated
+  note: Microalgae strains in culture and tomato plants grown in a phytotron; no field sampling.
 authorship:
   first_author:
     name: Farid Rachidi
@@ -43,34 +41,39 @@ authorship:
     institution: Moroccan Foundation for Advanced Science, Innovation and Research
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - MAR
+  evidence: stated
   funders:
-  - Centre National pour la Recherche Scientifique et Technique
   - Ministère de l'Enseignement Supérieur, de la Recherche Scientifique et de la Formation des Cadres
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+    (MESRSFC) and CNRST (PPR2)
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7806925):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
-  separation: gc
+  label: GC-MS metabolomics of tomato leaves after polysaccharide treatment
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

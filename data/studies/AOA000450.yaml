@@ -1,6 +1,6 @@
 id: AOA000450
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Guazuma ulmifolia butanol extract protects against cadmium-induced hepatotoxicity via HO-1/Sirt-1
   activation, miRNA–lncRNA modulation, and metabolic reprogramming
 year: 2026
@@ -17,8 +17,12 @@ platforms:
 - LC-MS
 organism_group: animal
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - EGY
+  evidence: stated
+  sites:
+  - Shehab Mazhar Botanic Garden, Giza (plant)
+  - Animal breeding facility, National Research Centre, Giza (rats)
 authorship:
   first_author:
     name: Osama A. El-Sabagh
@@ -39,22 +43,39 @@ authorship:
     institution: National Research Centre
   author_count: 12
   authors_with_african_affiliation: 12
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Sciex TripleTOF 6600.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the manuscript and its Supporting Information files.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states that the authors received no specific funding.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC13446703):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: approved
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  approvals:
+  - body: Ethics Committee, National Research Centre
+    country: EGY
+    reference: Vet CU 25122023834
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-qTOF-MS profiling of the butanol extract
+  evidence: stated

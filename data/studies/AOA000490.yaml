@@ -1,6 +1,6 @@
 id: AOA000490
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Dataset on the differential metabolite composition of ripe and green fruit coats of Solanum mauritianum
 year: 2026
 journal: Data in brief
@@ -13,11 +13,13 @@ omics_types:
 - metabolomics
 platforms:
 - LC-MS
-organism_group: microbe
+organism_group: plant
 sample_origin:
   countries:
   - ZAF
   evidence: stated
+  sites:
+  - Doornfontein campus, University of Johannesburg
 authorship:
   first_author:
     name: Ogofure AG
@@ -32,33 +34,43 @@ authorship:
   corresponding_authors: []
   author_count: 2
   authors_with_african_affiliation: 2
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Bruker LC-QTOF-MS/MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: Figshare
+    accession: figshare.com/s/44bddec519e5116967c1
+    url: https://figshare.com/s/44bddec519e5116967c1
+  note: Figshare dataset given as a sharing link, without a DOI.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - University of Johannesburg
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - University of Johannesburg University Research Committee (075432)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin Corrected by the curator from the article during the accuracy
-    check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC13195779):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: LC-QTOF-MS/MS profiling of ripe and green fruit coats
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  note: Plant material collected on the University of Johannesburg campus with institutional permission.

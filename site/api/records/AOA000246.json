@@ -1,7 +1,7 @@
 {
  "id": "AOA000246",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomic Profiling of the Desiccation-Tolerant Medicinal Shrub Myrothamnus flabellifolia Indicates Phenolic Variability Across Its Natural Habitat: Implications for Tea and Cosmetics Production",
  "year": 2019,
  "journal": "Molecules",
@@ -27,8 +27,9 @@
   ],
   "evidence": "stated",
   "sites": [
-   "Eight populations from Malawi, Namibia and South Africa"
-  ]
+   "Buffelskloof Private Nature Reserve, South Africa"
+  ],
+  "note": "Three populations in Namibia, South Africa and Malawi; only the South African site is named in the text."
  },
  "authorship": {
   "first_author": {
@@ -59,66 +60,78 @@
   ],
   "author_count": 3,
   "authors_with_african_affiliation": 3,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Mass Spectrometry Unit of the Molecular and Cell Biology Department, University of Cape Town"
+  "countries": [
+   "ZAF"
   ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "stated",
+  "facilities": [
+   "Central Analytical Facility, Stellenbosch University"
+  ],
+  "note": "Site from the acknowledgements, which recognise the facility for assistance with the LC-MS/MS analysis."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "National Research Foundation",
-   "Universiteit Stellenbosch",
-   "University of Cape Town"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Research Foundation Scarce Skills Development Fund (bursary)",
+   "University of Cape Town (bursary)",
+   "Department of Science and Technology and National Research Foundation (98406)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
-  "last_modified": "2026-12-10"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6479747): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-10",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Untargeted LC-QTOF-MS/MS phenolic profiling",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "permits": [
+   {
+    "kind": "research_or_collection_permit",
+    "country": "MWI"
+   }
+  ],
+  "note": "The acknowledgements thank the National Herbarium and Botanic Gardens of Malawi for help with permits and field collection."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -166,19 +179,7 @@
   },
   {
    "role": "facility",
-   "name": "Mass Spectrometry Unit of the Molecular and Cell Biology Department, University of Cape Town",
-   "ror": "https://ror.org/03p74gp79",
-   "ror_name": "University of Cape Town",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Research Foundation"
-  },
-  {
-   "role": "funder",
-   "name": "Universiteit Stellenbosch",
+   "name": "Central Analytical Facility, Stellenbosch University",
    "ror": "https://ror.org/05bk57929",
    "ror_name": "Stellenbosch University",
    "ror_country": "ZA",
@@ -186,20 +187,24 @@
   },
   {
    "role": "funder",
-   "name": "University of Cape Town",
-   "ror": "https://ror.org/03p74gp79",
-   "ror_name": "University of Cape Town",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
+   "name": "National Research Foundation Scarce Skills Development Fund (bursary)"
+  },
+  {
+   "role": "funder",
+   "name": "University of Cape Town (bursary)"
+  },
+  {
+   "role": "funder",
+   "name": "Department of Science and Technology and National Research Foundation (98406)"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "in_africa",
+  "data_custody": "not_deposited",
   "funding": "african",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "MWI",

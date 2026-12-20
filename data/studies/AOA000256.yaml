@@ -1,6 +1,6 @@
 id: AOA000256
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic differences between invasive alien plants from native and invaded habitats
 year: 2020
 journal: Scientific Reports
@@ -17,9 +17,13 @@ platforms:
 organism_group: plant
 sample_origin:
   countries:
+  - USA
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Kruger National Park, South Africa
+  - New York City parks, USA
+  - Bok Tower Gardens, Florida, USA
 authorship:
   first_author:
     name: Sarah A. Skubel
@@ -41,39 +45,48 @@ authorship:
     institution: Rutgers, The State University of New Jersey
   author_count: 6
   authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Thermo Q Exactive Plus.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - USA
   - ZAF
+  evidence: stated
   funders:
-  - Office of Dietary Supplements
-  - City University of New York
-  - Ohio State University
-  - National Research Foundation
-  - Universiteit Stellenbosch
-  - National Institutes of Health
-  - National Center for Complementary and Integrative Health
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Institutes of Health (1R01AT008618-01)
+  - NIH National Center for Complementary and Integrative Health and Office of Dietary Supplements (P50AT002776-01)
+  - Rutgers University, NJ Agricultural Experiment Station
+  - Kruger National Park (additional support)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7297986):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UHPLC-Orbitrap untargeted leaf metabolomics
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  permits:
+  - kind: research_or_collection_permit
+    country: ZAF
+  - kind: research_or_collection_permit
+    country: USA
+  note: Kruger National Park permit RASI1343; New York Parks & Recreation Natural Resources Group permit.

@@ -1,7 +1,7 @@
 {
  "id": "AOA000256",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomic differences between invasive alien plants from native and invaded habitats",
  "year": 2020,
  "journal": "Scientific Reports",
@@ -21,10 +21,15 @@
  "organism_group": "plant",
  "sample_origin": {
   "countries": [
+   "USA",
    "ZAF"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Kruger National Park, South Africa",
+   "New York City parks, USA",
+   "Bok Tower Gardens, Florida, USA"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,67 +60,79 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 1,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo Q Exactive Plus."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
    "USA",
    "ZAF"
   ],
+  "evidence": "stated",
   "funders": [
-   "Office of Dietary Supplements",
-   "City University of New York",
-   "Ohio State University",
-   "National Research Foundation",
-   "Universiteit Stellenbosch",
-   "National Institutes of Health",
-   "National Center for Complementary and Integrative Health"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "National Institutes of Health (1R01AT008618-01)",
+   "NIH National Center for Complementary and Integrative Health and Office of Dietary Supplements (P50AT002776-01)",
+   "Rutgers University, NJ Agricultural Experiment Station",
+   "Kruger National Park (additional support)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7297986): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "UHPLC-Orbitrap untargeted leaf metabolomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "permits": [
+   {
+    "kind": "research_or_collection_permit",
+    "country": "ZAF"
+   },
+   {
+    "kind": "research_or_collection_permit",
+    "country": "USA"
+   }
+  ],
+  "note": "Kruger National Park permit RASI1343; New York Parks & Recreation Natural Resources Group permit."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -163,56 +180,28 @@
   },
   {
    "role": "funder",
-   "name": "Office of Dietary Supplements",
-   "ror": "https://ror.org/01wtjyf13",
-   "ror_name": "Office of Dietary Supplements",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "National Institutes of Health (1R01AT008618-01)"
   },
   {
    "role": "funder",
-   "name": "City University of New York",
-   "ror": "https://ror.org/00453a208",
-   "ror_name": "City University of New York",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "NIH National Center for Complementary and Integrative Health and Office of Dietary Supplements (P50AT002776-01)"
   },
   {
    "role": "funder",
-   "name": "Ohio State University"
+   "name": "Rutgers University, NJ Agricultural Experiment Station"
   },
   {
    "role": "funder",
-   "name": "National Research Foundation"
-  },
-  {
-   "role": "funder",
-   "name": "Universiteit Stellenbosch",
-   "ror": "https://ror.org/05bk57929",
-   "ror_name": "Stellenbosch University",
-   "ror_country": "ZA",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Institutes of Health"
-  },
-  {
-   "role": "funder",
-   "name": "National Center for Complementary and Integrative Health",
-   "ror": "https://ror.org/00190t495",
-   "ror_name": "National Center for Complementary and Integrative Health",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Kruger National Park (additional support)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "ZAF"

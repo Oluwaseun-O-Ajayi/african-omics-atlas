@@ -1,6 +1,6 @@
 id: AOA000010
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Proteomic Analysis of the Chlorophyta Dunaliella New Strain AL-1 Revealed Global Changes of Metabolism
   during High Carotenoid Production
 year: 2017
@@ -15,12 +15,15 @@ omics_types:
 - proteomics
 platforms:
 - gel_based
+- LC-MS
 organism_group: microbe
 sample_origin:
   countries:
   - TUN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Sebkha of Sidi El Hani, Sousse
+  note: The alga was isolated there and then grown in culture.
 authorship:
   first_author:
     name: Faten Ben Amor
@@ -41,33 +44,45 @@ authorship:
     orcid: 0000-0002-4071-5444
     institution: University of Sfax
   author_count: 9
-  authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-data:
-  status: not_reviewed
-  evidence: not_reviewed
-funding:
   countries:
   - FRA
-  funders:
-  - Centre National de la Recherche Scientifique
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  evidence: stated
+  facilities:
+  - Laboratoire BRM-PBA, Ifremer, Nantes
+  - Plateforme de Spectrométrie de Masse et Protéomique, Centre de Biophysique Moléculaire, CNRS, Orléans
+  note: Sites from the acknowledgements, which thank both for proteomic and mass spectrometry work.
+data:
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
+funding:
+  countries: []
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC5618432):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: proteomics
   platform: gel_based
-  evidence: inferred
+  label: 2-DE of Dunaliella proteins under carotenogenic conditions
+  evidence: stated
+- omics_type: proteomics
+  platform: LC-MS
+  label: nanoUHPLC-QTOF MS identification of differential spots
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

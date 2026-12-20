@@ -1,6 +1,6 @@
 id: AOA000382
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparison of the composition and antiplasmodial activity of Artemisia annua teas using an untargeted
   metabolomic approach
 year: 2025
@@ -19,8 +19,11 @@ organism_group: plant
 sample_origin:
   countries:
   - BEN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  - FRA
+  evidence: stated
+  sites:
+  - Ten Artemisia annua plantations in Benin, including Banigbé
+  - Conservatoire botanique de Soual, France
 authorship:
   first_author:
     name: Agnès Aubouy
@@ -46,35 +49,45 @@ authorship:
     orcid: 0000-0002-1675-9105
     institution: Université Toulouse III - Paul Sabatier
   author_count: 14
-  authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  authors_with_african_affiliation: 0
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Dionex Ultimate 3000 UPLC-HRMS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: DataSuds (IRD)
+    accession: 10.23708/HZ6LA1
+    operator_country: FRA
+  note: UPLC-HRMS chromatograms and metadata in the IRD institutional repository DataSuds.
 funding:
-  countries:
-  - FRA
-  funders:
-  - Les Laboratories Pierre Fabre
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  countries: []
+  evidence: stated
+  note: The article states that the authors received no specific funding.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12373170):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  acquisition:
-  - srm_mrm
+  label: Untargeted UPLC-HRMS metabolomics of A. annua teas
+  evidence: stated
+ethics:
+  approval: approved
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  approvals:
+  - body: Research Ethics Committee, Institute of Applied Biomedical Sciences (CER-ISBA)
+    country: BEN
+    reference: '146'

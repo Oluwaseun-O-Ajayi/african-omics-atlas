@@ -1,6 +1,6 @@
 id: AOA000243
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Untargeted Metabolomic Profiling, Multivariate Analysis and Biological Evaluation of the True Mangrove
   (Rhizophora mucronata Lam.)
 year: 2019
@@ -17,8 +17,11 @@ platforms:
 - LC-MS
 organism_group: plant
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - MUS
+  evidence: stated
+  sites:
+  - Coastline of Bras D'Eau
 authorship:
   first_author:
     name: Nabeelah Bibi Sadeer
@@ -50,26 +53,35 @@ authorship:
     institution: University of Mauritius
   author_count: 9
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 6550 iFunnel Q-TOF.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The article states that the research received no external funding.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6827162):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Untargeted UHPLC-QTOF profiling of mangrove organ extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

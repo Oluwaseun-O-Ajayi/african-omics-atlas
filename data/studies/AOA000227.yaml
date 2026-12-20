@@ -1,6 +1,6 @@
 id: AOA000227
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Contribution towards a Metabolite Profile of the Detoxification of Benzoic Acid through Glycine
   Conjugation: An Intervention Study'
 year: 2016
@@ -15,10 +15,13 @@ omics_types:
 - metabolomics
 platforms:
 - NMR
-organism_group: food
+organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Health Clinic, North-West University (Potchefstroom)
 authorship:
   first_author:
     name: Cindy Irwin
@@ -36,33 +39,46 @@ authorship:
     - ZAF
     institution: North-West University
   author_count: 6
-  authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - NMR facility, Centre for Human Metabolomics, North-West University
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the manuscript and Supporting Information file S2.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Technology Innovation Agency, Department of Science and Technology
+  - National Research Foundation (postgraduate bursary)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC5132330):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR urine metabolomics (Bruker Avance III HD 500 MHz)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Health Sciences Ethical Committee, North-West University
+    country: ZAF
+    reference: NWU-00045-12-S1

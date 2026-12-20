@@ -1,6 +1,6 @@
 id: AOA000233
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Extensive alterations of blood metabolites in pediatric cerebral malaria
 year: 2017
 journal: PLoS ONE
@@ -13,13 +13,15 @@ publication_type: research_article
 omics_types:
 - metabolomics
 platforms:
+- LC-MS
 - GC-MS
 organism_group: human
 sample_origin:
   countries:
   - MWI
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Blantyre Malaria Project, Blantyre
 authorship:
   first_author:
     name: Sanchit Gupta
@@ -41,37 +43,55 @@ authorship:
     institution: Albert Einstein College of Medicine
   author_count: 9
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - USA
+  evidence: stated
+  facilities:
+  - Metabolon, Durham, NC
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: Within the paper and its Supporting Information files.
 funding:
   countries:
   - USA
+  evidence: stated
   funders:
-  - Georgia Clinical and Translational Science Alliance
-  - National Institutes of Health
-  - National Cancer Institute
-  - National Institute of Allergy and Infectious Diseases
-  - National Institute of Diabetes and Digestive and Kidney Diseases
-  - National Center for Advancing Translational Sciences
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Institute of Allergy and Infectious Diseases (1R011AI077623, 1RC1AI086224)
+  - NIH National Center for Advancing Translational Sciences, Einstein-Montefiore CTSA (UL1TR001073)
+  - Stable Isotope and Metabolomics Core Facility, Diabetes Research and Training Center, Albert Einstein
+    College of Medicine
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC5398544):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
+  platform: LC-MS
+  label: Untargeted UHPLC-MS/MS plasma metabolomics (Metabolon)
+  evidence: stated
+- omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS plasma metabolomics (Metabolon)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: College of Medicine Research and Ethics Committee, University of Malawi
+    country: MWI
+  - body: Institutional Review Board, Michigan State University
+    country: USA
+  - body: Institutional Review Board, Albert Einstein College of Medicine
+    country: USA
+  note: Written consent from a parent or guardian.

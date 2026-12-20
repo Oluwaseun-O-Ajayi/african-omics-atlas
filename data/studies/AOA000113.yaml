@@ -1,6 +1,6 @@
 id: AOA000113
 schema_version: '1.3'
-status: indexed
+status: verified
 title: A Comparative Metabolomics Approach for Egyptian Mango Fruits Classification Based on UV and UPLC/MS
   and in Relation to Its Antioxidant Effect
 year: 2022
@@ -19,8 +19,11 @@ organism_group: plant
 sample_origin:
   countries:
   - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Sharqia Governorate
+  - Farmlands on the Cairo-Alexandria desert road (Nubaria)
+  - Ismailia Governorate
 authorship:
   first_author:
     name: Mohamed Ali Farag
@@ -46,30 +49,40 @@ authorship:
     orcid: 0000-0003-2060-8235
     institution: Leibniz Institute of Plant Biochemistry
   author_count: 7
-  authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  authors_with_african_affiliation: 5
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Dionex UltiMate 3000 with Bruker microTOF-Q.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Available on request from the corresponding author.
 funding:
   countries:
   - DEU
+  evidence: stated
   funders:
-  - Alexander von Humboldt-Stiftung
-  - Deutsche Forschungsgemeinschaft
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Alexander von Humboldt Foundation
+  - Deutsche Forschungsgemeinschaft (Project-ID 172116086, SFB 926)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC9318453):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-MS profiling of mango fruit cultivars
+  evidence: stated

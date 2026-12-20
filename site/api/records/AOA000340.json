@@ -1,7 +1,7 @@
 {
  "id": "AOA000340",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Proteomic analysis of peripheral blood mononuclear cells isolated from patients with pulmonary tuberculosis: A pilot study from Zanzibar, Tanzania",
  "year": 2023,
  "journal": "PLoS ONE",
@@ -23,8 +23,10 @@
   "countries": [
    "TZA"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Mnazi Mmoja Hospital, Zanzibar"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -54,72 +56,82 @@
   ],
   "author_count": 9,
   "authors_with_african_affiliation": 1,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [
-   "Proteomics Unit of the University of Bergen"
-  ],
-  "note": "Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet checked by a curator."
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo Orbitrap."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "PRIDE",
+    "accession": "PXD029634"
+   }
+  ]
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "European Commission",
-   "Universitetet i Bergen",
-   "Norges Forskningsråd",
-   "European and Developing Countries Clinical Trials Partnership"
+  "countries": [
+   "BEL",
+   "NOR"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "Research Council of Norway, Global Health and Vaccination Programme (234457)",
+   "EDCTP2 programme, supported by the European Union"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC9928017): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "proteomics",
    "platform": "LC-MS",
+   "label": "Label-free LC-MS/MS PBMC proteomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
-    }
-   ],
-   "quantification": [
-    {
-     "value": "label_free",
-     "label": "Label-free (proteomics)",
-     "cv": "MS:1001834"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Regional Committee for Medical and Health Research Ethics of Western Norway (REK Vest)",
+    "country": "NOR"
+   },
+   {
+    "body": "Zanzibar Medical Research and Ethics Committee (ZAMREC)",
+    "country": "TZA"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 18,
-  "filled": 4,
+  "percent": 23,
+  "filled": 5,
   "total": 22,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -127,6 +139,7 @@
    "Assay 1: Ion polarity",
    "Assay 1: Mass analyzer(s)",
    "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
    "Assay 1: False discovery rate threshold (%)",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
@@ -138,9 +151,6 @@
  "facets": {
   "platform": [
    "LC-MS"
-  ],
-  "quantification": [
-   "label_free"
   ]
  },
  "organisations": [
@@ -169,53 +179,21 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "facility",
-   "name": "Proteomics Unit of the University of Bergen",
-   "ror": "https://ror.org/03zga2b32",
-   "ror_name": "University of Bergen",
-   "ror_country": "NO",
-   "ror_source": "ror_affiliation"
+   "role": "funder",
+   "name": "Research Council of Norway, Global Health and Vaccination Programme (234457)"
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Universitetet i Bergen",
-   "ror": "https://ror.org/03zga2b32",
-   "ror_name": "University of Bergen",
-   "ror_country": "NO",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Norges Forskningsråd",
-   "ror": "https://ror.org/00epmv149",
-   "ror_name": "The Research Council of Norway",
-   "ror_country": "NO",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "European and Developing Countries Clinical Trials Partnership",
-   "ror": "https://ror.org/031jv9v19",
-   "ror_name": "European & Developing Countries Clinical Trials Partnership",
-   "ror_country": "NL",
-   "ror_source": "ror_affiliation"
+   "name": "EDCTP2 programme, supported by the European Union"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "abroad",
+  "funding": "external",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "TZA"

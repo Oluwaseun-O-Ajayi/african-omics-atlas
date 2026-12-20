@@ -1,7 +1,7 @@
 {
  "id": "AOA000288",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Fecal Metabolic Profiling of Breast Cancer Patients during Neoadjuvant Chemotherapy Reveals Potential Biomarkers",
  "year": 2021,
  "journal": "Molecules",
@@ -25,7 +25,7 @@
   ],
   "evidence": "stated",
   "sites": [
-   "Institute Salah-Azaiz, Tunis"
+   "Institute Salah Azaïz, Tunis"
   ]
  },
  "authorship": {
@@ -65,55 +65,67 @@
   ],
   "author_count": 12,
   "authors_with_african_affiliation": 9,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Bruker 600 MHz AVANCE III."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "stated",
+  "note": "The article states that the research received no external funding."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC8070723): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-20",
   "last_modified": "2026-12-10"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H NMR fecal metabolomics",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Ethics Committee, Tunisian Association for the Fight against Cancer",
+    "country": "TUN",
+    "reference": "Avis-01-2018 CE-ATCC"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 11,
-  "filled": 2,
+  "percent": 26,
+  "filled": 5,
   "total": 19,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -168,11 +180,11 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "none",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "TUN"

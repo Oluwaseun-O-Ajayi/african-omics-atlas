@@ -1,6 +1,6 @@
 id: AOA000251
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomic Fingerprinting of Potato Cultivars Differing in Susceptibility to Spongospora subterranea
   f. sp. subterranea Root Infection
 year: 2020
@@ -17,17 +17,16 @@ platforms:
 - LC-MS
 organism_group: plant
 sample_origin:
-  countries:
-  - ZAF
-  evidence: stated
-  sites:
-  - Potato cultivars grown in South Africa
+  countries: []
+  evidence: not_stated
+  note: Potato cultivars grown in a greenhouse and inoculated with Spongospora from infected field tubers;
+    no field sampling site is given.
 authorship:
   first_author:
     name: Moleboheng Lekota
     countries:
-    - LSO
     - ZAF
+    - LSO
     orcid: 0000-0002-6041-0904
     institution: National University of Lesotho
   senior_author:
@@ -44,36 +43,45 @@ authorship:
     institution: Forestry and Agricultural Biotechnology Institute
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - LC-MS (SYNAPT) section, Chemistry Department, University of Pretoria
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
-  - FRA
   - USA
   - ZAF
+  evidence: stated
   funders:
-  - Schlumberger Foundation
-  - National Research Foundation
-  - Fondation Schlumberger pour l’Education et la Recherche
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation (SFH150713125561)
+  - Schlumberger Foundation (41167008)
+  - Potato Industry Development Trust of South Africa (scholarship)
+  note: The Schlumberger Foundation operates through Schlumberger Foundation Inc. (USA) and the Schlumberger
+    Stichting Fund (Netherlands); recorded under the USA.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7312161):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: UPLC-TOF-MS fingerprinting of roots and root exudates
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
