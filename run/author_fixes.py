@@ -19,6 +19,7 @@ NAME_FIXES = {
 
 _T, _F, _Z, _U, _G, _Ug = ["TUN"], ["FRA"], ["ZAF"], ["USA"], ["GBR"], ["UGA"]
 BY_HAND = {k: [{"surname": s, "given": g, "countries": c} for g, s, c in v] for k, v in {
+    "AOA000359": [("Mhlonipheni Nhlakanipho", "Msomi", _Z), ("Gerhard", "Prinsloo", _Z), ("Noluyolo", "Nogemane", _Z)],
     "AOA000007": [("Mpumelelo M", "Nkomo", _Z), ("David DR", "Katerere", _Z), ("Hester HF", "Vismer", _Z),
                   ("Thomas T", "Cruz", _F), ("Stephane S", "Balayssac", _F), ("Myriam M", "Malet-Martino", _F),
                   ("Nokwanda NP", "Makunga", _Z)],

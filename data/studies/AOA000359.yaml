@@ -1,6 +1,6 @@
 id: AOA000359
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 1H-NMR-based metabolomic profiling and proteomic analysis of soybean (Glycine max L.) in response
   to dicarboxylic acids (photon) application as a stress priming agent
 year: 2024
@@ -15,12 +15,17 @@ omics_types:
 - metabolomics
 - proteomics
 platforms:
-- GC-MS
 - NMR
+- GC-MS
+- LC-MS
 organism_group: plant
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - Horticulture Centre, University of South Africa
+  note: Soybean grown under shade net and sprayed with dicarboxylic acids.
 authorship:
   first_author:
     name: Mhlonipheni Msomi
@@ -42,29 +47,52 @@ authorship:
     institution: University of South Africa
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-data:
-  status: not_reviewed
-  evidence: not_reviewed
-funding:
   countries:
   - ZAF
+  evidence: stated
+  facilities:
+  - CSIR NMR and Proteomics laboratories
+  note: Sites from the acknowledgements, which thank the CSIR NMR and proteomics laboratory staff.
+data:
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: Mendeley Data
+    accession: 10.17632/fzygvnzbw7.2
+funding:
+  countries:
+  - USA
+  evidence: stated
   funders:
-  - Council for Scientific and Industrial Research, South Africa
-  - University of South Africa
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Crop Microclimate Management Inc.
+  note: Crop Microclimate Management is a US company headquartered in Wilmington.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11414495):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: NMR
+  label: 1H NMR leaf metabolomics
+  evidence: stated
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS of soybean leaves
+  evidence: stated
+- omics_type: proteomics
+  platform: LC-MS
+  label: LC-MS/MS leaf proteomics
+  evidence: stated

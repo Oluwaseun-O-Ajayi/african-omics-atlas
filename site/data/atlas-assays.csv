@@ -437,6 +437,9 @@ AOA000355,1,metabolomics,ambient-MS,,,,,,,,,,,,,stated
 AOA000356,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000357,1,metabolomics,LC-MS,,,,,,,,,,,,,inferred
 AOA000358,1,metabolomics,GC-MS,,,,,,,,,,,,,stated
+AOA000359,1,metabolomics,NMR,,,,,,,,,,,,,stated
+AOA000359,2,metabolomics,GC-MS,,,,,,,,,,,,,stated
+AOA000359,3,proteomics,LC-MS,,,,,,,,,,,,,stated
 AOA000360,1,metabolomics,LC-MS,,,,,,,,,,,,,stated
 AOA000361,1,metabolomics,GC-MS,,,,,,,,,,,,,stated
 AOA000362,1,proteomics,LC-MS,,,,,,,,,,,,,stated
