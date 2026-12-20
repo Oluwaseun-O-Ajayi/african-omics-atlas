@@ -1,6 +1,6 @@
 id: AOA000375
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Plasma metabolites in childhood Burkitt lymphoma cases and cancer-free controls in Uganda
 year: 2024
 journal: Metabolomics
@@ -18,8 +18,9 @@ organism_group: human
 sample_origin:
   countries:
   - UGA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Two districts in Uganda (EMBLEM study)
 authorship:
   first_author:
     name: Jiaqi Huang
@@ -41,40 +42,57 @@ authorship:
     institution: United States Department of Health and Human Services
   author_count: 18
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - USA
+  evidence: stated
+  facilities:
+  - Trans-NIH Metabolomics Core Facility
+  note: The acknowledgements thank the facility for generating and analysing the metabolomics data.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: on_request
+  evidence: stated
+  note: Covariate data available from the corresponding author on request.
 funding:
   countries:
   - CHN
   - USA
+  evidence: stated
   funders:
-  - U.S. Department of Health and Human Services
-  - National Natural Science Foundation of China
-  - Central South University
-  - National Institutes of Health
-  - National Heart, Lung, and Blood Institute
-  - National Cancer Institute
-  - National Institute of Allergy and Infectious Diseases
-  - Division of Cancer Epidemiology and Genetics
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Intramural Research Programs of the National Cancer Institute, NIAID, NIEHS and NIA, National Institutes
+    of Health
+  - National Natural Science Foundation of China (82100949)
+  - Hunan Province Outstanding Young Investigator Award (2022JJ10094)
+  - Central South University (2023QYJC008)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11213758):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Targeted plasma metabolomics with the Biocrates MxP 500 kit (FIA-MS/MS and LC-MS/MS, 6500+ QTRAP)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Uganda Virus Research Institute
+    country: UGA
+    reference: GC/127
+  - body: Uganda National Council for Science and Technology
+    country: UGA
+    reference: HS816
+  - body: National Cancer Institute
+    country: USA
+    reference: 10-C-N133
+  note: Written consent from guardians and assent from children aged seven or older.

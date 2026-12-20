@@ -1,7 +1,7 @@
 {
  "id": "AOA000581",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Systems analysis unravels a common rural-urban gradient in immunological profile, function, and metabolic dependencies",
  "year": 2025,
  "journal": "Science Advances",
@@ -13,7 +13,8 @@
  },
  "publication_type": "research_article",
  "omics_types": [
-  "metabolomics"
+  "glycoproteomics",
+  "proteomics"
  ],
  "platforms": [
   "LC-MS",
@@ -22,10 +23,17 @@
  "organism_group": "human",
  "sample_origin": {
   "countries": [
+   "IDN",
+   "NLD",
    "SEN"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Pakh and Richard Toll, northern Senegal (rural)",
+   "Dakar (urban)",
+   "Leiden University Medical Center, Netherlands",
+   "Independent validation cohort, Indonesia"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -88,55 +96,139 @@
   ],
   "author_count": 24,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed",
-  "facilities": [],
-  "note": ""
+  "countries": [
+   "NLD"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Center for Proteomics and Metabolomics, Leiden University Medical Center",
+   "Flow Cytometry Core Facility, Leiden University Medical Center"
+  ],
+  "note": "Sites from the acknowledgements: IgG Fc glycosylation profiling and mass cytometry acquisition."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "public_repository",
+  "evidence": "stated",
+  "deposits": [
+   {
+    "repository": "Zenodo",
+    "accession": "10.5281/zenodo.14967877"
+   }
+  ],
+  "note": "Data needed for the conclusions are in the paper and supplement; analysis scripts and data on Zenodo and GitHub."
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "Silicon Valley Community Foundation",
-   "European Commission",
-   "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
-   "Leids Universitair Medisch Centrum"
+  "countries": [
+   "BEL",
+   "NLD",
+   "USA"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "EDCTP2 programme, supported by the European Union (TMA20216CDF-1595)",
+   "NWO Spinoza Prize 2021",
+   "NWO-WOTRO Science for Global Development (W 07.30318.019)",
+   "European Research Council Advanced Grant (101055179)",
+   "Silicon Valley Community Foundation (DAF2020-217471)"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-27",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-28"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12042899): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-28",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Ethics committee, Cheikh Anta Diop University of Dakar",
+    "country": "SEN",
+    "reference": "0339/2018/CER/UCAD"
+   },
+   {
+    "body": "Leiden University Medical Center (CCMO)",
+    "country": "NLD",
+    "reference": "NL66287.058.18"
+   }
+  ]
+ },
+ "assays": [
+  {
+   "omics_type": "glycoproteomics",
+   "platform": "LC-MS",
+   "label": "LC-MS IgG Fc glycopeptide profiling",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "proteomics",
+   "platform": "mass_cytometry",
+   "label": "Mass cytometry immune cell profiling",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
  ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 15,
+  "filled": 5,
+  "total": 33,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: False discovery rate threshold (%)",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Digestion enzyme",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Number of targets measured",
+   "Assay 2: Elements or species measured",
+   "Assay 2: Quantification",
+   "Assay 2: False discovery rate threshold (%)",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Digestion enzyme",
+   "Assay 2: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "LC-MS",
+   "mass_cytometry"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -195,48 +287,43 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Silicon Valley Community Foundation",
-   "ror": "https://ror.org/001ader08",
-   "ror_name": "Silicon Valley Community Foundation",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "role": "facility",
+   "name": "Center for Proteomics and Metabolomics, Leiden University Medical Center"
+  },
+  {
+   "role": "facility",
+   "name": "Flow Cytometry Core Facility, Leiden University Medical Center"
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
-   "ror_country": "BE",
-   "ror_source": "ror_affiliation"
+   "name": "EDCTP2 programme, supported by the European Union (TMA20216CDF-1595)"
   },
   {
    "role": "funder",
-   "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
-   "ror": "https://ror.org/04jsz6e67",
-   "ror_name": "Dutch Research Council",
-   "ror_country": "NL",
-   "ror_source": "ror_affiliation"
+   "name": "NWO Spinoza Prize 2021"
   },
   {
    "role": "funder",
-   "name": "Leids Universitair Medisch Centrum",
-   "ror": "https://ror.org/05xvt9f17",
-   "ror_name": "Leiden University Medical Center",
-   "ror_country": "NL",
-   "ror_source": "ror_affiliation"
+   "name": "NWO-WOTRO Science for Global Development (W 07.30318.019)"
+  },
+  {
+   "role": "funder",
+   "name": "European Research Council Advanced Grant (101055179)"
+  },
+  {
+   "role": "funder",
+   "name": "Silicon Valley Community Foundation (DAF2020-217471)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "abroad",
+  "data_custody": "abroad",
+  "funding": "external",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "SEN"
- ],
- "assays": []
+ ]
 }

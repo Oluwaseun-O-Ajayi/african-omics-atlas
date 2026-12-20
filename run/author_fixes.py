@@ -19,6 +19,20 @@ NAME_FIXES = {
 
 _T, _F, _Z, _U, _G, _Ug = ["TUN"], ["FRA"], ["ZAF"], ["USA"], ["GBR"], ["UGA"]
 BY_HAND = {k: [{"surname": s, "given": g, "countries": c} for g, s, c in v] for k, v in {
+    "AOA000007": [("Mpumelelo M", "Nkomo", _Z), ("David DR", "Katerere", _Z), ("Hester HF", "Vismer", _Z),
+                  ("Thomas T", "Cruz", _F), ("Stephane S", "Balayssac", _F), ("Myriam M", "Malet-Martino", _F),
+                  ("Nokwanda NP", "Makunga", _Z)],
+    "AOA000365": [("Ayo P.", "Doumatey", _U), ("Daniel", "Shriner", _U), ("Jie", "Zhou", _U), ("Lin", "Lei", _U),
+                  ("Guanjie", "Chen", _U), ("Omolara", "Oluwasola-Taiwo", ["NGA"]), ("Susan", "Nkem", ["NGA"]),
+                  ("Adela", "Ogundeji", ["NGA"]), ("Sally N.", "Adebamowo", _U), ("Amy R.", "Bentley", _U),
+                  ("Mateus H.", "Gouveia", _U), ("Karlijn A. C.", "Meeks", _U), ("Clement A.", "Adebamowo", _U),
+                  ("Adebowale A.", "Adeyemo", _U), ("Charles N.", "Rotimi", _U)],
+    "AOA000375": [("Jiaqi", "Huang", ["CHN"]), ("Hadijah", "Nabalende", _Ug), ("M. Constanza", "Camargo", _U),
+                  ("Jacqueline", "Lovett", _U), ("Isaac", "Otim", _Ug), ("Ismail D.", "Legason", _Ug),
+                  ("Martin D.", "Ogwang", _Ug), ("Patrick", "Kerchan", _Ug), ("Tobias", "Kinyera", _Ug),
+                  ("Leona W.", "Ayers", _U), ("Kishor", "Bhatia", _U), ("James J.", "Goedert", _U),
+                  ("Steven J.", "Reynolds", _U), ("Peter D.", "Crompton", _U), ("Steven C.", "Moore", _U),
+                  ("Ruin", "Moaddel", _U), ("Demetrius", "Albanes", _U), ("Sam M.", "Mbulaiteye", _U)],
     "AOA000214": [("Sayda", "Kamoun-Essghaier", _T), ("Ikram", "Guizani", _T), ("Jean Marc", "Strub", _F),
                   ("Alain", "Van Dorsselaer", _F), ("Kamel", "Mabrouk", _F), ("Lazhar", "Ouelhazi", _T),
                   ("Koussay", "Dellagi", _T)],

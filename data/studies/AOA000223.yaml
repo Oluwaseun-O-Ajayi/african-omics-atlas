@@ -1,6 +1,6 @@
 id: AOA000223
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Metabolomics driven analysis of Erythrina lysistemon cell suspension culture in response to methyl
   jasmonate elicitation
 year: 2016
@@ -20,8 +20,8 @@ sample_origin:
   countries:
   - EGY
   evidence: stated
-  sites:
-  - Erythrina lysistemon trees authenticated at Cairo University
+  note: Cell suspension cultures started from seeds collected from authenticated trees in Egypt; no collection
+    site is named.
 authorship:
   first_author:
     name: Mohamed Ali Farag
@@ -43,32 +43,40 @@ authorship:
     institution: Cairo University
   author_count: 3
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - DEU
   - EGY
+  evidence: stated
   funders:
-  - Alexander von Humboldt-Stiftung
-  - Science and Technology Development Fund
-  - Leibniz-Institut für Pflanzenbiochemie
-  - Leibniz-Gemeinschaft
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Science and Technology Development Fund, Egypt (12594)
+  - Alexander von Humboldt Foundation
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC4969090):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-MS profiling of methyl jasmonate-elicited cell cultures
+  evidence: stated

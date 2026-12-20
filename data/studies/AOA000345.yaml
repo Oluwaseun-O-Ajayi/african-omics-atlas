@@ -1,6 +1,6 @@
 id: AOA000345
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Assessment of metabolome diversity in black and white pepper in response to autoclaving using MS-
   and NMR-based metabolomics and in relation to its remote and direct antimicrobial effects against food-borne
   pathogens
@@ -19,8 +19,10 @@ platforms:
 - NMR
 organism_group: food
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - MYS
+  evidence: stated
+  note: Black and white pepper fruits provided from Malaysia; no collection site is named.
 authorship:
   first_author:
     name: Mostafa H. Baky
@@ -42,35 +44,42 @@ authorship:
     institution: Cairo University
   author_count: 4
   authors_with_african_affiliation: 3
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent VNMRS 600 NMR.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - EGY
+  evidence: stated
   funders:
-  - Science and Technology Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Science, Technology & Innovation Funding Authority (STDF), Egypt (47051)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC10989240):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
-  platform: GC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR metabolomics of autoclaved pepper
+  evidence: stated
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS of volatiles and silylated primary metabolites
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

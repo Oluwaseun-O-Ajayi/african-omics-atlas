@@ -1,6 +1,6 @@
 id: AOA000226
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: Lipidomic Modulation in Stressed Albino Rats Is Altered by Yolk and Albumen of Quail (Coturnix
   japonica) Egg and Poultry Feed
 year: 2016
@@ -62,3 +62,8 @@ assays:
 - omics_type: lipidomics
   platform: GC-MS
   evidence: inferred
+withdrawal:
+  date: '2026-12-20'
+  reason: out_of_scope
+  note: GC-MS of about ten fatty acids in an egg-yolk extract; the rat measurements are routine biochemistry.
+    Below the 20-analyte omics threshold.

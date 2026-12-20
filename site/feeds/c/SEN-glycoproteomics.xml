@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added glycoproteomics studies, Senegal</title>
+  <id>https://africanomicsatlas.org/feeds/c/SEN-glycoproteomics.xml</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/SEN-glycoproteomics.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>Systems analysis unravels a common rural-urban gradient in immunological profile, function, and metabolic dependencies</title>
+    <id>https://africanomicsatlas.org/s/AOA000581.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000581.html"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Glycoproteomics, Proteomics; Science Advances 2025; AOA000581</summary>
+  </entry>
+</feed>

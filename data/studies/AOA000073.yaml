@@ -1,6 +1,6 @@
 id: AOA000073
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: Secondary Metabolite Profiling, In Vitro Antimicrobial Activity Evaluation, and In Vivo Acute Toxicity
   Assessment of Osyris quadripartita and Toddalia asiatica Leaves and Stem Bark Extracts
 year: 2026
@@ -82,3 +82,8 @@ assays:
 - omics_type: metabolomics
   platform: NMR
   evidence: inferred
+withdrawal:
+  date: '2026-12-20'
+  reason: out_of_scope
+  note: Reports only qualitative tests for compound classes (alkaloids, flavonoids and others); no omics
+    measurement.

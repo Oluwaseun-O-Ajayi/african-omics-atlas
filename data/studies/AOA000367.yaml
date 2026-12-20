@@ -1,6 +1,6 @@
 id: AOA000367
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Metabolomics and in-vitro bioactivities studies of fermented Musa paradisiaca pulp: A potential
   alpha-amylase inhibitor'
 year: 2024
@@ -22,7 +22,7 @@ sample_origin:
   - NGA
   evidence: stated
   sites:
-  - Redeemer's University, Ede, Osun State
+  - Redeemer's University Botanical Garden, Ede, Osun State
 authorship:
   first_author:
     name: Adeleke Atunnise
@@ -48,30 +48,40 @@ authorship:
     orcid: 0000-0003-4615-6492
     institution: University of South Africa
   author_count: 6
-  authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Bruker Avance III 400 MHz NMR and UPLC-QTOF-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC10839803):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR metabolomics of fermenting plantain pulp
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-QTOF-MS profiling of the day-9 extract
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

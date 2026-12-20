@@ -20,6 +20,14 @@
    "url": "records/AOA000032.json"
   },
   {
+   "id": "AOA000073",
+   "status": "withdrawn",
+   "title": "Secondary Metabolite Profiling, In Vitro Antimicrobial Activity Evaluation, and In Vivo Acute Toxicity Assessment of Osyris quadripartita and Toddalia asiatica Leaves and Stem Bark Extracts",
+   "year": 2026,
+   "doi": "10.1155/jotm/8295438",
+   "url": "records/AOA000073.json"
+  },
+  {
    "id": "AOA000133",
    "status": "withdrawn",
    "title": "Multicenter Untargeted Metabolomics Study of Dementia: Investigating Potential Biomarkers and Pathways",
@@ -100,6 +108,14 @@
    "url": "records/AOA000212.json"
   },
   {
+   "id": "AOA000226",
+   "status": "withdrawn",
+   "title": "Lipidomic Modulation in Stressed Albino Rats Is Altered by Yolk and Albumen of Quail (Coturnix japonica) Egg and Poultry Feed",
+   "year": 2016,
+   "doi": "10.1155/2016/2565178",
+   "url": "records/AOA000226.json"
+  },
+  {
    "id": "AOA000237",
    "status": "withdrawn",
    "title": "Proteomic Analysis of Differentially-Expressed Proteins in the Liver of Streptozotocin-Induced Diabetic Rats Treated with Parkia biglobosa Protein Isolate",
@@ -122,6 +138,14 @@
    "year": 2022,
    "doi": "10.1371/journal.pone.0278096",
    "url": "records/AOA000301.json"
+  },
+  {
+   "id": "AOA000305",
+   "status": "withdrawn",
+   "title": "Anti-prostate cancer metabolites from the soil-derived Aspergillus neoniveus",
+   "year": 2022,
+   "doi": "10.3389/fphar.2022.1006062",
+   "url": "records/AOA000305.json"
   },
   {
    "id": "AOA000414",
@@ -154,6 +178,14 @@
    "year": 2016,
    "doi": "10.1186/s12953-017-0113-5",
    "url": "records/AOA000476.json"
+  },
+  {
+   "id": "AOA000485",
+   "status": "withdrawn",
+   "title": "Metabolic Profile of Senegalese Sole (Solea senegalensis) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture",
+   "year": 2025,
+   "doi": "10.3390/molecules30122518",
+   "url": "records/AOA000485.json"
   },
   {
    "id": "AOA000492",
@@ -202,6 +234,14 @@
    "year": 2025,
    "doi": "10.1016/j.ijid.2024.107621",
    "url": "records/AOA000505.json"
+  },
+  {
+   "id": "AOA000524",
+   "status": "withdrawn",
+   "title": "Phenylalanine metabolism and tetrahydrobiopterin bio-availability in COVID-19 and HIV",
+   "year": 2023,
+   "doi": "10.1016/j.heliyon.2023.e15010",
+   "url": "records/AOA000524.json"
   },
   {
    "id": "AOA000525",
@@ -413,7 +453,7 @@
   },
   {
    "id": "AOA000007",
-   "status": "indexed",
+   "status": "verified",
    "title": "Fusarium inhibition by wild populations of the medicinal plant Salvia africana-lutea L. linked to metabolomic profiling",
    "year": 2014,
    "doi": "10.1186/1472-6882-14-99",
@@ -924,14 +964,6 @@
    "url": "records/AOA000072.json"
   },
   {
-   "id": "AOA000073",
-   "status": "indexed",
-   "title": "Secondary Metabolite Profiling, In Vitro Antimicrobial Activity Evaluation, and In Vivo Acute Toxicity Assessment of Osyris quadripartita and Toddalia asiatica Leaves and Stem Bark Extracts",
-   "year": 2026,
-   "doi": "10.1155/jotm/8295438",
-   "url": "records/AOA000073.json"
-  },
-  {
    "id": "AOA000074",
    "status": "verified",
    "title": "Identifying Key Metabolites in South African Medicinal Plants Using Dual Electrospray Ionization Metabolomics",
@@ -1125,7 +1157,7 @@
   },
   {
    "id": "AOA000098",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomics in plasma of Malawian children 7 years after surviving severe acute malnutrition: “ChroSAM” a cohort study",
    "year": 2019,
    "doi": "10.1016/j.ebiom.2019.06.041",
@@ -1989,7 +2021,7 @@
   },
   {
    "id": "AOA000216",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparative Analysis of Sorghum bicolor Proteome in Response to Drought Stress and following Recovery",
    "year": 2014,
    "doi": "10.1155/2014/395905",
@@ -2045,7 +2077,7 @@
   },
   {
    "id": "AOA000223",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomics driven analysis of Erythrina lysistemon cell suspension culture in response to methyl jasmonate elicitation",
    "year": 2016,
    "doi": "10.1016/j.jare.2016.07.002",
@@ -2066,14 +2098,6 @@
    "year": 2016,
    "doi": "10.1371/journal.pone.0163572",
    "url": "records/AOA000225.json"
-  },
-  {
-   "id": "AOA000226",
-   "status": "indexed",
-   "title": "Lipidomic Modulation in Stressed Albino Rats Is Altered by Yolk and Albumen of Quail (Coturnix japonica) Egg and Poultry Feed",
-   "year": 2016,
-   "doi": "10.1155/2016/2565178",
-   "url": "records/AOA000226.json"
   },
   {
    "id": "AOA000227",
@@ -2676,14 +2700,6 @@
    "url": "records/AOA000304.json"
   },
   {
-   "id": "AOA000305",
-   "status": "indexed",
-   "title": "Anti-prostate cancer metabolites from the soil-derived Aspergillus neoniveus",
-   "year": 2022,
-   "doi": "10.3389/fphar.2022.1006062",
-   "url": "records/AOA000305.json"
-  },
-  {
    "id": "AOA000306",
    "status": "verified",
    "title": "Antioxidant, Antimicrobial, and Metabolomic Characterization of Blanched Pomegranate Peel Extracts: Effect of Cultivar",
@@ -2845,7 +2861,7 @@
   },
   {
    "id": "AOA000326",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparative antisickling and antioxidant activities of Pseudobombax ellipticum cultivars in relation to their metabolite profiling using LC/MS",
    "year": 2023,
    "doi": "10.1039/d3ra03312k",
@@ -2925,7 +2941,7 @@
   },
   {
    "id": "AOA000336",
-   "status": "indexed",
+   "status": "verified",
    "title": "Markers of arterial stiffness and urinary metabolomics in young adults with early cardiovascular risk: the African-PREDICT study",
    "year": 2023,
    "doi": "10.1007/s11306-023-01987-y",
@@ -2997,7 +3013,7 @@
   },
   {
    "id": "AOA000345",
-   "status": "indexed",
+   "status": "verified",
    "title": "Assessment of metabolome diversity in black and white pepper in response to autoclaving using MS- and NMR-based metabolomics and in relation to its remote and direct antimicrobial effects against food-borne pathogens",
    "year": 2024,
    "doi": "10.1039/d4ra00100a",
@@ -3157,7 +3173,7 @@
   },
   {
    "id": "AOA000365",
-   "status": "indexed",
+   "status": "verified",
    "title": "Untargeted metabolomic profiling reveals molecular signatures associated with type 2 diabetes in Nigerians",
    "year": 2024,
    "doi": "10.1186/s13073-024-01308-5",
@@ -3173,7 +3189,7 @@
   },
   {
    "id": "AOA000367",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomics and in-vitro bioactivities studies of fermented Musa paradisiaca pulp: A potential alpha-amylase inhibitor",
    "year": 2024,
    "doi": "10.1016/j.heliyon.2024.e24659",
@@ -3237,7 +3253,7 @@
   },
   {
    "id": "AOA000375",
-   "status": "indexed",
+   "status": "verified",
    "title": "Plasma metabolites in childhood Burkitt lymphoma cases and cancer-free controls in Uganda",
    "year": 2024,
    "doi": "10.1007/s11306-024-02130-1",
@@ -3477,7 +3493,7 @@
   },
   {
    "id": "AOA000405",
-   "status": "indexed",
+   "status": "verified",
    "title": "GC‐MS‐Based Metabolomics for Understanding the Metabolite Profile of Mopane Worm (Gonimbrasia belina) and Sorghum (Sorghum bicolor L)",
    "year": 2025,
    "doi": "10.1111/1750-3841.70599",
@@ -3517,7 +3533,7 @@
   },
   {
    "id": "AOA000410",
-   "status": "indexed",
+   "status": "verified",
    "title": "Ethnic Differences in Protein Biomarkers of Peripartum Cardiomyopathy: A Proteomic Study on the EORP Cohort",
    "year": 2025,
    "doi": "10.1002/ehf2.15419",
@@ -4029,7 +4045,7 @@
   },
   {
    "id": "AOA000478",
-   "status": "indexed",
+   "status": "verified",
    "title": "Anticancer activity and metabolite profiling data of Penicillium janthinellum KTMT5",
    "year": 2020,
    "doi": "10.1016/j.dib.2019.104959",
@@ -4037,7 +4053,7 @@
   },
   {
    "id": "AOA000479",
-   "status": "indexed",
+   "status": "verified",
    "title": "Influence of Geographical Location on the Metabolic Production of Giant Barrel Sponges (Xestospongia spp.) Revealed by Metabolomics Tools",
    "year": 2020,
    "doi": "10.1021/acsomega.0c01151",
@@ -4084,14 +4100,6 @@
    "url": "records/AOA000484.json"
   },
   {
-   "id": "AOA000485",
-   "status": "indexed",
-   "title": "Metabolic Profile of Senegalese Sole (Solea senegalensis) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture",
-   "year": 2025,
-   "doi": "10.3390/molecules30122518",
-   "url": "records/AOA000485.json"
-  },
-  {
    "id": "AOA000486",
    "status": "verified",
    "title": "Global Proteomic Profiling of Cerebral Malaria-Infected Erythrocytes Reveals a Specific PfEMP1 Expression Pattern",
@@ -4101,7 +4109,7 @@
   },
   {
    "id": "AOA000487",
-   "status": "indexed",
+   "status": "verified",
    "title": "Metabolomics-constrained modelling reveals dominant oxidative metabolism in the Egyptian fruit bat myocardium",
    "year": 2026,
    "doi": "10.1371/journal.pone.0349571",
@@ -4309,7 +4317,7 @@
   },
   {
    "id": "AOA000519",
-   "status": "indexed",
+   "status": "verified",
    "title": "Evaluation of antiviral activity of Carica papaya leaves against SARS-CoV-2 assisted by metabolomic profiling",
    "year": 2022,
    "doi": "10.1039/d2ra04600h",
@@ -4346,14 +4354,6 @@
    "year": 2023,
    "doi": "10.1038/s41598-022-27119-5",
    "url": "records/AOA000523.json"
-  },
-  {
-   "id": "AOA000524",
-   "status": "indexed",
-   "title": "Phenylalanine metabolism and tetrahydrobiopterin bio-availability in COVID-19 and HIV",
-   "year": 2023,
-   "doi": "10.1016/j.heliyon.2023.e15010",
-   "url": "records/AOA000524.json"
   },
   {
    "id": "AOA000526",
@@ -4445,7 +4445,7 @@
   },
   {
    "id": "AOA000537",
-   "status": "indexed",
+   "status": "verified",
    "title": "Comparative genome mining and metabolomics reveal divergent NRPS-derived fengycin biosynthetic gene clusters in Bacillus halotolerans",
    "year": 2026,
    "doi": "10.1093/femsmc/xtag037",
@@ -4725,7 +4725,7 @@
   },
   {
    "id": "AOA000581",
-   "status": "indexed",
+   "status": "verified",
    "title": "Systems analysis unravels a common rural-urban gradient in immunological profile, function, and metabolic dependencies",
    "year": 2025,
    "doi": "10.1126/sciadv.adu0419",
@@ -4837,7 +4837,7 @@
   },
   {
    "id": "AOA000605",
-   "status": "indexed",
+   "status": "verified",
    "title": "Washingtonia robusta H. Wendl Leaf Metabolites Potentiate the Radiosensitivity of Hepatocellular Carcinoma Through Ki67 and PARP Inhibition",
    "year": 2025,
    "doi": "10.1177/15347354241308858",

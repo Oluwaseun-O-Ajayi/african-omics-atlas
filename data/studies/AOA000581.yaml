@@ -1,6 +1,6 @@
 id: AOA000581
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Systems analysis unravels a common rural-urban gradient in immunological profile, function, and
   metabolic dependencies
 year: 2025
@@ -12,16 +12,23 @@ identifiers:
   openalex: W4409983147
 publication_type: research_article
 omics_types:
-- metabolomics
+- glycoproteomics
+- proteomics
 platforms:
 - LC-MS
 - mass_cytometry
 organism_group: human
 sample_origin:
   countries:
+  - IDN
+  - NLD
   - SEN
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Pakh and Richard Toll, northern Senegal (rural)
+  - Dakar (urban)
+  - Leiden University Medical Center, Netherlands
+  - Independent validation cohort, Indonesia
 authorship:
   first_author:
     name: Mikhael D. Manurung
@@ -63,33 +70,64 @@ authorship:
     institution: Cheikh Anta Diop University
   author_count: 24
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
-  facilities: []
-  note: ''
+  countries:
+  - NLD
+  evidence: stated
+  facilities:
+  - Center for Proteomics and Metabolomics, Leiden University Medical Center
+  - Flow Cytometry Core Facility, Leiden University Medical Center
+  note: 'Sites from the acknowledgements: IgG Fc glycosylation profiling and mass cytometry acquisition.'
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: Zenodo
+    accession: 10.5281/zenodo.14967877
+  note: Data needed for the conclusions are in the paper and supplement; analysis scripts and data on
+    Zenodo and GitHub.
 funding:
-  countries: []
+  countries:
+  - BEL
+  - NLD
+  - USA
+  evidence: stated
   funders:
-  - Silicon Valley Community Foundation
-  - European Commission
-  - Nederlandse Organisatie voor Wetenschappelijk Onderzoek
-  - Leids Universitair Medisch Centrum
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - EDCTP2 programme, supported by the European Union (TMA20216CDF-1595)
+  - NWO Spinoza Prize 2021
+  - NWO-WOTRO Science for Global Development (W 07.30318.019)
+  - European Research Council Advanced Grant (101055179)
+  - Silicon Valley Community Foundation (DAF2020-217471)
+  note: European Union funds are recorded under Belgium (European Commission, Brussels).
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12042899):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Ethics committee, Cheikh Anta Diop University of Dakar
+    country: SEN
+    reference: 0339/2018/CER/UCAD
+  - body: Leiden University Medical Center (CCMO)
+    country: NLD
+    reference: NL66287.058.18
+assays:
+- omics_type: glycoproteomics
+  platform: LC-MS
+  label: LC-MS IgG Fc glycopeptide profiling
+  evidence: stated
+- omics_type: proteomics
+  platform: mass_cytometry
+  label: Mass cytometry immune cell profiling
+  evidence: stated

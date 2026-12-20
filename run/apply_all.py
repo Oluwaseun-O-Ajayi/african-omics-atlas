@@ -4,14 +4,14 @@
 1. Reads the author lists for every record still to verify, four at a time, and saves them in
    candidates/verify/authors/ (the same saved copies the batch scripts use).
 2. Runs each batch with --apply from those saved copies, with no pause between records.
-   Names are compared without accents (Maïga = Maiga), and author lists read by hand from the
-   PDFs are used where Europe PMC gives none.
+   Names are compared without accents (Maïga = Maiga), and the author lists read by hand from
+   the PDFs (run/author_fixes.py) are used for those records in place of Europe PMC's.
 
 Records already verified are skipped, so a batch applied before is safe to include. A record
 whose author check fails is listed and left as it is. Output is written as UTF-8, so it can be
 saved with Tee-Object.
 
-Run:  python run/apply_all.py            (batches 10 to 18)
+Run:  python run/apply_all.py            (batches 10 to 19)
       python run/apply_all.py 12 13 14   (only those batches)
 """
 import concurrent.futures as cf
@@ -31,7 +31,7 @@ sys.path.insert(0, str(RUN))
 import atlas_lib as lib  # noqa: E402
 from author_fixes import BY_HAND as EXTRA_BY_HAND, NAME_FIXES  # noqa: E402
 
-nums = [a for a in sys.argv[1:] if a.isdigit()] or [str(n) for n in range(10, 19)]
+nums = [a for a in sys.argv[1:] if a.isdigit()] or [str(n) for n in range(10, 20)]
 LOOP = '\napply = "--apply" in sys.argv\n'
 PAUSE = "\n    time.sleep(2)\n"
 OLD_SAME = '''def same_person(rec_name, a):
@@ -50,6 +50,10 @@ def same_person(rec_name, a):
     return bool(s) and s in _fold(rec_name)
 '''
 
+OLD_CALL = '    authors, source = article_authors(pmcid) if pmcid else (None, "no PMCID")\n'
+NEW_CALL = ('    authors, source = ((EXTRA_BY_HAND[rid], "author list read by hand from the article PDF") if rid in EXTRA_BY_HAND\n'
+            '                       else (article_authors(pmcid) if pmcid else (None, "no PMCID")))\n')
+
 scripts = []
 for n in nums:
     p = RUN / f"verify_batch_{n}.py"
@@ -60,6 +64,9 @@ for n in nums:
         sys.exit(f"{p.name} is not in the expected format; run it on its own instead.")
     src = src.replace(PAUSE, "\n    pass\n").replace(OLD_SAME, NEW_SAME)
     src = src.replace(LOOP, "\nBY_HAND.update(EXTRA_BY_HAND)" + LOOP)
+    if OLD_CALL not in src:
+        sys.exit(f"{p.name} is not in the expected format; run it on its own instead.")
+    src = src.replace(OLD_CALL, NEW_CALL)
     scripts.append((n, p, src))
 
 # Step 0: author names corrected to the article

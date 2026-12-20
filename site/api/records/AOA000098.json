@@ -1,7 +1,7 @@
 {
  "id": "AOA000098",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Metabolomics in plasma of Malawian children 7 years after surviving severe acute malnutrition: “ChroSAM” a cohort study",
  "year": 2019,
  "journal": "EBioMedicine",
@@ -16,15 +16,18 @@
   "metabolomics"
  ],
  "platforms": [
-  "NMR"
+  "NMR",
+  "LC-MS"
  ],
  "organism_group": "human",
  "sample_origin": {
   "countries": [
    "MWI"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Queen Elizabeth Central Hospital, Blantyre"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -38,7 +41,6 @@
   "senior_author": {
    "name": "Moffat Nyirenda",
    "countries": [
-    "MWI",
     "UGA"
    ],
    "orcid": "0000-0003-2120-4806",
@@ -57,16 +59,22 @@
    }
   ],
   "author_count": 13,
-  "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "authors_with_african_affiliation": 2,
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "CAN"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "The Metabolomics Innovation Centre (TMIC), University of Alberta"
+  ]
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
@@ -74,50 +82,79 @@
    "CAN",
    "GBR"
   ],
+  "evidence": "stated",
   "funders": [
-   "Wellcome Trust",
-   "National Institute for Health and Care Research",
-   "Fonds Wetenschappelijk Onderzoek",
-   "Hospital for Sick Children",
-   "Vlaamse regering"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Wellcome Trust Enhancement Award (101113/Z/13/A)",
+   "Center for Healthy Active Kids, Hospital for Sick Children",
+   "Research Foundation Flanders (FWO; postdoctoral fellowship)"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions. First author's country Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-04"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6642285): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-04",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "NMR",
+   "label": "1H NMR plasma metabolomics (TMIC)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "Targeted DI/LC-MS/MS plasma metabolomics (TMIC)",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "College of Medicine Research and Ethics Committee, University of Malawi",
+    "country": "MWI",
+    "reference": "P.02/13/1342"
+   },
+   {
+    "body": "Research Ethics Board, Hospital for Sick Children",
+    "country": "CAN",
+    "reference": "1000049242"
+   },
+   {
+    "body": "University College London Research Ethics Committee",
+    "country": "GBR",
+    "reference": "4683/001"
+   }
+  ],
+  "note": "Consent from guardians, with assent from children over 13."
+ },
  "completeness": {
   "percent": 16,
-  "filled": 3,
-  "total": 19,
+  "filled": 5,
+  "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Quantification",
@@ -128,11 +165,25 @@
    "Assay 1: Nuclei observed",
    "Assay 1: NMR experiments",
    "Assay 1: Sample preparation in one or two lines",
-   "Assay 1: Quality control"
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
  "facets": {
   "platform": [
+   "LC-MS",
    "NMR"
   ]
  },
@@ -158,41 +209,29 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "Wellcome Trust",
-   "ror": "https://ror.org/029chgv08",
-   "ror_name": "Wellcome Trust",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "role": "facility",
+   "name": "The Metabolomics Innovation Centre (TMIC), University of Alberta"
   },
   {
    "role": "funder",
-   "name": "National Institute for Health and Care Research",
-   "ror": "https://ror.org/0187kwz08",
-   "ror_name": "National Institute for Health and Care Research",
-   "ror_country": "GB",
-   "ror_source": "ror_affiliation"
+   "name": "Wellcome Trust Enhancement Award (101113/Z/13/A)"
   },
   {
    "role": "funder",
-   "name": "Fonds Wetenschappelijk Onderzoek"
+   "name": "Center for Healthy Active Kids, Hospital for Sick Children"
   },
   {
    "role": "funder",
-   "name": "Hospital for Sick Children"
-  },
-  {
-   "role": "funder",
-   "name": "Vlaamse regering"
+   "name": "Research Foundation Flanders (FWO; postdoctoral fellowship)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "MWI"

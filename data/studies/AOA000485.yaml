@@ -1,6 +1,6 @@
 id: AOA000485
 schema_version: '1.3'
-status: indexed
+status: withdrawn
 title: 'Metabolic Profile of Senegalese Sole (Solea senegalensis) Muscle: Effect of Fish-Macroalgae IMTA-RAS
   Aquaculture'
 year: 2025
@@ -69,3 +69,8 @@ assays:
 - omics_type: metabolomics
   platform: NMR
   evidence: inferred
+withdrawal:
+  date: '2026-12-20'
+  reason: out_of_scope
+  note: Senegalese sole bred and analysed in Spain by Italian and Spanish teams; no African samples, material
+    or authors.

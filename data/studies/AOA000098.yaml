@@ -1,6 +1,6 @@
 id: AOA000098
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Metabolomics in plasma of Malawian children 7 years after surviving severe acute malnutrition:
   “ChroSAM” a cohort study'
 year: 2019
@@ -15,12 +15,14 @@ omics_types:
 - metabolomics
 platforms:
 - NMR
+- LC-MS
 organism_group: human
 sample_origin:
   countries:
   - MWI
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Queen Elizabeth Central Hospital, Blantyre
 authorship:
   first_author:
     name: Céline Bourdon
@@ -31,7 +33,6 @@ authorship:
   senior_author:
     name: Moffat Nyirenda
     countries:
-    - MWI
     - UGA
     orcid: 0000-0003-2120-4806
     institution: University of Malawi
@@ -44,40 +45,60 @@ authorship:
     orcid: 0000-0002-8452-0198
     institution: University of Malawi
   author_count: 13
-  authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  authors_with_african_affiliation: 2
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - CAN
+  evidence: stated
+  facilities:
+  - The Metabolomics Innovation Centre (TMIC), University of Alberta
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - BEL
   - CAN
   - GBR
+  evidence: stated
   funders:
-  - Wellcome Trust
-  - National Institute for Health and Care Research
-  - Fonds Wetenschappelijk Onderzoek
-  - Hospital for Sick Children
-  - Vlaamse regering
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Wellcome Trust Enhancement Award (101113/Z/13/A)
+  - Center for Healthy Active Kids, Hospital for Sick Children
+  - Research Foundation Flanders (FWO; postdoctoral fellowship)
 provenance:
   source: openalex_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions. First author's country Corrected by the curator from the article during the
-    accuracy check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6642285):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR plasma metabolomics (TMIC)
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: Targeted DI/LC-MS/MS plasma metabolomics (TMIC)
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: College of Medicine Research and Ethics Committee, University of Malawi
+    country: MWI
+    reference: P.02/13/1342
+  - body: Research Ethics Board, Hospital for Sick Children
+    country: CAN
+    reference: '1000049242'
+  - body: University College London Research Ethics Committee
+    country: GBR
+    reference: 4683/001
+  note: Consent from guardians, with assent from children over 13.

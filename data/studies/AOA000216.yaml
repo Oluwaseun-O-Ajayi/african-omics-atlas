@@ -1,6 +1,6 @@
 id: AOA000216
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparative Analysis of Sorghum bicolor Proteome in Response to Drought Stress and following Recovery
 year: 2014
 journal: International Journal of Proteomics
@@ -17,10 +17,14 @@ platforms:
 - gel_based
 organism_group: plant
 sample_origin:
-  countries:
-  - EGY
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  countries: []
+  evidence: not_stated
+  note: Plants grown from seed for the drought experiment; the growing site is not named.
+  material_origin:
+    countries:
+    - EGY
+    description: Sorghum accessions 11434 and 11431 from the Egyptian National Gene Bank, Agricultural
+      Research Center
 authorship:
   first_author:
     name: Christoph Jedmowski
@@ -43,31 +47,41 @@ authorship:
     institution: Goethe University Frankfurt
   author_count: 6
   authors_with_african_affiliation: 1
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. MALDI-TOF-MS of excised gel spots.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - DEU
+  evidence: stated
+  funders:
+  - LOEWE research funding programme, Hesse Ministry of Higher Education, Research and the Arts
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
-tags:
-- auto-indexed
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC4198819):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: proteomics
-  platform: MALDI-MS
-  evidence: inferred
-  ionization:
-  - maldi
-- omics_type: proteomics
   platform: gel_based
-  evidence: inferred
+  label: 2-DE of sorghum leaf proteins under drought and recovery
+  evidence: stated
+- omics_type: proteomics
+  platform: MALDI-MS
+  label: MALDI-TOF-MS identification of differential spots
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

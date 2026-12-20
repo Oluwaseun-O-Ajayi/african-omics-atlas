@@ -1,6 +1,6 @@
 id: AOA000336
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Markers of arterial stiffness and urinary metabolomics in young adults with early cardiovascular
   risk: the African-PREDICT study'
 year: 2023
@@ -17,8 +17,11 @@ platforms:
 - LC-MS
 organism_group: human
 sample_origin:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  sites:
+  - African-PREDICT study, North-West Province
 authorship:
   first_author:
     name: Wessel L. du Toit
@@ -40,40 +43,49 @@ authorship:
     institution: North-West University
   author_count: 6
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - GBR
-  - USA
   - ZAF
+  evidence: stated
   funders:
-  - Pfizer
-  - GlaxoSmithKline
-  - Government of the United Kingdom
-  - National Research Foundation
-  - South African Medical Research Council
-  - North-West University
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - South African Medical Research Council (with National Treasury and National Department of Health funds)
+  - SARChI, Department of Science and Technology and National Research Foundation (GUN 86895)
+  - GlaxoSmithKline R&D (Africa Non-Communicable Disease Open Lab grant)
+  - UK Medical Research Council and UK Government Newton Fund
+  - Corporate social investment grants (Pfizer, Boehringer-Ingelheim, Novartis, Medi Clinic, all South
+    Africa)
+  - North-West University (open access)
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC10060307):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
+  label: Targeted LC-MS/MS urinary metabolomics
+  evidence: stated
+ethics:
+  approval: approved
+  consent: individual
+  benefit_sharing: not_applicable
+  evidence: stated
+  approvals:
+  - body: Health Research Ethics Committee, North-West University
+    country: ZAF
+    reference: NWU-00411-20-A1

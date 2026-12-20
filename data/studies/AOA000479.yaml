@@ -1,6 +1,6 @@
 id: AOA000479
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Influence of Geographical Location on the Metabolic Production of Giant Barrel Sponges (Xestospongia
   spp.) Revealed by Metabolomics Tools
 year: 2020
@@ -16,15 +16,19 @@ omics_types:
 platforms:
 - LC-MS
 - NMR
-organism_group: microbe
+organism_group: animal
 sample_origin:
   countries:
-  - TZA
   - CUW
   - MTQ
   - TWN
+  - TZA
   evidence: stated
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  sites:
+  - Martinique
+  - Curaçao
+  - Taiwan
+  - Jambiani, Tanzania
 authorship:
   first_author:
     name: Lina M. Bayona
@@ -48,42 +52,47 @@ authorship:
     institution: Leiden University
   author_count: 7
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Bruker AV-600 NMR.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
-  countries: []
+  countries:
+  - COL
+  - NLD
+  evidence: stated
   funders:
-  - Departamento Administrativo de Ciencia, Tecnología e Innovación (COLCIENCIAS)
-  - Nederlandse Organisatie voor Wetenschappelijk Onderzoek
-  - Muséum National d'Histoire Naturelle
-  - Agence des Aires Marines Protégées
-  - Stichting voor de Technische Wetenschappen
-  - European Regional Development Fund
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator. At least one funder has no country on record,
-    so no funder countries are given.
+  - COLCIENCIAS, Colombian Government (#728)
+  - NWO-VIDI (16.161.301)
+  - NWO-Aspasia (105-010.030)
+  note: The acknowledgements add that the Martinique collection was funded by the European Regional Development
+    Fund, the Territorial Collectivity of Martinique, Saint-James Plantations and BRED Banque Populaire.
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample countries completed Corrected by the curator from the article during
-    the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from
-    the article during the accuracy check (2026-12-04).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7271412):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR metabolomics of sponge extracts
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: LC-MS metabolomics of sponge extracts
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

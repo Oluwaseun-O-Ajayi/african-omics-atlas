@@ -1,7 +1,7 @@
 {
  "id": "AOA000479",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Influence of Geographical Location on the Metabolic Production of Giant Barrel Sponges (Xestospongia spp.) Revealed by Metabolomics Tools",
  "year": 2020,
  "journal": "ACS omega",
@@ -19,16 +19,21 @@
   "LC-MS",
   "NMR"
  ],
- "organism_group": "microbe",
+ "organism_group": "animal",
  "sample_origin": {
   "countries": [
-   "TZA",
    "CUW",
    "MTQ",
-   "TWN"
+   "TWN",
+   "TZA"
   ],
   "evidence": "stated",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "sites": [
+   "Martinique",
+   "Curaçao",
+   "Taiwan",
+   "Jambiani, Tanzania"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -61,95 +66,101 @@
   ],
   "author_count": 7,
   "authors_with_african_affiliation": 0,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Bruker AV-600 NMR."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "Departamento Administrativo de Ciencia, Tecnología e Innovación (COLCIENCIAS)",
-   "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
-   "Muséum National d'Histoire Naturelle",
-   "Agence des Aires Marines Protégées",
-   "Stichting voor de Technische Wetenschappen",
-   "European Regional Development Fund"
+  "countries": [
+   "COL",
+   "NLD"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "COLCIENCIAS, Colombian Government (#728)",
+   "NWO-VIDI (16.161.301)",
+   "NWO-Aspasia (105-010.030)"
+  ],
+  "note": "The acknowledgements add that the Martinique collection was funded by the European Regional Development Fund, the Territorial Collectivity of Martinique, Saint-James Plantations and BRED Banque Populaire."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample countries completed Corrected by the curator from the article during the accuracy check (2026-12-04). Affiliation order of the last author Corrected by the curator from the article during the accuracy check (2026-12-04).",
-  "last_modified": "2026-12-17"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7271412): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-17",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
-   "platform": "LC-MS",
+   "platform": "NMR",
+   "label": "1H NMR metabolomics of sponge extracts",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   },
   {
    "omics_type": "metabolomics",
-   "platform": "NMR",
+   "platform": "LC-MS",
+   "label": "LC-MS metabolomics of sponge extracts",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
  "completeness": {
-  "percent": 9,
-  "filled": 3,
+  "percent": 16,
+  "filled": 5,
   "total": 32,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
-   "Assay 1: Separation before detection",
-   "Assay 1: Ion source",
-   "Assay 1: Ion polarity",
-   "Assay 1: Mass analyzer(s)",
-   "Assay 1: Acquisition mode",
    "Assay 1: Quantification",
    "Assay 1: Highest metabolite identification level reported",
    "Assay 1: Database or library searched",
    "Assay 1: Software used for processing and identification",
+   "Assay 1: Spectrometer frequency (1H, MHz)",
+   "Assay 1: Nuclei observed",
+   "Assay 1: NMR experiments",
    "Assay 1: Sample preparation in one or two lines",
    "Assay 1: Quality control",
    "Assay 2: How many samples were run in this assay?",
    "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
    "Assay 2: Quantification",
    "Assay 2: Highest metabolite identification level reported",
    "Assay 2: Database or library searched",
    "Assay 2: Software used for processing and identification",
-   "Assay 2: Spectrometer frequency (1H, MHz)",
-   "Assay 2: Nuclei observed",
-   "Assay 2: NMR experiments",
    "Assay 2: Sample preparation in one or two lines",
    "Assay 2: Quality control"
   ]
@@ -187,52 +198,24 @@
   },
   {
    "role": "funder",
-   "name": "Departamento Administrativo de Ciencia, Tecnología e Innovación (COLCIENCIAS)"
+   "name": "COLCIENCIAS, Colombian Government (#728)"
   },
   {
    "role": "funder",
-   "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
-   "ror": "https://ror.org/04jsz6e67",
-   "ror_name": "Dutch Research Council",
-   "ror_country": "NL",
-   "ror_source": "ror_affiliation"
+   "name": "NWO-VIDI (16.161.301)"
   },
   {
    "role": "funder",
-   "name": "Muséum National d'Histoire Naturelle",
-   "ror": "https://ror.org/03wkt5x30",
-   "ror_name": "Muséum national d'Histoire naturelle",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Agence des Aires Marines Protégées",
-   "ror": "https://ror.org/03qps9x60",
-   "ror_name": "Agence des Aires Marines Protégées",
-   "ror_country": "FR",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Stichting voor de Technische Wetenschappen"
-  },
-  {
-   "role": "funder",
-   "name": "European Regional Development Fund",
-   "ror": "https://ror.org/01rkhv978",
-   "ror_name": "Development Fund",
-   "ror_country": "NO",
-   "ror_source": "ror_affiliation"
+   "name": "NWO-Aspasia (105-010.030)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "external",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "TZA"

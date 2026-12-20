@@ -130,7 +130,7 @@
     <id>https://africanomicsatlas.org/s/AOA000581.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000581.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Science Advances 2025; AOA000581</summary>
+    <summary>Glycoproteomics, Proteomics; Science Advances 2025; AOA000581</summary>
   </entry>
   <entry>
     <title>Metabolic and immune consequences of antibiotic related microbiome alterations during first-line tuberculosis treatment in Bamako, Mali</title>
@@ -375,7 +375,7 @@
     <id>https://africanomicsatlas.org/s/AOA000537.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000537.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; FEMS Microbes 2026; AOA000537</summary>
+    <summary>Metabolomics, Genomics; FEMS Microbes 2026; AOA000537</summary>
   </entry>
   <entry>
     <title>Metabolomics-guided discovery of cytotoxic anthraquinones from the Red Sea-derived fungus Aspergillus amstelodami associated with Sargassum aquifolium</title>
@@ -453,13 +453,6 @@
     <link href="https://africanomicsatlas.org/s/AOA000526.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; BMC Plant Biology 2024; AOA000526</summary>
-  </entry>
-  <entry>
-    <title>Phenylalanine metabolism and tetrahydrobiopterin bio-availability in COVID-19 and HIV</title>
-    <id>https://africanomicsatlas.org/s/AOA000524.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000524.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Heliyon 2023; AOA000524</summary>
   </entry>
   <entry>
     <title>Comparative metabolic profiling of olive leaf extracts from twelve different cultivars collected in both fruiting and flowering seasons</title>
@@ -686,13 +679,6 @@
     <summary>Proteomics; Molecular &amp; Cellular Proteomics 2026; AOA000486</summary>
   </entry>
   <entry>
-    <title>Metabolic Profile of Senegalese Sole (Solea senegalensis) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture</title>
-    <id>https://africanomicsatlas.org/s/AOA000485.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000485.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules 2025; AOA000485</summary>
-  </entry>
-  <entry>
     <title>Untargeted metabolomics analysis of four date palm (Phoenix dactylifera L.) cultivars using MS and NMR</title>
     <id>https://africanomicsatlas.org/s/AOA000484.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000484.html"/>
@@ -705,5 +691,19 @@
     <link href="https://africanomicsatlas.org/s/AOA000483.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; Food Chemistry 2022; AOA000483</summary>
+  </entry>
+  <entry>
+    <title>Non-targeted metabolomics of cooked cowpea (Vigna unguiculata) and pigeon pea (Cajanus cajan) from Ghana using two distinct and complementary analytical platforms</title>
+    <id>https://africanomicsatlas.org/s/AOA000482.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000482.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Food Chemistry. Molecular Sciences 2022; AOA000482</summary>
+  </entry>
+  <entry>
+    <title>Species- and Caste-Specific Gut Metabolomes in Fungus-Farming Termites</title>
+    <id>https://africanomicsatlas.org/s/AOA000481.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000481.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2021; AOA000481</summary>
   </entry>
 </feed>

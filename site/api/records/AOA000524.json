@@ -1,7 +1,7 @@
 {
  "id": "AOA000524",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "withdrawn",
  "title": "Phenylalanine metabolism and tetrahydrobiopterin bio-availability in COVID-19 and HIV",
  "year": 2023,
  "journal": "Heliyon",
@@ -82,20 +82,12 @@
  "tags": [
   "auto-indexed"
  ],
- "completeness": {
-  "percent": 12,
-  "filled": 1,
-  "total": 8,
-  "missing": [
-   "Study design",
-   "Sample types",
-   "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
-   "At least one assay described"
-  ]
+ "withdrawal": {
+  "date": "2026-12-20",
+  "reason": "out_of_scope",
+  "note": "Targeted NMR and LC-MS/MS of four metabolites (phenylalanine, tyrosine, tryptophan, kynurenic acid); below the 20-analyte omics threshold."
  },
+ "completeness": null,
  "facets": {},
  "organisations": [
   {
@@ -123,14 +115,7 @@
    "ror_source": "ror_affiliation"
   }
  ],
- "indicators": {
-  "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
- },
+ "indicators": null,
  "atlas_countries": [
   "ZAF"
  ],

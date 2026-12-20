@@ -1,7 +1,7 @@
 {
  "id": "AOA000305",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "withdrawn",
  "title": "Anti-prostate cancer metabolites from the soil-derived Aspergillus neoniveus",
  "year": 2022,
  "journal": "Frontiers in Pharmacology",
@@ -83,20 +83,12 @@
  "tags": [
   "auto-indexed"
  ],
- "completeness": {
-  "percent": 12,
-  "filled": 1,
-  "total": 8,
-  "missing": [
-   "Study design",
-   "Sample types",
-   "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
-   "At least one assay described"
-  ]
+ "withdrawal": {
+  "date": "2026-12-20",
+  "reason": "out_of_scope",
+  "note": "Isolation and structure work on three compounds from a fungal extract; no metabolome-wide profiling."
  },
+ "completeness": null,
  "facets": {},
  "organisations": [
   {
@@ -112,14 +104,7 @@
    "name": "Capital University"
   }
  ],
- "indicators": {
-  "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
- },
+ "indicators": null,
  "atlas_countries": [
   "EGY"
  ],

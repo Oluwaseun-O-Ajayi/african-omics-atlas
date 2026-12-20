@@ -1,6 +1,6 @@
 id: AOA000478
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Anticancer activity and metabolite profiling data of Penicillium janthinellum KTMT5
 year: 2020
 journal: Data in brief
@@ -19,7 +19,7 @@ sample_origin:
   - ZAF
   evidence: stated
   sites:
-  - Springs, Johannesburg
+  - Inactive mine tailings heap, Springs, Johannesburg
 authorship:
   first_author:
     name: Tapfuma KI
@@ -36,34 +36,42 @@ authorship:
   corresponding_authors: []
   author_count: 8
   authors_with_african_affiliation: 8
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - ZAF
+  evidence: stated
+  facilities:
+  - Mass Spectrometry Laboratory, University of the Witwatersrand
+  note: Site from the acknowledgements, which thank the laboratory for use of its LC-QTOF-MS/MS system.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: The specifications table gives the data location as 'With the article'.
 funding:
   countries:
   - ZAF
+  evidence: stated
   funders:
-  - National Research Foundation
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - National Research Foundation, Thuthuka NRF Rating Track (TTK150713125714; TTK150612119319)
+  - Department of Science and Technology, Artificial Wetland Research (AWARE) project
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
-    are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6928313):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
   platform: LC-MS
-  evidence: inferred
-  software:
-  - GNPS
+  label: Untargeted LC-QTOF-MS/MS profiling with GNPS molecular networking
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated

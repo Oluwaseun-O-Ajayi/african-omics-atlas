@@ -1,7 +1,7 @@
 {
  "id": "AOA000375",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Plasma metabolites in childhood Burkitt lymphoma cases and cancer-free controls in Uganda",
  "year": 2024,
  "journal": "Metabolomics",
@@ -23,8 +23,10 @@
   "countries": [
    "UGA"
   ],
-  "evidence": "inferred",
-  "note": "Countries named in the title or abstract; not yet confirmed by a curator."
+  "evidence": "stated",
+  "sites": [
+   "Two districts in Uganda (EMBLEM study)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -55,68 +57,91 @@
   ],
   "author_count": 18,
   "authors_with_african_affiliation": 6,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "USA"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "Trans-NIH Metabolomics Core Facility"
+  ],
+  "note": "The acknowledgements thank the facility for generating and analysing the metabolomics data."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "on_request",
+  "evidence": "stated",
+  "note": "Covariate data available from the corresponding author on request."
  },
  "funding": {
   "countries": [
    "CHN",
    "USA"
   ],
+  "evidence": "stated",
   "funders": [
-   "U.S. Department of Health and Human Services",
-   "National Natural Science Foundation of China",
-   "Central South University",
-   "National Institutes of Health",
-   "National Heart, Lung, and Blood Institute",
-   "National Cancer Institute",
-   "National Institute of Allergy and Infectious Diseases",
-   "Division of Cancer Epidemiology and Genetics"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's funding statement has not yet been checked by a curator."
+   "Intramural Research Programs of the National Cancer Institute, NIAID, NIEHS and NIA, National Institutes of Health",
+   "National Natural Science Foundation of China (82100949)",
+   "Hunan Province Outstanding Young Investigator Award (2022JJ10094)",
+   "Central South University (2023QYJC008)"
+  ]
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions.",
-  "last_modified": "2026-11-27"
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11213758): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-11-27",
+  "last_reviewed": "2026-12-20"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "Targeted plasma metabolomics with the Biocrates MxP 500 kit (FIA-MS/MS and LC-MS/MS, 6500+ QTRAP)",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Uganda Virus Research Institute",
+    "country": "UGA",
+    "reference": "GC/127"
+   },
+   {
+    "body": "Uganda National Council for Science and Technology",
+    "country": "UGA",
+    "reference": "HS816"
+   },
+   {
+    "body": "National Cancer Institute",
+    "country": "USA",
+    "reference": "10-C-N133"
+   }
+  ],
+  "note": "Written consent from guardians and assent from children aged seven or older."
+ },
  "completeness": {
-  "percent": 14,
-  "filled": 3,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -163,65 +188,33 @@
    "ror_source": "ror_affiliation"
   },
   {
-   "role": "funder",
-   "name": "U.S. Department of Health and Human Services"
+   "role": "facility",
+   "name": "Trans-NIH Metabolomics Core Facility"
   },
   {
    "role": "funder",
-   "name": "National Natural Science Foundation of China",
-   "ror": "https://ror.org/01h0zpd94",
-   "ror_name": "National Natural Science Foundation of China",
-   "ror_country": "CN",
-   "ror_source": "ror_affiliation"
+   "name": "Intramural Research Programs of the National Cancer Institute, NIAID, NIEHS and NIA, National Institutes of Health"
   },
   {
    "role": "funder",
-   "name": "Central South University",
-   "ror": "https://ror.org/00f1zfq44",
-   "ror_name": "Central South University",
-   "ror_country": "CN",
-   "ror_source": "ror_affiliation"
+   "name": "National Natural Science Foundation of China (82100949)"
   },
   {
    "role": "funder",
-   "name": "National Institutes of Health"
+   "name": "Hunan Province Outstanding Young Investigator Award (2022JJ10094)"
   },
   {
    "role": "funder",
-   "name": "National Heart, Lung, and Blood Institute",
-   "ror": "https://ror.org/012pb6c26",
-   "ror_name": "National Heart, Lung, and Blood Institute",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "National Cancer Institute"
-  },
-  {
-   "role": "funder",
-   "name": "National Institute of Allergy and Infectious Diseases",
-   "ror": "https://ror.org/043z4tv69",
-   "ror_name": "National Institute of Allergy and Infectious Diseases",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Division of Cancer Epidemiology and Genetics",
-   "ror": "https://ror.org/00vkwep27",
-   "ror_name": "Division of Cancer Epidemiology and Genetics",
-   "ror_country": "US",
-   "ror_source": "ror_affiliation"
+   "name": "Central South University (2023QYJC008)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "abroad",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "UGA"

@@ -1,6 +1,6 @@
 id: AOA000007
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Fusarium inhibition by wild populations of the medicinal plant Salvia africana-lutea L. linked
   to metabolomic profiling
 year: 2014
@@ -17,12 +17,17 @@ platforms:
 - GC-MS
 - LC-MS
 - NMR
-organism_group: microbe
+organism_group: plant
 sample_origin:
   countries:
   - ZAF
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  sites:
+  - Yzerfontein
+  - Silwerstroomstrand
+  - Koeberg Nature Reserve
+  - Brackenfell Nature Reserve
+  - Stellenbosch (garden)
 authorship:
   first_author:
     name: Mpumelelo Nkomo
@@ -44,41 +49,55 @@ authorship:
     institution: Stellenbosch University
   author_count: 7
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
-  countries: []
-  evidence: not_reviewed
+  countries:
+  - FRA
+  evidence: stated
+  facilities:
+  - NMR Biomedical Laboratory, Toulouse III University
+  note: NMR site from the acknowledgements (an NRF travel grant was used to visit it); the GC-MS and LC-MS
+    sites are not stated.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
-  - GBR
   - ZAF
+  evidence: stated
   funders:
   - National Research Foundation
-  - Universiteit Stellenbosch
-  - Medical Research Council
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-11-27. The article's
-    funding statement has not yet been checked by a curator.
+  - Division of Research Development, Stellenbosch University
 provenance:
   source: europepmc_harvest
   created: '2026-11-26'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 95.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC4101822):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-27'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
 assays:
 - omics_type: metabolomics
-  platform: LC-MS
-  evidence: inferred
-- omics_type: metabolomics
   platform: GC-MS
-  evidence: inferred
+  label: GC-MS profiling of Salvia africana-lutea extracts
+  evidence: stated
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-MS (Waters SYNAPT G2) profiling
+  evidence: stated
 - omics_type: metabolomics
   platform: NMR
-  evidence: inferred
+  label: 1H NMR profiling (Bruker Avance 500)
+  evidence: stated
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  permits:
+  - kind: research_or_collection_permit
+    country: ZAF
+  note: The acknowledgements thank Cape Nature for the plant collection permit.

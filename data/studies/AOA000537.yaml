@@ -1,6 +1,6 @@
 id: AOA000537
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Comparative genome mining and metabolomics reveal divergent NRPS-derived fengycin biosynthetic
   gene clusters in Bacillus halotolerans
 year: 2026
@@ -13,20 +13,23 @@ identifiers:
 publication_type: research_article
 omics_types:
 - metabolomics
+- genomics
 platforms:
 - LC-MS
+- sequencing
 organism_group: microbe
 sample_origin:
   countries:
   - DZA
-  evidence: inferred
-  note: Countries named in the title or abstract; not yet confirmed by a curator.
+  evidence: stated
+  note: Spore-forming bacteria isolated from four environments in the Algerian Sahara, listed in Supplementary
+    Table S1.
 authorship:
   first_author:
     name: Mokhtar Salah Eddine Belhadj
     countries:
-    - DZA
     - TUN
+    - DZA
     institution: University of Monastir
   senior_author:
     name: Amina Bakhrouf
@@ -41,27 +44,43 @@ authorship:
     institution: University of Abou Bekr Belkaïd
   author_count: 4
   authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
-  facilities:
-  - Beijing Genomics Institute
-  note: Measurement facility names taken from the article's Methods by machine on 2026-11-28; not yet
-    checked by a curator.
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Waters UPLC with Thermo Q Exactive Orbitrap.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: public_repository
+  evidence: stated
+  deposits:
+  - repository: ENA
+    accession: JBREXF000000000
+  note: Only the genome is deposited; no statement covers the metabolomics data.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: 'The article states ''Funding: None declared''.'
 provenance:
   source: europepmc_harvest
   created: '2026-11-27'
   curators:
-  - atlas-auto
-  note: Indexed automatically from structured metadata (score 85.0); omics type, platform and organism
-    are machine suggestions.
+  - oluwaseun-o-ajayi
+  note: 'Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC13322031):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-11-28'
-tags:
-- auto-indexed
+  last_reviewed: '2026-12-20'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  label: UPLC-Orbitrap metabolomics of Bacillus halotolerans cultures
+  evidence: stated
+- omics_type: genomics
+  platform: sequencing
+  label: Whole-genome sequencing and genome mining of strain F11
+  evidence: stated

@@ -105,13 +105,6 @@
     <summary>Metabolomics; BMC Complementary Medicine and Therapies 2026; AOA000582</summary>
   </entry>
   <entry>
-    <title>Systems analysis unravels a common rural-urban gradient in immunological profile, function, and metabolic dependencies</title>
-    <id>https://africanomicsatlas.org/s/AOA000581.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000581.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Science Advances 2025; AOA000581</summary>
-  </entry>
-  <entry>
     <title>Metabolic and immune consequences of antibiotic related microbiome alterations during first-line tuberculosis treatment in Bamako, Mali</title>
     <id>https://africanomicsatlas.org/s/AOA000580.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000580.html"/>
@@ -263,7 +256,7 @@
     <id>https://africanomicsatlas.org/s/AOA000537.html</id>
     <link href="https://africanomicsatlas.org/s/AOA000537.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; FEMS Microbes 2026; AOA000537</summary>
+    <summary>Metabolomics, Genomics; FEMS Microbes 2026; AOA000537</summary>
   </entry>
   <entry>
     <title>Metabolomics-guided discovery of cytotoxic anthraquinones from the Red Sea-derived fungus Aspergillus amstelodami associated with Sargassum aquifolium</title>
@@ -313,13 +306,6 @@
     <link href="https://africanomicsatlas.org/s/AOA000526.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; BMC Plant Biology 2024; AOA000526</summary>
-  </entry>
-  <entry>
-    <title>Phenylalanine metabolism and tetrahydrobiopterin bio-availability in COVID-19 and HIV</title>
-    <id>https://africanomicsatlas.org/s/AOA000524.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000524.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Heliyon 2023; AOA000524</summary>
   </entry>
   <entry>
     <title>Comparative metabolic profiling of olive leaf extracts from twelve different cultivars collected in both fruiting and flowering seasons</title>
@@ -460,13 +446,6 @@
     <link href="https://africanomicsatlas.org/s/AOA000487.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; PloS One 2026; AOA000487</summary>
-  </entry>
-  <entry>
-    <title>Metabolic Profile of Senegalese Sole (Solea senegalensis) Muscle: Effect of Fish-Macroalgae IMTA-RAS Aquaculture</title>
-    <id>https://africanomicsatlas.org/s/AOA000485.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000485.html"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Metabolomics; Molecules 2025; AOA000485</summary>
   </entry>
   <entry>
     <title>Untargeted metabolomics analysis of four date palm (Phoenix dactylifera L.) cultivars using MS and NMR</title>
@@ -705,5 +684,26 @@
     <link href="https://africanomicsatlas.org/s/AOA000448.html"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Metabolomics; RSC Advances 2026; AOA000448</summary>
+  </entry>
+  <entry>
+    <title>Untargeted GC–MS metabolic profiling of Eurotium chevalieri AUMC 16390 (PX498623) reveals a putative steroidal metabolite with antibacterial and anti-inflammatory potential</title>
+    <id>https://africanomicsatlas.org/s/AOA000447.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000447.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; BMC Biotechnology 2026; AOA000447</summary>
+  </entry>
+  <entry>
+    <title>Comprehensive Profiling of Antioxidant, Antidiabetic, and Cytotoxic Compounds from Morinda lucida Benth Using 1H-NMR- and UHPLC-Q Exactive Orbitrap MS-Based Metabolomics Combined with Molecular Networking and Molecular Docking</title>
+    <id>https://africanomicsatlas.org/s/AOA000445.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000445.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Metabolites 2026; AOA000445</summary>
+  </entry>
+  <entry>
+    <title>GC-MS metabolite profiling and multi-target Docking analysis of Calotropis procera and Euphorbia tirucalli stem extracts for cytotoxicity and antioxidant activity</title>
+    <id>https://africanomicsatlas.org/s/AOA000444.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000444.html"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Metabolomics; Scientific Reports 2026; AOA000444</summary>
   </entry>
 </feed>

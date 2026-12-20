@@ -1,7 +1,7 @@
 {
  "id": "AOA000326",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Comparative antisickling and antioxidant activities of Pseudobombax ellipticum cultivars in relation to their metabolite profiling using LC/MS",
  "year": 2023,
  "journal": "RSC Advances",
@@ -25,7 +25,8 @@
   ],
   "evidence": "stated",
   "sites": [
-   "Cultivated in Egypt"
+   "Mostafa El Abed botanical garden (plants)",
+   "Hematology clinic, Cairo University Children Hospital, Abu El-Reesh (blood)"
   ]
  },
  "authorship": {
@@ -57,55 +58,67 @@
   ],
   "author_count": 5,
   "authors_with_african_affiliation": 5,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent LC-ESI-Q-TOF-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "stated",
+  "note": "The article states that the research received no specific grant."
  },
  "provenance": {
   "source": "europepmc_harvest",
   "created": "2026-11-26",
   "curators": [
-   "atlas-auto"
+   "oluwaseun-o-ajayi"
   ],
-  "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Sample origin read from the article's Methods by the curator (2026-12-10).",
+  "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC10348089): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-20",
   "last_modified": "2026-12-10"
  },
- "tags": [
-  "auto-indexed"
- ],
  "assays": [
   {
    "omics_type": "metabolomics",
    "platform": "LC-MS",
+   "label": "LC-ESI-Q-TOF-MS profiling of flower anthocyanin extracts",
    "evidence": [
     {
-     "value": "inferred",
-     "label": "Extracted automatically from the article text; not yet checked"
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
     }
    ]
   }
  ],
+ "ethics": {
+  "approval": "approved",
+  "consent": "individual",
+  "benefit_sharing": "not_applicable",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Ethics committee, Cairo University",
+    "country": "EGY",
+    "reference": "MP3122"
+   }
+  ]
+ },
  "completeness": {
-  "percent": 10,
-  "filled": 2,
+  "percent": 24,
+  "filled": 5,
   "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
    "Assay 1: How many samples were run in this assay?",
    "Assay 1: Instrument",
    "Assay 1: Separation before detection",
@@ -154,11 +167,11 @@
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "none",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_applicable"
  },
  "atlas_countries": [
   "EGY"
