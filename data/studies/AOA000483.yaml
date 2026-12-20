@@ -15,10 +15,12 @@ platforms:
 - NMR
 organism_group: animal
 sample_origin:
-  countries: []
-  evidence: not_stated
-  note: Tunas caught by purse seiners in the Mozambique Channel and the western-central Indian Ocean,
-    handled through Indian Ocean Tuna Ltd, Seychelles.
+  countries:
+  - SYC
+  evidence: stated
+  sites:
+  - Victoria, during unloading of purse seiners
+  note: 194 tunas collected in 2013; fished in the Mozambique Channel and the western-central Indian Ocean.
 authorship:
   first_author:
     name: Bodin N

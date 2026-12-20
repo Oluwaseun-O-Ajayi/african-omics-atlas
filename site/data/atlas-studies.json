@@ -599,7 +599,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 85.0); omics type, platform and organism are machine suggestions.",
-   "last_modified": "2026-11-27"
+   "last_modified": "2026-12-20"
   },
   "tags": [
    "auto-indexed"
@@ -3611,7 +3611,7 @@
     "atlas-auto"
    ],
    "note": "Indexed automatically from structured metadata (score 75.0); omics type, platform and organism are machine suggestions. Article flagged as retracted in OpenAlex on 2026-11-27; left out of counts and indicators. Sample origin read from the article's Methods by the curator (2026-12-10).",
-   "last_modified": "2026-12-10"
+   "last_modified": "2026-12-20"
   },
   "tags": [
    "auto-indexed",
@@ -14867,7 +14867,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-28",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -23967,7 +23967,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -26242,7 +26242,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -35019,7 +35019,7 @@
    ],
    "note": "Verified on 2026-12-20 against the Research Square preprint text (methods, sampling, funding) and the published Biodegradation article page (authors, affiliations, data availability).",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -37630,7 +37630,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -38121,7 +38121,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-11-26"
+   "last_modified": "2026-12-20"
   },
   "ethics": {
    "approval": "not_required",
@@ -38930,7 +38930,7 @@
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
    "last_reviewed": "2026-12-20",
-   "last_modified": "2026-12-04"
+   "last_modified": "2026-12-20"
   },
   "assays": [
    {
@@ -49155,7 +49155,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-10",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -57102,7 +57102,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-12-10",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -93454,9 +93454,14 @@
   ],
   "organism_group": "animal",
   "sample_origin": {
-   "countries": [],
-   "evidence": "not_stated",
-   "note": "Tunas caught by purse seiners in the Mozambique Channel and the western-central Indian Ocean, handled through Indian Ocean Tuna Ltd, Seychelles."
+   "countries": [
+    "SYC"
+   ],
+   "evidence": "stated",
+   "sites": [
+    "Victoria, during unloading of purse seiners"
+   ],
+   "note": "194 tunas collected in 2013; fished in the Mozambique Channel and the western-central Indian Ocean."
   },
   "authorship": {
    "first_author": {
@@ -93511,7 +93516,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-   "last_modified": "2026-11-27",
+   "last_modified": "2026-12-20",
    "last_reviewed": "2026-12-20"
   },
   "assays": [
@@ -93529,11 +93534,10 @@
    "evidence": "stated"
   },
   "completeness": {
-   "percent": 21,
-   "filled": 4,
+   "percent": 26,
+   "filled": 5,
    "total": 19,
    "missing": [
-    "Countries where samples were collected",
     "Study design",
     "Sample types",
     "Number of individuals",

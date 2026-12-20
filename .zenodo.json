@@ -1,0 +1,13 @@
+{
+  "upload_type": "dataset",
+  "title": "African Omics Atlas",
+  "creators": [
+    {"name": "Ajayi, Oluwaseun O.", "orcid": "0000-0003-0040-7217"}
+  ],
+  "description": "An open, global reference for omics research involving Africa. Each record states who led the study, where samples were collected and measured, where the data are held and who funded the work, with the evidence for each, and is marked as verified against the relevant article sections or indexed. Website: https://africanomicsatlas.org",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["Africa", "omics", "proteomics", "metabolomics", "genomics", "metagenomics", "research equity", "data sovereignty"],
+  "communities": [{"identifier": "african-omics-atlas"}],
+  "notes": "If you use the African Omics Atlas, please cite the release you used. Record data are CC BY 4.0; the code in this archive is Apache 2.0."
+}

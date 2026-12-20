@@ -4,6 +4,12 @@ Changes to definitions in `docs/curation-guide.md` change published indicators a
 
 ## Unreleased
 
+## 1.1.1 (2026-12-20)
+
+- Zenodo archives the Atlas as a dataset (.zenodo.json), in the African Omics Atlas community.
+- AOA000483 records its sampling site, Victoria, Seychelles, as the article states.
+- Tests skip the local working folders candidates/verify and candidates/curation.
+
 ## 1.1.0 (2026-12-20)
 
 - Launch release: 553 studies from 37 African countries, 548 verified field by field against the relevant article sections.
