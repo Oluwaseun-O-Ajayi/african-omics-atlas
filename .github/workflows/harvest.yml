@@ -81,8 +81,10 @@ jobs:
         continue-on-error: true
         run: python scripts/run_pipeline.py enrich --max-minutes 30
       - name: Link datasets
+        # About 5 seconds per dataset: 150 fit in the step limit, and the rest are checked on later runs.
         timeout-minutes: 20
-        run: python scripts/run_pipeline.py link --max 1000 || echo "Dataset linking incomplete; it continues on the next run."
+        continue-on-error: true
+        run: python scripts/run_pipeline.py link --max 150 || echo "Dataset linking incomplete; it continues on the next run."
       - name: Release the candidate store
         # A step stopped at its time limit can leave its process running and holding the store open.
         if: always()
@@ -102,7 +104,7 @@ jobs:
   index:
     needs: collect
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     concurrency:
       group: aoa-id-minting
       cancel-in-progress: false
