@@ -60,6 +60,7 @@ After the repository is on GitHub, add the secrets `OPENALEX_MAILTO`, `OPENALEX_
 - **Quarterly, automatically:** a full re-sweep from 1900 over the first five days of January, April, July and October, re-querying pages older than 60 days, so older studies indexed late are added.
 - **Weekly, automatically:** the `harvest` workflow refreshes the last two years, links registrations, auto-indexes sure cases, commits, deploys the site, and uploads triage sheets as an artifact.
 - **Full backfill:** Actions > harvest > Run workflow, with from_year `1900`. A single run is capped at about six hours; if it stops, run it again and it continues from the cache.
+- **Deciding sheets from a GitHub run:** the candidate store of those sheets lives in the Actions cache, not on your computer. Fill the `decision` column (and the reason code for exclusions), save the sheet under `candidates/decisions/`, commit and push. The next harvest run imports it against its own store, writes the new records and exclusions, moves the sheet to `candidates/decisions/done/` and deploys. A sheet with an error stays in place, with a warning in the run log, until it is fixed.
 
 ## After harvesting
 

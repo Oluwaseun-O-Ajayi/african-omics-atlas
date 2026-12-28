@@ -123,6 +123,17 @@ jobs:
             candidates/atlas_candidates.sqlite
           key: aoa-pipeline-${{ github.run_id }}-index
           restore-keys: aoa-pipeline-${{ github.run_id }}-collect
+      - name: Import curator decisions
+        run: |
+          shopt -s nullglob
+          mkdir -p candidates/decisions/done
+          for f in candidates/decisions/*.csv; do
+            if python scripts/run_pipeline.py import "$f" --curator oluwaseun-o-ajayi; then
+              git mv "$f" candidates/decisions/done/
+            else
+              echo "::warning::$f reported problems; it stays for the next run."
+            fi
+          done
       - name: Auto-index sure cases and link registrations
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
@@ -150,11 +161,11 @@ jobs:
           python scripts/run_pipeline.py retractions || echo "Retraction check incomplete; it runs again next week."
           python scripts/validate.py
           python scripts/build.py
-          if [ -n "$(git status --porcelain data/ candidates/excluded.csv)" ]; then
+          if [ -n "$(git status --porcelain data/ candidates/excluded.csv candidates/decisions/)" ]; then
             git config user.name "atlas-harvest"
             git config user.email "atlas-harvest@users.noreply.github.com"
-            git add data/ candidates/excluded.csv site/
-            git commit -m "Weekly harvest $(date +%F): auto-indexed and linked records"
+            git add -A data/ candidates/excluded.csv candidates/decisions/ site/
+            git commit -m "Harvest $(date +%F): imported decisions, auto-indexed and linked records"
             git pull --rebase origin main && git push origin HEAD:main
             gh workflow run pages.yml --ref main
           fi
