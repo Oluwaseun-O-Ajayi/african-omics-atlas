@@ -76,7 +76,11 @@ def cmd_harvest(a) -> int:
             st.forget_runs(s)
     total_new = 0
     t0 = time.time()
+    budget = getattr(a, "max_minutes", None)
+    out_of_time = False
     for source in a.sources:
+        if out_of_time:
+            break
         if source == "openalex":
             gens = [S.openalex(client, ctx, slices, countries, "affiliation"),
                     S.openalex(client, ctx, slices, countries, "sample_origin")]
@@ -116,6 +120,12 @@ def cmd_harvest(a) -> int:
                 st.mark_run(source, qlabel, slabel, len(cands))
                 total_new += new
                 log(f"  {source:12s} {qlabel:22s} {slabel:9s} {len(cands):6d} hits {new:5d} new")
+                if budget and (time.time() - t0) / 60 >= budget:
+                    log(f"Time budget of {budget:g} min reached. Finished searches are saved; the next run continues from here.")
+                    out_of_time = True
+                    break
+            if out_of_time:
+                break
     S.skip_finished(None)
     st.commit()
     log(f"Harvest done in {(time.time() - t0) / 60:.1f} min: {total_new} new candidates. "
@@ -299,6 +309,8 @@ def main(argv=None) -> int:
         p.add_argument("--refresh", action="store_true", help="re-run queries already completed")
         p.add_argument("--no-cache", action="store_true")
         p.add_argument("--cache-days", type=float, default=None, help="treat cached pages older than this as stale")
+        p.add_argument("--max-minutes", type=float, default=None,
+                       help="stop cleanly after this many minutes; finished searches are saved and the next run continues")
 
     def export_args(p):
         p.add_argument("--size", type=int, default=200)

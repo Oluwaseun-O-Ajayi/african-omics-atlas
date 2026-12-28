@@ -42,7 +42,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - uses: actions/cache@v6
+      # Restore and save separately, so the progress of a run that fails or is stopped is kept and the
+      # next run continues from it instead of starting the full harvest again.
+      - uses: actions/cache/restore@v6
         with:
           path: |
             .cache
@@ -50,10 +52,13 @@ jobs:
           key: aoa-pipeline-${{ github.run_id }}-collect
           restore-keys: aoa-pipeline-
       - name: Check sources
+        # Informational: one unreachable source must not stop the harvest; failing searches are retried next run.
+        continue-on-error: true
         env:
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
         run: python scripts/run_pipeline.py check
       - name: Harvest
+        timeout-minutes: 250
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
@@ -69,10 +74,25 @@ jobs:
             if [ "$(date +%d)" = "01" ]; then EXTRA="$EXTRA --refresh"; fi
           elif [ -z "$FROM" ]; then FROM=$((Y-1)); EXTRA=--refresh; fi
           if [ -z "$TO" ]; then TO=$Y; fi
-          python scripts/run_pipeline.py harvest --from "$FROM" --to "$TO" $EXTRA
-      - run: python scripts/run_pipeline.py enrich
-      - run: python scripts/run_pipeline.py link --max 1000 || echo "Dataset linking incomplete; it continues on the next run."
-      - run: python scripts/run_pipeline.py score
+          python scripts/run_pipeline.py harvest --from "$FROM" --to "$TO" $EXTRA --max-minutes 230
+      - name: Enrich
+        timeout-minutes: 40
+        continue-on-error: true
+        run: python scripts/run_pipeline.py enrich
+      - name: Link datasets
+        timeout-minutes: 20
+        run: python scripts/run_pipeline.py link --max 1000 || echo "Dataset linking incomplete; it continues on the next run."
+      - name: Score
+        timeout-minutes: 15
+        run: python scripts/run_pipeline.py score
+      - name: Save progress
+        if: always()
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            .cache
+            candidates/atlas_candidates.sqlite
+          key: aoa-pipeline-${{ github.run_id }}-collect
 
   index:
     needs: collect
