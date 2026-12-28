@@ -76,12 +76,17 @@ jobs:
           if [ -z "$TO" ]; then TO=$Y; fi
           python scripts/run_pipeline.py harvest --from "$FROM" --to "$TO" $EXTRA --max-minutes 230
       - name: Enrich
+        # Stops itself after 30 minutes and saves what it read; the step limit is only a backstop.
         timeout-minutes: 40
         continue-on-error: true
-        run: python scripts/run_pipeline.py enrich
+        run: python scripts/run_pipeline.py enrich --max-minutes 30
       - name: Link datasets
         timeout-minutes: 20
         run: python scripts/run_pipeline.py link --max 1000 || echo "Dataset linking incomplete; it continues on the next run."
+      - name: Release the candidate store
+        # A step stopped at its time limit can leave its process running and holding the store open.
+        if: always()
+        run: pkill -f "scripts/run_pipeline.py" || true
       - name: Score
         timeout-minutes: 15
         run: python scripts/run_pipeline.py score

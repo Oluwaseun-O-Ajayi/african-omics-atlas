@@ -137,7 +137,8 @@ def cmd_harvest(a) -> int:
 def cmd_enrich(a) -> int:
     ctx = oa.build_context()
     st = open_store()
-    n = E.enrich(st, Client(timeout=30, attempts=3), ctx, limit=a.limit, refresh=a.refresh)
+    n = E.enrich(st, Client(timeout=30, attempts=3), ctx, limit=a.limit, refresh=a.refresh,
+                 max_minutes=a.max_minutes)
     log(f"Enriched {n} open-access candidates.")
     st.close()
     return 0
@@ -325,7 +326,9 @@ def main(argv=None) -> int:
     p = sub.add_parser("harvest"); harvest_args(p); p.set_defaults(fn=cmd_harvest)
     p = sub.add_parser("sources", help="report data sources seen in articles but not yet searched")
     p.add_argument("--min-count", type=int, default=2); p.set_defaults(fn=cmd_sources)
-    p = sub.add_parser("enrich"); p.add_argument("--limit", type=int); p.add_argument("--refresh", action="store_true"); p.set_defaults(fn=cmd_enrich)
+    p = sub.add_parser("enrich"); p.add_argument("--limit", type=int); p.add_argument("--refresh", action="store_true")
+    p.add_argument("--max-minutes", type=float, help="stop cleanly after this many minutes; the next run continues")
+    p.set_defaults(fn=cmd_enrich)
     sub.add_parser("score").set_defaults(fn=cmd_score)
     p = sub.add_parser("export"); export_args(p); p.set_defaults(fn=cmd_export)
     p = sub.add_parser("import"); p.add_argument("sheet"); p.add_argument("--curator"); p.set_defaults(fn=cmd_import)

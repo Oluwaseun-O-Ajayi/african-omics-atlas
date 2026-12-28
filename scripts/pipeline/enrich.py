@@ -148,13 +148,19 @@ def suggest_from_xml(xml: str, name_to_iso3: dict[str, str], funders: list[dict]
     return out
 
 
-def enrich(store, client, ctx: dict, limit: int | None = None, refresh: bool = False, max_fails: int = 10) -> int:
+def enrich(store, client, ctx: dict, limit: int | None = None, refresh: bool = False, max_fails: int = 10,
+           max_minutes: float | None = None) -> int:
+    import time
     from pipeline.http import HttpError
+    t0 = time.time()
     funders = lib.load_json(lib.VOCAB_DIR / "funders.json")["funders"]
     where = "pmcid IS NOT NULL AND state IN ('new','sheet')" + ("" if refresh else " AND enriched_at IS NULL")
     rows = store.rows(where, order="score DESC")
     n = fails = 0
     for row in rows[:limit] if limit else rows:
+        if max_minutes and (time.time() - t0) / 60 >= max_minutes:
+            print(f"  Time budget of {max_minutes:g} min reached after {n} full texts; the next run continues.", flush=True)
+            break
         try:
             xml = client.get(FULLTEXT.format(pmcid=row["pmcid"]), kind="text")
         except HttpError as exc:  # not marked, so the next run tries it again
@@ -183,8 +189,9 @@ def enrich(store, client, ctx: dict, limit: int | None = None, refresh: bool = F
         store.set(row["key"], enrichment=json.dumps(sug, ensure_ascii=False), guesses=g,
                   enriched_at=dt.date.today().isoformat())
         n += 1
-        if n % 50 == 0:
+        if n % 10 == 0:
             store.commit()
+        if n % 50 == 0:
             print(f"  {n} full texts read", flush=True)
     store.commit()
     return n
