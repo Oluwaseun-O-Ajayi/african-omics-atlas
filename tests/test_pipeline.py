@@ -199,6 +199,12 @@ def test_score_autoexclude_export_import_mints_ids(sandbox):
     # A second import of the same sheet must not mint again.
     again = TS.import_sheet(st, paths[0], "tester")
     assert len(lib.read_ledger()) == before + 1 and again["included"] == [] and again["already_decided"] == 1
+    # A run whose commit never landed: the store says included, the repository has neither record nor ledger entry.
+    (lib.STUDIES_DIR / "AOA000007.yaml").unlink()
+    lines = lib.LEDGER.read_text(encoding="utf-8").splitlines(keepends=True)
+    lib.LEDGER.write_text("".join(lines[:-1]), encoding="utf-8")
+    redo = TS.import_sheet(st, paths[0], "tester")
+    assert redo["errors"] == [] and redo["included"] == ["AOA000007"] and len(lib.read_ledger()) == before + 1
 
 
 def test_resume_marks_runs(sandbox):

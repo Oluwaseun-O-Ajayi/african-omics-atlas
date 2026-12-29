@@ -166,7 +166,8 @@ jobs:
             git config user.email "atlas-harvest@users.noreply.github.com"
             git add -A data/ candidates/excluded.csv candidates/decisions/ site/
             git commit -m "Harvest $(date +%F): imported decisions, auto-indexed and linked records"
-            git pull --rebase origin main && git push origin HEAD:main
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
             gh workflow run pages.yml --ref main
           fi
       - run: python scripts/run_pipeline.py export --size 200 --no-snippets

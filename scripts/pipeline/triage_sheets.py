@@ -194,13 +194,14 @@ def import_sheet(store, path: Path, curator: str) -> dict:
     with open(path, newline="", encoding="utf-8-sig") as fh:
         rows = list(csv.DictReader(fh))
     excl = []
+    recorded = _repo_decisions()
     for i, row in enumerate(rows, 2):
         decision = (row.get("decision") or "").strip().lower()
         cand = next(iter(store.rows("key=?", (row["key"],))), None)
         if cand is None:
             result["errors"].append(f"line {i}: unknown key {row['key']}")
             continue
-        if cand["state"] in ("included", "excluded", "known", "auto_excluded"):
+        if cand["state"] in ("included", "excluded", "known", "auto_excluded") and not _decision_lost(cand, recorded):
             result.setdefault("already_decided", 0)
             result["already_decided"] += 1
             continue
@@ -262,6 +263,31 @@ def import_sheet(store, path: Path, curator: str) -> dict:
         _append_excluded([cand], reason, cand.get("_note", ""), curator)
     store.commit()
     return result
+
+
+def _ids(c: dict) -> set:
+    return {f"{k}:{str(v).lower()}" for k, v in (("doi", c.get("doi")), ("pmid", c.get("pmid")), ("openalex", c.get("openalex"))) if v}
+
+
+def _repo_decisions() -> dict:
+    """Identifiers of studies held as records and of exclusions logged in candidates/excluded.csv."""
+    inc = set()
+    for p in lib.record_paths():
+        inc |= _ids(lib.load_record(p).get("identifiers") or {})
+    exc = set()
+    if EXCLUDED.exists():
+        with open(EXCLUDED, newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                exc |= _ids(r)
+    return {"included": inc, "excluded": exc}
+
+
+def _decision_lost(cand: dict, recorded: dict) -> bool:
+    """True when the store holds a decision that never reached the repository (for example a run whose commit
+    did not land), so the sheet row is applied again instead of being counted as already decided."""
+    if cand["state"] in ("included", "excluded"):
+        return not (_ids(cand) & recorded[cand["state"]])
+    return False
 
 
 def methods_summary(assays: list[dict]) -> str:
