@@ -100,7 +100,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13114252): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -196,7 +196,11 @@
   },
   {
    "role": "funder",
-   "name": "National Institute of Agronomic Research, Oujda"
+   "name": "National Institute of Agronomic Research, Oujda",
+   "ror": "https://ror.org/04xbsst68",
+   "ror_name": "École Nationale Supérieure Agronomique",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

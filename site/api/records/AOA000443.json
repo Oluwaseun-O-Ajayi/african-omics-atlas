@@ -80,7 +80,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13332869): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -158,7 +158,11 @@
   },
   {
    "role": "funder",
-   "name": "National Research Centre (13050306)"
+   "name": "National Research Centre (13050306)",
+   "ror": "https://ror.org/02n85j827",
+   "ror_name": "National Research Centre",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -23,6 +23,18 @@
   "country": "EG",
   "checked": "2026-11-28"
  },
+ "academy of scientific research and technology ideation fund 7303": {
+  "ror": "https://ror.org/02k284p70",
+  "name": "Academy of Scientific Research and Technology",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "academy of scientific research and technology joint asrt ba research grants program 1044": {
+  "ror": "https://ror.org/00r0jqe29",
+  "name": "British Science Association",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
  "adama science and technology university": {
   "ror": "https://ror.org/02ccba128",
   "name": "Adama Science and Technology University",
@@ -40,6 +52,12 @@
   "name": "Addis Ababa University",
   "country": "ET",
   "checked": "2026-12-13"
+ },
+ "addis ababa university thematic research grant tr 025 2021": {
+  "ror": "https://ror.org/038b8e254",
+  "name": "Addis Ababa University",
+  "country": "ET",
+  "checked": "2026-12-30"
  },
  "affinity proteomics stockholm unit": {
   "ror": "",
@@ -95,6 +113,12 @@
   "country": "FR",
   "checked": "2026-12-13"
  },
+ "agence nationale de la recherche anr 17 ce17 0001": {
+  "ror": "https://ror.org/00rbzpz17",
+  "name": "Agence Nationale de la Recherche",
+  "country": "FR",
+  "checked": "2026-12-30"
+ },
  "agencia espanola de cooperacion internacional para el desarrollo": {
   "ror": "https://ror.org/00r6akf90",
   "name": "Spanish Agency for International Development Cooperation",
@@ -118,6 +142,12 @@
  "agricultural research center plant protection research institute": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "agricultural research council": {
+  "ror": "https://ror.org/03tcppy59",
+  "name": "The Research Council",
+  "country": "OM",
+  "checked": "2026-12-30"
  },
  "agricultural research council animal production parliamentary grant p02000032": {
   "ror": "https://ror.org/03tcppy59",
@@ -223,6 +253,24 @@
   "country": "DE",
   "checked": "2026-12-13"
  },
+ "alexander von humboldt foundation acknowledged for support": {
+  "ror": "https://ror.org/012kf4317",
+  "name": "Alexander von Humboldt Foundation",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "alexander von humboldt foundation financial support and spme gc ms purchase": {
+  "ror": "https://ror.org/012kf4317",
+  "name": "Alexander von Humboldt Foundation",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "alexander von humboldt foundation georg forster research fellowship": {
+  "ror": "https://ror.org/012kf4317",
+  "name": "Alexander von Humboldt Foundation",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
  "alexander von humboldt stiftung": {
   "ror": "https://ror.org/012kf4317",
   "name": "Alexander von Humboldt Foundation",
@@ -234,6 +282,18 @@
   "name": "Alexandria University",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "alexandria university alex rep project": {
+  "ror": "https://ror.org/00mzz1w90",
+  "name": "Alexandria University",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "alexandria university partial": {
+  "ror": "https://ror.org/00mzz1w90",
+  "name": "Alexandria University",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "algerian ministry of higher education and scientific research": {
   "ror": "",
@@ -251,11 +311,23 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "american cancer society mrsg 07 284 01 cce": {
+  "ror": "https://ror.org/02e463172",
+  "name": "American Cancer Society",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
  "american university in cairo": {
   "ror": "https://ror.org/0176yqn58",
   "name": "American University in Cairo",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "american university in cairo bartlett fund for critical challenges 2021 faculty support grants 2021": {
+  "ror": "https://ror.org/0176yqn58",
+  "name": "American University in Cairo",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "american university in cairo research support grant rsg1 18": {
   "ror": "https://ror.org/0176yqn58",
@@ -269,17 +341,37 @@
   "country": "NL",
   "checked": "2026-11-26"
  },
+ "analysis platform higher institute of biotechnology of sidi thabet": {
+  "ror": "https://ror.org/00rpm8g96",
+  "name": "Instituto de Biotecnología",
+  "country": "MX",
+  "checked": "2026-12-30"
+ },
  "andrew w mellon foundation": {
   "ror": "https://ror.org/04jsh2530",
   "name": "Andrew W. Mellon Foundation",
   "country": "US",
   "checked": "2026-11-28"
  },
+ "andrew w mellon foundation fellowship": {
+  "ror": "https://ror.org/04jsh2530",
+  "name": "Andrew W. Mellon Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
  "animal health research institute": {
   "ror": "https://ror.org/05xcgsy22",
   "name": "Animal Health Research Institute",
   "country": "TW",
   "checked": "2026-11-26"
+ },
+ "anrs mie": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "antigen discovery inc": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "arab academy for science technology and maritime transport": {
   "ror": "https://ror.org/0004vyj87",
@@ -302,6 +394,18 @@
   "name": "Armauer Hansen Research Institute",
   "country": "ET",
   "checked": "2026-11-26"
+ },
+ "armauer hansen research institute ahri": {
+  "ror": "https://ror.org/05mfff588",
+  "name": "Armauer Hansen Research Institute",
+  "country": "ET",
+  "checked": "2026-12-30"
+ },
+ "armed force college of medicine": {
+  "ror": "https://ror.org/033ttrk34",
+  "name": "Armed Forces College of Medicine",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "assar gabrielsson foundation fb19 59": {
   "ror": "https://ror.org/019xtsv53",
@@ -375,6 +479,12 @@
   "country": "GB",
   "checked": "2026-11-28"
  },
+ "barts charity g 002145da": {
+  "ror": "https://ror.org/0513pp416",
+  "name": "Barts Charity",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
  "bayero university kano": {
   "ror": "https://ror.org/049pzty39",
   "name": "Bayero University Kano",
@@ -431,17 +541,47 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "bill and melinda gates foundation opp1091720 opp1023483 opp1065330 opp1177290 gc6 74 37772 gc12 37885": {
+  "ror": "https://ror.org/0456r8d26",
+  "name": "Gates Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
  "bill melinda gates foundation": {
   "ror": "https://ror.org/0456r8d26",
   "name": "Gates Foundation",
   "country": "US",
   "checked": "2026-12-13"
  },
+ "bill melinda gates foundation ag 4425": {
+  "ror": "https://ror.org/0456r8d26",
+  "name": "Gates Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "bill melinda gates foundation array development": {
+  "ror": "https://ror.org/0456r8d26",
+  "name": "Gates Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "bill melinda gates foundation inv 006003": {
+  "ror": "https://ror.org/0456r8d26",
+  "name": "Gates Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
  "bill melinda gates foundation opp1078791": {
   "ror": "https://ror.org/0456r8d26",
   "name": "Gates Foundation",
   "country": "US",
   "checked": "2026-12-13"
+ },
+ "bill melinda gates foundation opp1083888": {
+  "ror": "https://ror.org/0456r8d26",
+  "name": "Gates Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "bill melinda gates foundation opp1131320": {
   "ror": "https://ror.org/0456r8d26",
@@ -458,6 +598,12 @@
  "bio rad laboratories": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "biochemistry department university of venda": {
+  "ror": "https://ror.org/0338xea48",
+  "name": "University of Venda",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "biochemistry department university of venda shimadzu lcms 9030": {
   "ror": "https://ror.org/0338xea48",
@@ -512,6 +658,10 @@
  "bordeaux metabolome platform": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "bordeaux metabolome platform metabohub bordeaux": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "british infection association": {
   "ror": "https://ror.org/02bvbqy06",
@@ -569,11 +719,19 @@
   "country": "EG",
   "checked": "2026-11-26"
  },
+ "cal poly college of agriculture food and environmental sciences summer undergraduate research program": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "california polytechnic state university": {
   "ror": "https://ror.org/001gpfp45",
   "name": "California Polytechnic State University",
   "country": "US",
   "checked": "2026-11-26"
+ },
+ "camoes institute of cooperation and language": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "can tho university": {
   "ror": "",
@@ -625,6 +783,16 @@
   "country": "TZ",
   "checked": "2026-11-26"
  },
+ "center for agroforestry university of missouri": {
+  "ror": "https://ror.org/02ymw8z06",
+  "name": "University of Missouri",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "center for healthy active kids hospital for sick children": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "center for high performance computing": {
   "ror": "https://ror.org/021f4v087",
   "name": "Center for High Performance Computing",
@@ -640,6 +808,12 @@
  "center for innovative medicine": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "center for proteomics and metabolomics leiden university medical center": {
+  "ror": "https://ror.org/05xvt9f17",
+  "name": "Leiden University Medical Center",
+  "country": "NL",
+  "checked": "2026-12-30"
  },
  "center for research in environmental epidemiology": {
   "ror": "https://ror.org/00ftv8552",
@@ -668,6 +842,12 @@
  "centers for disease control and prevention": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "central analytical facilities stellenbosch university": {
+  "ror": "https://ror.org/05bk57929",
+  "name": "Stellenbosch University",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "central analytical facility": {
   "ror": "",
@@ -699,6 +879,14 @@
   "country": "EG",
   "checked": "2026-11-28"
  },
+ "central laboratories network national research centre cairo gc ms": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "central laboratories network national research centre giza gc ms ms": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "central laboratories network of the national research centre in cairo": {
   "ror": "https://ror.org/02n85j827",
   "name": "National Research Centre",
@@ -720,6 +908,12 @@
   "name": "Central South University",
   "country": "CN",
   "checked": "2026-11-26"
+ },
+ "central south university 2023qyjc008": {
+  "ror": "https://ror.org/00f1zfq44",
+  "name": "Central South University",
+  "country": "CN",
+  "checked": "2026-12-30"
  },
  "central university of technology": {
   "ror": "https://ror.org/033z08192",
@@ -813,6 +1007,12 @@
   "country": "MA",
   "checked": "2026-11-28"
  },
+ "centre of excellence in mass spectrometry for southern africa cemssa university of venda": {
+  "ror": "https://ror.org/0338xea48",
+  "name": "University of Venda",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "centre of excellence in mycotoxicology and public health ghent university": {
   "ror": "https://ror.org/00cv9y106",
   "name": "Ghent University",
@@ -853,6 +1053,12 @@
   "country": "SN",
   "checked": "2026-11-28"
  },
+ "chemical resource beneficiation laboratory analytical services north west university potchefstroom": {
+  "ror": "https://ror.org/010f1sq29",
+  "name": "North-West University",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "chiba university": {
   "ror": "https://ror.org/01hjzeq58",
   "name": "Chiba University",
@@ -864,6 +1070,10 @@
   "name": "Children Cancer Hospital",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "children s cancer hospital egypt 57357": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "china pharmaceutical university": {
   "ror": "https://ror.org/01sfm2718",
@@ -877,11 +1087,23 @@
   "country": "CN",
   "checked": "2026-11-28"
  },
+ "china postdoctoral science foundation 2024m751307": {
+  "ror": "https://ror.org/0426zh255",
+  "name": "China Postdoctoral Science Foundation",
+  "country": "CN",
+  "checked": "2026-12-30"
+ },
  "china scholarship council": {
   "ror": "https://ror.org/04atp4p48",
   "name": "China Scholarship Council",
   "country": "CN",
   "checked": "2026-11-28"
+ },
+ "china scholarship council 2019dfh009943": {
+  "ror": "https://ror.org/04atp4p48",
+  "name": "China Scholarship Council",
+  "country": "CN",
+  "checked": "2026-12-30"
  },
  "chinese academy of agricultural sciences": {
   "ror": "https://ror.org/0313jb750",
@@ -892,6 +1114,18 @@
  "chist era": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "ciber de fisiopatologia de la obesidad y nutricion ciberobn instituto de salud carlos iii fellowship": {
+  "ror": "https://ror.org/00ca2c886",
+  "name": "Instituto de Salud Carlos III",
+  "country": "ES",
+  "checked": "2026-12-30"
+ },
+ "cidri africa": {
+  "ror": "https://ror.org/040b19m18",
+  "name": "Wellcome Centre for Infectious Diseases Research in Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "city of scientific research and technological applications": {
   "ror": "https://ror.org/00pft3n23",
@@ -923,6 +1157,10 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "colciencias colombian government 728": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "colorado state university": {
   "ror": "https://ror.org/03k1gpj17",
   "name": "Colorado State University",
@@ -939,6 +1177,16 @@
   "ror": "",
   "checked": "2026-12-06"
  },
+ "computational and systems medicine imperial college london": {
+  "ror": "https://ror.org/041kmwe10",
+  "name": "Imperial College London",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
+ "conicyt pia apoyo ccte afb170007": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "consejo superior de investigaciones cientificas": {
   "ror": "https://ror.org/02gfc7t72",
   "name": "Consejo Superior de Investigaciones Científicas",
@@ -951,15 +1199,41 @@
   "country": "FR",
   "checked": "2026-11-28"
  },
+ "cooperation and cultural action department scac french embassy research stay grant": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "copperbelt university": {
   "ror": "https://ror.org/03fgtjr33",
   "name": "Copperbelt University",
   "country": "ZM",
   "checked": "2026-11-26"
  },
+ "copperbelt university africa centre of excellence in sustainable mining": {
+  "ror": "https://ror.org/03fgtjr33",
+  "name": "Copperbelt University",
+  "country": "ZM",
+  "checked": "2026-12-30"
+ },
+ "core labs king abdullah university of science and technology": {
+  "ror": "https://ror.org/01q3tbs38",
+  "name": "King Abdullah University of Science and Technology",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "corporate social investment grants pfizer boehringer ingelheim novartis medi clinic all south africa": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "council for scientific and industrial research": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "council for scientific and industrial research and south african medical research council wits common epithelial cancer research centre": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "council for scientific and industrial research csir": {
   "ror": "",
@@ -978,6 +1252,22 @@
   "name": "Covenant University",
   "country": "NG",
   "checked": "2026-11-26"
+ },
+ "crop microclimate management inc": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "csir": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "csir nmr and proteomics laboratories": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "csir parliamentary grant v1yhm02": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "cultural affairs and missions sector ministry of higher education": {
   "ror": "",
@@ -1015,6 +1305,16 @@
   "country": "NG",
   "checked": "2026-12-06"
  },
+ "davos alzheimer s collaborative global cohorts and global scholars programmes": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "deanship of research and graduate studies king khalid university rgp1 132 46": {
+  "ror": "https://ror.org/052kwzs30",
+  "name": "King Khalid University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "deanship of research and graduate studies king khalid university rgp1 68 46": {
   "ror": "https://ror.org/052kwzs30",
   "name": "King Khalid University",
@@ -1031,11 +1331,29 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "deanship of scientific research king abdulaziz university rg 29 166 43": {
+  "ror": "https://ror.org/02ma4wv74",
+  "name": "King Abdulaziz University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "deanship of scientific research king abdulaziz university rg 38 166 43": {
+  "ror": "https://ror.org/02ma4wv74",
+  "name": "King Abdulaziz University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "deanship of scientific research king khalid university": {
   "ror": "https://ror.org/052kwzs30",
   "name": "King Khalid University",
   "country": "SA",
   "checked": "2026-11-28"
+ },
+ "deanship of scientific research king khalid university r g p 2 161 43": {
+  "ror": "https://ror.org/052kwzs30",
+  "name": "King Khalid University",
+  "country": "SA",
+  "checked": "2026-12-30"
  },
  "deanship of scientific research prince sattam bin abdulaziz university": {
   "ror": "https://ror.org/04jt46d36",
@@ -1049,6 +1367,24 @@
   "country": "SA",
   "checked": "2026-11-28"
  },
+ "deanship of scientific research princess nourah bint abdulrahman university fast track research funding program": {
+  "ror": "https://ror.org/05b0cyh02",
+  "name": "Princess Nourah bint Abdulrahman University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "deanship of scientific research umm al qura university 22uqu4290565dsr39": {
+  "ror": "https://ror.org/01xjqrm90",
+  "name": "Umm al-Qura University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "deanship of scientific research umm al qura university 23uqu4290565dsr123": {
+  "ror": "https://ror.org/01xjqrm90",
+  "name": "Umm al-Qura University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "debre berhan university": {
   "ror": "https://ror.org/04e72vw61",
   "name": "Debre Berhan University",
@@ -1060,6 +1396,12 @@
   "name": "Delta University for Science and Technology",
   "country": "EG",
   "checked": "2026-12-06"
+ },
+ "deltas africa initiative african academy of sciences del 15 007": {
+  "ror": "https://ror.org/05px9k635",
+  "name": "African Academy of Sciences",
+  "country": "KE",
+  "checked": "2026-12-30"
  },
  "departamento administrativo de ciencia tecnologia e innovacion colciencias": {
   "ror": "",
@@ -1076,6 +1418,26 @@
  "department of agricultural and food sciences distal": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "department of agriculture land reform and rural development": {
+  "ror": "https://ror.org/02jp3w516",
+  "name": "Department of Agriculture, Land Reform and Rural Development",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "department of agriculture of south africa vim012403000094": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "department of agriculture vim012403000094": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "department of biochemistry university of venda": {
+  "ror": "https://ror.org/0338xea48",
+  "name": "University of Venda",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "department of biological sciences": {
   "ror": "",
@@ -1103,6 +1465,12 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "department of clinical chemistry and laboratory medicine jena university hospital": {
+  "ror": "https://ror.org/035rzkx15",
+  "name": "Jena University Hospital",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
  "department of environmental and radiological health sciences": {
   "ror": "",
   "checked": "2026-11-26"
@@ -1121,6 +1489,10 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "department of life and consumer sciences output incentive fund unisa": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "department of medical laboratory sciences": {
   "ror": "",
   "checked": "2026-11-26"
@@ -1137,15 +1509,61 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "department of science and innovation dst con 0061 2020": {
+  "ror": "https://ror.org/048kh7197",
+  "name": "Department of Science,Technology and Innovation",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "department of science and innovation iks based technology innovations": {
+  "ror": "https://ror.org/048kh7197",
+  "name": "Department of Science,Technology and Innovation",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "department of science and innovation national research foundation south african research chair 98406": {
+  "ror": "https://ror.org/048kh7197",
+  "name": "Department of Science,Technology and Innovation",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "department of science and innovation south africa": {
   "ror": "https://ror.org/048kh7197",
   "name": "Department of Science,Technology and Innovation",
   "country": "ZA",
   "checked": "2026-11-28"
  },
+ "department of science and technology": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "department of science and technology and national research foundation 98352 phytochemical food network": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "department of science and technology and national research foundation 98406": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "department of science and technology artificial wetland research aware project": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "department of science and technology aware project": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "department of science and technology biocatalysis initiative": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "department of science and technology diplomics programme": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "department of science and technology dst con 00029 2019": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "department of science and technology dst con 0260 2012": {
   "ror": "",
@@ -1169,6 +1587,10 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "department of science and technology south african research chairs initiative": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "department of soil and crop sciences": {
   "ror": "",
   "checked": "2026-11-26"
@@ -1180,6 +1602,16 @@
  "department of trade and industry south africa": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "departments of chemistry and biochemistry sefako makgatho health sciences university": {
+  "ror": "https://ror.org/003hsr719",
+  "name": "Sefako Makgatho Health Sciences University",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "deputyship for research and innovation ministry of education saudi arabia 375213500": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "deraya university": {
   "ror": "https://ror.org/05252fg05",
@@ -1199,6 +1631,30 @@
   "country": "DE",
   "checked": "2026-11-28"
  },
+ "deutsche forschungsgemeinschaft 239748522 sfb 1127 2 chembiosys": {
+  "ror": "https://ror.org/018mejw64",
+  "name": "Deutsche Forschungsgemeinschaft",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "deutsche forschungsgemeinschaft project id 172116086 sfb 926": {
+  "ror": "https://ror.org/018mejw64",
+  "name": "Deutsche Forschungsgemeinschaft",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "deutsche forschungsgemeinschaft trr 261": {
+  "ror": "https://ror.org/018mejw64",
+  "name": "Deutsche Forschungsgemeinschaft",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "deutsche forschungsgemeinschaft walter benjamin programme 440662661": {
+  "ror": "https://ror.org/018mejw64",
+  "name": "Deutsche Forschungsgemeinschaft",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
  "deutsche stiftung fur herzforschung": {
   "ror": "https://ror.org/02yjb3a91",
   "name": "German Heart Research Foundation",
@@ -1217,6 +1673,12 @@
   "country": "DE",
   "checked": "2026-11-28"
  },
+ "dioraphte foundation 20 04 04 02": {
+  "ror": "https://ror.org/036f91331",
+  "name": "Dioraphte Foundation",
+  "country": "NL",
+  "checked": "2026-12-30"
+ },
  "diplomics department of science and innovation": {
   "ror": "",
   "checked": "2026-12-13"
@@ -1233,6 +1695,12 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "directorate general for scientific research and technological development dgrsdt": {
+  "ror": "https://ror.org/04jpfrv51",
+  "name": "Directorate General for Scientific Research and Technological Development",
+  "country": "DZ",
+  "checked": "2026-12-30"
+ },
  "discovery academic fellowship 040125": {
   "ror": "",
   "checked": "2026-12-13"
@@ -1242,6 +1710,12 @@
   "name": "Division of Cancer Epidemiology and Genetics",
   "country": "US",
   "checked": "2026-11-28"
+ },
+ "division of chemical and systems biology university of cape town": {
+  "ror": "https://ror.org/03p74gp79",
+  "name": "University of Cape Town",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "division of chemistry": {
   "ror": "https://ror.org/01ar8dr59",
@@ -1263,6 +1737,16 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "division of research development stellenbosch university": {
+  "ror": "https://ror.org/05bk57929",
+  "name": "Stellenbosch University",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "dsi nrf centre of excellence in human development": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "dsi nrf centre of excellence in human development university of the witwatersrand johannesburg": {
   "ror": "https://ror.org/03rp50x72",
   "name": "University of the Witwatersrand",
@@ -1276,6 +1760,18 @@
  "dst nrf centre of excellence in food security university of pretoria and university of the western cape": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "dst nrf research chairs initiative": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "dst nrf south african research chair 98406": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "dst nrf south african research chairs initiative nutrition and food security": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "dtu metabolomics platform technical university of denmark": {
   "ror": "https://ror.org/04qtj9h94",
@@ -1293,6 +1789,12 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "dutch organisation for internationalisation in education nuffic uid 120209": {
+  "ror": "https://ror.org/04y716y05",
+  "name": "Nuffic",
+  "country": "NL",
+  "checked": "2026-12-30"
+ },
  "e oppenheimer and sons": {
   "ror": "",
   "checked": "2026-12-13"
@@ -1309,9 +1811,29 @@
   "country": "GB",
   "checked": "2026-11-28"
  },
+ "edctp main clinical study": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "edctp ria2020ef 3008": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "edctp strategic primer sp 2011 41304 038": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "edctp2 programme supported by the european union": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "edctp2 programme supported by the european union tma20216cdf 1595": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "edctp2 programme tma2018sf 2446": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "eduardo mondlane university": {
   "ror": "https://ror.org/05n8n9378",
@@ -1330,6 +1852,10 @@
   "name": "Egyptian Atomic Energy Authority",
   "country": "EG",
   "checked": "2026-12-06"
+ },
+ "egyptian cancer network usa": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "egyptian drug authority": {
   "ror": "https://ror.org/02ff43k45",
@@ -1359,6 +1885,12 @@
   "country": "JP",
   "checked": "2026-11-28"
  },
+ "environmental restoration and conservation agency of japan": {
+  "ror": "https://ror.org/01c9agy38",
+  "name": "Environmental Restoration and Conservation Agency",
+  "country": "JP",
+  "checked": "2026-12-30"
+ },
  "epicentre": {
   "ror": "https://ror.org/034w22c34",
   "name": "Epicentre",
@@ -1370,6 +1902,10 @@
   "name": "Erasmus+",
   "country": "BE",
   "checked": "2026-11-28"
+ },
+ "erasmus mundus al idrisi ii programme european union": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "erasmus mundus al idrisi ii scholarship": {
   "ror": "",
@@ -1411,6 +1947,18 @@
   "country": "NO",
   "checked": "2026-12-13"
  },
+ "european research council advanced grant 101055179": {
+  "ror": "https://ror.org/0472cxd90",
+  "name": "European Research Council",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
+ "european research council consolidator grant 771349": {
+  "ror": "https://ror.org/0472cxd90",
+  "name": "European Research Council",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
  "european research council horizon 2020": {
   "ror": "https://ror.org/0472cxd90",
   "name": "European Research Council",
@@ -1435,17 +1983,63 @@
   "country": "FR",
   "checked": "2026-11-28"
  },
+ "european union dgxii inco med programme ic18 ct97 0252": {
+  "ror": "https://ror.org/04663jx74",
+  "name": "College Station Medical Center",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "european union erasmus key action 107 international credit mobility": {
+  "ror": "https://ror.org/019w4f821",
+  "name": "European Union",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
  "european union fp7 305578 irses": {
   "ror": "https://ror.org/019w4f821",
   "name": "European Union",
   "country": "BE",
   "checked": "2026-12-13"
  },
+ "european union fp7 prolifica 265994": {
+  "ror": "https://ror.org/019w4f821",
+  "name": "European Union",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
  "european union horizon 2020 emi tb 643558": {
   "ror": "https://ror.org/019w4f821",
   "name": "European Union",
   "country": "BE",
   "checked": "2026-12-13"
+ },
+ "european union horizon 2020 plantasyst": {
+  "ror": "https://ror.org/019w4f821",
+  "name": "European Union",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
+ "european union horizon 2020 prima 1854": {
+  "ror": "https://ror.org/019w4f821",
+  "name": "European Union",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
+ "european union horizon 2020 toxicrop 823860": {
+  "ror": "https://ror.org/019w4f821",
+  "name": "European Union",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
+ "european union seventh framework programme 602843": {
+  "ror": "https://ror.org/019w4f821",
+  "name": "European Union",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
+ "europlanet 2020 and 2024 ri european union 654208 871149": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "euskal herriko unibertsitatea": {
   "ror": "https://ror.org/000xsnr85",
@@ -1468,6 +2062,12 @@
   "name": "Cairo University",
   "country": "EG",
   "checked": "2026-11-28"
+ },
+ "faculty of pharmacy fayoum university": {
+  "ror": "https://ror.org/023gzwx10",
+  "name": "Fayoum University",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "faculty of pharmacy fayoum university hplc esi qtof ms": {
   "ror": "",
@@ -1497,6 +2097,18 @@
   "country": "EG",
   "checked": "2026-11-28"
  },
+ "faculty research committee university of the witwatersrand": {
+  "ror": "https://ror.org/03rp50x72",
+  "name": "University of the Witwatersrand",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "faculty research council university of the witwatersrand": {
+  "ror": "https://ror.org/03rp50x72",
+  "name": "University of the Witwatersrand",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "feder uja project 1260905 and junta de andalucia": {
   "ror": "",
   "checked": "2026-12-13"
@@ -1512,6 +2124,12 @@
   "name": "Federal Office for Agriculture",
   "country": "CH",
   "checked": "2026-12-13"
+ },
+ "federal ministry of education and research germany fkz 01dh13018": {
+  "ror": "https://ror.org/04pz7b180",
+  "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+  "country": "DE",
+  "checked": "2026-12-30"
  },
  "federal university dutsin ma": {
   "ror": "https://ror.org/01dj05x81",
@@ -1529,11 +2147,23 @@
   "country": "IN",
   "checked": "2026-11-28"
  },
+ "federation of indian chambers of commerce and industry and department of science and technology research training fellowship for developing country scientists": {
+  "ror": "https://ror.org/05r0ybf40",
+  "name": "Federation of Indian Chambers of Commerce and Industry",
+  "country": "IN",
+  "checked": "2026-12-30"
+ },
  "fezzan university": {
   "ror": "https://ror.org/02vk1k895",
   "name": "Fezzan University",
   "country": "LY",
   "checked": "2026-11-28"
+ },
+ "flow cytometry core facility leiden university medical center": {
+  "ror": "https://ror.org/05xvt9f17",
+  "name": "Leiden University Medical Center",
+  "country": "NL",
+  "checked": "2026-12-30"
  },
  "fogarty international center": {
   "ror": "https://ror.org/02xey9a22",
@@ -1547,11 +2177,21 @@
   "country": "US",
   "checked": "2026-11-26"
  },
+ "fogarty international center national institutes of health": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "fondation rene touraine": {
   "ror": "https://ror.org/037esb296",
   "name": "Fondation René Touraine",
   "country": "FR",
   "checked": "2026-11-28"
+ },
+ "fondation rene touraine research grant": {
+  "ror": "https://ror.org/037esb296",
+  "name": "Fondation René Touraine",
+  "country": "FR",
+  "checked": "2026-12-30"
  },
  "fondation schlumberger pour leducation et la recherche": {
   "ror": "https://ror.org/004pwee45",
@@ -1572,6 +2212,12 @@
  "food innovation research group": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "food safety niche area north west university": {
+  "ror": "https://ror.org/010f1sq29",
+  "name": "North-West University",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "foodbev seta": {
   "ror": "",
@@ -1613,11 +2259,31 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "french government grant 870634d": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "french government grant via the department of cooperation and cultural action togo": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "fundacao para a ciencia e a tecnologia": {
   "ror": "https://ror.org/00snfqn58",
   "name": "Fundação para a Ciência e Tecnologia",
   "country": "PT",
   "checked": "2026-11-28"
+ },
+ "fundacao para a ciencia e a tecnologia and ministerio da ciencia tecnologia e ensino superior uid 50006 2025": {
+  "ror": "https://ror.org/045b9pr88",
+  "name": "Ministry of Science Technology and Higher Education",
+  "country": "PT",
+  "checked": "2026-12-30"
+ },
+ "fundacao para a ciencia e a tecnologia if 00376 2012 cp0165 ct0003": {
+  "ror": "https://ror.org/00snfqn58",
+  "name": "Fundação para a Ciência e Tecnologia",
+  "country": "PT",
+  "checked": "2026-12-30"
  },
  "future university in egypt": {
   "ror": "https://ror.org/03s8c2x09",
@@ -1631,17 +2297,37 @@
   "country": "ZA",
   "checked": "2026-11-28"
  },
+ "gauteng department of agriculture and rural development 357700": {
+  "ror": "https://ror.org/03msax388",
+  "name": "Gauteng Department of Agriculture and Rural Development",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "gc ms system national research centre cairo": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "general organization for teaching hospitals and institutes": {
   "ror": "https://ror.org/040ejvh72",
   "name": "General Organization For Teaching Hospitals and Institutes",
   "country": "EG",
   "checked": "2026-11-26"
  },
+ "genomics technology platform higher school of biological sciences of oran": {
+  "ror": "https://ror.org/05568t935",
+  "name": "Ecole Supérieure en Sciences Biologiques d’Oran",
+  "country": "DZ",
+  "checked": "2026-12-30"
+ },
  "genotypic technology pvt illumina hiseq x ten analysis at icmr national aids research institute": {
   "ror": "https://ror.org/05etrx234",
   "name": "National AIDS Research Institute",
   "country": "IN",
   "checked": "2026-12-13"
+ },
+ "genxpro frankfurt am main sequencing": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "georgetown university medical center": {
   "ror": "https://ror.org/00hjz7x27",
@@ -1655,11 +2341,57 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "german academic exchange service daad proteomics and halophyte stress tolerance 57247769": {
+  "ror": "https://ror.org/039djdh30",
+  "name": "German Academic Exchange Service",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "german center for infection research ti 03 907": {
+  "ror": "https://ror.org/028s4q594",
+  "name": "German Center for Infection Research",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
  "german centre for infection research dzif ttu 03 703": {
   "ror": "https://ror.org/028s4q594",
   "name": "German Center for Infection Research",
   "country": "DE",
   "checked": "2026-12-13"
+ },
+ "german centre for infection research ttu 03 703": {
+  "ror": "https://ror.org/028s4q594",
+  "name": "German Center for Infection Research",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "german federal ministry of education and research 01ka2103": {
+  "ror": "https://ror.org/04pz7b180",
+  "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "german federal ministry of education and research bmbf sasscal": {
+  "ror": "https://ror.org/04pz7b180",
+  "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "german federal ministry of education and research de nbi elixir de w de nbi 022": {
+  "ror": "https://ror.org/04pz7b180",
+  "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "german heart research foundation f 31 21": {
+  "ror": "https://ror.org/02yjb3a91",
+  "name": "German Heart Research Foundation",
+  "country": "DE",
+  "checked": "2026-12-30"
+ },
+ "german ministry of education and research 01 eo 1002": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "german network for bioinformatics infrastructure": {
   "ror": "https://ror.org/01vmpm840",
@@ -1713,6 +2445,10 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "glaxosmithkline r d africa non communicable disease open lab grant": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "global challenges research fund": {
   "ror": "",
   "checked": "2026-11-28"
@@ -1749,11 +2485,21 @@
   "country": "GB",
   "checked": "2026-11-28"
  },
+ "grand challenges africa african academy of sciences gca dd rnd3 032": {
+  "ror": "https://ror.org/05px9k635",
+  "name": "African Academy of Sciences",
+  "country": "KE",
+  "checked": "2026-12-30"
+ },
  "grantova agentura ceske republiky": {
   "ror": "https://ror.org/01pv73b02",
   "name": "Czech Science Foundation",
   "country": "CZ",
   "checked": "2026-11-28"
+ },
+ "gsk africa non communicable disease open lab es n013891 1": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "gsk africa non communicable disease open lab project 074": {
   "ror": "",
@@ -1798,6 +2544,10 @@
   "name": "Haukeland University Hospital",
   "country": "NO",
   "checked": "2026-11-26"
+ },
+ "havey institute for global health northwestern university": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "havforskningsinstituttet": {
   "ror": "https://ror.org/05vg74d16",
@@ -1847,6 +2597,10 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "horizon 2020 framework programme wise psia2020agdg 3316": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "horizon 2020 wise grant": {
   "ror": "https://ror.org/00q2y5s03",
   "name": "Horizon Discovery (United Kingdom)",
@@ -1889,15 +2643,29 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "hunan province outstanding young investigator award 2022jj10094": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "i m sechenov first moscow state medical university": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "icgeb we star fellowship ws mus22 01": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "icmr national aids research institute": {
   "ror": "https://ror.org/05etrx234",
   "name": "National AIDS Research Institute",
   "country": "IN",
   "checked": "2026-11-28"
+ },
+ "iks based technology innovation unit department of science and innovation dst con 0162 201 dst con 0206 2019 2020": {
+  "ror": "https://ror.org/048kh7197",
+  "name": "Department of Science,Technology and Innovation",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "imam mohammad ibn saud islamic university": {
   "ror": "https://ror.org/05gxjyb39",
@@ -1967,6 +2735,20 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "inqaba biotechnology pretoria 16s sequencing": {
+  "ror": "https://ror.org/004yh2r83",
+  "name": "Inqaba Biotechnical Industries",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "insa ub maria de maeztu unit of excellence cex2021 001234 m mcin aei feder": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "insa ub maria de maeztu unit of excellence mcin aei feder": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "institut carnot sante animale": {
   "ror": "https://ror.org/011xwe428",
   "name": "Institut Carnot Santé Animale",
@@ -2033,15 +2815,29 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "institute for nanotechnology and water sustainability": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "institute of archaeological science": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "institute of pharmacy and molecular biotechnology heidelberg university": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "institute of plant genetics polish academy of sciences": {
   "ror": "https://ror.org/01dr6c206",
   "name": "Polish Academy of Sciences",
   "country": "PL",
   "checked": "2026-11-26"
+ },
+ "institutional fund projects ministry of education and king abdulaziz university dsr jeddah": {
+  "ror": "https://ror.org/02ma4wv74",
+  "name": "King Abdulaziz University",
+  "country": "SA",
+  "checked": "2026-12-30"
  },
  "instituto de salud carlos iii": {
   "ror": "https://ror.org/00ca2c886",
@@ -2077,9 +2873,31 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "international atomic energy agency technical cooperation project": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "international center for chemical and biological sciences university of karachi": {
+  "ror": "https://ror.org/05bbbc791",
+  "name": "University of Karachi",
+  "country": "PK",
+  "checked": "2026-12-30"
+ },
  "international centre for genetic engineering and biotechnology": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "international centre for genetic engineering and biotechnology cape town": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "international centre for genetic engineering and biotechnology grant and arturo falaschi fellowship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "international centre for genetic engineering and biotechnology grant empower and arturo falaschi fellowships": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "international centre for genetic engineering and biotechnology icgeb": {
   "ror": "",
@@ -2099,6 +2917,14 @@
   "country": "KE",
   "checked": "2026-11-26"
  },
+ "intramural research program national institutes of health nhgri niddk and others": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "intramural research programs of the national cancer institute niaid niehs and nia national institutes of health": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "inyuvesi yakwazulu natali": {
   "ror": "",
   "checked": "2026-11-28"
@@ -2108,6 +2934,18 @@
   "name": "Istituto Nazionale Tumori IRCCS \"Fondazione G. Pascale\"",
   "country": "IT",
   "checked": "2026-11-26"
+ },
+ "italian national recovery and resilience plan nextgenerationeu cn 00000033": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "italian national recovery and resilience plan nextgenerationeu national biodiversity future center cn 00000033": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "itqb nova r d unit greenit": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "j craig venter institute": {
   "ror": "https://ror.org/049r1ts75",
@@ -2159,6 +2997,10 @@
   "country": "DE",
   "checked": "2026-11-26"
  },
+ "joint research project egypt south africa 3 3 14": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "jsps kakenhi 25220206 and core to core program": {
   "ror": "",
   "checked": "2026-12-13"
@@ -2181,6 +3023,12 @@
   "country": "KR",
   "checked": "2026-11-26"
  },
+ "kangwon national university research grant 2023": {
+  "ror": "https://ror.org/01mh5ph17",
+  "name": "Kangwon National University",
+  "country": "KR",
+  "checked": "2026-12-30"
+ },
  "karolinska institutet": {
   "ror": "https://ror.org/056d84691",
   "name": "Karolinska Institutet",
@@ -2198,6 +3046,10 @@
   "name": "Kaunas University of Technology",
   "country": "LT",
   "checked": "2026-11-26"
+ },
+ "kaust smart health initiative shi rei 4447 and baseline funds": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "kenya agricultural and livestock research organization": {
   "ror": "https://ror.org/00wawdr98",
@@ -2247,9 +3099,69 @@
   "country": "SA",
   "checked": "2026-11-26"
  },
+ "king saud university researchers supporting project rsp 2020 173": {
+  "ror": "https://ror.org/02f81g417",
+  "name": "King Saud University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "king saud university rsp 2021 103": {
+  "ror": "https://ror.org/02f81g417",
+  "name": "King Saud University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "king saud university rsp 2021 294": {
+  "ror": "https://ror.org/02f81g417",
+  "name": "King Saud University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "king saud university rsp 2021 359": {
+  "ror": "https://ror.org/02f81g417",
+  "name": "King Saud University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "king saud university rsp2023r111": {
+  "ror": "https://ror.org/02f81g417",
+  "name": "King Saud University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "king saud university rsp2023r208": {
+  "ror": "https://ror.org/02f81g417",
+  "name": "King Saud University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "king saud university rsp2024r344": {
+  "ror": "https://ror.org/02f81g417",
+  "name": "King Saud University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "korea institute of science and technology": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "korea institute of science and technology 2021 kist school partnership project": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "kruger national park additional support": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "labex synorg anr 11 labx 0029": {
+  "ror": "https://ror.org/03g19es12",
+  "name": "Labex Synorg",
+  "country": "FR",
+  "checked": "2026-12-30"
+ },
+ "laboratoire brm pba ifremer nantes": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "laboratoire d ecologie alpine leca": {
   "ror": "https://ror.org/03x1z2w73",
@@ -2266,6 +3178,20 @@
  "laboratory for genetic": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "laboratory of bioresources biotechnologies and sustainable development mohammed first university": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "laboratory of bioresources biotechnologies ethnopharmacology and health mohammed first university": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "laboratory of cutaneous physiopathology san gallicano dermatological institute rome": {
+  "ror": "https://ror.org/03zhmy467",
+  "name": "San Gallicano Hospital",
+  "country": "IT",
+  "checked": "2026-12-30"
  },
  "ladoke akintola university of technology": {
   "ror": "https://ror.org/043hyzt56",
@@ -2289,6 +3215,10 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "lc ms synapt section chemistry department university of pretoria": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "lcms central analytical facility unit": {
   "ror": "",
   "checked": "2026-11-28"
@@ -2304,6 +3234,10 @@
   "name": "Stellenbosch University",
   "country": "ZA",
   "checked": "2026-12-13"
+ },
+ "leco south africa": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "leibniz gemeinschaft": {
   "ror": "https://ror.org/01n6r0e97",
@@ -2335,6 +3269,10 @@
   "country": "DE",
   "checked": "2026-11-26"
  },
+ "leiden": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "leiden bruker 600 mhz": {
   "ror": "",
   "checked": "2026-12-13"
@@ -2351,6 +3289,12 @@
   "country": "NL",
   "checked": "2026-11-26"
  },
+ "leiden university medical center strategic fund": {
+  "ror": "https://ror.org/05xvt9f17",
+  "name": "Leiden University Medical Center",
+  "country": "NL",
+  "checked": "2026-12-30"
+ },
  "leids universitair medisch centrum": {
   "ror": "https://ror.org/05xvt9f17",
   "name": "Leiden University Medical Center",
@@ -2363,11 +3307,19 @@
   "country": "DE",
   "checked": "2026-11-26"
  },
+ "leishield mati rise project european union horizon 2020 778298": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "les laboratories pierre fabre": {
   "ror": "https://ror.org/04hdhz511",
   "name": "Pierre Fabre (France)",
   "country": "FR",
   "checked": "2026-11-28"
+ },
+ "loewe research funding programme hesse ministry of higher education research and the arts": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "mallabar platform marseille acknowledged": {
   "ror": "",
@@ -2403,6 +3355,12 @@
   "country": "US",
   "checked": "2026-12-13"
  },
+ "mass spectrometry laboratory university of the witwatersrand": {
+  "ror": "https://ror.org/03rp50x72",
+  "name": "University of the Witwatersrand",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "mass spectrometry unit central analytical facility stellenbosch university": {
   "ror": "https://ror.org/05bk57929",
   "name": "Stellenbosch University",
@@ -2420,6 +3378,10 @@
   "name": "Materials and Energy Research Center",
   "country": "IR",
   "checked": "2026-11-28"
+ },
+ "mauritius research and innovation council national research and innovation chair studentship": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "mauritius research council": {
   "ror": "https://ror.org/012ak5d18",
@@ -2440,6 +3402,12 @@
   "name": "Max Planck Institute of Molecular Plant Physiology",
   "country": "DE",
   "checked": "2026-11-26"
+ },
+ "max planck institute of molecular plant physiology potsdam golm": {
+  "ror": "https://ror.org/01fbde567",
+  "name": "Max Planck Institute of Molecular Plant Physiology",
+  "country": "DE",
+  "checked": "2026-12-30"
  },
  "max rubner institut": {
   "ror": "https://ror.org/045gmmg53",
@@ -2487,6 +3455,14 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "medical research council integrative toxicology training partnership fellowship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "medical research council the gambia": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "mediterranean institute of marine and terrestrial biodiversity and ecology imbe": {
   "ror": "",
   "checked": "2026-11-26"
@@ -2507,9 +3483,27 @@
   "country": "EG",
   "checked": "2026-11-26"
  },
+ "merieux research grant": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "mesrsfc and cnrst morocco ppr2": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "metabohub metatoul agromix laboratoire de recherche en sciences vegetales toulouse": {
+  "ror": "https://ror.org/047z5as19",
+  "name": "Laboratoire de Recherche en Sciences Végétales",
+  "country": "FR",
+  "checked": "2026-12-30"
+ },
+ "metabohub national infrastructure anr 11 inbs 0010": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "metabolic flux analysis facility barts cancer institute queen mary university of london": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "metabolomics unit children s cancer hospital egypt 57357 cairo": {
   "ror": "",
@@ -2519,6 +3513,10 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "metabolon inc": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "metabolon inc durham north carolina commercial complex lipid platform sciex 5500 qtrap with differential mobility": {
   "ror": "",
   "checked": "2026-11-26"
@@ -2526,6 +3524,10 @@
  "metabolon inc north carolina": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "metatoul axiom platform metabohub toxalim inrae toulouse": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "mext innovation coe project": {
   "ror": "",
@@ -2537,6 +3539,10 @@
   "country": "NG",
   "checked": "2026-12-06"
  },
+ "miciu aei and feder pid2023 147444ob i00": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "minia university": {
   "ror": "https://ror.org/02hcv4z63",
   "name": "Minia University",
@@ -2546,6 +3552,10 @@
  "ministere de l enseignement superieur de la recherche scientifique et de la formation des cadres": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "ministere de l enseignement superieur de la recherche scientifique et de la formation des cadres mesrsfc and cnrst ppr2": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "ministerio da ciencia tecnologia e ensino superior": {
   "ror": "https://ror.org/045b9pr88",
@@ -2565,6 +3575,10 @@
   "country": "ES",
   "checked": "2026-11-28"
  },
+ "ministerio de educacion y ciencia madrid bfu2004 01432 bmc": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "ministerio de universidades": {
   "ror": "",
   "checked": "2026-11-28"
@@ -2579,11 +3593,21 @@
   "country": "JP",
   "checked": "2026-11-28"
  },
+ "ministry of education culture sports science and technology japan grants in aid for scientific research": {
+  "ror": "https://ror.org/048rj2z13",
+  "name": "Ministry of Education, Culture, Sports, Science and Technology",
+  "country": "JP",
+  "checked": "2026-12-30"
+ },
  "ministry of education of the republic of belarus": {
   "ror": "https://ror.org/02bffdv67",
   "name": "Ministry of Education of the Republic of Belarus",
   "country": "BY",
   "checked": "2026-11-28"
+ },
+ "ministry of education zambia": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "ministry of environment": {
   "ror": "",
@@ -2597,15 +3621,39 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "ministry of higher education and scientific research laboratory lr14es08": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "ministry of higher education and scientific research tunisia": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "ministry of higher education cultural affairs and missions sector egypt japan postdoctoral programme": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "ministry of higher education egypt postdoctoral fellowship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "ministry of higher education egypt postdoctoral stay": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "ministry of science and ict south korea": {
   "ror": "https://ror.org/01wpjm123",
   "name": "Ministry of Science and ICT",
   "country": "KR",
   "checked": "2026-11-28"
+ },
+ "ministry of science and innovation spain ramon y cajal ryc2020 030546 i": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "ministry of science and technology and higher education of mozambique": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "misr international university": {
   "ror": "https://ror.org/030vg1t69",
@@ -2618,6 +3666,20 @@
   "name": "Misr University for Science and Technology",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "missions sector ministry of higher education egypt": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "missions sector ministry of higher education of egypt scholarship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "missouri department of agriculture specialty crop block grant program": {
+  "ror": "https://ror.org/031f8aj53",
+  "name": "Missouri Department of Agriculture",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "modern university for technology and information": {
   "ror": "https://ror.org/00746ch50",
@@ -2661,6 +3723,10 @@
   "country": "MA",
   "checked": "2026-11-26"
  },
+ "mr willem backhuys roozeboomstichting": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "mrc dfid wellcome trust global health trials scheme mr m007367 1": {
   "ror": "https://ror.org/029chgv08",
   "name": "Wellcome Trust",
@@ -2676,6 +3742,12 @@
  "ms ul ms core facility institute of analytical chemistry leipzig university": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "mukuba university": {
+  "ror": "https://ror.org/0472vpe75",
+  "name": "Mukuba University",
+  "country": "ZM",
+  "checked": "2026-12-30"
  },
  "museum national d histoire naturelle": {
   "ror": "https://ror.org/03wkt5x30",
@@ -2696,6 +3768,10 @@
  "national cancer institute": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "national cancer institute nih n02cp40521": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "national center for advancing translational sciences": {
   "ror": "https://ror.org/04pw6fb54",
@@ -2761,6 +3837,12 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "national health laboratory service trust fund pr2223704": {
+  "ror": "https://ror.org/00znvbk37",
+  "name": "National Health Laboratory Service",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "national heart lung and blood institute": {
   "ror": "https://ror.org/012pb6c26",
   "name": "National Heart, Lung, and Blood Institute",
@@ -2785,6 +3867,18 @@
   "country": "GB",
   "checked": "2026-11-28"
  },
+ "national institute for health research biomedical research centre imperial college healthcare": {
+  "ror": "https://ror.org/014ktry78",
+  "name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
+ "national institute for health research global health research programme 16 163 33": {
+  "ror": "https://ror.org/0187kwz08",
+  "name": "National Institute for Health and Care Research",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
  "national institute for health research southampton biomedical research centre": {
   "ror": "",
   "checked": "2026-11-28"
@@ -2793,11 +3887,29 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "national institute of agronomic research oujda": {
+  "ror": "https://ror.org/04xbsst68",
+  "name": "École Nationale Supérieure Agronomique",
+  "country": "DZ",
+  "checked": "2026-12-30"
+ },
  "national institute of allergy and infectious diseases": {
   "ror": "https://ror.org/043z4tv69",
   "name": "National Institute of Allergy and Infectious Diseases",
   "country": "US",
   "checked": "2026-11-28"
+ },
+ "national institute of allergy and infectious diseases 1r011ai077623 1rc1ai086224": {
+  "ror": "https://ror.org/043z4tv69",
+  "name": "National Institute of Allergy and Infectious Diseases",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "national institute of allergy and infectious diseases r01ai147347": {
+  "ror": "https://ror.org/043z4tv69",
+  "name": "National Institute of Allergy and Infectious Diseases",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "national institute of biomedical imaging and bioengineering": {
   "ror": "https://ror.org/00372qc85",
@@ -2843,6 +3955,30 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "national institutes of health 1r01at008618 01": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health d43tw010543 r21ai148033 nci d43ca260658 and others": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health h3africa u01hg007472 01": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health niaid r01ai116039": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health r00 hl 141702 r01 hl177461": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health r01 ca204403": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national institutes of health r01 dk108434 u01ai131302": {
   "ror": "",
   "checked": "2026-12-13"
@@ -2850,6 +3986,26 @@
  "national institutes of health r01ai152161 k99ai163868": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "national institutes of health r01ca143420": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health r01ca143420 r01gm086746": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health r21ai148033 d43tw010543 d43ca260658": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health u01ai115619": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national institutes of health u19ai181594": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "national liver institute": {
   "ror": "https://ror.org/00avfvp71",
@@ -2862,6 +4018,12 @@
   "name": "National Natural Science Foundation of China",
   "country": "CN",
   "checked": "2026-11-28"
+ },
+ "national natural science foundation of china 82100949": {
+  "ror": "https://ror.org/01h0zpd94",
+  "name": "National Natural Science Foundation of China",
+  "country": "CN",
+  "checked": "2026-12-30"
  },
  "national organization for drug control and research": {
   "ror": "",
@@ -2885,17 +4047,59 @@
   "country": "EG",
   "checked": "2026-11-26"
  },
+ "national research centre 11010314": {
+  "ror": "https://ror.org/02n85j827",
+  "name": "National Research Centre",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
  "national research centre 12010118": {
   "ror": "https://ror.org/02n85j827",
   "name": "National Research Centre",
   "country": "EG",
   "checked": "2026-12-13"
  },
+ "national research centre 13050306": {
+  "ror": "https://ror.org/02n85j827",
+  "name": "National Research Centre",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "national research centre e120504": {
+  "ror": "https://ror.org/02n85j827",
+  "name": "National Research Centre",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "national research centre egypt 13010133": {
+  "ror": "https://ror.org/02n85j827",
+  "name": "National Research Centre",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
  "national research centre egypt project 13050416": {
   "ror": "https://ror.org/02n85j827",
   "name": "National Research Centre",
   "country": "EG",
   "checked": "2026-12-13"
+ },
+ "national research centre in house project 11010318": {
+  "ror": "https://ror.org/02n85j827",
+  "name": "National Research Centre",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "national research centre internal projects 12020102": {
+  "ror": "https://ror.org/02n85j827",
+  "name": "National Research Centre",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "national research centre stf stdf programme 24259": {
+  "ror": "https://ror.org/02n85j827",
+  "name": "National Research Centre",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "national research ethics service committee south central": {
   "ror": "",
@@ -2905,9 +4109,29 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "national research foundation 102123": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 104829": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 105290 118518": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national research foundation 11282": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "national research foundation 113313": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 113446 120407 129871": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "national research foundation 113849": {
   "ror": "",
@@ -2921,9 +4145,45 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "national research foundation 121277": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 129295 spar231013155231": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 129295 srug2204224395": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 129775": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national research foundation 129871": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "national research foundation 129871 122116": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 130450": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 137972": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 137990": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 150174": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "national research foundation 64760 64787 85858 96841": {
   "ror": "",
@@ -2937,9 +4197,29 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "national research foundation 81192": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 85939": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 86535": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation 86923": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national research foundation 95818": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "national research foundation 98561": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "national research foundation bursary": {
   "ror": "",
@@ -2953,11 +4233,117 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "national research foundation doctoral bursary": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation doctoral scholarship s22060118259": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation grant 102504": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation grant 95818": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation incentives for rated researchers": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation innovation phd scholarship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation iprr2011032400055": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation mnd2104145947060": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation mnd210524603403": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national research foundation of korea": {
   "ror": "https://ror.org/013aysd81",
   "name": "National Research Foundation of Korea",
   "country": "KR",
   "checked": "2026-11-28"
+ },
+ "national research foundation of korea 2018r1d1a3b06042501": {
+  "ror": "https://ror.org/013aysd81",
+  "name": "National Research Foundation of Korea",
+  "country": "KR",
+  "checked": "2026-12-30"
+ },
+ "national research foundation of korea msit 2022r1a6a1a03054419": {
+  "ror": "https://ror.org/013aysd81",
+  "name": "National Research Foundation of Korea",
+  "country": "KR",
+  "checked": "2026-12-30"
+ },
+ "national research foundation pdp phd scholarship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation pmds22061121302": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation pmds22062828389": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation pmds240601223016": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation postgraduate bursary": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation pstd2205035794": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation research chair 64760": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation research development grant for y rated researchers 116339": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation scarce skills development fund bursary": {
+  "ror": "https://ror.org/01rkhv978",
+  "name": "Development Fund",
+  "country": "NO",
+  "checked": "2026-12-30"
+ },
+ "national research foundation scarce skills postdoctoral grant 132822": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation scholarship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation scholarship pmds22062728217": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation several grants": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation sfh150713125561": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "national research foundation shimadzu and university of johannesburg fellowship": {
   "ror": "https://ror.org/04z6c2n17",
@@ -3001,21 +4387,67 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "national research foundation srg210331591524": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation srug2204062208": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national research foundation thuthuka early career award": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "national research foundation thuthuka grant ttk190323424245": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation thuthuka nrf rating track ttk150713125714 ttk150612119319": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "national research foundation thuthuka ttk150713125714 ttk150612119319": {
   "ror": "",
   "checked": "2026-12-13"
  },
+ "national research foundation thuthuka ttk170405225920": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national research foundation thuthuka ttk22031652": {
   "ror": "",
   "checked": "2026-12-13"
  },
+ "national research foundation thuthuka ttk22031652 postgraduate scholarship 140524": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation thuthuka ttk22052313694": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation ttk 1206051038": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research foundation ttk1206181378 95818": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "national research foundation ttk200219505766": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "national research foundation uid 138499": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "national research institute for chemical technology narict zaria": {
+  "ror": "https://ror.org/00h3e1s37",
+  "name": "National Research Institute for Chemical Technology",
+  "country": "NG",
+  "checked": "2026-12-30"
  },
  "national research institute of rural engineering water and forests": {
   "ror": "https://ror.org/02zcy8d62",
@@ -3073,6 +4505,14 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "nepad agency": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nerc centa doctoral training partnership ne s007350 1": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "new partnership for africa s development": {
   "ror": "https://ror.org/02wvztg94",
   "name": "African Union Development Agency-New Partnership for Africa's Development",
@@ -3107,6 +4547,26 @@
   "ror": "",
   "checked": "2026-11-26"
  },
+ "nih national center for advancing translational sciences einstein montefiore ctsa ul1tr001073": {
+  "ror": "https://ror.org/04pw6fb54",
+  "name": "National Center for Advancing Translational Sciences",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "nih national center for complementary and integrative health and office of dietary supplements p50at002776 01": {
+  "ror": "https://ror.org/00190t495",
+  "name": "National Center for Complementary and Integrative Health",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "nih nci p30 ca006516": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nih niaid merc program n01a0 45183": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "nih office of the director": {
   "ror": "",
   "checked": "2026-11-28"
@@ -3114,6 +4574,18 @@
  "nihr": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "nihr biomedical facility imperial college london infrastructure": {
+  "ror": "https://ror.org/041kmwe10",
+  "name": "Imperial College London",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
+ "nihr biomedical research centre oxford": {
+  "ror": "https://ror.org/0525ajp52",
+  "name": "Trung tâm Nghiên cứu Y sinh",
+  "country": "VN",
+  "checked": "2026-12-30"
  },
  "nihr biomedical research centre royal marsden nhs foundation trust institute of cancer research": {
   "ror": "https://ror.org/014ktry78",
@@ -3139,6 +4611,24 @@
   "country": "GB",
   "checked": "2026-12-13"
  },
+ "nmr biomedical laboratory toulouse iii university": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nmr facilities supported by sc inbre and nsf hbcu up": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nmr facility centre for human metabolomics north west university": {
+  "ror": "https://ror.org/010f1sq29",
+  "name": "North-West University",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "nmr facility laboratory for genetic endocrine and metabolic diseases radboud university medical centre nijmegen": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "nnamdi azikiwe university": {
   "ror": "https://ror.org/02r6pfc06",
   "name": "Nnamdi Azikiwe University",
@@ -3161,9 +4651,19 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "north west university open access": {
+  "ror": "https://ror.org/010f1sq29",
+  "name": "North-West University",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "northwestern university": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "northwestern university institute for global health": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "norwegian institute of public health": {
   "ror": "https://ror.org/046nvst19",
@@ -3191,6 +4691,14 @@
   "country": "DK",
   "checked": "2026-11-28"
  },
+ "novogene co ltd beijing": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "novogene sequencing facility singapore": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "nrf foundational biodiversity information programme": {
   "ror": "",
   "checked": "2026-12-13"
@@ -3203,6 +4711,14 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "nrf south african research chair initiative": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nrf support for rated and unrated researchers srug2204285188": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "nrf thuthuka 121826": {
   "ror": "",
   "checked": "2026-12-13"
@@ -3211,11 +4727,35 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "nuclear technologies in medicine and the biosciences initiative ntembi nuclear energy corporation of south africa": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nwo aspasia 105 010 030": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nwo spinoza prize 2021": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nwo vidi 16 161 301": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "nwo wotro science for global development w 07 30318 019": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "oak foundation": {
   "ror": "https://ror.org/006ss0h52",
   "name": "Oak Foundation",
   "country": "US",
   "checked": "2026-11-28"
+ },
+ "ocp": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "october 6 university": {
   "ror": "https://ror.org/05y06tg49",
@@ -3235,9 +4775,23 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "office of research innovation and development university of ghana": {
+  "ror": "https://ror.org/01r22mr83",
+  "name": "University of Ghana",
+  "country": "GH",
+  "checked": "2026-12-30"
+ },
  "ohio state university": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "olink proteomics ab uppsala": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "omics center graz biotechmed and acib gmbh salaries": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "omnia": {
   "ror": "",
@@ -3247,9 +4801,27 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "omnia group ltd": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "oncology center of black lion specialized teaching hospital": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "ongoing research funding program king saud university orf 2025 214": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "ongoing research funding program king saud university orf 2026 931": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "open access fund leibniz universitat hannover publication": {
+  "ror": "https://ror.org/0304hq317",
+  "name": "Leibniz University Hannover",
+  "country": "DE",
+  "checked": "2026-12-30"
  },
  "organization for women in science for the developing world": {
   "ror": "https://ror.org/00fszdj92",
@@ -3285,6 +4857,10 @@
   "ror": "",
   "checked": "2026-11-27"
  },
+ "pharmacognosy department faculty of pharmacy ain shams university gc ms": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "pharos university in alexandria": {
   "ror": "https://ror.org/04cgmbd24",
   "name": "Pharos University in Alexandria",
@@ -3297,11 +4873,23 @@
   "country": "DE",
   "checked": "2026-11-28"
  },
+ "plateforme de spectrometrie de masse et proteomique centre de biophysique moleculaire cnrs orleans": {
+  "ror": "https://ror.org/02dpqcy73",
+  "name": "Centre de Biophysique Moléculaire",
+  "country": "FR",
+  "checked": "2026-12-30"
+ },
  "poliomyelitis research foundation": {
   "ror": "https://ror.org/02d540t02",
   "name": "Poliomyelitis Research Foundation",
   "country": "ZA",
   "checked": "2026-11-28"
+ },
+ "poliomyelitis research foundation 19 70 19 12": {
+  "ror": "https://ror.org/02d540t02",
+  "name": "Poliomyelitis Research Foundation",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "poliomyelitis research foundation 23 84": {
   "ror": "https://ror.org/02d540t02",
@@ -3309,17 +4897,63 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "poliomyelitis research foundation 23 84 23 24": {
+  "ror": "https://ror.org/02d540t02",
+  "name": "Poliomyelitis Research Foundation",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "poliomyelitis research foundation 23 84 23 96": {
   "ror": "https://ror.org/02d540t02",
   "name": "Poliomyelitis Research Foundation",
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "poliomyelitis research foundation 25 64": {
+  "ror": "https://ror.org/02d540t02",
+  "name": "Poliomyelitis Research Foundation",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "population health research institute canada": {
+  "ror": "https://ror.org/03kwaeq96",
+  "name": "Population Health Research Institute",
+  "country": "CA",
+  "checked": "2026-12-30"
+ },
  "port said university": {
   "ror": "https://ror.org/01vx5yq44",
   "name": "Port Said University",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "postgraduate studies and research affairs faculty of science ain shams university": {
+  "ror": "https://ror.org/00cb9w016",
+  "name": "Ain Shams University",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "postgraduate studies and research sector university of sadat city grant 22": {
+  "ror": "https://ror.org/05p2q6194",
+  "name": "University of Sadat City",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "potato industry development trust of south africa scholarship": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "prima programme european union 1812 plant b": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "prima programme european union horizon 2020": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "prima programme european union horizon 2020 oli4food 1854": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "prince sattam bin abdulaziz university": {
   "ror": "https://ror.org/04jt46d36",
@@ -3333,6 +4967,24 @@
   "country": "SA",
   "checked": "2026-11-26"
  },
+ "princess nourah bint abdulrahman university pnursp2022r15": {
+  "ror": "https://ror.org/05b0cyh02",
+  "name": "Princess Nourah bint Abdulrahman University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "princess nourah bint abdulrahman university pnursp2022r25": {
+  "ror": "https://ror.org/05b0cyh02",
+  "name": "Princess Nourah bint Abdulrahman University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "princess nourah bint abdulrahman university pnursp2022r83": {
+  "ror": "https://ror.org/05b0cyh02",
+  "name": "Princess Nourah bint Abdulrahman University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "princess nourah bint abdulrahman university pnursp2023r23": {
   "ror": "https://ror.org/05b0cyh02",
   "name": "Princess Nourah bint Abdulrahman University",
@@ -3345,15 +4997,47 @@
   "country": "SA",
   "checked": "2026-12-13"
  },
+ "princess nourah bint abdulrahman university pnursp2023r83": {
+  "ror": "https://ror.org/05b0cyh02",
+  "name": "Princess Nourah bint Abdulrahman University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
+ "princess nourah bint abdulrahman university researchers supporting project pnursp2022r80": {
+  "ror": "https://ror.org/05b0cyh02",
+  "name": "Princess Nourah bint Abdulrahman University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "prinzessin therese von bayern lehrstuhl fur systematik": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "projekt deal open access": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "proteom ic core facility institut cochin paris": {
   "ror": "https://ror.org/051sk4035",
   "name": "Institut Cochin",
   "country": "FR",
   "checked": "2026-12-13"
+ },
+ "proteomic and flow cytometry core facilities indiana university school of medicine": {
+  "ror": "https://ror.org/02ets8c94",
+  "name": "Indiana University School of Medicine",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "proteomic lab faculty of medicine alexandria university": {
+  "ror": "https://ror.org/00mzz1w90",
+  "name": "Alexandria University",
+  "country": "EG",
+  "checked": "2026-12-30"
+ },
+ "proteomics and metabolomics research program children s cancer hospital 57357": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "proteomics and metabolomics unit children s cancer hospital egypt 57357 cairo": {
   "ror": "",
@@ -3374,6 +5058,12 @@
   "name": "Universidade de Vigo",
   "country": "ES",
   "checked": "2026-12-13"
+ },
+ "proteomics lab faculty of medicine alexandria university": {
+  "ror": "https://ror.org/00mzz1w90",
+  "name": "Alexandria University",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "proteomics laboratory of children cancer hospital": {
   "ror": "https://ror.org/054dhw748",
@@ -3457,11 +5147,35 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "research and publications committee university of venda smns 15 che 02": {
+  "ror": "https://ror.org/0338xea48",
+  "name": "University of Venda",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "research centre for plant metabolomics university of johannesburg": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "research council of norway global health and vaccination programme 234457": {
+  "ror": "https://ror.org/00epmv149",
+  "name": "The Research Council of Norway",
+  "country": "NO",
+  "checked": "2026-12-30"
+ },
  "research england": {
   "ror": "https://ror.org/02wxr8x18",
   "name": "Research England",
   "country": "GB",
   "checked": "2026-11-28"
+ },
+ "research england expanding excellence in england 124 18": {
+  "ror": "https://ror.org/02wxr8x18",
+  "name": "Research England",
+  "country": "GB",
+  "checked": "2026-12-30"
  },
  "research foundation flanders": {
   "ror": "",
@@ -3470,6 +5184,10 @@
  "research foundation flanders fwo 3e020617 31501220": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "research foundation flanders fwo postdoctoral fellowship": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "research institute for sustainable development ird": {
   "ror": "https://ror.org/05pj7ps02",
@@ -3489,6 +5207,10 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "rice research department field crops research institute agricultural research center": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "riken centre for sustainable resource science": {
   "ror": "https://ror.org/010rf2m76",
   "name": "RIKEN Center for Sustainable Resource Science",
@@ -3505,11 +5227,21 @@
   "country": "GB",
   "checked": "2026-11-28"
  },
+ "royal society of chemistry research fund": {
+  "ror": "https://ror.org/025sbr097",
+  "name": "Royal Society of Chemistry",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
  "rutgers the state university of new jersey": {
   "ror": "https://ror.org/05vt9qd57",
   "name": "Rutgers, The State University of New Jersey",
   "country": "US",
   "checked": "2026-11-26"
+ },
+ "rutgers university nj agricultural experiment station": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "sahlgrenska akademin": {
   "ror": "",
@@ -3555,6 +5287,10 @@
   "country": "IT",
   "checked": "2026-11-26"
  },
+ "sarchi department of science and technology and national research foundation gun 86895": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "sarchi department of science and technology and national research foundation uid86895": {
   "ror": "",
   "checked": "2026-12-13"
@@ -3579,15 +5315,35 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "schlumberger foundation 41167008": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "school of medicine indiana university": {
   "ror": "https://ror.org/01kg8sb98",
   "name": "Indiana University",
   "country": "US",
   "checked": "2026-11-28"
  },
+ "school of physical and chemical sciences queen mary university of london nmr": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "science and technology development fund": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "science and technology development fund 25448": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science and technology development fund egypt 12594": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science and technology development fund stdf egypt": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "science and technology research partnership for sustainable development": {
   "ror": "",
@@ -3596,6 +5352,34 @@
  "science technology and innovation funding authority project 46667": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "science technology innovation funding authority stdf 43260": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science technology innovation funding authority stdf 46282": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science technology innovation funding authority stdf 47051": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science technology innovation funding authority stdf ai 42547": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science technology innovation funding authority stdf egypt 47051": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science technology innovation funding authority stifa stdf project 46667": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "science technology innovation funding authority with the egyptian knowledge bank open access": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "scripps institute": {
   "ror": "",
@@ -3622,6 +5406,12 @@
   "name": "Sefako Makgatho Health Sciences University",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "sefako makgatho health sciences university research grant": {
+  "ror": "https://ror.org/003hsr719",
+  "name": "Sefako Makgatho Health Sciences University",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "selcuk university": {
   "ror": "https://ror.org/045hgzm75",
@@ -3663,15 +5453,29 @@
   "country": "CN",
   "checked": "2026-12-06"
  },
+ "shimadzu south africa johannesburg": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "shimadzu south africa lcms 9030 qtof": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "ship grant department of science and technology and samrc": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "silicon valley community foundation": {
   "ror": "https://ror.org/001ader08",
   "name": "Silicon Valley Community Foundation",
   "country": "US",
   "checked": "2026-11-28"
+ },
+ "silicon valley community foundation daf2020 217471": {
+  "ror": "https://ror.org/001ader08",
+  "name": "Silicon Valley Community Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "sohag university": {
   "ror": "https://ror.org/02wgx3e98",
@@ -3683,17 +5487,61 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "south africa netherlands research programme on alternatives in development sanpad": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "south africa switzerland research partnership programme joint grant": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "south african agency for science and technology advancement": {
   "ror": "https://ror.org/02zehhs18",
   "name": "South African Agency for Science and Technology Advancement",
   "country": "ZA",
   "checked": "2026-11-28"
  },
+ "south african agency for science and technology advancement csrp240407212642": {
+  "ror": "https://ror.org/02zehhs18",
+  "name": "South African Agency for Science and Technology Advancement",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "south african medical research council": {
   "ror": "https://ror.org/05q60vz69",
   "name": "South African Medical Research Council",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "south african medical research council 23015": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "south african medical research council division of research capacity development": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "south african medical research council doctoral fellowship self initiated research grant": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "south african medical research council emu 23015": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "south african medical research council fellowships": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "south african medical research council junior research fellowship": {
   "ror": "https://ror.org/05q60vz69",
@@ -3719,6 +5567,12 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "south african medical research council self initiated research": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "south african medical research council self initiated research grant": {
   "ror": "https://ror.org/05q60vz69",
   "name": "South African Medical Research Council",
@@ -3731,11 +5585,45 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "south african medical research council south african tuberculosis bioinformatics initiative": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "south african medical research council with funds from the national department of health": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "south african medical research council with national treasury and national department of health funds": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "south african medical research council wits common epithelial cancer research centre": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "south african national parks": {
   "ror": "https://ror.org/037adk771",
   "name": "South African National Parks",
   "country": "ZA",
   "checked": "2026-11-28"
+ },
+ "south african research chair in agrochemurgy and plant symbioses": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "south african tuberculosis vaccine initiative university of cape town": {
+  "ror": "https://ror.org/03p74gp79",
+  "name": "University of Cape Town",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "southern african science service centre for climate change and adaptive land management": {
   "ror": "https://ror.org/03jpb1072",
@@ -3749,6 +5637,44 @@
   "country": "CN",
   "checked": "2026-11-26"
  },
+ "spanish agency for international development cooperation 11 cap 2 1151": {
+  "ror": "https://ror.org/00r6akf90",
+  "name": "Spanish Agency for International Development Cooperation",
+  "country": "ES",
+  "checked": "2026-12-30"
+ },
+ "spanish agency for international development cooperation a1 0338133 11": {
+  "ror": "https://ror.org/00r6akf90",
+  "name": "Spanish Agency for International Development Cooperation",
+  "country": "ES",
+  "checked": "2026-12-30"
+ },
+ "spanish ministry of science and innovation agl2010 19646 innpacto ipt 2011 1290 010000": {
+  "ror": "https://ror.org/023ktd084",
+  "name": "Ministry of Science",
+  "country": "ME",
+  "checked": "2026-12-30"
+ },
+ "spanish ministry of science and innovation pre2020 094412": {
+  "ror": "https://ror.org/023ktd084",
+  "name": "Ministry of Science",
+  "country": "ME",
+  "checked": "2026-12-30"
+ },
+ "spanish ministry of universities fpu2019 01247": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "spanish research council csic": {
+  "ror": "https://ror.org/03tcppy59",
+  "name": "The Research Council",
+  "country": "OM",
+  "checked": "2026-12-30"
+ },
+ "spanish tunisian cooperation programme agencia espanola de cooperacion internacional 29p 02": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "special research fund ghent university": {
   "ror": "https://ror.org/00cv9y106",
   "name": "Ghent University",
@@ -3760,6 +5686,12 @@
   "name": "University of London",
   "country": "GB",
   "checked": "2026-11-26"
+ },
+ "stable isotope and metabolomics core facility diabetes research and training center albert einstein college of medicine": {
+  "ror": "https://ror.org/05cf8a891",
+  "name": "Albert Einstein College of Medicine",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "stanford medicine": {
   "ror": "https://ror.org/03mtd9a03",
@@ -3773,17 +5705,35 @@
   "country": "CN",
   "checked": "2026-12-06"
  },
+ "stdf capacity building project 2897 proteomic lab": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "stdf prima project 47051": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "stellenbosch university": {
   "ror": "https://ror.org/05bk57929",
   "name": "Stellenbosch University",
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "stellenbosch university rector s strategic research fund": {
+  "ror": "https://ror.org/05bk57929",
+  "name": "Stellenbosch University",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "stichting dioraphte": {
   "ror": "https://ror.org/036f91331",
   "name": "Dioraphte Foundation",
   "country": "NL",
   "checked": "2026-12-06"
+ },
+ "stichting tabernaleporis": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "stichting voor de technische wetenschappen": {
   "ror": "",
@@ -3792,6 +5742,12 @@
  "stiftelserna wilhelm och martina lundgrens": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "strategic health innovation partnerships unit south african medical research council": {
+  "ror": "https://ror.org/05q60vz69",
+  "name": "South African Medical Research Council",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "styrelsen for internationellt utvecklingssamarbete": {
   "ror": "https://ror.org/01fn7me06",
@@ -3810,6 +5766,12 @@
   "name": "Suez Canal University",
   "country": "EG",
   "checked": "2026-11-26"
+ },
+ "suez canal university 1 2020": {
+  "ror": "https://ror.org/02m82p074",
+  "name": "Suez Canal University",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "sumitomo foundation": {
   "ror": "https://ror.org/01nmpj461",
@@ -3841,6 +5803,12 @@
   "ror": "",
   "checked": "2026-12-13"
  },
+ "taif university researchers supporting project tursp 2020 64": {
+  "ror": "https://ror.org/014g1a453",
+  "name": "Taif University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "tanta university": {
   "ror": "https://ror.org/016jp5b92",
   "name": "Tanta University",
@@ -3865,17 +5833,41 @@
   "country": "DE",
   "checked": "2026-11-28"
  },
+ "technological innovation agency department of science and technology": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "technological university dublin": {
   "ror": "https://ror.org/04t0qbt32",
   "name": "Technological University Dublin",
   "country": "IE",
   "checked": "2026-11-26"
  },
+ "technology and human resources for industry programme thrip department of trade and industry and national research foundation": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "technology innovation agency department of science and technology": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "tertiary education trust fund": {
   "ror": "https://ror.org/03p8jwd38",
   "name": "Tertiary Education Trust Fund",
   "country": "NG",
   "checked": "2026-11-28"
+ },
+ "tertiary education trust fund tetfund experimental grant": {
+  "ror": "https://ror.org/03p8jwd38",
+  "name": "Tertiary Education Trust Fund",
+  "country": "NG",
+  "checked": "2026-12-30"
+ },
+ "tertiary education trust fund tetfund ibr 2016 2018": {
+  "ror": "https://ror.org/03p8jwd38",
+  "name": "Tertiary Education Trust Fund",
+  "country": "NG",
+  "checked": "2026-12-30"
  },
  "tertiary education trust fund tetfund national research fund": {
   "ror": "https://ror.org/03p8jwd38",
@@ -3894,6 +5886,12 @@
   "name": "Texas Tech University",
   "country": "US",
   "checked": "2026-11-28"
+ },
+ "thai union europe group formerly mw brands": {
+  "ror": "https://ror.org/037x4qk98",
+  "name": "International Union Against Tuberculosis and Lung Disease",
+  "country": "FR",
+  "checked": "2026-12-30"
  },
  "the hospital for sick children": {
   "ror": "",
@@ -3917,6 +5915,12 @@
   "country": "CA",
   "checked": "2026-12-13"
  },
+ "the metabolomics innovation centre tmic university of alberta": {
+  "ror": "https://ror.org/0160cpw27",
+  "name": "University of Alberta",
+  "country": "CA",
+  "checked": "2026-12-30"
+ },
  "the regional center for mycology and biotechnology al azhar university": {
   "ror": "",
   "checked": "2026-11-28"
@@ -3933,6 +5937,18 @@
   "country": "IT",
   "checked": "2026-11-28"
  },
+ "the world academy of sciences and department of biotechnology india postgraduate fellowship": {
+  "ror": "https://ror.org/03tjsyq23",
+  "name": "Department of Biotechnology",
+  "country": "IN",
+  "checked": "2026-12-30"
+ },
+ "the world academy of sciences sandwich postgraduate fellowship 3240287193": {
+  "ror": "https://ror.org/00twbd828",
+  "name": "The World Academy of Sciences",
+  "country": "IT",
+  "checked": "2026-12-30"
+ },
  "theodor bilharz research institute": {
   "ror": "https://ror.org/04d4dr544",
   "name": "Theodor Bilharz Research Institute",
@@ -3944,6 +5960,12 @@
   "name": "Thrasher Research Fund",
   "country": "US",
   "checked": "2026-11-28"
+ },
+ "thrasher research fund 12250": {
+  "ror": "https://ror.org/03hnrwx04",
+  "name": "Thrasher Research Fund",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "thrasher research fund 12440": {
   "ror": "https://ror.org/03hnrwx04",
@@ -3961,17 +5983,31 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "tomorrow trust firstrand foundation": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "toxalim research centre in food toxicology": {
   "ror": "https://ror.org/0111a5077",
   "name": "Toxicologie Alimentaire",
   "country": "FR",
   "checked": "2026-11-26"
  },
+ "trans nih metabolomics core facility": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "tshwane university of technology": {
   "ror": "https://ror.org/037mrss42",
   "name": "Tshwane University of Technology",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "tuberculosis research unit us national institute of allergy and infectious diseases hhsn266200700022c no1 ai 70022": {
+  "ror": "https://ror.org/043z4tv69",
+  "name": "National Institute of Allergy and Infectious Diseases",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "tulane university": {
   "ror": "https://ror.org/04vmvtb21",
@@ -3984,6 +6020,14 @@
   "name": "Tunis University",
   "country": "TN",
   "checked": "2026-11-26"
+ },
+ "tunisian german joint research programme tunger 019 0004 06619": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
+ "tunisian state secretariat for scientific research and technology serst": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "u s department of agriculture": {
   "ror": "",
@@ -4015,6 +6059,16 @@
   "country": "GB",
   "checked": "2026-12-13"
  },
+ "uk economic and social research council studentship": {
+  "ror": "https://ror.org/03n0ht308",
+  "name": "Economic and Social Research Council",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
+ "uk government": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "uk medical research council and fcdo": {
   "ror": "",
   "checked": "2026-12-13"
@@ -4022,6 +6076,12 @@
  "uk medical research council and newton fund": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "uk medical research council and uk government newton fund": {
+  "ror": "https://ror.org/03x94j517",
+  "name": "Medical Research Council",
+  "country": "GB",
+  "checked": "2026-12-30"
  },
  "uk medical research council global challenges research fund mr v000802 1": {
   "ror": "",
@@ -4056,6 +6116,12 @@
  "un technology bank for least developed countries twas and icgeb fellowships": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "undp world bank who special programme tdr rsg 890 266 pag a 11032": {
+  "ror": "https://ror.org/00ae7jd04",
+  "name": "World Bank",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "unisa women in research fund": {
   "ror": "",
@@ -4357,6 +6423,12 @@
   "country": "US",
   "checked": "2026-11-26"
  },
+ "university of aveiro": {
+  "ror": "https://ror.org/00nt41z93",
+  "name": "University of Aveiro",
+  "country": "PT",
+  "checked": "2026-12-30"
+ },
  "university of bamako": {
   "ror": "https://ror.org/02s6w8y22",
   "name": "University of Bamako",
@@ -4449,6 +6521,18 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "university of cape town bursary": {
+  "ror": "https://ror.org/03p74gp79",
+  "name": "University of Cape Town",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of cape town science faculty phd fellowship enabling grant": {
+  "ror": "https://ror.org/03p74gp79",
+  "name": "University of Cape Town",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "university of carthage": {
   "ror": "https://ror.org/057x6za15",
   "name": "University of Carthage",
@@ -4501,6 +6585,12 @@
   "country": "US",
   "checked": "2026-11-28"
  },
+ "university of illinois at chicago sequencing core": {
+  "ror": "https://ror.org/02mpq6x41",
+  "name": "University of Illinois Chicago",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
  "university of ilorin": {
   "ror": "https://ror.org/032kdwk38",
   "name": "University of Ilorin",
@@ -4519,6 +6609,12 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "university of johannesburg 2020urc00211": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "university of johannesburg and nrf scholarship": {
   "ror": "https://ror.org/04z6c2n17",
   "name": "University of Johannesburg",
@@ -4531,11 +6627,29 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "university of johannesburg faculty of science and university research committee": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "university of johannesburg faculty of science university research committee": {
   "ror": "https://ror.org/04z6c2n17",
   "name": "University of Johannesburg",
   "country": "ZA",
   "checked": "2026-12-13"
+ },
+ "university of johannesburg fellowship": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of johannesburg fellowships": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "university of johannesburg ges 4 0 catalytic initiative grant": {
   "ror": "https://ror.org/04z6c2n17",
@@ -4573,11 +6687,23 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "university of johannesburg university research committee 075432": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "university of johannesburg university research council urc 62 2015 1": {
   "ror": "https://ror.org/04z6c2n17",
   "name": "University of Johannesburg",
   "country": "ZA",
   "checked": "2026-12-13"
+ },
+ "university of johannesburg waters synapt xs hdms": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "university of jos": {
   "ror": "https://ror.org/009kx9832",
@@ -4606,6 +6732,12 @@
   "name": "University of KwaZulu-Natal",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "university of kwazulu natal research office 224198855": {
+  "ror": "https://ror.org/04qzfn040",
+  "name": "University of KwaZulu-Natal",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "university of lagos": {
   "ror": "https://ror.org/05rk03822",
@@ -4727,6 +6859,24 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "university of pretoria open access": {
+  "ror": "https://ror.org/00g0p6g84",
+  "name": "University of Pretoria",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of pretoria school of medicine research committee": {
+  "ror": "https://ror.org/00g0p6g84",
+  "name": "University of Pretoria",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of rouen normandie insa rouen normandie cnrs region normandie": {
+  "ror": "https://ror.org/03cq89j92",
+  "name": "Région Normandie",
+  "country": "FR",
+  "checked": "2026-12-30"
+ },
  "university of rwanda": {
   "ror": "https://ror.org/00286hs46",
   "name": "University of Rwanda",
@@ -4775,11 +6925,53 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "university of south africa agriculture and animal health departmental funds gun 200100": {
+  "ror": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of south africa apc": {
+  "ror": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of south africa florida campus sequencing": {
+  "ror": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of south africa institutional research fund": {
+  "ror": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "university of south africa m and d bursary": {
   "ror": "https://ror.org/048cwvf49",
   "name": "University of South Africa",
   "country": "ZA",
   "checked": "2026-12-13"
+ },
+ "university of south africa open access": {
+  "ror": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of south africa partial funding": {
+  "ror": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of south africa women in research support programme": {
+  "ror": "https://ror.org/048cwvf49",
+  "name": "University of South Africa",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "university of southampton": {
   "ror": "https://ror.org/01ryk1543",
@@ -4820,6 +7012,24 @@
   "name": "University of the Free State",
   "country": "ZA",
   "checked": "2026-11-26"
+ },
+ "university of the free state 27241": {
+  "ror": "https://ror.org/009xwd568",
+  "name": "University of the Free State",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of the free state incentives for rated researchers": {
+  "ror": "https://ror.org/009xwd568",
+  "name": "University of the Free State",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of the free state incentives for rated researchers 2019060769": {
+  "ror": "https://ror.org/009xwd568",
+  "name": "University of the Free State",
+  "country": "ZA",
+  "checked": "2026-12-30"
  },
  "university of the western cape": {
   "ror": "https://ror.org/00h2vm590",
@@ -4869,15 +7079,41 @@
   "country": "ZA",
   "checked": "2026-11-26"
  },
+ "university research commission university of johannesburg": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university research committee university of johannesburg 075432": {
+  "ror": "https://ror.org/04z6c2n17",
+  "name": "University of Johannesburg",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university research committee university of the witwatersrand friedel sellschop award": {
+  "ror": "https://ror.org/03rp50x72",
+  "name": "University of the Witwatersrand",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "uniwersytet medyczny w lublinie": {
   "ror": "https://ror.org/016f61126",
   "name": "Medical University of Lublin",
   "country": "PL",
   "checked": "2026-12-13"
  },
+ "us centers for disease control and prevention tuberculosis trials consortium 200 2009 32598": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "us department of defense cdmrp prostate cancer research program w81xwh2210972": {
   "ror": "",
   "checked": "2026-11-26"
+ },
+ "us food and drug administration 1u18fd004038 01": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "us national cancer institute nih p50ca116201 via mayo clinic breast cancer spore subaward": {
   "ror": "",
@@ -4900,6 +7136,12 @@
  "usaid feed the future innovation lab for legume systems research 7200aa18le00003": {
   "ror": "",
   "checked": "2026-12-13"
+ },
+ "usda ars dale bumpers small farm research center": {
+  "ror": "https://ror.org/02qqnbq97",
+  "name": "Dale Bumpers Small Farms Research Center",
+  "country": "US",
+  "checked": "2026-12-30"
  },
  "usmanu danfodiyo university": {
   "ror": "https://ror.org/006er0w72",
@@ -4924,6 +7166,10 @@
   "name": "Swedish Research Council",
   "country": "SE",
   "checked": "2026-11-28"
+ },
+ "villum kann rasmussen young investigator programme vkr10101": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "vlaamse regering": {
   "ror": "",
@@ -4967,6 +7213,18 @@
   "country": "ZA",
   "checked": "2026-11-28"
  },
+ "water research commission c2021 2022 00829": {
+  "ror": "https://ror.org/02qv02186",
+  "name": "Water Research Commission",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "water research commission k5 2728 3": {
+  "ror": "https://ror.org/02qv02186",
+  "name": "Water Research Commission",
+  "country": "ZA",
+  "checked": "2026-12-30"
+ },
  "water resource laboratory": {
   "ror": "",
   "checked": "2026-11-28"
@@ -4976,6 +7234,10 @@
   "name": "Wellcome Centre for Infectious Diseases Research in Africa",
   "country": "ZA",
   "checked": "2026-11-28"
+ },
+ "wellcome cidri africa 203135 z 16 z": {
+  "ror": "",
+  "checked": "2026-12-30"
  },
  "wellcome sanger institute": {
   "ror": "https://ror.org/05cy4wa09",
@@ -5007,6 +7269,12 @@
   "country": "GB",
   "checked": "2026-12-13"
  },
+ "wellcome trust 107755 z 15 z": {
+  "ror": "https://ror.org/029chgv08",
+  "name": "Wellcome Trust",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
  "wellcome trust 108061 z 15 z": {
   "ror": "https://ror.org/029chgv08",
   "name": "Wellcome Trust",
@@ -5024,6 +7292,30 @@
   "name": "Wellcome Trust",
   "country": "GB",
   "checked": "2026-12-13"
+ },
+ "wellcome trust career re entry fellowship 221604 z 20 z": {
+  "ror": "https://ror.org/029chgv08",
+  "name": "Wellcome Trust",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
+ "wellcome trust clinical research training fellowship wt2015": {
+  "ror": "https://ror.org/029chgv08",
+  "name": "Wellcome Trust",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
+ "wellcome trust enhancement award 101113 z 13 a": {
+  "ror": "https://ror.org/029chgv08",
+  "name": "Wellcome Trust",
+  "country": "GB",
+  "checked": "2026-12-30"
+ },
+ "wellcome trust fellowship wt105882ma": {
+  "ror": "https://ror.org/029chgv08",
+  "name": "Wellcome Trust",
+  "country": "GB",
+  "checked": "2026-12-30"
  },
  "wellcome trust sanger institute": {
   "ror": "https://ror.org/05cy4wa09",
@@ -5064,6 +7356,12 @@
   "name": "World Health Organization",
   "country": "CH",
   "checked": "2026-11-28"
+ },
+ "world health organization short term training grant b40394": {
+  "ror": "https://ror.org/01f80g185",
+  "name": "World Health Organization",
+  "country": "CH",
+  "checked": "2026-12-30"
  },
  "worldwide universities network": {
   "ror": "https://ror.org/00q1y5994",

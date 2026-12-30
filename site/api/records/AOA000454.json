@@ -90,7 +90,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13468039): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -167,7 +167,11 @@
   },
   {
    "role": "facility",
-   "name": "Centre of Excellence in Mass Spectrometry for Southern Africa (CEMSSA), University of Venda"
+   "name": "Centre of Excellence in Mass Spectrometry for Southern Africa (CEMSSA), University of Venda",
+   "ror": "https://ror.org/0338xea48",
+   "ror_name": "University of Venda",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

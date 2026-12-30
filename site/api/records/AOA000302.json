@@ -98,7 +98,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9692630): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -175,11 +175,19 @@
   },
   {
    "role": "facility",
-   "name": "Faculty of Pharmacy, Fayoum University"
+   "name": "Faculty of Pharmacy, Fayoum University",
+   "ror": "https://ror.org/023gzwx10",
+   "ror_name": "Fayoum University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Deanship of Scientific Research, King Khalid University (R.G.P. 2/161/43)"
+   "name": "Deanship of Scientific Research, King Khalid University (R.G.P. 2/161/43)",
+   "ror": "https://ror.org/052kwzs30",
+   "ror_name": "King Khalid University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

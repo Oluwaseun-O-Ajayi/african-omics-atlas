@@ -91,7 +91,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12733720): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -179,11 +179,19 @@
   },
   {
    "role": "funder",
-   "name": "European Union Horizon 2020 TOXICROP (823860)"
+   "name": "European Union Horizon 2020 TOXICROP (823860)",
+   "ror": "https://ror.org/019w4f821",
+   "ror_name": "European Union",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Spanish Ministry of Science and Innovation (PRE2020-094412)"
+   "name": "Spanish Ministry of Science and Innovation (PRE2020-094412)",
+   "ror": "https://ror.org/023ktd084",
+   "ror_name": "Ministry of Science",
+   "ror_country": "ME",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

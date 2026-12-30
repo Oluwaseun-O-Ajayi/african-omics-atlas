@@ -93,7 +93,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10381385): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -179,7 +179,11 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation of Korea, MSIT (2022R1A6A1A03054419)"
+   "name": "National Research Foundation of Korea, MSIT (2022R1A6A1A03054419)",
+   "ror": "https://ror.org/013aysd81",
+   "ror_name": "National Research Foundation of Korea",
+   "ror_country": "KR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -103,7 +103,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10672535): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -195,11 +195,19 @@
   },
   {
    "role": "facility",
-   "name": "Division of Chemical and Systems Biology, University of Cape Town"
+   "name": "Division of Chemical and Systems Biology, University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",
-   "name": "Inqaba Biotechnology, Pretoria (16S sequencing)"
+   "name": "Inqaba Biotechnology, Pretoria (16S sequencing)",
+   "ror": "https://ror.org/004yh2r83",
+   "ror_name": "Inqaba Biotechnical Industries",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

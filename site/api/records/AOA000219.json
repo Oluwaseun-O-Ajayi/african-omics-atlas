@@ -89,7 +89,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC3918231): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -191,7 +191,11 @@
   },
   {
    "role": "funder",
-   "name": "Tuberculosis Research Unit, US National Institute of Allergy and Infectious Diseases (HHSN266200700022C/NO1-AI-70022)"
+   "name": "Tuberculosis Research Unit, US National Institute of Allergy and Infectious Diseases (HHSN266200700022C/NO1-AI-70022)",
+   "ror": "https://ror.org/043z4tv69",
+   "ror_name": "National Institute of Allergy and Infectious Diseases",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

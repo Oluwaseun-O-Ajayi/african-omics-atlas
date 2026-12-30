@@ -86,7 +86,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12471902): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -163,7 +163,11 @@
   },
   {
    "role": "facility",
-   "name": "Biochemistry Department, University of Venda"
+   "name": "Biochemistry Department, University of Venda",
+   "ror": "https://ror.org/0338xea48",
+   "ror_name": "University of Venda",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

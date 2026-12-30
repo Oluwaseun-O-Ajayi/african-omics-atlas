@@ -89,7 +89,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10827688): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -186,7 +186,11 @@
   },
   {
    "role": "funder",
-   "name": "Grand Challenges Africa, African Academy of Sciences (GCA/DD/rnd3/032)"
+   "name": "Grand Challenges Africa, African Academy of Sciences (GCA/DD/rnd3/032)",
+   "ror": "https://ror.org/05px9k635",
+   "ror_name": "African Academy of Sciences",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

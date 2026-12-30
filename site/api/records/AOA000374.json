@@ -87,7 +87,7 @@
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11611148): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
   "last_reviewed": "2026-12-20",
-  "last_modified": "2026-12-20"
+  "last_modified": "2026-12-29"
  },
  "assays": [
   {
@@ -163,7 +163,11 @@
   },
   {
    "role": "facility",
-   "name": "Analysis platform, Higher Institute of Biotechnology of Sidi Thabet"
+   "name": "Analysis platform, Higher Institute of Biotechnology of Sidi Thabet",
+   "ror": "https://ror.org/00rpm8g96",
+   "ror_name": "Instituto de Biotecnología",
+   "ror_country": "MX",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

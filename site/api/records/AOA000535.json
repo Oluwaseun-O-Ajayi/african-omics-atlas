@@ -96,7 +96,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13495491): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -185,7 +185,11 @@
   },
   {
    "role": "funder",
-   "name": "Bill & Melinda Gates Foundation (INV-006003)"
+   "name": "Bill & Melinda Gates Foundation (INV-006003)",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

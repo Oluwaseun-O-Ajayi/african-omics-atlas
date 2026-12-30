@@ -91,7 +91,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC549297): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -199,11 +199,19 @@
   },
   {
    "role": "funder",
-   "name": "European Union DGXII INCO-MED Programme (IC18/CT97/0252)"
+   "name": "European Union DGXII INCO-MED Programme (IC18/CT97/0252)",
+   "ror": "https://ror.org/04663jx74",
+   "ror_name": "College Station Medical Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "UNDP/World Bank/WHO Special Programme TDR (RSG 890 266; PAG A 11032)"
+   "name": "UNDP/World Bank/WHO Special Programme TDR (RSG 890 266; PAG A 11032)",
+   "ror": "https://ror.org/00ae7jd04",
+   "ror_name": "World Bank",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

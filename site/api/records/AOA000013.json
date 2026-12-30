@@ -90,7 +90,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC6485569): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -174,11 +174,19 @@
   },
   {
    "role": "facility",
-   "name": "Proteomic Lab, Faculty of Medicine, Alexandria University"
+   "name": "Proteomic Lab, Faculty of Medicine, Alexandria University",
+   "ror": "https://ror.org/00mzz1w90",
+   "ror_name": "Alexandria University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Alexandria University Alex REP project"
+   "name": "Alexandria University Alex REP project",
+   "ror": "https://ror.org/00mzz1w90",
+   "ror_name": "Alexandria University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

@@ -92,7 +92,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11374704): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -176,7 +176,11 @@
   },
   {
    "role": "funder",
-   "name": "South African Medical Research Council (with National Treasury and National Department of Health funds)"
+   "name": "South African Medical Research Council (with National Treasury and National Department of Health funds)",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -192,7 +196,11 @@
   },
   {
    "role": "funder",
-   "name": "UK Medical Research Council and UK Government Newton Fund"
+   "name": "UK Medical Research Council and UK Government Newton Fund",
+   "ror": "https://ror.org/03x94j517",
+   "ror_name": "Medical Research Council",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -200,7 +208,11 @@
   },
   {
    "role": "funder",
-   "name": "North-West University (open access)"
+   "name": "North-West University (open access)",
+   "ror": "https://ror.org/010f1sq29",
+   "ror_name": "North-West University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

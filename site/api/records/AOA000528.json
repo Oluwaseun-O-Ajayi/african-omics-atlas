@@ -90,7 +90,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11437493): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -180,11 +180,19 @@
   },
   {
    "role": "funder",
-   "name": "National Health Laboratory Service Trust Fund (PR2223704)"
+   "name": "National Health Laboratory Service Trust Fund (PR2223704)",
+   "ror": "https://ror.org/00znvbk37",
+   "ror_name": "National Health Laboratory Service",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of Pretoria School of Medicine Research Committee"
+   "name": "University of Pretoria School of Medicine Research Committee",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

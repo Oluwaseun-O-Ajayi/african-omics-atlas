@@ -100,7 +100,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC5834158): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -191,7 +191,11 @@
   },
   {
    "role": "funder",
-   "name": "CIBER de Fisiopatología de la Obesidad y Nutrición (CIBEROBN), Instituto de Salud Carlos III (fellowship)"
+   "name": "CIBER de Fisiopatología de la Obesidad y Nutrición (CIBEROBN), Instituto de Salud Carlos III (fellowship)",
+   "ror": "https://ror.org/00ca2c886",
+   "ror_name": "Instituto de Salud Carlos III",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

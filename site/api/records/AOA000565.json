@@ -82,7 +82,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13595746): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -145,7 +145,11 @@
   },
   {
    "role": "funder",
-   "name": "Research England, Expanding Excellence in England (124.18)"
+   "name": "Research England, Expanding Excellence in England (124.18)",
+   "ror": "https://ror.org/02wxr8x18",
+   "ror_name": "Research England",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

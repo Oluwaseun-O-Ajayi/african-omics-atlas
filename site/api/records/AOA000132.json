@@ -96,7 +96,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10974243): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -197,7 +197,11 @@
   },
   {
    "role": "funder",
-   "name": "Spanish Research Council (CSIC)"
+   "name": "Spanish Research Council (CSIC)",
+   "ror": "https://ror.org/03tcppy59",
+   "ror_name": "The Research Council",
+   "ror_country": "OM",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

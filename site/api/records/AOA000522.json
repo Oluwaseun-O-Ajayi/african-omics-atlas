@@ -98,7 +98,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10366841): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -187,11 +187,19 @@
   },
   {
    "role": "facility",
-   "name": "Department of Clinical Chemistry and Laboratory Medicine, Jena University Hospital"
+   "name": "Department of Clinical Chemistry and Laboratory Medicine, Jena University Hospital",
+   "ror": "https://ror.org/035rzkx15",
+   "ror_name": "Jena University Hospital",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "DELTAS Africa Initiative, African Academy of Sciences (DEL-15-007)"
+   "name": "DELTAS Africa Initiative, African Academy of Sciences (DEL-15-007)",
+   "ror": "https://ror.org/05px9k635",
+   "ror_name": "African Academy of Sciences",
+   "ror_country": "KE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -199,7 +207,11 @@
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust (107755/Z/15/Z)"
+   "name": "Wellcome Trust (107755/Z/15/Z)",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

@@ -86,7 +86,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -163,11 +163,19 @@
   },
   {
    "role": "funder",
-   "name": "National Research Foundation of Korea (2018R1D1A3B06042501)"
+   "name": "National Research Foundation of Korea (2018R1D1A3B06042501)",
+   "ror": "https://ror.org/013aysd81",
+   "ror_name": "National Research Foundation of Korea",
+   "ror_country": "KR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Kangwon National University research grant (2023)"
+   "name": "Kangwon National University research grant (2023)",
+   "ror": "https://ror.org/01mh5ph17",
+   "ror_name": "Kangwon National University",
+   "ror_country": "KR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

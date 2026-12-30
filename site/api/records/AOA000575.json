@@ -101,7 +101,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9783708): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -215,11 +215,19 @@
   },
   {
    "role": "funder",
-   "name": "European Union Seventh Framework Programme (602843)"
+   "name": "European Union Seventh Framework Programme (602843)",
+   "ror": "https://ror.org/019w4f821",
+   "ror_name": "European Union",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "German Centre for Infection Research (TTU 03.703)"
+   "name": "German Centre for Infection Research (TTU 03.703)",
+   "ror": "https://ror.org/028s4q594",
+   "ror_name": "German Center for Infection Research",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -231,7 +239,11 @@
   },
   {
    "role": "funder",
-   "name": "Leiden University Medical Center Strategic Fund"
+   "name": "Leiden University Medical Center Strategic Fund",
+   "ror": "https://ror.org/05xvt9f17",
+   "ror_name": "Leiden University Medical Center",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

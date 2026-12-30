@@ -88,7 +88,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10323783): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -178,11 +178,19 @@
   },
   {
    "role": "funder",
-   "name": "The World Academy of Sciences (Sandwich Postgraduate Fellowship 3240287193)"
+   "name": "The World Academy of Sciences (Sandwich Postgraduate Fellowship 3240287193)",
+   "ror": "https://ror.org/00twbd828",
+   "ror_name": "The World Academy of Sciences",
+   "ror_country": "IT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "International Center for Chemical and Biological Sciences, University of Karachi"
+   "name": "International Center for Chemical and Biological Sciences, University of Karachi",
+   "ror": "https://ror.org/05bbbc791",
+   "ror_name": "University of Karachi",
+   "ror_country": "PK",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

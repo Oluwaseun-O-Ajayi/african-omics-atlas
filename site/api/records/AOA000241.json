@@ -91,7 +91,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC6467365): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -161,7 +161,11 @@
   },
   {
    "role": "senior_author",
-   "name": "South African Tuberculosis Vaccine Initiative, University of Cape Town"
+   "name": "South African Tuberculosis Vaccine Initiative, University of Cape Town",
+   "ror": "https://ror.org/03p74gp79",
+   "ror_name": "University of Cape Town",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "corresponding_author",
@@ -173,11 +177,19 @@
   },
   {
    "role": "funder",
-   "name": "Bill and Melinda Gates Foundation (OPP1091720, OPP1023483, OPP1065330, OPP1177290; GC6-74 37772; GC12 37885)"
+   "name": "Bill and Melinda Gates Foundation (OPP1091720, OPP1023483, OPP1065330, OPP1177290; GC6-74 37772; GC12 37885)",
+   "ror": "https://ror.org/0456r8d26",
+   "ror_name": "Gates Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Strategic Health Innovation Partnerships Unit, South African Medical Research Council"
+   "name": "Strategic Health Innovation Partnerships Unit, South African Medical Research Council",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

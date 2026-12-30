@@ -87,7 +87,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "ethics": {
@@ -193,11 +193,19 @@
   },
   {
    "role": "funder",
-   "name": "Gauteng Department of Agriculture and Rural Development (357700)"
+   "name": "Gauteng Department of Agriculture and Rural Development (357700)",
+   "ror": "https://ror.org/03msax388",
+   "ror_name": "Gauteng Department of Agriculture and Rural Development",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Division of Research Development, Stellenbosch University"
+   "name": "Division of Research Development, Stellenbosch University",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -93,7 +93,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10978807): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -197,7 +197,11 @@
   },
   {
    "role": "funder",
-   "name": "Dutch Organisation for Internationalisation in Education (NUFFIC) (UID 120209)"
+   "name": "Dutch Organisation for Internationalisation in Education (NUFFIC) (UID 120209)",
+   "ror": "https://ror.org/04y716y05",
+   "ror_name": "Nuffic",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -101,7 +101,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13609032): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -204,7 +204,11 @@
   },
   {
    "role": "facility",
-   "name": "University of South Africa, Florida Campus (sequencing)"
+   "name": "University of South Africa, Florida Campus (sequencing)",
+   "ror": "https://ror.org/048cwvf49",
+   "ror_name": "University of South Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -212,7 +216,11 @@
   },
   {
    "role": "funder",
-   "name": "University of South Africa (APC)"
+   "name": "University of South Africa (APC)",
+   "ror": "https://ror.org/048cwvf49",
+   "ror_name": "University of South Africa",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

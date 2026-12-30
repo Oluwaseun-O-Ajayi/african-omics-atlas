@@ -109,7 +109,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11426063): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -194,7 +194,11 @@
   },
   {
    "role": "funder",
-   "name": "King Saud University (RSP2024R344)"
+   "name": "King Saud University (RSP2024R344)",
+   "ror": "https://ror.org/02f81g417",
+   "ror_name": "King Saud University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

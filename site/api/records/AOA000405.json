@@ -90,7 +90,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12514330): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -175,11 +175,19 @@
   },
   {
    "role": "funder",
-   "name": "University of Johannesburg Faculty of Science and University Research Committee"
+   "name": "University of Johannesburg Faculty of Science and University Research Committee",
+   "ror": "https://ror.org/04z6c2n17",
+   "ror_name": "University of Johannesburg",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Union Erasmus+ Key Action 107 International Credit Mobility"
+   "name": "European Union Erasmus+ Key Action 107 International Credit Mobility",
+   "ror": "https://ror.org/019w4f821",
+   "ror_name": "European Union",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -106,7 +106,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC11032404): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -261,7 +261,11 @@
   },
   {
    "role": "funder",
-   "name": "Stellenbosch University Rector's Strategic Research Fund"
+   "name": "Stellenbosch University Rector's Strategic Research Fund",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -269,7 +273,11 @@
   },
   {
    "role": "funder",
-   "name": "German Federal Ministry of Education and Research (01KA2103)"
+   "name": "German Federal Ministry of Education and Research (01KA2103)",
+   "ror": "https://ror.org/04pz7b180",
+   "ror_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

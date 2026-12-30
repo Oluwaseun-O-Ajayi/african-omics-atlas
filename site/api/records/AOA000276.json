@@ -89,7 +89,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC8367971): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -174,11 +174,19 @@
   },
   {
    "role": "facility",
-   "name": "Laboratory of Cutaneous Physiopathology, San Gallicano Dermatological Institute, Rome"
+   "name": "Laboratory of Cutaneous Physiopathology, San Gallicano Dermatological Institute, Rome",
+   "ror": "https://ror.org/03zhmy467",
+   "ror_name": "San Gallicano Hospital",
+   "ror_country": "IT",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fondation René Touraine (research grant)"
+   "name": "Fondation René Touraine (research grant)",
+   "ror": "https://ror.org/037esb296",
+   "ror_name": "Fondation René Touraine",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

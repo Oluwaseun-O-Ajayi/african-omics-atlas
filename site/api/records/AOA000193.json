@@ -84,7 +84,7 @@
   ],
   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
   "last_reviewed": "2026-12-20",
-  "last_modified": "2026-12-20"
+  "last_modified": "2026-12-29"
  },
  "ethics": {
   "approval": "not_stated",
@@ -161,7 +161,11 @@
   },
   {
    "role": "funder",
-   "name": "Tertiary Education Trust Fund (TETFund IBR 2016-2018)"
+   "name": "Tertiary Education Trust Fund (TETFund IBR 2016-2018)",
+   "ror": "https://ror.org/03p8jwd38",
+   "ror_name": "Tertiary Education Trust Fund",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

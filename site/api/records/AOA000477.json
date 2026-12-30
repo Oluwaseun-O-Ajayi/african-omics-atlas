@@ -89,7 +89,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC7073796): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -162,15 +162,27 @@
   },
   {
    "role": "funder",
-   "name": "Center for Agroforestry, University of Missouri"
+   "name": "Center for Agroforestry, University of Missouri",
+   "ror": "https://ror.org/02ymw8z06",
+   "ror_name": "University of Missouri",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "USDA/ARS Dale Bumpers Small Farm Research Center"
+   "name": "USDA/ARS Dale Bumpers Small Farm Research Center",
+   "ror": "https://ror.org/02qqnbq97",
+   "ror_name": "Dale Bumpers Small Farms Research Center",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Missouri Department of Agriculture Specialty Crop Block Grant Program"
+   "name": "Missouri Department of Agriculture Specialty Crop Block Grant Program",
+   "ror": "https://ror.org/031f8aj53",
+   "ror_name": "Missouri Department of Agriculture",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

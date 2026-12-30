@@ -87,7 +87,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10196869): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -175,11 +175,19 @@
   },
   {
    "role": "funder",
-   "name": "IKS Based Technology Innovation Unit, Department of Science and Innovation (DST/CON 0162/201; DST/CON 0206/2019/2020)"
+   "name": "IKS Based Technology Innovation Unit, Department of Science and Innovation (DST/CON 0162/201; DST/CON 0206/2019/2020)",
+   "ror": "https://ror.org/048kh7197",
+   "ror_name": "Department of Science,Technology and Innovation",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "University of the Free State (Incentives for Rated Researchers 2019060769)"
+   "name": "University of the Free State (Incentives for Rated Researchers 2019060769)",
+   "ror": "https://ror.org/009xwd568",
+   "ror_name": "University of the Free State",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

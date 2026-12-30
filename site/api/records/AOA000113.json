@@ -96,7 +96,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC9318453): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "ethics": {
@@ -189,7 +189,11 @@
   },
   {
    "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft (Project-ID 172116086, SFB 926)"
+   "name": "Deutsche Forschungsgemeinschaft (Project-ID 172116086, SFB 926)",
+   "ror": "https://ror.org/018mejw64",
+   "ror_name": "Deutsche Forschungsgemeinschaft",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

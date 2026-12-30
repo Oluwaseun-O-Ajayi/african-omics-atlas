@@ -94,7 +94,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6060677): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -188,11 +188,19 @@
   },
   {
    "role": "facility",
-   "name": "Computational and Systems Medicine, Imperial College London"
+   "name": "Computational and Systems Medicine, Imperial College London",
+   "ror": "https://ror.org/041kmwe10",
+   "ror_name": "Imperial College London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "UK Economic and Social Research Council (studentship)"
+   "name": "UK Economic and Social Research Council (studentship)",
+   "ror": "https://ror.org/03n0ht308",
+   "ror_name": "Economic and Social Research Council",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -200,7 +208,11 @@
   },
   {
    "role": "funder",
-   "name": "National Institute for Health Research Biomedical Research Centre, Imperial College Healthcare"
+   "name": "National Institute for Health Research Biomedical Research Centre, Imperial College Healthcare",
+   "ror": "https://ror.org/014ktry78",
+   "ror_name": "NIHR Biomedical Research Centre at The Royal Marsden and the ICR",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

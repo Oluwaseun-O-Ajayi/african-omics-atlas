@@ -92,7 +92,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC7553299): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -177,7 +177,11 @@
   },
   {
    "role": "funder",
-   "name": "Council for Scientific and Industrial Research and South African Medical Research Council (Wits Common Epithelial Cancer Research Centre)"
+   "name": "Council for Scientific and Industrial Research and South African Medical Research Council (Wits Common Epithelial Cancer Research Centre)",
+   "ror": "https://ror.org/05q60vz69",
+   "ror_name": "South African Medical Research Council",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

@@ -71,7 +71,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC9104325): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -158,11 +158,19 @@
   },
   {
    "role": "funder",
-   "name": "Alexander von Humboldt Foundation (acknowledged for support)"
+   "name": "Alexander von Humboldt Foundation (acknowledged for support)",
+   "ror": "https://ror.org/012kf4317",
+   "ror_name": "Alexander von Humboldt Foundation",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Open Access Fund, Leibniz Universität Hannover (publication)"
+   "name": "Open Access Fund, Leibniz Universität Hannover (publication)",
+   "ror": "https://ror.org/0304hq317",
+   "ror_name": "Leibniz University Hannover",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

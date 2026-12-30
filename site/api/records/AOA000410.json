@@ -85,7 +85,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12719858): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -171,11 +171,19 @@
   },
   {
    "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft, Walter Benjamin Programme (440662661)"
+   "name": "Deutsche Forschungsgemeinschaft, Walter Benjamin Programme (440662661)",
+   "ror": "https://ror.org/018mejw64",
+   "ror_name": "Deutsche Forschungsgemeinschaft",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "German Heart Research Foundation (F/31/21)"
+   "name": "German Heart Research Foundation (F/31/21)",
+   "ror": "https://ror.org/02yjb3a91",
+   "ror_name": "German Heart Research Foundation",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

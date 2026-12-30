@@ -97,7 +97,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8905494): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -190,11 +190,19 @@
   },
   {
    "role": "funder",
-   "name": "Academy of Scientific Research and Technology, Joint ASRT-BA Research Grants Program (1044)"
+   "name": "Academy of Scientific Research and Technology, Joint ASRT-BA Research Grants Program (1044)",
+   "ror": "https://ror.org/00r0jqe29",
+   "ror_name": "British Science Association",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Union Horizon 2020 (PlantaSYST)"
+   "name": "European Union Horizon 2020 (PlantaSYST)",
+   "ror": "https://ror.org/019w4f821",
+   "ror_name": "European Union",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

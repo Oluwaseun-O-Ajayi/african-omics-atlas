@@ -94,7 +94,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC5945272): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "ethics": {
@@ -189,11 +189,19 @@
   },
   {
    "role": "funder",
-   "name": "The World Academy of Sciences and Department of Biotechnology, India (postgraduate fellowship)"
+   "name": "The World Academy of Sciences and Department of Biotechnology, India (postgraduate fellowship)",
+   "ror": "https://ror.org/03tjsyq23",
+   "ror_name": "Department of Biotechnology",
+   "ror_country": "IN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "World Health Organization (short-term training grant B40394)"
+   "name": "World Health Organization (short-term training grant B40394)",
+   "ror": "https://ror.org/01f80g185",
+   "ror_name": "World Health Organization",
+   "ror_country": "CH",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

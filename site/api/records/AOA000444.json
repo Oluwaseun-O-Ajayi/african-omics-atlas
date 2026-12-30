@@ -93,7 +93,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12830756): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -192,7 +192,11 @@
   },
   {
    "role": "funder",
-   "name": "Armauer Hansen Research Institute (AHRI)"
+   "name": "Armauer Hansen Research Institute (AHRI)",
+   "ror": "https://ror.org/05mfff588",
+   "ror_name": "Armauer Hansen Research Institute",
+   "ror_country": "ET",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

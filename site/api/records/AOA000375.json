@@ -94,7 +94,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC11213758): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -197,7 +197,11 @@
   },
   {
    "role": "funder",
-   "name": "National Natural Science Foundation of China (82100949)"
+   "name": "National Natural Science Foundation of China (82100949)",
+   "ror": "https://ror.org/01h0zpd94",
+   "ror_name": "National Natural Science Foundation of China",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -205,7 +209,11 @@
   },
   {
    "role": "funder",
-   "name": "Central South University (2023QYJC008)"
+   "name": "Central South University (2023QYJC008)",
+   "ror": "https://ror.org/00f1zfq44",
+   "ror_name": "Central South University",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

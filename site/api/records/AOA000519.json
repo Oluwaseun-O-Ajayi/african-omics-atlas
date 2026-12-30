@@ -84,7 +84,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC9667237): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -161,7 +161,11 @@
   },
   {
    "role": "funder",
-   "name": "Academy of Scientific Research and Technology, Ideation Fund (7303)"
+   "name": "Academy of Scientific Research and Technology, Ideation Fund (7303)",
+   "ror": "https://ror.org/02k284p70",
+   "ror_name": "Academy of Scientific Research and Technology",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

@@ -85,7 +85,7 @@
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC13314366): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
   "last_reviewed": "2026-12-19",
-  "last_modified": "2026-12-19"
+  "last_modified": "2026-12-29"
  },
  "assays": [
   {
@@ -169,7 +169,11 @@
   },
   {
    "role": "funder",
-   "name": "Postgraduate Studies and Research Sector, University of Sadat City (grant 22)"
+   "name": "Postgraduate Studies and Research Sector, University of Sadat City (grant 22)",
+   "ror": "https://ror.org/05p2q6194",
+   "ror_name": "University of Sadat City",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

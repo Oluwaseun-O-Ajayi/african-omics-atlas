@@ -79,7 +79,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12877416): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -150,11 +150,19 @@
   },
   {
    "role": "facility",
-   "name": "Proteomic and Flow Cytometry Core Facilities, Indiana University School of Medicine"
+   "name": "Proteomic and Flow Cytometry Core Facilities, Indiana University School of Medicine",
+   "ror": "https://ror.org/02ets8c94",
+   "ror_name": "Indiana University School of Medicine",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Office of Research, Innovation and Development, University of Ghana"
+   "name": "Office of Research, Innovation and Development, University of Ghana",
+   "ror": "https://ror.org/01r22mr83",
+   "ror_name": "University of Ghana",
+   "ror_country": "GH",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

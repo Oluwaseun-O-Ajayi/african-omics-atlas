@@ -90,7 +90,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -171,7 +171,11 @@
   },
   {
    "role": "funder",
-   "name": "University of Rouen-Normandie, INSA Rouen-Normandie, CNRS, Région Normandie"
+   "name": "University of Rouen-Normandie, INSA Rouen-Normandie, CNRS, Région Normandie",
+   "ror": "https://ror.org/03cq89j92",
+   "ror_name": "Région Normandie",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -183,7 +187,11 @@
   },
   {
    "role": "funder",
-   "name": "Labex SynOrg (ANR-11-LABX-0029)"
+   "name": "Labex SynOrg (ANR-11-LABX-0029)",
+   "ror": "https://ror.org/03g19es12",
+   "ror_name": "Labex Synorg",
+   "ror_country": "FR",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

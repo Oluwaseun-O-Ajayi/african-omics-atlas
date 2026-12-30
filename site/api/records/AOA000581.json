@@ -143,7 +143,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC12042899): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "ethics": {
@@ -288,11 +288,19 @@
   },
   {
    "role": "facility",
-   "name": "Center for Proteomics and Metabolomics, Leiden University Medical Center"
+   "name": "Center for Proteomics and Metabolomics, Leiden University Medical Center",
+   "ror": "https://ror.org/05xvt9f17",
+   "ror_name": "Leiden University Medical Center",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "facility",
-   "name": "Flow Cytometry Core Facility, Leiden University Medical Center"
+   "name": "Flow Cytometry Core Facility, Leiden University Medical Center",
+   "ror": "https://ror.org/05xvt9f17",
+   "ror_name": "Leiden University Medical Center",
+   "ror_country": "NL",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -308,11 +316,19 @@
   },
   {
    "role": "funder",
-   "name": "European Research Council Advanced Grant (101055179)"
+   "name": "European Research Council Advanced Grant (101055179)",
+   "ror": "https://ror.org/0472cxd90",
+   "ror_name": "European Research Council",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Silicon Valley Community Foundation (DAF2020-217471)"
+   "name": "Silicon Valley Community Foundation (DAF2020-217471)",
+   "ror": "https://ror.org/001ader08",
+   "ror_name": "Silicon Valley Community Foundation",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

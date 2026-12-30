@@ -98,7 +98,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC3728326): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "ethics": {
@@ -191,7 +191,11 @@
   },
   {
    "role": "funder",
-   "name": "European Union FP7 Prolifica (265994)"
+   "name": "European Union FP7 Prolifica (265994)",
+   "ror": "https://ror.org/019w4f821",
+   "ror_name": "European Union",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -199,15 +203,27 @@
   },
   {
    "role": "funder",
-   "name": "American Cancer Society (MRSG-07-284-01-CCE)"
+   "name": "American Cancer Society (MRSG-07-284-01-CCE)",
+   "ror": "https://ror.org/02e463172",
+   "ror_name": "American Cancer Society",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "NIHR Biomedical Research Centre, Oxford"
+   "name": "NIHR Biomedical Research Centre, Oxford",
+   "ror": "https://ror.org/0525ajp52",
+   "ror_name": "Trung tâm Nghiên cứu Y sinh",
+   "ror_country": "VN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "NIHR Biomedical Facility, Imperial College London (infrastructure)"
+   "name": "NIHR Biomedical Facility, Imperial College London (infrastructure)",
+   "ror": "https://ror.org/041kmwe10",
+   "ror_name": "Imperial College London",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

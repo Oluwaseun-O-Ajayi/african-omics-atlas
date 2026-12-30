@@ -101,7 +101,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC10608439): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "ethics": {
@@ -202,7 +202,11 @@
   },
   {
    "role": "funder",
-   "name": "Deanship of Scientific Research, King Abdulaziz University (RG-38-166-43)"
+   "name": "Deanship of Scientific Research, King Abdulaziz University (RG-38-166-43)",
+   "ror": "https://ror.org/02ma4wv74",
+   "ror_name": "King Abdulaziz University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

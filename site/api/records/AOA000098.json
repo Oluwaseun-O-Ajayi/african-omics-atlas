@@ -96,7 +96,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the relevant sections of the open-access article (Europe PMC PMC6642285): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -210,11 +210,19 @@
   },
   {
    "role": "facility",
-   "name": "The Metabolomics Innovation Centre (TMIC), University of Alberta"
+   "name": "The Metabolomics Innovation Centre (TMIC), University of Alberta",
+   "ror": "https://ror.org/0160cpw27",
+   "ror_name": "University of Alberta",
+   "ror_country": "CA",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Wellcome Trust Enhancement Award (101113/Z/13/A)"
+   "name": "Wellcome Trust Enhancement Award (101113/Z/13/A)",
+   "ror": "https://ror.org/029chgv08",
+   "ror_name": "Wellcome Trust",
+   "ror_country": "GB",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",

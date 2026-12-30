@@ -90,7 +90,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
-  "last_modified": "2026-12-20",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-20"
  },
  "assays": [
@@ -179,11 +179,19 @@
   },
   {
    "role": "funder",
-   "name": "China Postdoctoral Science Foundation (2024M751307)"
+   "name": "China Postdoctoral Science Foundation (2024M751307)",
+   "ror": "https://ror.org/0426zh255",
+   "ror_name": "China Postdoctoral Science Foundation",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "China Scholarship Council (2019DFH009943)"
+   "name": "China Scholarship Council (2019DFH009943)",
+   "ror": "https://ror.org/04atp4p48",
+   "ror_name": "China Scholarship Council",
+   "ror_country": "CN",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

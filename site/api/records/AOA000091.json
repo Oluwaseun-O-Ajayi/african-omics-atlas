@@ -87,7 +87,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC3997938): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -157,11 +157,19 @@
   },
   {
    "role": "funder",
-   "name": "Spanish Ministry of Science and Innovation (AGL2010-19646; INNPACTO IPT-2011-1290-010000)"
+   "name": "Spanish Ministry of Science and Innovation (AGL2010-19646; INNPACTO IPT-2011-1290-010000)",
+   "ror": "https://ror.org/023ktd084",
+   "ror_name": "Ministry of Science",
+   "ror_country": "ME",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Spanish Agency for International Development Cooperation (A1/0338133/11)"
+   "name": "Spanish Agency for International Development Cooperation (A1/0338133/11)",
+   "ror": "https://ror.org/00r6akf90",
+   "ror_name": "Spanish Agency for International Development Cooperation",
+   "ror_country": "ES",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

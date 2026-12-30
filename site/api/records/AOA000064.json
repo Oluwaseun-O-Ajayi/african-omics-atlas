@@ -99,7 +99,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC12387256): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -185,11 +185,19 @@
   },
   {
    "role": "facility",
-   "name": "Genomics Technology Platform, Higher School of Biological Sciences of Oran"
+   "name": "Genomics Technology Platform, Higher School of Biological Sciences of Oran",
+   "ror": "https://ror.org/05568t935",
+   "ror_name": "Ecole Supérieure en Sciences Biologiques d’Oran",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Directorate General for Scientific Research and Technological Development (DGRSDT)"
+   "name": "Directorate General for Scientific Research and Technological Development (DGRSDT)",
+   "ror": "https://ror.org/04jpfrv51",
+   "ror_name": "Directorate General for Scientific Research and Technological Development",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

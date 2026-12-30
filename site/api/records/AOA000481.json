@@ -98,7 +98,7 @@
    "oluwaseun-o-ajayi"
   ],
   "note": "Verified on 2026-12-19 against the relevant sections of the open-access article (Europe PMC PMC8707012): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
-  "last_modified": "2026-12-19",
+  "last_modified": "2026-12-29",
   "last_reviewed": "2026-12-19"
  },
  "assays": [
@@ -167,7 +167,11 @@
   },
   {
    "role": "funder",
-   "name": "Deutsche Forschungsgemeinschaft (239748522, SFB 1127/2 ChemBioSys)"
+   "name": "Deutsche Forschungsgemeinschaft (239748522, SFB 1127/2 ChemBioSys)",
+   "ror": "https://ror.org/018mejw64",
+   "ror_name": "Deutsche Forschungsgemeinschaft",
+   "ror_country": "DE",
+   "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
@@ -175,7 +179,11 @@
   },
   {
    "role": "funder",
-   "name": "European Research Council Consolidator Grant (771349)"
+   "name": "European Research Council Consolidator Grant (771349)",
+   "ror": "https://ror.org/0472cxd90",
+   "ror_name": "European Research Council",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {

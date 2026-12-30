@@ -88,7 +88,7 @@
   ],
   "note": "Verified on 2026-12-20 against the article PDF (publisher version): first and last authors, methods, data availability, funding, ethics and acknowledgements.",
   "last_reviewed": "2026-12-20",
-  "last_modified": "2026-12-20"
+  "last_modified": "2026-12-29"
  },
  "assays": [
   {
@@ -158,7 +158,11 @@
   },
   {
    "role": "funder",
-   "name": "Taif University Researchers Supporting Project (TURSP-2020/64)"
+   "name": "Taif University Researchers Supporting Project (TURSP-2020/64)",
+   "ror": "https://ror.org/014g1a453",
+   "ror_name": "Taif University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
