@@ -1,0 +1,120 @@
+{
+ "id": "AOA000617",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "GC-MS Analysis of Bioactive Compounds in Some Wild-Edible Mushrooms from Calabar, Southern Nigeria",
+ "year": 2020,
+ "journal": "European Journal of Biology and Biotechnology",
+ "identifiers": {
+  "doi": "10.24018/ejbio.2020.1.6.129",
+  "openalex": "W3117661055"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "food",
+ "sample_origin": {
+  "countries": [
+   "NGA"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Juliet Oluwatominiyi Oni",
+   "countries": [
+    "NGA"
+   ],
+   "orcid": "0000-0001-7717-0348",
+   "institution": "University of Calabar"
+  },
+  "senior_author": {
+   "name": "Augustine C. Egwu",
+   "countries": [
+    "NGA"
+   ]
+  },
+  "corresponding_authors": [
+   {
+    "name": "Juliet Oluwatominiyi Oni",
+    "countries": [
+     "NGA"
+    ],
+    "orcid": "0000-0001-7717-0348",
+    "institution": "University of Calabar"
+   }
+  ],
+  "author_count": 4,
+  "authors_with_african_affiliation": 4,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 26 to 49 compounds in four of six mushroom species."
+ },
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Calabar",
+   "ror": "https://ror.org/05qderh61",
+   "ror_name": "University of Calabar",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Calabar",
+   "ror": "https://ror.org/05qderh61",
+   "ror_name": "University of Calabar",
+   "ror_country": "NG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "NGA"
+ ],
+ "assays": []
+}

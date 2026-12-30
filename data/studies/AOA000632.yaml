@@ -1,0 +1,71 @@
+id: AOA000632
+schema_version: '1.3'
+status: indexed
+title: 'Exposure to Mycotoxin-Mixtures via Breast Milk: An Ultra-Sensitive LC-MS/MS Biomonitoring Approach'
+year: 2020
+journal: Frontiers in Chemistry
+identifiers:
+  doi: 10.3389/fchem.2020.00423
+  pmid: '32509733'
+  pmcid: PMC7248376
+  openalex: W3028287093
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: human
+sample_origin:
+  countries:
+  - NGA
+  - AUT
+  evidence: stated
+authorship:
+  first_author:
+    name: Dominik Braun
+    countries:
+    - AUT
+    orcid: 0000-0002-9232-4285
+    institution: University of Vienna
+  senior_author:
+    name: Benedikt Warth
+    countries:
+    - AUT
+    orcid: 0000-0002-6104-0706
+    institution: University of Vienna
+  corresponding_authors:
+  - name: Benedikt Warth
+    countries:
+    - AUT
+    orcid: 0000-0002-6104-0706
+    institution: University of Vienna
+  author_count: 4
+  authors_with_african_affiliation: 1
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - AUT
+  - DEU
+  funders:
+  - Leibniz-Institut für Arbeitsforschung an der TU Dortmund
+  - Austrian Science Fund
+  - Universität Wien
+  - Leibniz-Gemeinschaft
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. LC-MS/MS multi-biomarker assay, 34 mycotoxins; Nigerian breast milk (n = 3) and a pooled
+    Austrian sample.
+  last_modified: '2026-12-30'

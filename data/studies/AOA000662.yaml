@@ -1,0 +1,80 @@
+id: AOA000662
+schema_version: '1.3'
+status: indexed
+title: 'Sage, Salvia officinalis L., Constituents, Hepatoprotective Activity, and Cytotoxicity Evaluations
+  of the Essential Oils Obtained from Fresh and Differently Timed Dried Herbs: A Comparative Analysis'
+year: 2021
+journal: Molecules
+identifiers:
+  doi: 10.3390/molecules26195757
+  pmid: '34641301'
+  pmcid: PMC8510068
+  openalex: W3198999114
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- other
+organism_group: plant
+sample_origin:
+  countries:
+  - SAU
+  evidence: stated
+authorship:
+  first_author:
+    name: Hamdoon Abdelhamid Mohammed
+    countries:
+    - SAU
+    - EGY
+    orcid: 0000-0003-2896-6790
+    institution: Qassim University
+  senior_author:
+    name: Mahmoud Zaki El-Readi
+    countries:
+    - EGY
+    - SAU
+    orcid: 0000-0001-8398-5412
+    institution: Al-Azhar University
+  corresponding_authors:
+  - name: Hamdoon Abdelhamid Mohammed
+    countries:
+    - SAU
+    - EGY
+    orcid: 0000-0003-2896-6790
+    institution: Qassim University
+  - name: Hussein M. Eldeeb
+    countries:
+    - EGY
+    - SAU
+    institution: Qassim University
+  - name: Riaz A. Khan
+    countries:
+    - SAU
+    orcid: 0000-0003-0185-0149
+    institution: Qassim University
+  author_count: 11
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - SAU
+  funders:
+  - Qassim University
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. Full text: GC-FID, 39 to 46 constituents per batch; plants from Qassim, Saudi Arabia (senior
+    author in Egypt).'
+  last_modified: '2026-12-30'

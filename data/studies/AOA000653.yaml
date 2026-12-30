@@ -1,0 +1,66 @@
+id: AOA000653
+schema_version: '1.3'
+status: indexed
+title: MALDI-TOF MS identification of Anopheles gambiae Giles blood meal crushed on Whatman filter papers
+year: 2017
+journal: PLoS ONE
+identifiers:
+  doi: 10.1371/journal.pone.0183238
+  pmid: '28817629'
+  pmcid: PMC5560667
+  openalex: W2749898997
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - COM
+  evidence: stated
+authorship:
+  first_author:
+    name: Sirama Niaré
+    countries:
+    - FRA
+    - MLI
+    institution: Centre National de la Recherche Scientifique
+  senior_author:
+    name: Philippe Parola
+    countries:
+    - FRA
+    orcid: 0000-0002-1061-1927
+    institution: Centre National de la Recherche Scientifique
+  corresponding_authors:
+  - name: Philippe Parola
+    countries:
+    - FRA
+    orcid: 0000-0002-1061-1927
+    institution: Centre National de la Recherche Scientifique
+  author_count: 9
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - FRA
+  funders:
+  - Agence Nationale de la Recherche
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. Full text: MALDI-TOF MS profiles of laboratory and field-collected mosquitoes from the
+    Comoros.'
+  last_modified: '2026-12-30'

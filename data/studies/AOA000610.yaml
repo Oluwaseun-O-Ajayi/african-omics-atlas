@@ -1,0 +1,63 @@
+id: AOA000610
+schema_version: '1.3'
+status: indexed
+title: Volatile Organic Compound Based Markers for the Aroma Trait of Rice Grain
+year: 2020
+journal: Journal of Agricultural Science
+identifiers:
+  doi: 10.5539/jas.v12n8p92
+  openalex: W3043148105
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - UGA
+  evidence: stated
+authorship:
+  first_author:
+    name: David Ocan
+    countries:
+    - UGA
+    institution: Gulu University
+  senior_author:
+    name: Patrick R. Rubaihayo
+    countries:
+    - UGA
+    institution: Gulu University
+  corresponding_authors:
+  - name: David Ocan
+    countries:
+    - UGA
+    institution: Gulu University
+  author_count: 10
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - AUS
+  - SWE
+  funders:
+  - Styrelsen för Internationellt Utvecklingssamarbete
+  - University of Queensland
+  - School of Agriculture and Food Sciences, University of Queensland
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. Untargeted GC-TOF-MS; 148 VOCs across 37 rice lines.
+  last_modified: '2026-12-30'

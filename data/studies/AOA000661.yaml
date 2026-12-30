@@ -1,0 +1,71 @@
+id: AOA000661
+schema_version: '1.3'
+status: indexed
+title: A Predictive Strategy Based on Volatile Profile and Chemometric Analysis for Traceability and Authenticity
+  of Sugarcane Honey on the Global Market
+year: 2021
+journal: Foods
+identifiers:
+  doi: 10.3390/foods10071559
+  pmid: '34359428'
+  pmcid: PMC8305931
+  openalex: W3179215233
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: food
+sample_origin:
+  countries:
+  - EGY
+  - ESP
+  - BRA
+  - AUS
+  evidence: stated
+authorship:
+  first_author:
+    name: Pedro Silva
+    countries:
+    - PRT
+    orcid: 0000-0003-1487-9346
+    institution: Centro de Química da Madeira
+  senior_author:
+    name: José Sousa Câmara
+    countries:
+    - PRT
+    orcid: 0000-0003-1965-3151
+    institution: Centro de Química da Madeira
+  corresponding_authors:
+  - name: José Sousa Câmara
+    countries:
+    - PRT
+    orcid: 0000-0003-1965-3151
+    institution: Centro de Química da Madeira
+  author_count: 4
+  authors_with_african_affiliation: 0
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - PRT
+  funders:
+  - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação
+  - Fundação para a Ciência e a Tecnologia
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. Full text: volatile fingerprint (volatomics) of sugarcane syrups from Spain, Egypt, Brazil
+    and Australia.'
+  last_modified: '2026-12-30'

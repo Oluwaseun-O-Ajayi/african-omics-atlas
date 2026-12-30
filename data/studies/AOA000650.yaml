@@ -1,0 +1,68 @@
+id: AOA000650
+schema_version: '1.3'
+status: indexed
+title: Seasonal Effect on the Chemical Composition, Insecticidal Properties and Other Biological Activities
+  of Zanthoxylum leprieurii Guill. & Perr. Essential Oils
+year: 2020
+journal: Foods
+identifiers:
+  doi: 10.3390/foods9050550
+  pmid: '32369948'
+  pmcid: PMC7278710
+  openalex: W3021012572
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - CIV
+  evidence: stated
+authorship:
+  first_author:
+    name: Amenan Evelyne Tanoh
+    countries:
+    - CIV
+    - BEL
+    orcid: 0009-0006-1206-189X
+    institution: University of Liège
+  senior_author:
+    name: Marie‐Laure Fauconnier
+    countries:
+    - BEL
+    orcid: 0000-0002-2027-3896
+    institution: University of Liège
+  corresponding_authors:
+  - name: Amenan Evelyne Tanoh
+    countries:
+    - CIV
+    - BEL
+    orcid: 0009-0006-1206-189X
+    institution: University of Liège
+  author_count: 10
+  authors_with_african_affiliation: 5
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - BEL
+  funders:
+  - European Education and Culture Executive Agency
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. Full text: GC/MS, 29 to 50 compounds per organ; plants collected at Adzope, Cote d''Ivoire.'
+  last_modified: '2026-12-30'

@@ -1,0 +1,67 @@
+id: AOA000625
+schema_version: '1.3'
+status: indexed
+title: Volatile profiling in Rhus coriaria fruit (sumac) from three different geographical origins and
+  upon roasting as analyzed via solid-phase microextraction
+year: 2018
+journal: PeerJ
+identifiers:
+  doi: 10.7717/peerj.5121
+  pmid: '30013828'
+  pmcid: PMC6035716
+  openalex: W2810442875
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - EGY
+  - JOR
+  - PSE
+  evidence: stated
+authorship:
+  first_author:
+    name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  senior_author:
+    name: Ibrahim Reidah
+    countries:
+    - PSE
+    institution: An-Najah National University
+  corresponding_authors:
+  - name: Mohamed Ali Farag
+    countries:
+    - EGY
+    orcid: 0000-0001-5139-1863
+    institution: Cairo University
+  author_count: 3
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - EGY
+  funders:
+  - Academy of Scientific Research and Technology
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. HS-SPME volatile profiling; 74 volatiles from three accessions.
+  last_modified: '2026-12-30'

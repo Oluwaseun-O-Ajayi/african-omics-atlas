@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-30",
  "schema": "urn:african-omics-atlas:schema:study:1.3",
- "count": 608,
+ "count": 663,
  "records": [
   {
    "id": "AOA000014",
@@ -4866,6 +4866,446 @@
    "year": 2026,
    "doi": "10.1038/s41598-025-34963-8",
    "url": "records/AOA000608.json"
+  },
+  {
+   "id": "AOA000609",
+   "status": "indexed",
+   "title": "Phytochemical Composition of Solanum retroflexum Analysed with the Aid of Ultra-Performance Liquid Chromatography Hyphenated to Quadrupole-Time-of-Flight Mass Spectrometry (UPLC-qTOF-MS)",
+   "year": 2018,
+   "doi": "10.1155/2018/3678795",
+   "url": "records/AOA000609.json"
+  },
+  {
+   "id": "AOA000610",
+   "status": "indexed",
+   "title": "Volatile Organic Compound Based Markers for the Aroma Trait of Rice Grain",
+   "year": 2020,
+   "doi": "10.5539/jas.v12n8p92",
+   "url": "records/AOA000610.json"
+  },
+  {
+   "id": "AOA000611",
+   "status": "indexed",
+   "title": "Comparative study on volatile compounds, fatty acids, squalene and quality parameters from whole fruit, pulp and seed oils of two tunisian olive cultivars using chemometrics",
+   "year": 2015,
+   "doi": "10.1002/ejlt.201400159",
+   "url": "records/AOA000611.json"
+  },
+  {
+   "id": "AOA000612",
+   "status": "indexed",
+   "title": "Identification and quantification of the major constituents in Egyptian carob extract by liquid chromatography–electrospray ionization-tandem mass spectrometry",
+   "year": 2016,
+   "doi": "10.4103/0973-1296.176108",
+   "url": "records/AOA000612.json"
+  },
+  {
+   "id": "AOA000613",
+   "status": "indexed",
+   "title": "Chemical constituents of Algerian mandarin (Citrus reticulata) essential oil by GC-MS and FT-IR analysis",
+   "year": 2020,
+   "doi": "10.2478/cipms-2020-0032",
+   "url": "records/AOA000613.json"
+  },
+  {
+   "id": "AOA000614",
+   "status": "indexed",
+   "title": "Altitude impact on the chemical profile and biological activities of Satureja thymbra L. essential oil",
+   "year": 2020,
+   "doi": "10.1186/s12906-020-02982-9",
+   "url": "records/AOA000614.json"
+  },
+  {
+   "id": "AOA000615",
+   "status": "indexed",
+   "title": "Comparative Study of Leaf and Rootstock Aqueous Extracts of Foeniculum vulgare on Chemical Profile and In Vitro Antioxidant and Antihyperglycemic Activities",
+   "year": 2020,
+   "doi": "10.1155/2020/8852570",
+   "url": "records/AOA000615.json"
+  },
+  {
+   "id": "AOA000616",
+   "status": "indexed",
+   "title": "Phytochemical Screening, GC-MS Analysis and Antioxidant Activity of Three Medicinal Plants From Nigeria",
+   "year": 2020,
+   "doi": "10.9734/ajacr/2020/v6i330162",
+   "url": "records/AOA000616.json"
+  },
+  {
+   "id": "AOA000617",
+   "status": "indexed",
+   "title": "GC-MS Analysis of Bioactive Compounds in Some Wild-Edible Mushrooms from Calabar, Southern Nigeria",
+   "year": 2020,
+   "doi": "10.24018/ejbio.2020.1.6.129",
+   "url": "records/AOA000617.json"
+  },
+  {
+   "id": "AOA000618",
+   "status": "indexed",
+   "title": "GC/MS Analysis of Essential Oil and Enzyme Inhibitory Activities of Syzygium cumini (Pamposia) Grown in Egypt: Chemical Characterization and Molecular Docking Studies",
+   "year": 2021,
+   "doi": "10.3390/molecules26226984",
+   "url": "records/AOA000618.json"
+  },
+  {
+   "id": "AOA000619",
+   "status": "indexed",
+   "title": "Physicochemical properties of and volatile compounds in riboflavin fortified cloudy apple juice; study of its effect on job fatigue among Egyptian construction workers",
+   "year": 2021,
+   "doi": "10.1016/j.heliyon.2021.e08246",
+   "url": "records/AOA000619.json"
+  },
+  {
+   "id": "AOA000620",
+   "status": "indexed",
+   "title": "Development of Gas Chromatography-Mass Spectrometry Fingerprints for Warburgia Ugandensis Herbal Materials",
+   "year": 2021,
+   "doi": "10.21315/mjps2021.19.2.2",
+   "url": "records/AOA000620.json"
+  },
+  {
+   "id": "AOA000621",
+   "status": "indexed",
+   "title": "Physicochemical characteristics, nutritional composition, and phytochemical profiles of nine Algerian date palm fruit (Phoenix dactylifera L.) varieties",
+   "year": 2018,
+   "doi": "10.1111/jfbc.12663",
+   "url": "records/AOA000621.json"
+  },
+  {
+   "id": "AOA000622",
+   "status": "indexed",
+   "title": "Phytochemical composition and antioxidant activity of Tunisian cactus pear (Opuntia ficus indica L.) flower",
+   "year": 2017,
+   "doi": "10.1111/jfbc.12390",
+   "url": "records/AOA000622.json"
+  },
+  {
+   "id": "AOA000623",
+   "status": "indexed",
+   "title": "In vitro Antimicrobial Properties and Chemical Composition of Santolina chamaecyparissus Essential Oil from Algeria",
+   "year": 2012,
+   "doi": "10.1177/1934578x1200700735",
+   "url": "records/AOA000623.json"
+  },
+  {
+   "id": "AOA000624",
+   "status": "indexed",
+   "title": "Using MALDI-TOF MS to identify mosquitoes collected in Mali and their blood meals",
+   "year": 2018,
+   "doi": "10.1017/s0031182018000070",
+   "url": "records/AOA000624.json"
+  },
+  {
+   "id": "AOA000625",
+   "status": "indexed",
+   "title": "Volatile profiling in Rhus coriaria fruit (sumac) from three different geographical origins and upon roasting as analyzed via solid-phase microextraction",
+   "year": 2018,
+   "doi": "10.7717/peerj.5121",
+   "url": "records/AOA000625.json"
+  },
+  {
+   "id": "AOA000626",
+   "status": "indexed",
+   "title": "Human skin volatiles: Passive sampling and GC × GC-ToFMS analysis as a tool to investigate the skin microbiome and interactions with anthropophilic mosquito disease vectors",
+   "year": 2018,
+   "doi": "10.1016/j.jchromb.2018.09.002",
+   "url": "records/AOA000626.json"
+  },
+  {
+   "id": "AOA000627",
+   "status": "indexed",
+   "title": "Geographical Characterization of Tunisian Olive Tree Leaves (cv. Chemlali) Using HPLC-ESI-TOF and IT/MS Fingerprinting with Hierarchical Cluster Analysis",
+   "year": 2018,
+   "doi": "10.1155/2018/6789704",
+   "url": "records/AOA000627.json"
+  },
+  {
+   "id": "AOA000628",
+   "status": "indexed",
+   "title": "The Honey Volatile Code: A Collective Study and Extended Version",
+   "year": 2019,
+   "doi": "10.3390/foods8100508",
+   "url": "records/AOA000628.json"
+  },
+  {
+   "id": "AOA000629",
+   "status": "indexed",
+   "title": "Assessment of camel thorn (Alhagi maurorum) as new sources of bioactive compounds using GC-MS technique",
+   "year": 2019,
+   "doi": "10.21475/poj.12.01.19.pt1971",
+   "url": "records/AOA000629.json"
+  },
+  {
+   "id": "AOA000630",
+   "status": "indexed",
+   "title": "Molecular Networking Reveals Two Distinct Chemotypes in Pyrroloiminoquinone-Producing Tsitsikamma favus Sponges",
+   "year": 2019,
+   "doi": "10.3390/md17010060",
+   "url": "records/AOA000630.json"
+  },
+  {
+   "id": "AOA000631",
+   "status": "indexed",
+   "title": "Chemical Composition and Antibacterial Activity of Lippia multiflora Moldenke Essential Oil from Different Regions of Angola",
+   "year": 2020,
+   "doi": "10.3390/molecules26010155",
+   "url": "records/AOA000631.json"
+  },
+  {
+   "id": "AOA000632",
+   "status": "indexed",
+   "title": "Exposure to Mycotoxin-Mixtures via Breast Milk: An Ultra-Sensitive LC-MS/MS Biomonitoring Approach",
+   "year": 2020,
+   "doi": "10.3389/fchem.2020.00423",
+   "url": "records/AOA000632.json"
+  },
+  {
+   "id": "AOA000633",
+   "status": "indexed",
+   "title": "Non‐invasive sorptive extraction for the separation of human skin surface chemicals using comprehensive gas chromatography coupled to time‐of‐flight mass spectrometry: A mosquito‐host biting site investigation",
+   "year": 2020,
+   "doi": "10.1002/jssc.202000522",
+   "url": "records/AOA000633.json"
+  },
+  {
+   "id": "AOA000634",
+   "status": "indexed",
+   "title": "Chemical Composition and Insecticidal Potential of Pulicaria incisa (Lam) Essential Oil from Moroccan Plant Against Sitophilus oryzae (L.) and Tribolium castaneum (Herbst.)",
+   "year": 2021,
+   "doi": "10.33263/briac122.22622274",
+   "url": "records/AOA000634.json"
+  },
+  {
+   "id": "AOA000635",
+   "status": "indexed",
+   "title": "Phytochemical profile and biological activities of Sudanese baobab (Adansonia digitata L.) fruit pulp extract",
+   "year": 2021,
+   "doi": "10.47836/ifrj.28.1.03",
+   "url": "records/AOA000635.json"
+  },
+  {
+   "id": "AOA000636",
+   "status": "indexed",
+   "title": "UPLC-QToF Nanospray MS and NMR Analysis of Ficus sycomorus Stem Bark and Its Effects on Rabbit",
+   "year": 2021,
+   "doi": "10.3390/pr9071201",
+   "url": "records/AOA000636.json"
+  },
+  {
+   "id": "AOA000637",
+   "status": "indexed",
+   "title": "Phytochemical profile, antioxidant and cytotoxic potential of Parkinsonia aculeata L. growing in Saudi Arabia",
+   "year": 2020,
+   "doi": "10.1016/j.jsps.2020.08.001",
+   "url": "records/AOA000637.json"
+  },
+  {
+   "id": "AOA000638",
+   "status": "indexed",
+   "title": "What’s in a whisker? High-throughput analysis of twenty-eight C19 and C21 steroids in mammalian whiskers by ultra-performance convergence chromatography-tandem mass spectrometry",
+   "year": 2020,
+   "doi": "10.1016/j.jchromb.2020.122028",
+   "url": "records/AOA000638.json"
+  },
+  {
+   "id": "AOA000639",
+   "status": "indexed",
+   "title": "Chemical Profile, Antioxidant, Antimicrobial, and Anticancer Activities of the Water-Ethanol Extract of Pulicaria undulata Growing in the Oasis of Central Saudi Arabian Desert",
+   "year": 2021,
+   "doi": "10.3390/plants10091811",
+   "url": "records/AOA000639.json"
+  },
+  {
+   "id": "AOA000640",
+   "status": "indexed",
+   "title": "Phytotoxicity, cytotoxicity and chemical composition of Spondias mombin Linn. Stem bark",
+   "year": 2021,
+   "doi": "10.1186/s40816-021-00297-x",
+   "url": "records/AOA000640.json"
+  },
+  {
+   "id": "AOA000641",
+   "status": "indexed",
+   "title": "Exploring the Chemical Profiles and Biological Values of Two Spondias Species (S. dulcis and S. mombin): Valuable Sources of Bioactive Natural Products",
+   "year": 2021,
+   "doi": "10.3390/antiox10111771",
+   "url": "records/AOA000641.json"
+  },
+  {
+   "id": "AOA000642",
+   "status": "indexed",
+   "title": "Selected-ion flow-tube mass-spectrometry (SIFT-MS) fingerprinting versus chemical profiling for geographic traceability of Moroccan Argan oils",
+   "year": 2018,
+   "doi": "10.1016/j.foodchem.2018.04.059",
+   "url": "records/AOA000642.json"
+  },
+  {
+   "id": "AOA000643",
+   "status": "indexed",
+   "title": "UPLC-ESI-MS/MS Profile and Antioxidant, Cytotoxic, Antidiabetic, and Antiobesity Activities of the Aqueous Extracts of Three Different Hibiscus Species",
+   "year": 2020,
+   "doi": "10.1155/2020/6749176",
+   "url": "records/AOA000643.json"
+  },
+  {
+   "id": "AOA000644",
+   "status": "indexed",
+   "title": "Chemical Profile, In Vitro Antioxidant, Pancreatic Lipase, and Alpha-Amylase Inhibition Assays of the Aqueous Extract of Elettaria cardamomum L. Fruits",
+   "year": 2021,
+   "doi": "10.1155/2021/5583001",
+   "url": "records/AOA000644.json"
+  },
+  {
+   "id": "AOA000645",
+   "status": "indexed",
+   "title": "Lavender (Lavandula stoechas L.) essential oils attenuate hyperglycemia and protect against oxidative stress in alloxan-induced diabetic rats",
+   "year": 2013,
+   "doi": "10.1186/1476-511x-12-189",
+   "url": "records/AOA000645.json"
+  },
+  {
+   "id": "AOA000646",
+   "status": "indexed",
+   "title": "Profiling of volatile flavor compounds in nkui (a Cameroonian food) by solid phase extraction and 2D gas chromatography time of flight mass spectrometry (SPME‐GC×GC‐TOF‐MS)",
+   "year": 2018,
+   "doi": "10.1002/fsn3.736",
+   "url": "records/AOA000646.json"
+  },
+  {
+   "id": "AOA000647",
+   "status": "indexed",
+   "title": "Sensory Characteristics and Volatile Compounds of Herbal Teas and Mixtures of Bush Tea with Other Selected Herbal Teas of South Africa",
+   "year": 2020,
+   "doi": "10.3390/foods9040496",
+   "url": "records/AOA000647.json"
+  },
+  {
+   "id": "AOA000648",
+   "status": "indexed",
+   "title": "Antioxidant activities of essential oil of Bidens pilosa (Linn. Var. Radita) used for the preservation of food qualities in North Cameroon",
+   "year": 2016,
+   "doi": "10.1002/fsn3.330",
+   "url": "records/AOA000648.json"
+  },
+  {
+   "id": "AOA000649",
+   "status": "indexed",
+   "title": "Authentication of the Geographical Origin of Margarines and Fat-Spread Products from Liquid Chromatographic UV-Absorption Fingerprints and Chemometrics",
+   "year": 2019,
+   "doi": "10.3390/foods8110588",
+   "url": "records/AOA000649.json"
+  },
+  {
+   "id": "AOA000650",
+   "status": "indexed",
+   "title": "Seasonal Effect on the Chemical Composition, Insecticidal Properties and Other Biological Activities of Zanthoxylum leprieurii Guill. & Perr. Essential Oils",
+   "year": 2020,
+   "doi": "10.3390/foods9050550",
+   "url": "records/AOA000650.json"
+  },
+  {
+   "id": "AOA000651",
+   "status": "indexed",
+   "title": "Chemical Composition and Antioxidant, Anti-Inflammatory, and Enzyme Inhibitory Activities of an Endemic Species from Southern Algeria: Warionia saharae",
+   "year": 2021,
+   "doi": "10.3390/molecules26175257",
+   "url": "records/AOA000651.json"
+  },
+  {
+   "id": "AOA000652",
+   "status": "indexed",
+   "title": "Validation of Biomarkers for Distinguishing Mycobacterium tuberculosis from Non-Tuberculous Mycobacteria Using Gas Chromatography−Mass Spectrometry and Chemometrics",
+   "year": 2013,
+   "doi": "10.1371/journal.pone.0076263",
+   "url": "records/AOA000652.json"
+  },
+  {
+   "id": "AOA000653",
+   "status": "indexed",
+   "title": "MALDI-TOF MS identification of Anopheles gambiae Giles blood meal crushed on Whatman filter papers",
+   "year": 2017,
+   "doi": "10.1371/journal.pone.0183238",
+   "url": "records/AOA000653.json"
+  },
+  {
+   "id": "AOA000654",
+   "status": "indexed",
+   "title": "In Vitro Study of Multi-Therapeutic Properties of Thymus bovei Benth. Essential Oil and Its Main Component for Promoting Their Use in Clinical Practice",
+   "year": 2018,
+   "doi": "10.3390/jcm7090283",
+   "url": "records/AOA000654.json"
+  },
+  {
+   "id": "AOA000655",
+   "status": "indexed",
+   "title": "Vitex negundo L. Essential Oil: Odorant Binding Protein Efficiency Using Molecular Docking Approach and Studies of the Mosquito Repellent",
+   "year": 2021,
+   "doi": "10.3390/insects12121061",
+   "url": "records/AOA000655.json"
+  },
+  {
+   "id": "AOA000656",
+   "status": "indexed",
+   "title": "Biological Activities of the Essential Oil from Erigeron floribundus",
+   "year": 2016,
+   "doi": "10.3390/molecules21081065",
+   "url": "records/AOA000656.json"
+  },
+  {
+   "id": "AOA000657",
+   "status": "indexed",
+   "title": "Trypanosoma brucei Inhibition by Essential Oils from Medicinal and Aromatic Plants Traditionally Used in Cameroon (Azadirachta indica, Aframomum melegueta, Aframomum daniellii, Clausena anisata, Dichrostachys cinerea and Echinops giganteus)",
+   "year": 2017,
+   "doi": "10.3390/ijerph14070737",
+   "url": "records/AOA000657.json"
+  },
+  {
+   "id": "AOA000658",
+   "status": "indexed",
+   "title": "Chemical Profile and Biological Activity of Casimiroa Edulis Non-Edible Fruit`s Parts",
+   "year": 2017,
+   "doi": "10.15171/apb.2017.079",
+   "url": "records/AOA000658.json"
+  },
+  {
+   "id": "AOA000659",
+   "status": "indexed",
+   "title": "Protective effects of Mentha piperita L. leaf essential oil against CCl4 induced hepatic oxidative damage and renal failure in rats",
+   "year": 2018,
+   "doi": "10.1186/s12944-017-0645-9",
+   "url": "records/AOA000659.json"
+  },
+  {
+   "id": "AOA000660",
+   "status": "indexed",
+   "title": "Biochemical Composition of Cumin Seeds, and Biorefining Study",
+   "year": 2020,
+   "doi": "10.3390/biom10071054",
+   "url": "records/AOA000660.json"
+  },
+  {
+   "id": "AOA000661",
+   "status": "indexed",
+   "title": "A Predictive Strategy Based on Volatile Profile and Chemometric Analysis for Traceability and Authenticity of Sugarcane Honey on the Global Market",
+   "year": 2021,
+   "doi": "10.3390/foods10071559",
+   "url": "records/AOA000661.json"
+  },
+  {
+   "id": "AOA000662",
+   "status": "indexed",
+   "title": "Sage, Salvia officinalis L., Constituents, Hepatoprotective Activity, and Cytotoxicity Evaluations of the Essential Oils Obtained from Fresh and Differently Timed Dried Herbs: A Comparative Analysis",
+   "year": 2021,
+   "doi": "10.3390/molecules26195757",
+   "url": "records/AOA000662.json"
+  },
+  {
+   "id": "AOA000663",
+   "status": "indexed",
+   "title": "Prediction of mortality in severe acute malnutrition in hospitalized children by faecal volatile organic compound analysis: proof of concept",
+   "year": 2020,
+   "doi": "10.1038/s41598-020-75515-6",
+   "url": "records/AOA000663.json"
   }
  ]
 }

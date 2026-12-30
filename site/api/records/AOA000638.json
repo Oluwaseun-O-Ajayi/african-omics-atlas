@@ -1,0 +1,168 @@
+{
+ "id": "AOA000638",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "What’s in a whisker? High-throughput analysis of twenty-eight C19 and C21 steroids in mammalian whiskers by ultra-performance convergence chromatography-tandem mass spectrometry",
+ "year": 2020,
+ "journal": "Journal of Chromatography B",
+ "identifiers": {
+  "doi": "10.1016/j.jchromb.2020.122028",
+  "pmid": "32109749",
+  "openalex": "W3006552099"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "other"
+ ],
+ "organism_group": "animal",
+ "sample_origin": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Nico Lübcker",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0001-7141-6669",
+   "institution": "University of Pretoria"
+  },
+  "senior_author": {
+   "name": "Robert Peter Millar",
+   "countries": [
+    "ZAF"
+   ],
+   "orcid": "0000-0003-3606-2708",
+   "institution": "University of Pretoria"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Nico Lübcker",
+    "countries": [
+     "ZAF"
+    ],
+    "orcid": "0000-0001-7141-6669",
+    "institution": "University of Pretoria"
+   }
+  ],
+  "author_count": 7,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [
+   "USA",
+   "ZAF"
+  ],
+  "funders": [
+   "Society for Marine Mammalogy",
+   "National Research Foundation",
+   "University of Pretoria",
+   "Universiteit Stellenbosch"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPC2-MS/MS (supercritical fluid chromatography-tandem MS); targeted panel of 28 steroids in seal whiskers.",
+  "last_modified": "2026-12-30"
+ },
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Countries where samples were collected",
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Society for Marine Mammalogy",
+   "ror": "https://ror.org/01mcq6w80",
+   "ror_name": "Society for Marine Mammalogy",
+   "ror_country": "US",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "National Research Foundation"
+  },
+  {
+   "role": "funder",
+   "name": "University of Pretoria",
+   "ror": "https://ror.org/00g0p6g84",
+   "ror_name": "University of Pretoria",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Universiteit Stellenbosch",
+   "ror": "https://ror.org/05bk57929",
+   "ror_name": "Stellenbosch University",
+   "ror_country": "ZA",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "mixed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "ZAF"
+ ],
+ "assays": []
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>African Omics Atlas: newly added studies, Comoros</title>
+  <id>https://africanomicsatlas.org/feeds/c/COM.xml</id>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <author><name>African Omics Atlas</name></author>
+  <link rel="self" href="https://africanomicsatlas.org/feeds/c/COM.xml"/>
+  <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>MALDI-TOF MS identification of Anopheles gambiae Giles blood meal crushed on Whatman filter papers</title>
+    <id>https://africanomicsatlas.org/s/AOA000653.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000653.html"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Proteomics; PLoS ONE 2017; AOA000653</summary>
+  </entry>
+</feed>

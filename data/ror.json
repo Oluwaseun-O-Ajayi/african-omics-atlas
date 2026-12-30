@@ -131,6 +131,12 @@
   "country": "ES",
   "checked": "2026-11-28"
  },
+ "agencia regional para o desenvolvimento da investigacao tecnologia e inovacao": {
+  "ror": "https://ror.org/01y0vz750",
+  "name": "Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao",
+  "country": "PT",
+  "checked": "2026-12-30"
+ },
  "agricultural engineer abd alhabib al ghadasi in the agriculture research institute of yemen": {
   "ror": "",
   "checked": "2026-11-28"
@@ -317,6 +323,12 @@
   "country": "US",
   "checked": "2026-12-30"
  },
+ "american college of emergency physicians": {
+  "ror": "https://ror.org/05t8d2s47",
+  "name": "American College of Emergency Physicians",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
  "american university in cairo": {
   "ror": "https://ror.org/0176yqn58",
   "name": "American University in Cairo",
@@ -340,6 +352,12 @@
   "name": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
   "country": "NL",
   "checked": "2026-11-26"
+ },
+ "an najah national university": {
+  "ror": "https://ror.org/0046mja08",
+  "name": "An-Najah National University",
+  "country": "PS",
+  "checked": "2026-12-30"
  },
  "analysis platform higher institute of biotechnology of sidi thabet": {
   "ror": "https://ror.org/00rpm8g96",
@@ -445,6 +463,12 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "austrian science fund": {
+  "ror": "https://ror.org/013tf3c58",
+  "name": "FWF Austrian Science Fund",
+  "country": "AT",
+  "checked": "2026-12-30"
+ },
  "avignon universite": {
   "ror": "",
   "checked": "2026-11-28"
@@ -460,6 +484,12 @@
   "name": "Badji Mokhtar-Annaba University",
   "country": "DZ",
   "checked": "2026-11-26"
+ },
+ "badr university in cairo": {
+  "ror": "https://ror.org/04tbvjc27",
+  "name": "Badr University in Cairo",
+  "country": "EG",
+  "checked": "2026-12-30"
  },
  "bangor university": {
   "ror": "https://ror.org/006jb1a24",
@@ -594,6 +624,12 @@
   "name": "Gates Foundation",
   "country": "US",
   "checked": "2026-12-13"
+ },
+ "bingham university": {
+  "ror": "https://ror.org/04dbvvk55",
+  "name": "Bingham University",
+  "country": "NG",
+  "checked": "2026-12-30"
  },
  "bio rad laboratories": {
   "ror": "",
@@ -1037,11 +1073,23 @@
   "country": "ES",
   "checked": "2026-12-06"
  },
+ "centro de quimica da madeira": {
+  "ror": "https://ror.org/01tgdcv71",
+  "name": "Centro de Química da Madeira",
+  "country": "PT",
+  "checked": "2026-12-30"
+ },
  "centro singular de investigacion de galicia": {
   "ror": "https://ror.org/0280bnq76",
   "name": "Center for Research in Molecular Medicine and Chronic Diseases",
   "country": "ES",
   "checked": "2026-11-28"
+ },
+ "ceska zemedelska univerzita v praze": {
+  "ror": "https://ror.org/0415vcw02",
+  "name": "Czech University of Life Sciences Prague",
+  "country": "CZ",
+  "checked": "2026-12-30"
  },
  "cgiar research program on livestock and fish kenya": {
   "ror": "",
@@ -1127,6 +1175,10 @@
   "country": "ZA",
   "checked": "2026-12-30"
  },
+ "ciencia sem fronteiras": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "city of scientific research and technological applications": {
   "ror": "https://ror.org/00pft3n23",
   "name": "City of Scientific Research and Technological Applications",
@@ -1192,6 +1244,12 @@
   "name": "Consejo Superior de Investigaciones Científicas",
   "country": "ES",
   "checked": "2026-11-26"
+ },
+ "conselho nacional de desenvolvimento cientifico e tecnologico": {
+  "ror": "https://ror.org/03swz6y49",
+  "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+  "country": "BR",
+  "checked": "2026-12-30"
  },
  "consortium of international agricultural research centers": {
   "ror": "https://ror.org/04c4bm785",
@@ -1935,6 +1993,12 @@
   "country": "BE",
   "checked": "2026-12-13"
  },
+ "european education and culture executive agency": {
+  "ror": "https://ror.org/04zmz0569",
+  "name": "European Education and Culture Executive Agency",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
  "european regional development fund": {
   "ror": "https://ror.org/01rkhv978",
   "name": "Development Fund",
@@ -2509,6 +2573,12 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "gulu university": {
+  "ror": "https://ror.org/042vepq05",
+  "name": "Gulu University",
+  "country": "UG",
+  "checked": "2026-12-30"
+ },
  "h2020 european research council": {
   "ror": "https://ror.org/0472cxd90",
   "name": "European Research Council",
@@ -2791,6 +2861,12 @@
   "country": "FR",
   "checked": "2026-11-28"
  },
+ "institut national polytechnique de toulouse": {
+  "ror": "https://ror.org/033p9g875",
+  "name": "Institut National Polytechnique de Toulouse",
+  "country": "FR",
+  "checked": "2026-12-30"
+ },
  "institut national polytechnique felix houphouet boigny": {
   "ror": "https://ror.org/03f915n15",
   "name": "Institut National Polytechnique Félix Houphouët-Boigny",
@@ -2856,6 +2932,12 @@
   "name": "Universidade Nova de Lisboa",
   "country": "PT",
   "checked": "2026-11-28"
+ },
+ "instituto politecnico nacional": {
+  "ror": "https://ror.org/059sp8j34",
+  "name": "Instituto Politécnico Nacional",
+  "country": "MX",
+  "checked": "2026-12-30"
  },
  "international aids society": {
   "ror": "https://ror.org/00p8ta394",
@@ -3011,6 +3093,12 @@
   "country": "ES",
   "checked": "2026-11-28"
  },
+ "kaduna state university": {
+  "ror": "https://ror.org/0063tkv49",
+  "name": "Kaduna State University",
+  "country": "NG",
+  "checked": "2026-12-30"
+ },
  "kafrelsheikh university": {
   "ror": "https://ror.org/04a97mm30",
   "name": "Kafrelsheikh University",
@@ -3051,17 +3139,33 @@
   "ror": "",
   "checked": "2026-12-30"
  },
+ "kempe foundation": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "kenya agricultural and livestock research organization": {
   "ror": "https://ror.org/00wawdr98",
   "name": "Kenya Agricultural and Livestock Research Organization",
   "country": "KE",
   "checked": "2026-11-27"
  },
+ "kenya bureau of standards": {
+  "ror": "https://ror.org/058emmq70",
+  "name": "Kenya Bureau of Standards",
+  "country": "KE",
+  "checked": "2026-12-30"
+ },
  "kenya medical research institute": {
   "ror": "https://ror.org/04r1cxt79",
   "name": "Kenya Medical Research Institute",
   "country": "KE",
   "checked": "2026-11-27"
+ },
+ "kenyatta university": {
+  "ror": "https://ror.org/05p2z3x69",
+  "name": "Kenyatta University",
+  "country": "KE",
+  "checked": "2026-12-30"
  },
  "kibabii university": {
   "ror": "https://ror.org/0111z3553",
@@ -3235,6 +3339,12 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "lebanese university": {
+  "ror": "https://ror.org/05x6qnc69",
+  "name": "Lebanese University",
+  "country": "LB",
+  "checked": "2026-12-30"
+ },
  "leco south africa": {
   "ror": "",
   "checked": "2026-12-30"
@@ -3244,6 +3354,12 @@
   "name": "Leibniz Association",
   "country": "DE",
   "checked": "2026-11-28"
+ },
+ "leibniz institut fur arbeitsforschung an der tu dortmund": {
+  "ror": "https://ror.org/05cj29x94",
+  "name": "Leibniz Research Centre for Working Environment and Human Factors",
+  "country": "DE",
+  "checked": "2026-12-30"
  },
  "leibniz institut fur pflanzenbiochemie": {
   "ror": "https://ror.org/01mzk5576",
@@ -3549,6 +3665,12 @@
   "country": "EG",
   "checked": "2026-12-06"
  },
+ "ministere de l education nationale de l enseignement superieur et de la recherche": {
+  "ror": "https://ror.org/04xp49e10",
+  "name": "Ministere de l'Education Nationale",
+  "country": "FR",
+  "checked": "2026-12-30"
+ },
  "ministere de l enseignement superieur de la recherche scientifique et de la formation des cadres": {
   "ror": "",
   "checked": "2026-11-28"
@@ -3575,6 +3697,10 @@
   "country": "ES",
   "checked": "2026-11-28"
  },
+ "ministerio de economia y competitividad": {
+  "ror": "",
+  "checked": "2026-12-30"
+ },
  "ministerio de educacion y ciencia madrid bfu2004 01432 bmc": {
   "ror": "",
   "checked": "2026-12-30"
@@ -3597,6 +3723,10 @@
   "ror": "https://ror.org/048rj2z13",
   "name": "Ministry of Education, Culture, Sports, Science and Technology",
   "country": "JP",
+  "checked": "2026-12-30"
+ },
+ "ministry of education kingdom of saudi arabi": {
+  "ror": "",
   "checked": "2026-12-30"
  },
  "ministry of education of the republic of belarus": {
@@ -3692,6 +3822,12 @@
   "name": "Modibbo Adama University of Technology",
   "country": "NG",
   "checked": "2026-11-27"
+ },
+ "mohamed cherif messaadia university": {
+  "ror": "https://ror.org/04pn9tn44",
+  "name": "Mohamed-Cherif Messaadia University",
+  "country": "DZ",
+  "checked": "2026-12-30"
  },
  "mohamed i university": {
   "ror": "https://ror.org/01ejxf797",
@@ -4513,6 +4649,12 @@
   "ror": "",
   "checked": "2026-12-30"
  },
+ "neurosurgical research foundation": {
+  "ror": "https://ror.org/05jc9p859",
+  "name": "NeuroSurgical Research Foundation",
+  "country": "AU",
+  "checked": "2026-12-30"
+ },
  "new partnership for africa s development": {
   "ror": "https://ror.org/02wvztg94",
   "name": "African Union Development Agency-New Partnership for Africa's Development",
@@ -5083,6 +5225,12 @@
   "country": "KE",
   "checked": "2026-11-28"
  },
+ "qassim university": {
+  "ror": "https://ror.org/01wsfe280",
+  "name": "Qassim University",
+  "country": "SA",
+  "checked": "2026-12-30"
+ },
  "quadram institute bioscience": {
   "ror": "https://ror.org/04td3ys19",
   "name": "Quadram Institute",
@@ -5217,6 +5365,12 @@
   "country": "JP",
   "checked": "2026-11-28"
  },
+ "rivers state university": {
+  "ror": "https://ror.org/01kr7aq59",
+  "name": "Rivers State University",
+  "country": "NG",
+  "checked": "2026-12-30"
+ },
  "roche diagnostics in kind": {
   "ror": "",
   "checked": "2026-12-13"
@@ -5317,6 +5471,12 @@
  },
  "schlumberger foundation 41167008": {
   "ror": "",
+  "checked": "2026-12-30"
+ },
+ "school of agriculture and food sciences university of queensland": {
+  "ror": "https://ror.org/00rqy9422",
+  "name": "The University of Queensland",
+  "country": "AU",
   "checked": "2026-12-30"
  },
  "school of medicine indiana university": {
@@ -5474,6 +5634,12 @@
  "silicon valley community foundation daf2020 217471": {
   "ror": "https://ror.org/001ader08",
   "name": "Silicon Valley Community Foundation",
+  "country": "US",
+  "checked": "2026-12-30"
+ },
+ "society for marine mammalogy": {
+  "ror": "https://ror.org/01mcq6w80",
+  "name": "Society for Marine Mammalogy",
   "country": "US",
   "checked": "2026-12-30"
  },
@@ -6047,6 +6213,12 @@
   "ror": "",
   "checked": "2026-11-28"
  },
+ "ubs optimus foundation": {
+  "ror": "https://ror.org/0592v9m14",
+  "name": "UBS Optimus Foundation",
+  "country": "CH",
+  "checked": "2026-12-30"
+ },
  "ucl school of pharmacy": {
   "ror": "https://ror.org/01zna6t55",
   "name": "UCL School of Pharmacy",
@@ -6173,6 +6345,12 @@
   "country": "CL",
   "checked": "2026-11-26"
  },
+ "universidade da beira interior": {
+  "ror": "https://ror.org/03nf36p02",
+  "name": "University of Beira Interior",
+  "country": "PT",
+  "checked": "2026-12-30"
+ },
  "universidade de aveiro": {
   "ror": "https://ror.org/00nt41z93",
   "name": "University of Aveiro",
@@ -6203,6 +6381,12 @@
   "country": "IT",
   "checked": "2026-11-26"
  },
+ "universita degli studi di camerino": {
+  "ror": "https://ror.org/0005w8d69",
+  "name": "Università di Camerino",
+  "country": "IT",
+  "checked": "2026-12-30"
+ },
  "universita degli studi di firenze": {
   "ror": "https://ror.org/04jr1s763",
   "name": "University of Florence",
@@ -6214,6 +6398,12 @@
   "name": "University of Bologna",
   "country": "IT",
   "checked": "2026-11-28"
+ },
+ "universita di camerino": {
+  "ror": "https://ror.org/0005w8d69",
+  "name": "Università di Camerino",
+  "country": "IT",
+  "checked": "2026-12-30"
  },
  "universitat bielefeld": {
   "ror": "https://ror.org/02hpadn98",
@@ -6303,6 +6493,18 @@
   "country": "BF",
   "checked": "2026-11-26"
  },
+ "universite libanaise": {
+  "ror": "https://ror.org/05x6qnc69",
+  "name": "Lebanese University",
+  "country": "LB",
+  "checked": "2026-12-30"
+ },
+ "universite mohammed v de rabat": {
+  "ror": "https://ror.org/00r8w8f84",
+  "name": "Mohammed V University",
+  "country": "MA",
+  "checked": "2026-12-30"
+ },
  "universite mohammed vi polytechnique": {
   "ror": "https://ror.org/03xc55g68",
   "name": "Université Mohammed VI Polytechnique",
@@ -6371,6 +6573,12 @@
   "country": "NO",
   "checked": "2026-11-28"
  },
+ "universiti putra malaysia": {
+  "ror": "https://ror.org/02e91jd64",
+  "name": "Universiti Putra Malaysia",
+  "country": "MY",
+  "checked": "2026-12-30"
+ },
  "university clinical research center": {
   "ror": "https://ror.org/00phd3t88",
   "name": "Northwest Clinical Research Center",
@@ -6399,6 +6607,12 @@
   "country": "DE",
   "checked": "2026-11-26"
  },
+ "university medical center groningen": {
+  "ror": "https://ror.org/03cv38k47",
+  "name": "University Medical Center Groningen",
+  "country": "NL",
+  "checked": "2026-12-30"
+ },
  "university of abou bekr belkaid": {
   "ror": "https://ror.org/00jsjm362",
   "name": "University of Abou Bekr Belkaïd",
@@ -6416,6 +6630,12 @@
   "name": "University of Alberta",
   "country": "CA",
   "checked": "2026-11-26"
+ },
+ "university of amsterdam": {
+  "ror": "https://ror.org/04dkp9463",
+  "name": "University of Amsterdam",
+  "country": "NL",
+  "checked": "2026-12-30"
  },
  "university of arkansas for medical sciences": {
   "ror": "https://ror.org/00xcryt71",
@@ -6440,6 +6660,12 @@
   "name": "University of Bamenda",
   "country": "CM",
   "checked": "2026-11-27"
+ },
+ "university of beira interior": {
+  "ror": "https://ror.org/03nf36p02",
+  "name": "University of Beira Interior",
+  "country": "PT",
+  "checked": "2026-12-30"
  },
  "university of benin": {
   "ror": "",
@@ -6478,6 +6704,12 @@
   "name": "University of Cagliari",
   "country": "IT",
   "checked": "2026-11-26"
+ },
+ "university of calabar": {
+  "ror": "https://ror.org/05qderh61",
+  "name": "University of Calabar",
+  "country": "NG",
+  "checked": "2026-12-30"
  },
  "university of calgary": {
   "ror": "https://ror.org/03yjb2x39",
@@ -6596,6 +6828,12 @@
   "name": "University of Ilorin",
   "country": "NG",
   "checked": "2026-11-26"
+ },
+ "university of ioannina": {
+  "ror": "https://ror.org/01qg3j183",
+  "name": "University of Ioannina",
+  "country": "GR",
+  "checked": "2026-12-30"
  },
  "university of iowa": {
   "ror": "https://ror.org/036jqmy94",
@@ -6745,6 +6983,12 @@
   "country": "NG",
   "checked": "2026-11-27"
  },
+ "university of liege": {
+  "ror": "https://ror.org/00afp2z80",
+  "name": "University of Liège",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
  "university of limpopo": {
   "ror": "https://ror.org/017p87168",
   "name": "University of Limpopo",
@@ -6774,6 +7018,12 @@
   "name": "University of Malawi",
   "country": "MW",
   "checked": "2026-11-26"
+ },
+ "university of maroua": {
+  "ror": "https://ror.org/051sa4h84",
+  "name": "University of Maroua",
+  "country": "CM",
+  "checked": "2026-12-30"
  },
  "university of mashreq": {
   "ror": "https://ror.org/01h66rj90",
@@ -6835,6 +7085,12 @@
   "country": "GB",
   "checked": "2026-11-28"
  },
+ "university of padua": {
+  "ror": "https://ror.org/00240q980",
+  "name": "University of Padua",
+  "country": "IT",
+  "checked": "2026-12-30"
+ },
  "university of perugia": {
   "ror": "https://ror.org/00x27da85",
   "name": "University of Perugia",
@@ -6869,6 +7125,12 @@
   "ror": "https://ror.org/00g0p6g84",
   "name": "University of Pretoria",
   "country": "ZA",
+  "checked": "2026-12-30"
+ },
+ "university of queensland": {
+  "ror": "https://ror.org/00rqy9422",
+  "name": "The University of Queensland",
+  "country": "AU",
   "checked": "2026-12-30"
  },
  "university of rouen normandie insa rouen normandie cnrs region normandie": {
@@ -6912,6 +7174,12 @@
   "name": "University of Sharjah",
   "country": "AE",
   "checked": "2026-11-26"
+ },
+ "university of skikda": {
+  "ror": "https://ror.org/02571vj15",
+  "name": "University of Skikda",
+  "country": "DZ",
+  "checked": "2026-12-30"
  },
  "university of sousse": {
   "ror": "https://ror.org/00dmpgj58",
@@ -7067,6 +7335,18 @@
   "country": "ZA",
   "checked": "2026-12-13"
  },
+ "university of veterinary sciences brno": {
+  "ror": "https://ror.org/04rk6w354",
+  "name": "University of Veterinary Sciences Brno",
+  "country": "CZ",
+  "checked": "2026-12-30"
+ },
+ "university of vienna": {
+  "ror": "https://ror.org/03prydq77",
+  "name": "University of Vienna",
+  "country": "AT",
+  "checked": "2026-12-30"
+ },
  "university of zimbabwe": {
   "ror": "https://ror.org/04ze6rb18",
   "name": "University of Zimbabwe",
@@ -7102,6 +7382,12 @@
   "name": "Medical University of Lublin",
   "country": "PL",
   "checked": "2026-12-13"
+ },
+ "uppsala university": {
+  "ror": "https://ror.org/048a87296",
+  "name": "Uppsala University",
+  "country": "SE",
+  "checked": "2026-12-30"
  },
  "us centers for disease control and prevention tuberculosis trials consortium 200 2009 32598": {
   "ror": "",
@@ -7171,6 +7457,12 @@
   "ror": "",
   "checked": "2026-12-30"
  },
+ "vlaamse interuniversitaire raad": {
+  "ror": "https://ror.org/00q3h2974",
+  "name": "Vlaamse Interuniversitaire Raad",
+  "country": "BE",
+  "checked": "2026-12-30"
+ },
  "vlaamse regering": {
   "ror": "",
   "checked": "2026-11-28"
@@ -7188,6 +7480,12 @@
  "vliruos": {
   "ror": "",
   "checked": "2026-11-28"
+ },
+ "vrije universiteit brussel": {
+  "ror": "https://ror.org/006e5kg04",
+  "name": "Vrije Universiteit Brussel",
+  "country": "BE",
+  "checked": "2026-12-30"
  },
  "wachemo university": {
   "ror": "https://ror.org/0058xky36",

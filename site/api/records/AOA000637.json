@@ -1,0 +1,180 @@
+{
+ "id": "AOA000637",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Phytochemical profile, antioxidant and cytotoxic potential of Parkinsonia aculeata L. growing in Saudi Arabia",
+ "year": 2020,
+ "journal": "Saudi Pharmaceutical Journal",
+ "identifiers": {
+  "doi": "10.1016/j.jsps.2020.08.001",
+  "pmid": "32922145",
+  "pmcid": "PMC7474181",
+  "openalex": "W3047416913"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "SAU"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Sahar Abdelaziz",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0001-9475-6121",
+   "institution": "Zagazig University"
+  },
+  "senior_author": {
+   "name": "May A. El-Sayed",
+   "countries": [
+    "EGY"
+   ],
+   "orcid": "0000-0003-2904-0252",
+   "institution": "Zagazig University"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Hanan M. Al Yousef",
+    "countries": [
+     "SAU"
+    ],
+    "institution": "King Saud University"
+   },
+   {
+    "name": "Omer I. Fantoukh",
+    "countries": [
+     "SAU"
+    ],
+    "orcid": "0000-0002-0262-7101",
+    "institution": "King Saud University"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [
+   "EGY",
+   "SAU"
+  ],
+  "funders": [
+   "King Saud University",
+   "Zagazig University",
+   "Faculty of Science, Zagazig University"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPLC-ESI-MS/MS; 69 compounds.",
+  "last_modified": "2026-12-30"
+ },
+ "completeness": {
+  "percent": 25,
+  "filled": 2,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Zagazig University",
+   "ror": "https://ror.org/053g6we49",
+   "ror_name": "Zagazig University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Zagazig University",
+   "ror": "https://ror.org/053g6we49",
+   "ror_name": "Zagazig University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "King Saud University",
+   "ror": "https://ror.org/02f81g417",
+   "ror_name": "King Saud University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "King Saud University",
+   "ror": "https://ror.org/02f81g417",
+   "ror_name": "King Saud University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "King Saud University",
+   "ror": "https://ror.org/02f81g417",
+   "ror_name": "King Saud University",
+   "ror_country": "SA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Zagazig University",
+   "ror": "https://ror.org/053g6we49",
+   "ror_name": "Zagazig University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Faculty of Science, Zagazig University",
+   "ror": "https://ror.org/053g6we49",
+   "ror_name": "Zagazig University",
+   "ror_country": "EG",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "mixed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "EGY"
+ ],
+ "assays": []
+}

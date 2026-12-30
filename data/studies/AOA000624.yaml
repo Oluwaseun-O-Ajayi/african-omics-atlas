@@ -1,0 +1,65 @@
+id: AOA000624
+schema_version: '1.3'
+status: indexed
+title: Using MALDI-TOF MS to identify mosquitoes collected in Mali and their blood meals
+year: 2018
+journal: Parasitology
+identifiers:
+  doi: 10.1017/s0031182018000070
+  pmid: '29409547'
+  openalex: W2793953397
+publication_type: research_article
+omics_types:
+- proteomics
+platforms:
+- MALDI-MS
+organism_group: animal
+sample_origin:
+  countries:
+  - MLI
+  evidence: stated
+authorship:
+  first_author:
+    name: Fatalmoudou Tandina
+    countries:
+    - FRA
+    orcid: 0000-0002-8026-4158
+    institution: Aix-Marseille Université
+  senior_author:
+    name: Philippe Parola
+    countries:
+    - FRA
+    orcid: 0000-0002-1061-1927
+    institution: Aix-Marseille Université
+  corresponding_authors:
+  - name: Philippe Parola
+    countries:
+    - FRA
+    orcid: 0000-0002-1061-1927
+    institution: Aix-Marseille Université
+  author_count: 10
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - FRA
+  funders:
+  - Aix-Marseille Université
+  - Agence Nationale de la Recherche
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. MALDI-TOF MS protein profiles of mosquitoes collected in Mali.
+  last_modified: '2026-12-30'

@@ -1,0 +1,214 @@
+{
+ "id": "AOA000651",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Chemical Composition and Antioxidant, Anti-Inflammatory, and Enzyme Inhibitory Activities of an Endemic Species from Southern Algeria: Warionia saharae",
+ "year": 2021,
+ "journal": "Molecules",
+ "identifiers": {
+  "doi": "10.3390/molecules26175257",
+  "pmid": "34500690",
+  "pmcid": "PMC8434534",
+  "openalex": "W3196605154"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS",
+  "LC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "DZA"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Habiba Rechek",
+   "countries": [
+    "DZA",
+    "PRT"
+   ],
+   "orcid": "0000-0002-3033-9481",
+   "institution": "Mohamed-Cherif Messaadia University"
+  },
+  "senior_author": {
+   "name": "Artur M. S. Silva",
+   "countries": [
+    "PRT"
+   ],
+   "orcid": "0000-0003-2861-8286",
+   "institution": "LAQV Requimte"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Kaouther Hamaidia",
+    "countries": [
+     "DZA"
+    ],
+    "orcid": "0000-0002-2994-5126",
+    "institution": "Badji Mokhtar-Annaba University"
+   },
+   {
+    "name": "Diana C. G. A. Pinto",
+    "countries": [
+     "PRT"
+    ],
+    "orcid": "0000-0003-4249-7089",
+    "institution": "LAQV Requimte"
+   },
+   {
+    "name": "Artur M. S. Silva",
+    "countries": [
+     "PRT"
+    ],
+    "orcid": "0000-0003-2861-8286",
+    "institution": "LAQV Requimte"
+   }
+  ],
+  "author_count": 10,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "funders": [
+   "Universidade de Aveiro",
+   "European Commission",
+   "Rede de Química e Tecnologia",
+   "Laboratório Associado para a Química Verde",
+   "Fundação para a Ciência e a Tecnologia"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 43 compounds by GC-MS and 24 by UHPLC-DAD-ESI/MS; collected at Djebel Antar, Bechar, Algeria.",
+  "last_modified": "2026-12-30"
+ },
+ "completeness": {
+  "percent": 25,
+  "filled": 2,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Mohamed-Cherif Messaadia University",
+   "ror": "https://ror.org/04pn9tn44",
+   "ror_name": "Mohamed-Cherif Messaadia University",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "LAQV Requimte",
+   "ror": "https://ror.org/047td8p12",
+   "ror_name": "LAQV Requimte",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Badji Mokhtar-Annaba University",
+   "ror": "https://ror.org/03sf55932",
+   "ror_name": "Badji Mokhtar-Annaba University",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "LAQV Requimte",
+   "ror": "https://ror.org/047td8p12",
+   "ror_name": "LAQV Requimte",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "LAQV Requimte",
+   "ror": "https://ror.org/047td8p12",
+   "ror_name": "LAQV Requimte",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Universidade de Aveiro",
+   "ror": "https://ror.org/00nt41z93",
+   "ror_name": "University of Aveiro",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "European Commission",
+   "ror": "https://ror.org/00k4n6c32",
+   "ror_name": "European Commission",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Rede de Química e Tecnologia",
+   "ror": "https://ror.org/04j14t006",
+   "ror_name": "Rede de Química e Tecnologia",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Laboratório Associado para a Química Verde",
+   "ror": "https://ror.org/047td8p12",
+   "ror_name": "LAQV Requimte",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Fundação para a Ciência e a Tecnologia",
+   "ror": "https://ror.org/00snfqn58",
+   "ror_name": "Fundação para a Ciência e Tecnologia",
+   "ror_country": "PT",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "unknown",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "DZA"
+ ],
+ "assays": []
+}

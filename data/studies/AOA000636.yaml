@@ -1,0 +1,64 @@
+id: AOA000636
+schema_version: '1.3'
+status: indexed
+title: UPLC-QToF Nanospray MS and NMR Analysis of Ficus sycomorus Stem Bark and Its Effects on Rabbit
+year: 2021
+journal: Processes
+identifiers:
+  doi: 10.3390/pr9071201
+  openalex: W3182092979
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+- NMR
+organism_group: plant
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Ahmed Dawod
+    countries:
+    - EGY
+    orcid: 0000-0003-4813-6698
+    institution: University of Sadat City
+  senior_author:
+    name: Anis Anis
+    countries:
+    - EGY
+    orcid: 0000-0002-4552-6183
+    institution: University of Sadat City
+  corresponding_authors:
+  - name: Hesham Rushdey El-Seedi
+    countries:
+    - EGY
+    - SWE
+    orcid: 0000-0002-2519-6690
+    institution: Uppsala University
+  - name: Awad Ali Shehata
+    countries:
+    - EGY
+    - DEU
+    orcid: 0000-0001-5260-0778
+    institution: University of Sadat City
+  author_count: 9
+  authors_with_african_affiliation: 9
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. UPLC-QToF-MS molecular networking and 1H NMR.

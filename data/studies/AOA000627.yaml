@@ -1,0 +1,68 @@
+id: AOA000627
+schema_version: '1.3'
+status: indexed
+title: Geographical Characterization of Tunisian Olive Tree Leaves (cv. Chemlali) Using HPLC-ESI-TOF and
+  IT/MS Fingerprinting with Hierarchical Cluster Analysis
+year: 2018
+journal: Journal of Analytical Methods in Chemistry
+identifiers:
+  doi: 10.1155/2018/6789704
+  pmid: '29725553'
+  pmcid: PMC5872618
+  openalex: W2792174039
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - TUN
+  evidence: stated
+authorship:
+  first_author:
+    name: Amani Taamalli
+    countries:
+    - TUN
+    orcid: 0000-0002-4748-8598
+    institution: Center of Biotechnogy of Borj Cédria
+  senior_author:
+    name: Antonio Segura‐Carretero
+    countries:
+    - ESP
+    orcid: 0000-0002-5564-5338
+    institution: Universidad de Granada
+  corresponding_authors:
+  - name: Amani Taamalli
+    countries:
+    - TUN
+    orcid: 0000-0002-4748-8598
+    institution: Center of Biotechnogy of Borj Cédria
+  author_count: 5
+  authors_with_african_affiliation: 2
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - ESP
+  - FRA
+  funders:
+  - Ministerio de Economía y Competitividad
+  - Ministère de l'Education Nationale, de l'Enseignement Superieur et de la Recherche
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. HPLC-ESI-TOF and ion-trap MS; 38 compounds identified.
+  last_modified: '2026-12-30'

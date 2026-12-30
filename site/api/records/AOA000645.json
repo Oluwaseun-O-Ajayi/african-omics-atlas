@@ -1,0 +1,132 @@
+{
+ "id": "AOA000645",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Lavender (Lavandula stoechas L.) essential oils attenuate hyperglycemia and protect against oxidative stress in alloxan-induced diabetic rats",
+ "year": 2013,
+ "journal": "Lipids in Health and Disease",
+ "identifiers": {
+  "doi": "10.1186/1476-511x-12-189",
+  "pmid": "24373672",
+  "pmcid": "PMC3880178",
+  "openalex": "W2145680813"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "TUN"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Hichem Sebaï",
+   "countries": [
+    "TUN"
+   ],
+   "orcid": "0000-0003-0131-1401",
+   "institution": "University of Carthage"
+  },
+  "senior_author": {
+   "name": "Mohsen Sakly",
+   "countries": [
+    "TUN"
+   ],
+   "orcid": "0000-0001-8980-3712",
+   "institution": "University of Carthage"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Slimen Selmi",
+    "countries": [
+     "TUN"
+    ],
+    "orcid": "0000-0001-9861-5780",
+    "institution": "Tunis University"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 6,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 22 compounds by GC-MS; plants collected at Ain-Draham, Tunisia."
+ },
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Carthage",
+   "ror": "https://ror.org/057x6za15",
+   "ror_name": "University of Carthage",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Carthage",
+   "ror": "https://ror.org/057x6za15",
+   "ror_name": "University of Carthage",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Tunis University",
+   "ror": "https://ror.org/02q1spa57",
+   "ror_name": "Tunis University",
+   "ror_country": "TN",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "TUN"
+ ],
+ "assays": []
+}

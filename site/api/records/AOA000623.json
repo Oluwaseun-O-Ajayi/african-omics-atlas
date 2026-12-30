@@ -1,0 +1,122 @@
+{
+ "id": "AOA000623",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "In vitro Antimicrobial Properties and Chemical Composition of Santolina chamaecyparissus Essential Oil from Algeria",
+ "year": 2012,
+ "journal": "Natural Product Communications",
+ "identifiers": {
+  "doi": "10.1177/1934578x1200700735",
+  "pmid": "22908587",
+  "openalex": "W2419654206"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "GC-MS"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "DZA"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Samah Djeddi",
+   "countries": [
+    "GRC",
+    "DZA"
+   ],
+   "institution": "Badji Mokhtar-Annaba University"
+  },
+  "senior_author": {
+   "name": "Helen D. Skaltsa",
+   "countries": [
+    "GRC"
+   ],
+   "orcid": "0000-0002-2175-1407"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Samah Djeddi",
+    "countries": [
+     "GRC",
+     "DZA"
+    ],
+    "institution": "Badji Mokhtar-Annaba University"
+   }
+  ],
+  "author_count": 6,
+  "authors_with_african_affiliation": 3,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 36 compounds identified."
+ },
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Badji Mokhtar-Annaba University",
+   "ror": "https://ror.org/03sf55932",
+   "ror_name": "Badji Mokhtar-Annaba University",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Badji Mokhtar-Annaba University",
+   "ror": "https://ror.org/03sf55932",
+   "ror_name": "Badji Mokhtar-Annaba University",
+   "ror_country": "DZ",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "external",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "DZA"
+ ],
+ "assays": []
+}

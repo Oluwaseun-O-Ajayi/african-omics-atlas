@@ -1,0 +1,64 @@
+id: AOA000626
+schema_version: '1.3'
+status: indexed
+title: 'Human skin volatiles: Passive sampling and GC × GC-ToFMS analysis as a tool to investigate the
+  skin microbiome and interactions with anthropophilic mosquito disease vectors'
+year: 2018
+journal: Journal of Chromatography B
+identifiers:
+  doi: 10.1016/j.jchromb.2018.09.002
+  pmid: '30212730'
+  openalex: W2891980971
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: human
+sample_origin:
+  countries: []
+  evidence: not_reviewed
+authorship:
+  first_author:
+    name: Alexis P. Roodt
+    countries:
+    - ZAF
+    orcid: 0000-0003-0980-2053
+    institution: University of Pretoria
+  senior_author:
+    name: Egmont R. Rohwer
+    countries:
+    - ZAF
+    orcid: 0000-0003-4459-4747
+    institution: University of Pretoria
+  corresponding_authors:
+  - name: Yvette Naudé
+    countries:
+    - ZAF
+    orcid: 0000-0003-3534-5298
+    institution: University of Pretoria
+  author_count: 4
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - ZAF
+  funders:
+  - National Research Foundation
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. Non-targeted GC x GC-TOFMS of skin volatiles; sample country not stated in abstract.
+  last_modified: '2026-12-30'

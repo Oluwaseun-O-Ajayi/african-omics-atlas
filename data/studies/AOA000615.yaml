@@ -1,0 +1,71 @@
+id: AOA000615
+schema_version: '1.3'
+status: indexed
+title: Comparative Study of Leaf and Rootstock Aqueous Extracts of Foeniculum vulgare on Chemical Profile
+  and In Vitro Antioxidant and Antihyperglycemic Activities
+year: 2020
+journal: Advances in Pharmacological and Pharmaceutical Sciences
+identifiers:
+  doi: 10.1155/2020/8852570
+  pmid: '32954350'
+  pmcid: PMC7481954
+  openalex: W3081950741
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - MAR
+  evidence: stated
+authorship:
+  first_author:
+    name: Karima Sayah
+    countries:
+    - MAR
+    orcid: 0000-0001-6867-5168
+    institution: Mohammed V University
+  senior_author:
+    name: My El Abbés Faouzi
+    countries:
+    - MAR
+    orcid: 0000-0003-3863-4677
+    institution: Mohammed V University
+  corresponding_authors:
+  - name: Karima Sayah
+    countries:
+    - MAR
+    orcid: 0000-0001-6867-5168
+    institution: Mohammed V University
+  - name: Nasreddine El Omari
+    countries:
+    - MAR
+    orcid: 0000-0002-0308-1155
+    institution: Mohammed V University
+  author_count: 8
+  authors_with_african_affiliation: 8
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - MAR
+  funders:
+  - Université Mohammed V de Rabat
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. HPLC-DAD-QTOF-MS; 32 phenolic components.
+  last_modified: '2026-12-30'

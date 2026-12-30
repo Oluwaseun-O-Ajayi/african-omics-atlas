@@ -1,0 +1,170 @@
+{
+ "id": "AOA000642",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Selected-ion flow-tube mass-spectrometry (SIFT-MS) fingerprinting versus chemical profiling for geographic traceability of Moroccan Argan oils",
+ "year": 2018,
+ "journal": "Food Chemistry",
+ "identifiers": {
+  "doi": "10.1016/j.foodchem.2018.04.059",
+  "pmid": "29784331",
+  "openalex": "W2803015639"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "DI-MS"
+ ],
+ "organism_group": "food",
+ "sample_origin": {
+  "countries": [
+   "MAR"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Mourad Kharbach",
+   "countries": [
+    "MAR",
+    "BEL"
+   ],
+   "orcid": "0000-0003-0907-8819",
+   "institution": "Mohammed V University"
+  },
+  "senior_author": {
+   "name": "Yvan Vander Heyden",
+   "countries": [
+    "BEL"
+   ],
+   "orcid": "0000-0002-7788-9886",
+   "institution": "Vrije Universiteit Brussel"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Yvan Vander Heyden",
+    "countries": [
+     "BEL"
+    ],
+    "orcid": "0000-0002-7788-9886",
+    "institution": "Vrije Universiteit Brussel"
+   }
+  ],
+  "author_count": 10,
+  "authors_with_african_affiliation": 7,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [
+   "BEL"
+  ],
+  "funders": [
+   "Fonds Wetenschappelijk Onderzoek",
+   "Vrije Universiteit Brussel",
+   "Vlaamse Interuniversitaire Raad",
+   "Vlaamse regering",
+   "VLIRUOS"
+  ],
+  "evidence": "structured_metadata",
+  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. SIFT-MS full-scan fingerprinting of 95 argan oils from five Moroccan locations.",
+  "last_modified": "2026-12-30"
+ },
+ "completeness": {
+  "percent": 25,
+  "filled": 2,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "Mohammed V University",
+   "ror": "https://ror.org/00r8w8f84",
+   "ror_name": "Mohammed V University",
+   "ror_country": "MA",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "Vrije Universiteit Brussel",
+   "ror": "https://ror.org/006e5kg04",
+   "ror_name": "Vrije Universiteit Brussel",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "Vrije Universiteit Brussel",
+   "ror": "https://ror.org/006e5kg04",
+   "ror_name": "Vrije Universiteit Brussel",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Fonds Wetenschappelijk Onderzoek"
+  },
+  {
+   "role": "funder",
+   "name": "Vrije Universiteit Brussel",
+   "ror": "https://ror.org/006e5kg04",
+   "ror_name": "Vrije Universiteit Brussel",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Vlaamse Interuniversitaire Raad",
+   "ror": "https://ror.org/00q3h2974",
+   "ror_name": "Vlaamse Interuniversitaire Raad",
+   "ror_country": "BE",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Vlaamse regering"
+  },
+  {
+   "role": "funder",
+   "name": "VLIRUOS"
+  }
+ ],
+ "indicators": {
+  "leadership": "co_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "external",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "MAR"
+ ],
+ "assays": []
+}

@@ -1,0 +1,70 @@
+id: AOA000642
+schema_version: '1.3'
+status: indexed
+title: Selected-ion flow-tube mass-spectrometry (SIFT-MS) fingerprinting versus chemical profiling for
+  geographic traceability of Moroccan Argan oils
+year: 2018
+journal: Food Chemistry
+identifiers:
+  doi: 10.1016/j.foodchem.2018.04.059
+  pmid: '29784331'
+  openalex: W2803015639
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- DI-MS
+organism_group: food
+sample_origin:
+  countries:
+  - MAR
+  evidence: stated
+authorship:
+  first_author:
+    name: Mourad Kharbach
+    countries:
+    - MAR
+    - BEL
+    orcid: 0000-0003-0907-8819
+    institution: Mohammed V University
+  senior_author:
+    name: Yvan Vander Heyden
+    countries:
+    - BEL
+    orcid: 0000-0002-7788-9886
+    institution: Vrije Universiteit Brussel
+  corresponding_authors:
+  - name: Yvan Vander Heyden
+    countries:
+    - BEL
+    orcid: 0000-0002-7788-9886
+    institution: Vrije Universiteit Brussel
+  author_count: 10
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries:
+  - BEL
+  funders:
+  - Fonds Wetenschappelijk Onderzoek
+  - Vrije Universiteit Brussel
+  - Vlaamse Interuniversitaire Raad
+  - Vlaamse regering
+  - VLIRUOS
+  evidence: structured_metadata
+  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
+    funding statement has not yet been checked by a curator.
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. SIFT-MS full-scan fingerprinting of 95 argan oils from five Moroccan locations.
+  last_modified: '2026-12-30'

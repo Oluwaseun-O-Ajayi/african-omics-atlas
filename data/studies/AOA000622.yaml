@@ -1,0 +1,57 @@
+id: AOA000622
+schema_version: '1.3'
+status: indexed
+title: Phytochemical composition and antioxidant activity of Tunisian cactus pear (Opuntia ficus indica
+  L.) flower
+year: 2017
+journal: Journal of Food Biochemistry
+identifiers:
+  doi: 10.1111/jfbc.12390
+  openalex: W2626080498
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-optical
+organism_group: plant
+sample_origin:
+  countries:
+  - TUN
+  evidence: stated
+authorship:
+  first_author:
+    name: Ines Ouerghemmi
+    countries:
+    - TUN
+    institution: University of Carthage
+  senior_author:
+    name: Moufida Saïdani Tounsi
+    countries:
+    - TUN
+    orcid: 0000-0001-6052-1367
+    institution: Center of Biotechnogy of Borj Cédria
+  corresponding_authors:
+  - name: Wissem Aidi Wannes
+    countries:
+    - TUN
+    orcid: 0000-0003-3134-0457
+    institution: Center of Biotechnogy of Borj Cédria
+  author_count: 7
+  authors_with_african_affiliation: 7
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. RP-HPLC; 20 phenolic compounds characterised; essential oil with 29 components.

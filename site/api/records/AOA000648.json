@@ -1,0 +1,132 @@
+{
+ "id": "AOA000648",
+ "schema_version": "1.3",
+ "status": "indexed",
+ "title": "Antioxidant activities of essential oil of Bidens pilosa (Linn. Var. Radita) used for the preservation of food qualities in North Cameroon",
+ "year": 2016,
+ "journal": "Food Science & Nutrition",
+ "identifiers": {
+  "doi": "10.1002/fsn3.330",
+  "pmid": "27625769",
+  "pmcid": "PMC5011373",
+  "openalex": "W2255168131"
+ },
+ "publication_type": "research_article",
+ "omics_types": [
+  "metabolomics"
+ ],
+ "platforms": [
+  "other"
+ ],
+ "organism_group": "plant",
+ "sample_origin": {
+  "countries": [
+   "CMR"
+  ],
+  "evidence": "stated"
+ },
+ "authorship": {
+  "first_author": {
+   "name": "Augustin Goudoum",
+   "countries": [
+    "CMR"
+   ],
+   "orcid": "0000-0001-6978-143X",
+   "institution": "University of Maroua"
+  },
+  "senior_author": {
+   "name": "Carl Moses Mbofung",
+   "countries": [
+    "CMR"
+   ],
+   "orcid": "0000-0002-5517-7802",
+   "institution": "University of Bamenda"
+  },
+  "corresponding_authors": [
+   {
+    "name": "Augustin Goudoum",
+    "countries": [
+     "CMR"
+    ],
+    "orcid": "0000-0001-6978-143X",
+    "institution": "University of Maroua"
+   }
+  ],
+  "author_count": 5,
+  "authors_with_african_affiliation": 5,
+  "evidence": "structured_metadata"
+ },
+ "measurement": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "data": {
+  "status": "not_reviewed",
+  "evidence": "not_reviewed"
+ },
+ "funding": {
+  "countries": [],
+  "evidence": "not_reviewed"
+ },
+ "provenance": {
+  "source": "openalex_harvest",
+  "created": "2026-12-30",
+  "curators": [
+   "oluwaseun-o-ajayi"
+  ],
+  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-FID with retention indices, 27 compounds; plants from Moutourwa, Far North Cameroon."
+ },
+ "completeness": {
+  "percent": 12,
+  "filled": 1,
+  "total": 8,
+  "missing": [
+   "Study design",
+   "Sample types",
+   "Number of individuals",
+   "Where the instruments were",
+   "Data availability",
+   "Funders",
+   "At least one assay described"
+  ]
+ },
+ "facets": {},
+ "organisations": [
+  {
+   "role": "first_author",
+   "name": "University of Maroua",
+   "ror": "https://ror.org/051sa4h84",
+   "ror_name": "University of Maroua",
+   "ror_country": "CM",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "senior_author",
+   "name": "University of Bamenda",
+   "ror": "https://ror.org/031ahrf94",
+   "ror_name": "University of Bamenda",
+   "ror_country": "CM",
+   "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "corresponding_author",
+   "name": "University of Maroua",
+   "ror": "https://ror.org/051sa4h84",
+   "ror_name": "University of Maroua",
+   "ror_country": "CM",
+   "ror_source": "ror_affiliation"
+  }
+ ],
+ "indicators": {
+  "leadership": "african_led",
+  "measurement": "not_reviewed",
+  "data_custody": "not_reviewed",
+  "funding": "not_reviewed",
+  "ethics": "not_reviewed",
+  "benefit_sharing": "not_reviewed"
+ },
+ "atlas_countries": [
+  "CMR"
+ ],
+ "assays": []
+}

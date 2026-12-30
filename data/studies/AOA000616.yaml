@@ -1,0 +1,55 @@
+id: AOA000616
+schema_version: '1.3'
+status: indexed
+title: Phytochemical Screening, GC-MS Analysis and Antioxidant Activity of Three Medicinal Plants From
+  Nigeria
+year: 2020
+journal: Asian Journal of Applied Chemistry Research
+identifiers:
+  doi: 10.9734/ajacr/2020/v6i330162
+  openalex: W3048215332
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- GC-MS
+organism_group: plant
+sample_origin:
+  countries:
+  - NGA
+  evidence: stated
+authorship:
+  first_author:
+    name: Ezekwe Ahamefula S.
+    countries:
+    - NGA
+    institution: Rivers State University
+  senior_author:
+    name: Oruamabo Ralphael S.
+    countries:
+    - NGA
+    institution: Rivers State University
+  corresponding_authors:
+  - name: Ezekwe Ahamefula S.
+    countries:
+    - NGA
+    institution: Rivers State University
+  author_count: 3
+  authors_with_african_affiliation: 3
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: openalex_harvest
+  created: '2026-12-30'
+  curators:
+  - oluwaseun-o-ajayi
+  note: Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
+    at triage. GC-MS; 33 compounds in Gongronema latifolium.
