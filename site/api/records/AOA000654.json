@@ -1,7 +1,7 @@
 {
  "id": "AOA000654",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "In Vitro Study of Multi-Therapeutic Properties of Thymus bovei Benth. Essential Oil and Its Main Component for Promoting Their Use in Clinical Practice",
  "year": 2018,
  "journal": "Journal of Clinical Medicine",
@@ -23,7 +23,10 @@
   "countries": [
    "EGY"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "El-Hammam region"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -53,25 +56,27 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 0,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent 6890N GC-FID and Agilent 5975 GC-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [
    "CZE"
   ],
+  "evidence": "stated",
   "funders": [
-   "Česká Zemědělská Univerzita v Praze"
+   "Internal Grant Agency, Faculty of Environmental Sciences, Czech University of Life Sciences Prague (20154247/2015)"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+  "note": "Named in the acknowledgements as partial support."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -79,23 +84,57 @@
   "curators": [
    "oluwaseun-o-ajayi"
   ],
-  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-MS metabolic profile (about 30 compounds); plants collected at El-Hammam, Egypt.",
-  "last_modified": "2026-12-30"
+  "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC6162671): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-29",
+  "last_reviewed": "2026-12-30"
  },
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-FID and GC-MS composition of Thymus bovei essential oil",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -115,23 +154,18 @@
   },
   {
    "role": "funder",
-   "name": "Česká Zemědělská Univerzita v Praze",
-   "ror": "https://ror.org/0415vcw02",
-   "ror_name": "Czech University of Life Sciences Prague",
-   "ror_country": "CZ",
-   "ror_source": "ror_affiliation"
+   "name": "Internal Grant Agency, Faculty of Environmental Sciences, Czech University of Life Sciences Prague (20154247/2015)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

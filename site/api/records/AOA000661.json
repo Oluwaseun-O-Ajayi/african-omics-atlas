@@ -1,7 +1,7 @@
 {
  "id": "AOA000661",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "A Predictive Strategy Based on Volatile Profile and Chemometric Analysis for Traceability and Authenticity of Sugarcane Honey on the Global Market",
  "year": 2021,
  "journal": "Foods",
@@ -21,12 +21,17 @@
  "organism_group": "food",
  "sample_origin": {
   "countries": [
-   "EGY",
+   "PRT",
    "ESP",
+   "EGY",
    "BRA",
    "AUS"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Madeira Island, Portugal"
+  ],
+  "note": "Certified and regional Madeira sugarcane honeys, and market samples from Spain, Egypt, Brazil and Australia."
  },
  "authorship": {
   "first_author": {
@@ -57,26 +62,28 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 0,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Agilent 6890N GC with 5975 MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "The data availability statement reads 'Not applicable'."
  },
  "funding": {
   "countries": [
    "PRT"
   ],
+  "evidence": "stated",
   "funders": [
-   "Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação",
-   "Fundação para a Ciência e a Tecnologia"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+   "Fundacao para a Ciencia e a Tecnologia (UIDB/00674/2020, UIDP/00674/2020)",
+   "ARDITI (M1420-09-5369-FSE-000001)",
+   "Madeira 14-20 Program (M1420-01-0145-FEDER-000005)"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -84,23 +91,57 @@
   "curators": [
    "oluwaseun-o-ajayi"
   ],
-  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: volatile fingerprint (volatomics) of sugarcane syrups from Spain, Egypt, Brazil and Australia.",
-  "last_modified": "2026-12-30"
+  "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8305931): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-29",
+  "last_reviewed": "2026-12-30"
  },
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "HS-SPME GC-MS volatile fingerprinting of sugarcane honeys with chemometrics",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -128,31 +169,30 @@
   },
   {
    "role": "funder",
-   "name": "Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação",
-   "ror": "https://ror.org/01y0vz750",
-   "ror_name": "Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao",
+   "name": "Fundacao para a Ciencia e a Tecnologia (UIDB/00674/2020, UIDP/00674/2020)",
+   "ror": "https://ror.org/00snfqn58",
+   "ror_name": "Fundação para a Ciência e Tecnologia",
    "ror_country": "PT",
    "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Fundação para a Ciência e a Tecnologia",
-   "ror": "https://ror.org/00snfqn58",
-   "ror_name": "Fundação para a Ciência e Tecnologia",
-   "ror_country": "PT",
-   "ror_source": "ror_affiliation"
+   "name": "ARDITI (M1420-09-5369-FSE-000001)"
+  },
+  {
+   "role": "funder",
+   "name": "Madeira 14-20 Program (M1420-01-0145-FEDER-000005)"
   }
  ],
  "indicators": {
   "leadership": "external",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
   "funding": "external",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "EGY"
- ],
- "assays": []
+ ]
 }

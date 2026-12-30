@@ -1,7 +1,7 @@
 {
  "id": "AOA000646",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Profiling of volatile flavor compounds in nkui (a Cameroonian food) by solid phase extraction and 2D gas chromatography time of flight mass spectrometry (SPME‐GC×GC‐TOF‐MS)",
  "year": 2018,
  "journal": "Food Science & Nutrition",
@@ -23,7 +23,8 @@
   "countries": [
    "CMR"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "note": "Plant materials making up nkui were collected in Cameroon and identified at the National Herbarium; no collection site is named."
  },
  "authorship": {
   "first_author": {
@@ -60,21 +61,29 @@
     "institution": "University of Johannesburg"
    }
   ],
-  "author_count": 6,
-  "authors_with_african_affiliation": 6,
-  "evidence": "structured_metadata"
+  "author_count": 7,
+  "authors_with_african_affiliation": 7,
+  "evidence": "stated"
  },
  "measurement": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "ZAF"
+  ],
+  "evidence": "stated",
+  "facilities": [
+   "LECO Africa application laboratory"
+  ],
+  "note": "LECO Pegasus 4D GCxGC-TOF-MS; the acknowledgements thank LECO Africa for the use of its equipment and application laboratory."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article has no funding statement."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -82,23 +91,58 @@
   "curators": [
    "oluwaseun-o-ajayi"
   ],
-  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 92 flavour compounds identified by SPME-GCxGC-TOF-MS; ingredients collected in Cameroon."
+  "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC6261164): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-30",
+  "last_modified": "2026-12-29"
  },
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "note": "The article states the study involves no human or animal testing."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "HS-SPME GCxGC-TOF-MS flavour profiling of nkui",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -131,18 +175,21 @@
    "ror_name": "University of Johannesburg",
    "ror_country": "ZA",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "facility",
+   "name": "LECO Africa application laboratory"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "in_africa",
+  "data_custody": "not_deposited",
+  "funding": "unknown",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "CMR"
- ],
- "assays": []
+ ]
 }

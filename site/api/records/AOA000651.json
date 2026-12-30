@@ -1,7 +1,7 @@
 {
  "id": "AOA000651",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Chemical Composition and Antioxidant, Anti-Inflammatory, and Enzyme Inhibitory Activities of an Endemic Species from Southern Algeria: Warionia saharae",
  "year": 2021,
  "journal": "Molecules",
@@ -16,15 +16,18 @@
   "metabolomics"
  ],
  "platforms": [
-  "GC-MS",
-  "LC-MS"
+  "LC-MS",
+  "GC-MS"
  ],
  "organism_group": "plant",
  "sample_origin": {
   "countries": [
    "DZA"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Djebel Antar, Bechar, south-west Algeria"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -72,27 +75,32 @@
   ],
   "author_count": 10,
   "authors_with_african_affiliation": 7,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Dionex Ultimate 3000 with Thermo LTQ XL; Shimadzu GC-MS QP2010 Ultra."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "The article states the data are contained within the article."
  },
  "funding": {
-  "countries": [],
-  "funders": [
-   "Universidade de Aveiro",
-   "European Commission",
-   "Rede de Química e Tecnologia",
-   "Laboratório Associado para a Química Verde",
-   "Fundação para a Ciência e a Tecnologia"
+  "countries": [
+   "PRT",
+   "BEL",
+   "DZA"
   ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+  "evidence": "stated",
+  "funders": [
+   "Fundacao para a Ciencia e a Tecnologia (LAQV-REQUIMTE, UIDB/50006/2020)",
+   "European Union, QREN, FEDER and COMPETE",
+   "PRFU project (D01N01UN410120210001)",
+   "Algerian Ministry of Higher Education and Scientific Research (PNE programme)"
+  ],
+  "note": "European Union funds are recorded under Belgium (European Commission, Brussels). The PNE support is named in the acknowledgements."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -100,23 +108,82 @@
   "curators": [
    "oluwaseun-o-ajayi"
   ],
-  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 43 compounds by GC-MS and 24 by UHPLC-DAD-ESI/MS; collected at Djebel Antar, Bechar, Algeria.",
-  "last_modified": "2026-12-30"
+  "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8434534): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-29",
+  "last_reviewed": "2026-12-30"
  },
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated"
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "LC-MS",
+   "label": "UHPLC-DAD-ESI-MS/MSn phenolic profiling of Warionia saharae",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  },
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS lipophilic profiling after silylation",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 15,
+  "filled": 5,
+  "total": 34,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control",
+   "Assay 2: How many samples were run in this assay?",
+   "Assay 2: Instrument",
+   "Assay 2: Separation before detection",
+   "Assay 2: Ion source",
+   "Assay 2: Ion polarity",
+   "Assay 2: Mass analyzer(s)",
+   "Assay 2: Acquisition mode",
+   "Assay 2: Quantification",
+   "Assay 2: Highest metabolite identification level reported",
+   "Assay 2: Database or library searched",
+   "Assay 2: Software used for processing and identification",
+   "Assay 2: Sample preparation in one or two lines",
+   "Assay 2: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS",
+   "LC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -160,55 +227,38 @@
   },
   {
    "role": "funder",
-   "name": "Universidade de Aveiro",
-   "ror": "https://ror.org/00nt41z93",
-   "ror_name": "University of Aveiro",
+   "name": "Fundacao para a Ciencia e a Tecnologia (LAQV-REQUIMTE, UIDB/50006/2020)",
+   "ror": "https://ror.org/00snfqn58",
+   "ror_name": "Fundação para a Ciência e Tecnologia",
    "ror_country": "PT",
    "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "European Commission",
-   "ror": "https://ror.org/00k4n6c32",
-   "ror_name": "European Commission",
+   "name": "European Union, QREN, FEDER and COMPETE",
+   "ror": "https://ror.org/019w4f821",
+   "ror_name": "European Union",
    "ror_country": "BE",
    "ror_source": "ror_affiliation"
   },
   {
    "role": "funder",
-   "name": "Rede de Química e Tecnologia",
-   "ror": "https://ror.org/04j14t006",
-   "ror_name": "Rede de Química e Tecnologia",
-   "ror_country": "PT",
-   "ror_source": "ror_affiliation"
+   "name": "PRFU project (D01N01UN410120210001)"
   },
   {
    "role": "funder",
-   "name": "Laboratório Associado para a Química Verde",
-   "ror": "https://ror.org/047td8p12",
-   "ror_name": "LAQV Requimte",
-   "ror_country": "PT",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Fundação para a Ciência e a Tecnologia",
-   "ror": "https://ror.org/00snfqn58",
-   "ror_name": "Fundação para a Ciência e Tecnologia",
-   "ror_country": "PT",
-   "ror_source": "ror_affiliation"
+   "name": "Algerian Ministry of Higher Education and Scientific Research (PNE programme)"
   }
  ],
  "indicators": {
   "leadership": "co_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "unknown",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "mixed",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "DZA"
- ],
- "assays": []
+ ]
 }

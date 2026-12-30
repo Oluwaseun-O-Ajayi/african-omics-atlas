@@ -1,7 +1,7 @@
 {
  "id": "AOA000645",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Lavender (Lavandula stoechas L.) essential oils attenuate hyperglycemia and protect against oxidative stress in alloxan-induced diabetic rats",
  "year": 2013,
  "journal": "Lipids in Health and Disease",
@@ -23,7 +23,10 @@
   "countries": [
    "TUN"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Ain-Draham, North-West Tunisia"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -54,19 +57,27 @@
   ],
   "author_count": 6,
   "authors_with_african_affiliation": 6,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Thermo Electron Trace GC Ultra/Polaris Q GC-MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "not_stated",
+  "evidence": "stated",
+  "note": "No data availability statement."
  },
  "funding": {
-  "countries": [],
-  "evidence": "not_reviewed"
+  "countries": [
+   "TUN"
+  ],
+  "evidence": "stated",
+  "funders": [
+   "Tunisian Ministry of Higher Education and Scientific Research"
+  ],
+  "note": "Named in the acknowledgements; the article has no funding section."
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -74,23 +85,64 @@
   "curators": [
    "oluwaseun-o-ajayi"
   ],
-  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 22 compounds by GC-MS; plants collected at Ain-Draham, Tunisia."
+  "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC3880178): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_reviewed": "2026-12-30",
+  "last_modified": "2026-12-29"
  },
+ "ethics": {
+  "approval": "approved",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "approvals": [
+   {
+    "body": "Local ethics committee of Tunis University for the use and care of animals",
+    "country": "TUN"
+   }
+  ],
+  "note": "Wistar rats; the article says they were used in accordance with this committee and gives no approval number."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS composition of Lavandula stoechas essential oil",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
  "completeness": {
-  "percent": 12,
-  "filled": 1,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "Funders",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -115,18 +167,21 @@
    "ror_name": "Tunis University",
    "ror_country": "TN",
    "ror_source": "ror_affiliation"
+  },
+  {
+   "role": "funder",
+   "name": "Tunisian Ministry of Higher Education and Scientific Research"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "not_reviewed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "african",
+  "ethics": "in_sample_country",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "TUN"
- ],
- "assays": []
+ ]
 }

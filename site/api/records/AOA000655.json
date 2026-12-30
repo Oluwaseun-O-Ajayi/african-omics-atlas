@@ -1,7 +1,7 @@
 {
  "id": "AOA000655",
  "schema_version": "1.3",
- "status": "indexed",
+ "status": "verified",
  "title": "Vitex negundo L. Essential Oil: Odorant Binding Protein Efficiency Using Molecular Docking Approach and Studies of the Mosquito Repellent",
  "year": 2021,
  "journal": "Insects",
@@ -23,7 +23,11 @@
   "countries": [
    "NGA"
   ],
-  "evidence": "stated"
+  "evidence": "stated",
+  "sites": [
+   "Benue, Kogi, Kwara, Nasarawa, Niger and Plateau States",
+   "Kaduna metropolis (mosquito larvae)"
+  ]
  },
  "authorship": {
   "first_author": {
@@ -53,29 +57,26 @@
   ],
   "author_count": 4,
   "authors_with_african_affiliation": 4,
-  "evidence": "structured_metadata"
+  "evidence": "stated"
  },
  "measurement": {
   "countries": [],
-  "evidence": "not_reviewed"
+  "evidence": "not_stated",
+  "note": "The article does not say where the instrument is located. Varian CP-3800 GC with Saturn 2000 ion-trap MS."
  },
  "data": {
-  "status": "not_reviewed",
-  "evidence": "not_reviewed"
+  "status": "supplement_only",
+  "evidence": "stated",
+  "note": "The article states the data are available within the manuscript."
  },
  "funding": {
   "countries": [
-   "AUS",
-   "NGA",
-   "ZAF"
+   "NGA"
   ],
+  "evidence": "stated",
   "funders": [
-   "Neurosurgical Research Foundation",
-   "Tertiary Education Trust Fund",
-   "Vaal University of Technology"
-  ],
-  "evidence": "structured_metadata",
-  "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+   "Tertiary Education Trust Fund (TETFund/DR&D/CE/NRF/UNI/CC/22)"
+  ]
  },
  "provenance": {
   "source": "openalex_harvest",
@@ -83,23 +84,58 @@
   "curators": [
    "oluwaseun-o-ajayi"
   ],
-  "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-MS compositional variation across six North-Central Nigerian states (about 50 compounds).",
-  "last_modified": "2026-12-30"
+  "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8703855): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+  "last_modified": "2026-12-29",
+  "last_reviewed": "2026-12-30"
  },
+ "ethics": {
+  "approval": "not_required",
+  "consent": "not_applicable",
+  "benefit_sharing": "not_stated",
+  "evidence": "stated",
+  "note": "The institutional review board and consent statements read 'Not applicable'."
+ },
+ "assays": [
+  {
+   "omics_type": "metabolomics",
+   "platform": "GC-MS",
+   "label": "GC-MS profiling of Vitex negundo essential oils from six Nigerian states",
+   "evidence": [
+    {
+     "value": "stated",
+     "label": "Stated in the article or by the authors"
+    }
+   ]
+  }
+ ],
  "completeness": {
-  "percent": 25,
-  "filled": 2,
-  "total": 8,
+  "percent": 24,
+  "filled": 5,
+  "total": 21,
   "missing": [
    "Study design",
    "Sample types",
    "Number of individuals",
-   "Where the instruments were",
-   "Data availability",
-   "At least one assay described"
+   "Assay 1: How many samples were run in this assay?",
+   "Assay 1: Instrument",
+   "Assay 1: Separation before detection",
+   "Assay 1: Ion source",
+   "Assay 1: Ion polarity",
+   "Assay 1: Mass analyzer(s)",
+   "Assay 1: Acquisition mode",
+   "Assay 1: Quantification",
+   "Assay 1: Highest metabolite identification level reported",
+   "Assay 1: Database or library searched",
+   "Assay 1: Software used for processing and identification",
+   "Assay 1: Sample preparation in one or two lines",
+   "Assay 1: Quality control"
   ]
  },
- "facets": {},
+ "facets": {
+  "platform": [
+   "GC-MS"
+  ]
+ },
  "organisations": [
   {
    "role": "first_author",
@@ -127,39 +163,22 @@
   },
   {
    "role": "funder",
-   "name": "Neurosurgical Research Foundation",
-   "ror": "https://ror.org/05jc9p859",
-   "ror_name": "NeuroSurgical Research Foundation",
-   "ror_country": "AU",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Tertiary Education Trust Fund",
+   "name": "Tertiary Education Trust Fund (TETFund/DR&D/CE/NRF/UNI/CC/22)",
    "ror": "https://ror.org/03p8jwd38",
    "ror_name": "Tertiary Education Trust Fund",
    "ror_country": "NG",
-   "ror_source": "ror_affiliation"
-  },
-  {
-   "role": "funder",
-   "name": "Vaal University of Technology",
-   "ror": "https://ror.org/05ey7mm31",
-   "ror_name": "Vaal University of Technology",
-   "ror_country": "ZA",
    "ror_source": "ror_affiliation"
   }
  ],
  "indicators": {
   "leadership": "african_led",
-  "measurement": "not_reviewed",
-  "data_custody": "not_reviewed",
-  "funding": "mixed",
-  "ethics": "not_reviewed",
-  "benefit_sharing": "not_reviewed"
+  "measurement": "unknown",
+  "data_custody": "not_deposited",
+  "funding": "african",
+  "ethics": "not_required",
+  "benefit_sharing": "not_stated"
  },
  "atlas_countries": [
   "NGA"
- ],
- "assays": []
+ ]
 }

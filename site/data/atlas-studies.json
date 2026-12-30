@@ -112955,7 +112955,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Untargeted UPLC-qTOF-MS; 30 phytochemicals identified.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -113102,7 +113102,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Untargeted GC-TOF-MS; 148 VOCs across 37 rice lines.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -113253,7 +113253,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 66 compounds identified."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 66 compounds identified.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -113381,7 +113382,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. LC-ESI-MS; 36 compounds tentatively identified."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. LC-ESI-MS; 36 compounds tentatively identified.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -113509,7 +113511,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 28 compounds identified."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 28 compounds identified.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -113646,7 +113649,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC/MS; 21 and 23 compounds in the two oils.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -113795,7 +113798,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. HPLC-DAD-QTOF-MS; 32 phenolic components.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -113936,7 +113939,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 33 compounds in Gongronema latifolium."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 33 compounds in Gongronema latifolium.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -114063,7 +114067,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 26 to 49 compounds in four of six mushroom species."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 26 to 49 compounds in four of six mushroom species.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -114201,7 +114206,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC/MS; 53 compounds identified.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -114354,7 +114359,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 34 volatile compounds.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -114487,7 +114492,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS fingerprints; over 100 compounds characterised."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS fingerprints; over 100 compounds characterised.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -114623,7 +114629,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. 1H-NMR metabolomics; 49 metabolites in nine date varieties.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "assays": [
    {
@@ -114779,7 +114785,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. RP-HPLC; 20 phenolic compounds characterised; essential oil with 29 components."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. RP-HPLC; 20 phenolic compounds characterised; essential oil with 29 components.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -114908,7 +114915,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 36 compounds identified."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 36 compounds identified.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -115038,7 +115046,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. MALDI-TOF MS protein profiles of mosquitoes collected in Mali.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -115192,7 +115200,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. HS-SPME volatile profiling; 74 volatiles from three accessions.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -115334,7 +115342,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Non-targeted GC x GC-TOFMS of skin volatiles; sample country not stated in abstract.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -115478,7 +115486,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. HPLC-ESI-TOF and ion-trap MS; 38 compounds identified.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -115624,7 +115632,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. HS-SPME GC-MS; 94 volatiles in 151 honeys from five countries."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. HS-SPME GC-MS; 94 volatiles in 151 honeys from five countries.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -115749,7 +115758,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 39 compounds in the petroleum ether extract."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 39 compounds in the petroleum ether extract.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 0,
@@ -115899,7 +115909,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. HR-ESI-LC-MS/MS molecular networking of seven sponge specimens.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -116091,7 +116101,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC/MS; 35 components in oils from regions of Angola.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -116249,7 +116259,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. LC-MS/MS multi-biomarker assay, 34 mycotoxins; Nigerian breast milk (n = 3) and a pooled Austrian sample.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -116408,7 +116418,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Non-targeted GC x GC-TOFMS of skin surface chemicals; one volunteer."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Non-targeted GC x GC-TOFMS of skin surface chemicals; one volunteer.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 0,
@@ -116521,7 +116532,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 66 compounds identified."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 66 compounds identified.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -116609,7 +116621,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. LC-MS/MS; 52 compounds in baobab pulp."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. LC-MS/MS; 52 compounds in baobab pulp.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -116722,7 +116735,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPLC-QToF-MS molecular networking and 1H NMR."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPLC-QToF-MS molecular networking and 1H NMR.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 0,
@@ -116879,7 +116893,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPLC-ESI-MS/MS; 69 compounds.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -117049,7 +117063,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPC2-MS/MS (supercritical fluid chromatography-tandem MS); targeted panel of 28 steroids in seal whiskers.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -117226,7 +117240,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPLC-ESI-QTOF; 27 compounds.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -117379,7 +117393,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. GC-MS; 68 compounds.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -117540,7 +117554,8 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UHPLC-HRMS; 98 compounds annotated."
+   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UHPLC-HRMS; 98 compounds annotated.",
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 0,
@@ -117699,7 +117714,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. SIFT-MS full-scan fingerprinting of 95 argan oils from five Moroccan locations.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 25,
@@ -117860,7 +117875,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPLC-ESI-MS/MS; 103 compounds tentatively identified.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -118002,7 +118017,7 @@
     "oluwaseun-o-ajayi"
    ],
    "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. UPLC-ESI-MS/MS; 47 compounds tentatively identified.",
-   "last_modified": "2026-12-30"
+   "last_modified": "2026-12-29"
   },
   "completeness": {
    "percent": 12,
@@ -118068,7 +118083,7 @@
  {
   "id": "AOA000645",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Lavender (Lavandula stoechas L.) essential oils attenuate hyperglycemia and protect against oxidative stress in alloxan-induced diabetic rats",
   "year": 2013,
   "journal": "Lipids in Health and Disease",
@@ -118090,7 +118105,10 @@
    "countries": [
     "TUN"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Ain-Draham, North-West Tunisia"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -118121,19 +118139,27 @@
    ],
    "author_count": 6,
    "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Thermo Electron Trace GC Ultra/Polaris Q GC-MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "TUN"
+   ],
+   "evidence": "stated",
+   "funders": [
+    "Tunisian Ministry of Higher Education and Scientific Research"
+   ],
+   "note": "Named in the acknowledgements; the article has no funding section."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -118141,23 +118167,59 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 22 compounds by GC-MS; plants collected at Ain-Draham, Tunisia."
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC3880178): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_reviewed": "2026-12-30",
+   "last_modified": "2026-12-29"
   },
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Local ethics committee of Tunis University for the use and care of animals",
+     "country": "TUN"
+    }
+   ],
+   "note": "Wistar rats; the article says they were used in accordance with this committee and gives no approval number."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS composition of Lavandula stoechas essential oil",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -118182,15 +118244,19 @@
     "ror_name": "Tunis University",
     "ror_country": "TN",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Tunisian Ministry of Higher Education and Scientific Research"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "african",
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "TUN"
@@ -118199,7 +118265,7 @@
  {
   "id": "AOA000646",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Profiling of volatile flavor compounds in nkui (a Cameroonian food) by solid phase extraction and 2D gas chromatography time of flight mass spectrometry (SPME‐GC×GC‐TOF‐MS)",
   "year": 2018,
   "journal": "Food Science & Nutrition",
@@ -118221,7 +118287,8 @@
    "countries": [
     "CMR"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "note": "Plant materials making up nkui were collected in Cameroon and identified at the National Herbarium; no collection site is named."
   },
   "authorship": {
    "first_author": {
@@ -118258,21 +118325,29 @@
      "institution": "University of Johannesburg"
     }
    ],
-   "author_count": 6,
-   "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
+   "author_count": 7,
+   "authors_with_african_affiliation": 7,
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "ZAF"
+   ],
+   "evidence": "stated",
+   "facilities": [
+    "LECO Africa application laboratory"
+   ],
+   "note": "LECO Pegasus 4D GCxGC-TOF-MS; the acknowledgements thank LECO Africa for the use of its equipment and application laboratory."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -118280,23 +118355,53 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 92 flavour compounds identified by SPME-GCxGC-TOF-MS; ingredients collected in Cameroon."
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC6261164): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_reviewed": "2026-12-30",
+   "last_modified": "2026-12-29"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "note": "The article states the study involves no human or animal testing."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "HS-SPME GCxGC-TOF-MS flavour profiling of nkui",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -118329,15 +118434,19 @@
     "ror_name": "University of Johannesburg",
     "ror_country": "ZA",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "facility",
+    "name": "LECO Africa application laboratory"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "in_africa",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "CMR"
@@ -118346,7 +118455,7 @@
  {
   "id": "AOA000647",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Sensory Characteristics and Volatile Compounds of Herbal Teas and Mixtures of Bush Tea with Other Selected Herbal Teas of South Africa",
   "year": 2020,
   "journal": "Foods",
@@ -118368,7 +118477,12 @@
    "countries": [
     "ZAF"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Agricultural Research Council, Pretoria",
+    "Hartbeespoort, North West Province",
+    "Local market, Florida, Johannesburg"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -118399,25 +118513,26 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 7890B with LECO Pegasus 4D GCxGC-TOF-MS detector."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "Raw GC-MS data in the supplementary material (Table S2)."
   },
   "funding": {
    "countries": [
     "ZAF"
    ],
+   "evidence": "stated",
    "funders": [
-    "University of South Africa"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+    "Research Department, University of South Africa (358600)"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -118425,23 +118540,59 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 58 volatile compounds by GC-MS in South African herbal teas.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC7231271): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_stated",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "College of Agriculture and Environmental Sciences research ethics review committee, University of South Africa",
+     "country": "ZAF"
+    }
+   ],
+   "note": "Descriptive sensory panel; the article does not describe consent."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GCxGC-TOF-MS volatile profiling of South African herbal teas",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -118469,7 +118620,7 @@
    },
    {
     "role": "funder",
-    "name": "University of South Africa",
+    "name": "Research Department, University of South Africa (358600)",
     "ror": "https://ror.org/048cwvf49",
     "ror_name": "University of South Africa",
     "ror_country": "ZA",
@@ -118478,11 +118629,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "african",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -118491,7 +118642,7 @@
  {
   "id": "AOA000648",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Antioxidant activities of essential oil of Bidens pilosa (Linn. Var. Radita) used for the preservation of food qualities in North Cameroon",
   "year": 2016,
   "journal": "Food Science & Nutrition",
@@ -118513,7 +118664,10 @@
    "countries": [
     "CMR"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Moutourwa, Far North Region"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -118544,19 +118698,22 @@
    ],
    "author_count": 5,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent HP-6820 GC-FID."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -118564,23 +118721,49 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-FID with retention indices, 27 compounds; plants from Moutourwa, Far North Cameroon."
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5011373): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_reviewed": "2026-12-30",
+   "last_modified": "2026-12-29"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "other",
+    "label": "GC-FID composition of Bidens pilosa essential oil",
+    "evidence": "stated",
+    "platform_other": "GC-FID",
+    "note": "GC-FID with identification by retention indices; 27 compounds."
+   }
+  ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 31,
+   "filled": 5,
+   "total": 16,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "other"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -118609,11 +118792,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "CMR"
@@ -118622,7 +118805,7 @@
  {
   "id": "AOA000649",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Authentication of the Geographical Origin of Margarines and Fat-Spread Products from Liquid Chromatographic UV-Absorption Fingerprints and Chemometrics",
   "year": 2019,
   "journal": "Foods",
@@ -118642,10 +118825,16 @@
   "organism_group": "food",
   "sample_origin": {
    "countries": [
+    "ESP",
     "MAR",
-    "ESP"
+    "FRA",
+    "BEL",
+    "DEU",
+    "NLD",
+    "GBR"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "note": "35 retail margarines by country of origin: 17 Spain, 13 Morocco, and one each from France, Belgium, Germany, the Netherlands and the United Kingdom."
   },
   "authorship": {
    "first_author": {
@@ -118675,19 +118864,22 @@
    ],
    "author_count": 6,
    "authors_with_african_affiliation": 3,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 1260 HPLC-DAD."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "stated",
+   "note": "The article states the research received no external funding."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -118695,23 +118887,49 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: untargeted HPLC-DAD fingerprints with chemometrics; products from Morocco and Spain."
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC6915439): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_reviewed": "2026-12-30",
+   "last_modified": "2026-12-29"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-optical",
+    "label": "Untargeted NP- and RP-HPLC-DAD fingerprinting of margarines with chemometrics",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 28,
+   "filled": 5,
+   "total": 18,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Detector after separation",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-optical"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -118740,11 +118958,11 @@
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "none",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "MAR"
@@ -118753,7 +118971,7 @@
  {
   "id": "AOA000650",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Seasonal Effect on the Chemical Composition, Insecticidal Properties and Other Biological Activities of Zanthoxylum leprieurii Guill. & Perr. Essential Oils",
   "year": 2020,
   "journal": "Foods",
@@ -118775,7 +118993,10 @@
    "countries": [
     "CIV"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Adzope, south-eastern Cote d'Ivoire"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -118808,25 +119029,27 @@
    ],
    "author_count": 10,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 7890B GC with 5977B MSD."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "BEL"
    ],
+   "evidence": "stated",
    "funders": [
-    "European Education and Culture Executive Agency"
+    "Education, Audiovisual and Culture Executive Agency (EOHUB project 600873-EPP-1-2018-1ES-EPPKA2-KA)"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+   "note": "European Union funds are recorded under Belgium (European Commission, Brussels)."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -118834,23 +119057,52 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC/MS, 29 to 50 compounds per organ; plants collected at Adzope, Cote d'Ivoire.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC7278710): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC/MS composition of Zanthoxylum leprieurii essential oils by organ and season",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -118878,7 +119130,7 @@
    },
    {
     "role": "funder",
-    "name": "European Education and Culture Executive Agency",
+    "name": "Education, Audiovisual and Culture Executive Agency (EOHUB project 600873-EPP-1-2018-1ES-EPPKA2-KA)",
     "ror": "https://ror.org/04zmz0569",
     "ror_name": "European Education and Culture Executive Agency",
     "ror_country": "BE",
@@ -118887,11 +119139,11 @@
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "CIV"
@@ -118900,7 +119152,7 @@
  {
   "id": "AOA000651",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Chemical Composition and Antioxidant, Anti-Inflammatory, and Enzyme Inhibitory Activities of an Endemic Species from Southern Algeria: Warionia saharae",
   "year": 2021,
   "journal": "Molecules",
@@ -118915,15 +119167,18 @@
    "metabolomics"
   ],
   "platforms": [
-   "GC-MS",
-   "LC-MS"
+   "LC-MS",
+   "GC-MS"
   ],
   "organism_group": "plant",
   "sample_origin": {
    "countries": [
     "DZA"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Djebel Antar, Bechar, south-west Algeria"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -118971,27 +119226,32 @@
    ],
    "author_count": 10,
    "authors_with_african_affiliation": 7,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Dionex Ultimate 3000 with Thermo LTQ XL; Shimadzu GC-MS QP2010 Ultra."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "The article states the data are contained within the article."
   },
   "funding": {
-   "countries": [],
-   "funders": [
-    "Universidade de Aveiro",
-    "European Commission",
-    "Rede de Química e Tecnologia",
-    "Laboratório Associado para a Química Verde",
-    "Fundação para a Ciência e a Tecnologia"
+   "countries": [
+    "PRT",
+    "BEL",
+    "DZA"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator. At least one funder has no country on record, so no funder countries are given."
+   "evidence": "stated",
+   "funders": [
+    "Fundacao para a Ciencia e a Tecnologia (LAQV-REQUIMTE, UIDB/50006/2020)",
+    "European Union, QREN, FEDER and COMPETE",
+    "PRFU project (D01N01UN410120210001)",
+    "Algerian Ministry of Higher Education and Scientific Research (PNE programme)"
+   ],
+   "note": "European Union funds are recorded under Belgium (European Commission, Brussels). The PNE support is named in the acknowledgements."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -118999,23 +119259,72 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 43 compounds by GC-MS and 24 by UHPLC-DAD-ESI/MS; collected at Djebel Antar, Bechar, Algeria.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8434534): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-MS",
+    "label": "UHPLC-DAD-ESI-MS/MSn phenolic profiling of Warionia saharae",
+    "evidence": "stated"
+   },
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS lipophilic profiling after silylation",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 15,
+   "filled": 5,
+   "total": 34,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control",
+    "Assay 2: How many samples were run in this assay?",
+    "Assay 2: Instrument",
+    "Assay 2: Separation before detection",
+    "Assay 2: Ion source",
+    "Assay 2: Ion polarity",
+    "Assay 2: Mass analyzer(s)",
+    "Assay 2: Acquisition mode",
+    "Assay 2: Quantification",
+    "Assay 2: Highest metabolite identification level reported",
+    "Assay 2: Database or library searched",
+    "Assay 2: Software used for processing and identification",
+    "Assay 2: Sample preparation in one or two lines",
+    "Assay 2: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS",
+    "LC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -119059,52 +119368,36 @@
    },
    {
     "role": "funder",
-    "name": "Universidade de Aveiro",
-    "ror": "https://ror.org/00nt41z93",
-    "ror_name": "University of Aveiro",
+    "name": "Fundacao para a Ciencia e a Tecnologia (LAQV-REQUIMTE, UIDB/50006/2020)",
+    "ror": "https://ror.org/00snfqn58",
+    "ror_name": "Fundação para a Ciência e Tecnologia",
     "ror_country": "PT",
     "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "European Commission",
-    "ror": "https://ror.org/00k4n6c32",
-    "ror_name": "European Commission",
+    "name": "European Union, QREN, FEDER and COMPETE",
+    "ror": "https://ror.org/019w4f821",
+    "ror_name": "European Union",
     "ror_country": "BE",
     "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Rede de Química e Tecnologia",
-    "ror": "https://ror.org/04j14t006",
-    "ror_name": "Rede de Química e Tecnologia",
-    "ror_country": "PT",
-    "ror_source": "ror_affiliation"
+    "name": "PRFU project (D01N01UN410120210001)"
    },
    {
     "role": "funder",
-    "name": "Laboratório Associado para a Química Verde",
-    "ror": "https://ror.org/047td8p12",
-    "ror_name": "LAQV Requimte",
-    "ror_country": "PT",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Fundação para a Ciência e a Tecnologia",
-    "ror": "https://ror.org/00snfqn58",
-    "ror_name": "Fundação para a Ciência e Tecnologia",
-    "ror_country": "PT",
-    "ror_source": "ror_affiliation"
+    "name": "Algerian Ministry of Higher Education and Scientific Research (PNE programme)"
    }
   ],
   "indicators": {
    "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "unknown",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "mixed",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "DZA"
@@ -119113,7 +119406,7 @@
  {
   "id": "AOA000652",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Validation of Biomarkers for Distinguishing Mycobacterium tuberculosis from Non-Tuberculous Mycobacteria Using Gas Chromatography−Mass Spectrometry and Chemometrics",
   "year": 2013,
   "journal": "PLoS ONE",
@@ -119136,7 +119429,12 @@
     "NLD",
     "ZAF"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "National Institute for Public Health and the Environment (RIVM), Netherlands",
+    "Stellenbosch University, South Africa"
+   ],
+   "note": "Mycobacterial strains from patients in the Netherlands, and positive sputum cultures from South Africa."
   },
   "authorship": {
    "first_author": {
@@ -119164,25 +119462,28 @@
    ],
    "author_count": 8,
    "authors_with_african_affiliation": 2,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Shimadzu GCMS-QP2010 with an ATAS Optic 3 injector."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
-    "CHE"
+    "CHE",
+    "NLD"
    ],
+   "evidence": "stated",
    "funders": [
-    "UBS Optimus Foundation"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+    "UBS Optimus Foundation",
+    "NanoNextNL"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -119190,23 +119491,59 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 20-compound THM-GC-MS model validated on isolates from the Netherlands and Stellenbosch, South Africa.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC3798606): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_stated",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Health Research Ethics Committee, Stellenbosch University",
+     "country": "ZAF",
+     "reference": "N06/09/186"
+    }
+   ]
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "THM-GC-MS profiling of mycobacteria with a 20-compound classification model",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -119239,15 +119576,19 @@
     "ror_name": "UBS Optimus Foundation",
     "ror_country": "CH",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "NanoNextNL"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "ZAF"
@@ -119256,7 +119597,7 @@
  {
   "id": "AOA000653",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "MALDI-TOF MS identification of Anopheles gambiae Giles blood meal crushed on Whatman filter papers",
   "year": 2017,
   "journal": "PLoS ONE",
@@ -119276,9 +119617,15 @@
   "organism_group": "animal",
   "sample_origin": {
    "countries": [
-    "COM"
+    "COM",
+    "FRA"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Ngazidja, Moheli and Anjouan, Comoros",
+    "Insectarium, Aix-Marseille University, France"
+   ],
+   "note": "Field-collected engorged mosquitoes from the Comoros, and laboratory-reared Anopheles gambiae fed on known blood sources in Marseille."
   },
   "authorship": {
    "first_author": {
@@ -119308,26 +119655,27 @@
     }
    ],
    "author_count": 9,
-   "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "authors_with_african_affiliation": 6,
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "The article states all data are within the paper."
   },
   "funding": {
    "countries": [
     "FRA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Agence Nationale de la Recherche"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+    "A*MIDEX project (ANR-11-IDEX-0001-02), Investissements d'Avenir, French National Research Agency"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -119335,23 +119683,59 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: MALDI-TOF MS profiles of laboratory and field-collected mosquitoes from the Comoros.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5560667): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_stated",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Human and animal ethics committees, Aix-Marseille University Institutional Animal Care and Use Committee",
+     "country": "FRA"
+    }
+   ]
+  },
+  "assays": [
+   {
+    "omics_type": "proteomics",
+    "platform": "MALDI-MS",
+    "label": "MALDI-TOF MS profiles of mosquito blood meals on filter paper",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 23,
+   "filled": 5,
+   "total": 22,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: False discovery rate threshold (%)",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Digestion enzyme",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "MALDI-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -119379,20 +119763,16 @@
    },
    {
     "role": "funder",
-    "name": "Agence Nationale de la Recherche",
-    "ror": "https://ror.org/00rbzpz17",
-    "ror_name": "Agence Nationale de la Recherche",
-    "ror_country": "FR",
-    "ror_source": "ror_affiliation"
+    "name": "A*MIDEX project (ANR-11-IDEX-0001-02), Investissements d'Avenir, French National Research Agency"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "COM"
@@ -119401,7 +119781,7 @@
  {
   "id": "AOA000654",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "In Vitro Study of Multi-Therapeutic Properties of Thymus bovei Benth. Essential Oil and Its Main Component for Promoting Their Use in Clinical Practice",
   "year": 2018,
   "journal": "Journal of Clinical Medicine",
@@ -119423,7 +119803,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "El-Hammam region"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -119453,25 +119836,27 @@
    ],
    "author_count": 6,
    "authors_with_african_affiliation": 0,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 6890N GC-FID and Agilent 5975 GC-MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "CZE"
    ],
+   "evidence": "stated",
    "funders": [
-    "Česká Zemědělská Univerzita v Praze"
+    "Internal Grant Agency, Faculty of Environmental Sciences, Czech University of Life Sciences Prague (20154247/2015)"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+   "note": "Named in the acknowledgements as partial support."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -119479,23 +119864,52 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-MS metabolic profile (about 30 compounds); plants collected at El-Hammam, Egypt.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC6162671): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-FID and GC-MS composition of Thymus bovei essential oil",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -119515,20 +119929,16 @@
    },
    {
     "role": "funder",
-    "name": "Česká Zemědělská Univerzita v Praze",
-    "ror": "https://ror.org/0415vcw02",
-    "ror_name": "Czech University of Life Sciences Prague",
-    "ror_country": "CZ",
-    "ror_source": "ror_affiliation"
+    "name": "Internal Grant Agency, Faculty of Environmental Sciences, Czech University of Life Sciences Prague (20154247/2015)"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -119537,7 +119947,7 @@
  {
   "id": "AOA000655",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Vitex negundo L. Essential Oil: Odorant Binding Protein Efficiency Using Molecular Docking Approach and Studies of the Mosquito Repellent",
   "year": 2021,
   "journal": "Insects",
@@ -119559,7 +119969,11 @@
    "countries": [
     "NGA"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Benue, Kogi, Kwara, Nasarawa, Niger and Plateau States",
+    "Kaduna metropolis (mosquito larvae)"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -119589,29 +120003,26 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Varian CP-3800 GC with Saturn 2000 ion-trap MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "The article states the data are available within the manuscript."
   },
   "funding": {
    "countries": [
-    "AUS",
-    "NGA",
-    "ZAF"
+    "NGA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Neurosurgical Research Foundation",
-    "Tertiary Education Trust Fund",
-    "Vaal University of Technology"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+    "Tertiary Education Trust Fund (TETFund/DR&D/CE/NRF/UNI/CC/22)"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -119619,23 +120030,53 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-MS compositional variation across six North-Central Nigerian states (about 50 compounds).",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8703855): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "note": "The institutional review board and consent statements read 'Not applicable'."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS profiling of Vitex negundo essential oils from six Nigerian states",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -119663,36 +120104,20 @@
    },
    {
     "role": "funder",
-    "name": "Neurosurgical Research Foundation",
-    "ror": "https://ror.org/05jc9p859",
-    "ror_name": "NeuroSurgical Research Foundation",
-    "ror_country": "AU",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Tertiary Education Trust Fund",
+    "name": "Tertiary Education Trust Fund (TETFund/DR&D/CE/NRF/UNI/CC/22)",
     "ror": "https://ror.org/03p8jwd38",
     "ror_name": "Tertiary Education Trust Fund",
     "ror_country": "NG",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Vaal University of Technology",
-    "ror": "https://ror.org/05ey7mm31",
-    "ror_name": "Vaal University of Technology",
-    "ror_country": "ZA",
     "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "mixed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "african",
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "NGA"
@@ -119701,7 +120126,7 @@
  {
   "id": "AOA000656",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Biological Activities of the Essential Oil from Erigeron floribundus",
   "year": 2016,
   "journal": "Molecules",
@@ -119723,7 +120148,10 @@
    "countries": [
     "CMR"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Dschang, West Region"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -119762,29 +120190,30 @@
    ],
    "author_count": 13,
    "authors_with_african_affiliation": 1,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 6890N GC with 5973N MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
     "ITA",
-    "SWE",
-    "USA"
+    "SWE"
    ],
+   "evidence": "stated",
    "funders": [
-    "Kempe Foundation",
-    "Vetenskapsrådet",
-    "Università degli Studi di Camerino"
+    "University of Camerino (FAR 2014/15, FPI000044)",
+    "Swedish Research Council (2012-1932)",
+    "Kempe Foundation"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+   "note": "Named in the acknowledgements."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -119792,23 +120221,52 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 85 constituents by GC-MS; harvested in Dschang, Cameroon.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC6274054): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS composition of Erigeron floribundus essential oil",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -119844,32 +120302,28 @@
    },
    {
     "role": "funder",
-    "name": "Kempe Foundation"
-   },
-   {
-    "role": "funder",
-    "name": "Vetenskapsrådet",
-    "ror": "https://ror.org/03zttf063",
-    "ror_name": "Swedish Research Council",
-    "ror_country": "SE",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Università degli Studi di Camerino",
+    "name": "University of Camerino (FAR 2014/15, FPI000044)",
     "ror": "https://ror.org/0005w8d69",
     "ror_name": "Università di Camerino",
     "ror_country": "IT",
     "ror_source": "ror_affiliation"
+   },
+   {
+    "role": "funder",
+    "name": "Swedish Research Council (2012-1932)"
+   },
+   {
+    "role": "funder",
+    "name": "Kempe Foundation"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "CMR"
@@ -119878,7 +120332,7 @@
  {
   "id": "AOA000657",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Trypanosoma brucei Inhibition by Essential Oils from Medicinal and Aromatic Plants Traditionally Used in Cameroon (Azadirachta indica, Aframomum melegueta, Aframomum daniellii, Clausena anisata, Dichrostachys cinerea and Echinops giganteus)",
   "year": 2017,
   "journal": "International Journal of Environmental Research and Public Health",
@@ -119900,7 +120354,14 @@
    "countries": [
     "CMR"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Guidiguis, North Region",
+    "Near Foumban, West Region",
+    "Baffou, Menoua Division",
+    "Bamougoum",
+    "Bafoussam market"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -119930,28 +120391,29 @@
    ],
    "author_count": 15,
    "authors_with_african_affiliation": 5,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 6890N GC with 5973N MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
-    "BRA",
-    "ITA"
+    "ITA",
+    "BRA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
-    "Università degli Studi di Camerino",
-    "Ciência sem Fronteiras"
+    "University of Camerino (FAR 2014/15, FPI000044)",
+    "CNPq Science without Borders (scholarship, 206385/2014-5)"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+   "note": "Named in the acknowledgements."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -119959,23 +120421,52 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-MS, 35 to 100 components per oil; plants collected in northern Cameroon.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5551175): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS composition of essential oils from six Cameroonian medicinal plants",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -120003,15 +120494,7 @@
    },
    {
     "role": "funder",
-    "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
-    "ror": "https://ror.org/03swz6y49",
-    "ror_name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
-    "ror_country": "BR",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Università degli Studi di Camerino",
+    "name": "University of Camerino (FAR 2014/15, FPI000044)",
     "ror": "https://ror.org/0005w8d69",
     "ror_name": "Università di Camerino",
     "ror_country": "IT",
@@ -120019,16 +120502,16 @@
    },
    {
     "role": "funder",
-    "name": "Ciência sem Fronteiras"
+    "name": "CNPq Science without Borders (scholarship, 206385/2014-5)"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "CMR"
@@ -120037,7 +120520,7 @@
  {
   "id": "AOA000658",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Chemical Profile and Biological Activity of Casimiroa Edulis Non-Edible Fruit`s Parts",
   "year": 2017,
   "journal": "Advanced Pharmaceutical Bulletin",
@@ -120059,7 +120542,10 @@
    "countries": [
     "EGY"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Public garden, Helwan, Cairo"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -120089,19 +120575,22 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article has no funding statement."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -120109,23 +120598,56 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: HPLC of phenolic and flavonoid compounds (about 45); fruit collected in Helwan, Cairo."
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5788222): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_reviewed": "2026-12-30",
+   "last_modified": "2026-12-29"
   },
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Research Ethics Committee, Faculty of Pharmaceutical Sciences and Pharmaceutical Industries, Future University in Egypt",
+     "country": "EGY",
+     "reference": "REC-FPSPI-5/34"
+    }
+   ]
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "LC-optical",
+    "label": "HPLC of phenolic and flavonoid compounds in Casimiroa edulis extracts",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 28,
+   "filled": 5,
+   "total": 18,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Detector after separation",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "LC-optical"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -120154,11 +120676,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "unknown",
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -120167,7 +120689,7 @@
  {
   "id": "AOA000659",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Protective effects of Mentha piperita L. leaf essential oil against CCl4 induced hepatic oxidative damage and renal failure in rats",
   "year": 2018,
   "journal": "Lipids in Health and Disease",
@@ -120189,7 +120711,10 @@
    "countries": [
     "TUN"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Local market, Sfax"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -120217,19 +120742,22 @@
    ],
    "author_count": 7,
    "authors_with_african_affiliation": 6,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Hewlett-Packard 5890 Series II GC coupled to a mass spectrometer."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "The article states all data generated or analysed are included in the article."
   },
   "funding": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "stated",
+   "note": "The funding statement reads 'Not applicable'."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -120237,23 +120765,53 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 26 compounds by GC/MS; leaves from Sfax, Tunisia."
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5761127): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_reviewed": "2026-12-30",
+   "last_modified": "2026-12-29"
   },
+  "ethics": {
+   "approval": "not_stated",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "note": "Wistar rat study; the ethics statement reads 'Not applicable' and no approval is given."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS composition of Mentha piperita leaf essential oil",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 12,
-   "filled": 1,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "Funders",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -120282,11 +120840,11 @@
   ],
   "indicators": {
    "leadership": "african_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
-   "funding": "not_reviewed",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
+   "funding": "none",
+   "ethics": "not_stated",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "TUN"
@@ -120295,7 +120853,7 @@
  {
   "id": "AOA000660",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Biochemical Composition of Cumin Seeds, and Biorefining Study",
   "year": 2020,
   "journal": "Biomolecules",
@@ -120315,12 +120873,13 @@
   "organism_group": "plant",
   "sample_origin": {
    "countries": [
-    "DZA",
-    "FRA",
     "LBN",
+    "FRA",
+    "DZA",
     "SYR"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "note": "Cumin seeds bought from supermarkets, local stores or seed companies in four countries."
   },
   "authorship": {
    "first_author": {
@@ -120351,29 +120910,28 @@
    ],
    "author_count": 8,
    "authors_with_african_affiliation": 0,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. HP 5890 Series II GC with 5970 mass spectrometer."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "No data availability statement."
   },
   "funding": {
    "countries": [
-    "FRA",
     "LBN",
-    "MEX"
+    "FRA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Instituto Politécnico Nacional",
-    "Université Libanaise",
-    "Institut National Polytechnique de Toulouse"
+    "Lebanese University and National Polytechnic Institute of Toulouse (dual doctoral thesis grant)"
    ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+   "note": "The funding statement says no external funding; the acknowledgements name this doctoral grant."
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -120381,23 +120939,52 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: 25 essential-oil components by GC-MS in cumin seeds from Algeria, France, Lebanon and Syria.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC7407589): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "GC-MS composition of cumin seed essential oils from four countries",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -120417,23 +121004,7 @@
    },
    {
     "role": "funder",
-    "name": "Instituto Politécnico Nacional",
-    "ror": "https://ror.org/059sp8j34",
-    "ror_name": "Instituto Politécnico Nacional",
-    "ror_country": "MX",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Université Libanaise",
-    "ror": "https://ror.org/05x6qnc69",
-    "ror_name": "Lebanese University",
-    "ror_country": "LB",
-    "ror_source": "ror_affiliation"
-   },
-   {
-    "role": "funder",
-    "name": "Institut National Polytechnique de Toulouse",
+    "name": "Lebanese University and National Polytechnic Institute of Toulouse (dual doctoral thesis grant)",
     "ror": "https://ror.org/033p9g875",
     "ror_name": "Institut National Polytechnique de Toulouse",
     "ror_country": "FR",
@@ -120442,11 +121013,11 @@
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "DZA"
@@ -120455,7 +121026,7 @@
  {
   "id": "AOA000661",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "A Predictive Strategy Based on Volatile Profile and Chemometric Analysis for Traceability and Authenticity of Sugarcane Honey on the Global Market",
   "year": 2021,
   "journal": "Foods",
@@ -120475,12 +121046,17 @@
   "organism_group": "food",
   "sample_origin": {
    "countries": [
-    "EGY",
+    "PRT",
     "ESP",
+    "EGY",
     "BRA",
     "AUS"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Madeira Island, Portugal"
+   ],
+   "note": "Certified and regional Madeira sugarcane honeys, and market samples from Spain, Egypt, Brazil and Australia."
   },
   "authorship": {
    "first_author": {
@@ -120511,26 +121087,28 @@
    ],
    "author_count": 4,
    "authors_with_african_affiliation": 0,
-   "evidence": "structured_metadata"
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Agilent 6890N GC with 5975 MS."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "not_stated",
+   "evidence": "stated",
+   "note": "The data availability statement reads 'Not applicable'."
   },
   "funding": {
    "countries": [
     "PRT"
    ],
+   "evidence": "stated",
    "funders": [
-    "Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação",
-    "Fundação para a Ciência e a Tecnologia"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+    "Fundacao para a Ciencia e a Tecnologia (UIDB/00674/2020, UIDP/00674/2020)",
+    "ARDITI (M1420-09-5369-FSE-000001)",
+    "Madeira 14-20 Program (M1420-01-0145-FEDER-000005)"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -120538,23 +121116,52 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: volatile fingerprint (volatomics) of sugarcane syrups from Spain, Egypt, Brazil and Australia.",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8305931): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "not_required",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated"
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "GC-MS",
+    "label": "HS-SPME GC-MS volatile fingerprinting of sugarcane honeys with chemometrics",
+    "evidence": "stated"
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 24,
+   "filled": 5,
+   "total": 21,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Separation before detection",
+    "Assay 1: Ion source",
+    "Assay 1: Ion polarity",
+    "Assay 1: Mass analyzer(s)",
+    "Assay 1: Acquisition mode",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "GC-MS"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -120582,28 +121189,28 @@
    },
    {
     "role": "funder",
-    "name": "Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação",
-    "ror": "https://ror.org/01y0vz750",
-    "ror_name": "Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao",
+    "name": "Fundacao para a Ciencia e a Tecnologia (UIDB/00674/2020, UIDP/00674/2020)",
+    "ror": "https://ror.org/00snfqn58",
+    "ror_name": "Fundação para a Ciência e Tecnologia",
     "ror_country": "PT",
     "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Fundação para a Ciência e a Tecnologia",
-    "ror": "https://ror.org/00snfqn58",
-    "ror_name": "Fundação para a Ciência e Tecnologia",
-    "ror_country": "PT",
-    "ror_source": "ror_affiliation"
+    "name": "ARDITI (M1420-09-5369-FSE-000001)"
+   },
+   {
+    "role": "funder",
+    "name": "Madeira 14-20 Program (M1420-01-0145-FEDER-000005)"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "not_required",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -120612,7 +121219,7 @@
  {
   "id": "AOA000662",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Sage, Salvia officinalis L., Constituents, Hepatoprotective Activity, and Cytotoxicity Evaluations of the Essential Oils Obtained from Fresh and Differently Timed Dried Herbs: A Comparative Analysis",
   "year": 2021,
   "journal": "Molecules",
@@ -120634,7 +121241,10 @@
    "countries": [
     "SAU"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Ministry of Agriculture gardens, Qassim Province"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -120649,8 +121259,8 @@
    "senior_author": {
     "name": "Mahmoud Zaki El-Readi",
     "countries": [
-     "EGY",
-     "SAU"
+     "SAU",
+     "EGY"
     ],
     "orcid": "0000-0001-8398-5412",
     "institution": "Al-Azhar University"
@@ -120682,27 +121292,28 @@
      "institution": "Qassim University"
     }
    ],
-   "author_count": 11,
-   "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "author_count": 12,
+   "authors_with_african_affiliation": 6,
+   "evidence": "stated"
   },
   "measurement": {
    "countries": [],
-   "evidence": "not_reviewed"
+   "evidence": "not_stated",
+   "note": "The article does not say where the instrument is located. Perkin Elmer AutoSystem XL GC-FID."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "The article states the data are in the main text and supplementary file (GC-FID raw data)."
   },
   "funding": {
    "countries": [
     "SAU"
    ],
+   "evidence": "stated",
    "funders": [
-    "Qassim University"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+    "Deputyship for Research and Innovation, Ministry of Education, Saudi Arabia (QU-IF-1-2-2)"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -120710,23 +121321,56 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: GC-FID, 39 to 46 constituents per batch; plants from Qassim, Saudi Arabia (senior author in Egypt).",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8510068): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "approved",
+   "consent": "not_applicable",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "Ethics Committee for Animal Care and Use, College of Pharmacy, Qassim University",
+     "country": "SAU",
+     "reference": "2019-CP-11"
+    }
+   ]
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "other",
+    "label": "GC-FID composition of fresh and dried sage essential oil batches",
+    "evidence": "stated",
+    "platform_other": "GC-FID",
+    "note": "GC-FID with identification by retention indices and comparison with published mass spectra."
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 31,
+   "filled": 5,
+   "total": 16,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "other"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -120766,20 +121410,16 @@
    },
    {
     "role": "funder",
-    "name": "Qassim University",
-    "ror": "https://ror.org/01wsfe280",
-    "ror_name": "Qassim University",
-    "ror_country": "SA",
-    "ror_source": "ror_affiliation"
+    "name": "Deputyship for Research and Innovation, Ministry of Education, Saudi Arabia (QU-IF-1-2-2)"
    }
   ],
   "indicators": {
-   "leadership": "co_led",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "leadership": "external",
+   "measurement": "unknown",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
    "EGY"
@@ -120788,7 +121428,7 @@
  {
   "id": "AOA000663",
   "schema_version": "1.3",
-  "status": "indexed",
+  "status": "verified",
   "title": "Prediction of mortality in severe acute malnutrition in hospitalized children by faecal volatile organic compound analysis: proof of concept",
   "year": 2020,
   "journal": "Scientific Reports",
@@ -120808,10 +121448,15 @@
   "organism_group": "human",
   "sample_origin": {
    "countries": [
-    "KEN",
-    "MWI"
+    "MWI",
+    "KEN"
    ],
-   "evidence": "stated"
+   "evidence": "stated",
+   "sites": [
+    "Queen Elizabeth Hospital, Blantyre, Malawi",
+    "Kilifi County Hospital, Kenya",
+    "Coast Provincial General Hospital, Mombasa, Kenya"
+   ]
   },
   "authorship": {
    "first_author": {
@@ -120826,8 +121471,8 @@
     "name": "Wieger P. Voskuijl",
     "countries": [
      "NLD",
-     "MWI",
-     "KEN"
+     "KEN",
+     "MWI"
     ],
     "orcid": "0000-0001-5825-2831",
     "institution": "University of Malawi"
@@ -120853,27 +121498,30 @@
     }
    ],
    "author_count": 12,
-   "authors_with_african_affiliation": 4,
-   "evidence": "structured_metadata"
+   "authors_with_african_affiliation": 5,
+   "evidence": "stated"
   },
   "measurement": {
-   "countries": [],
-   "evidence": "not_reviewed"
+   "countries": [
+    "NLD"
+   ],
+   "evidence": "stated",
+   "note": "Samples were shipped to the Netherlands for analysis on an Owlstone Lonestar FAIMS unit; the laboratory is not named."
   },
   "data": {
-   "status": "not_reviewed",
-   "evidence": "not_reviewed"
+   "status": "supplement_only",
+   "evidence": "stated",
+   "note": "Raw VOC data and machine-learning results are in the supplementary material."
   },
   "funding": {
    "countries": [
     "USA"
    ],
+   "evidence": "stated",
    "funders": [
-    "Bill and Melinda Gates Foundation",
-    "Thrasher Research Fund"
-   ],
-   "evidence": "structured_metadata",
-   "note": "Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's funding statement has not yet been checked by a curator."
+    "Thrasher Research Fund (9403)",
+    "Bill & Melinda Gates Foundation, through the CHAIN Network (OPP1131320)"
+   ]
   },
   "provenance": {
    "source": "openalex_harvest",
@@ -120881,23 +121529,68 @@
    "curators": [
     "oluwaseun-o-ajayi"
    ],
-   "note": "Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract at triage. Full text: untargeted faecal VOC profiling by FAIMS; children at Mombasa and Kilifi (Kenya) and Blantyre (Malawi).",
-   "last_modified": "2026-12-30"
+   "note": "Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC7645771): author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every field checked.",
+   "last_modified": "2026-12-29",
+   "last_reviewed": "2026-12-30"
   },
+  "ethics": {
+   "approval": "approved",
+   "consent": "individual",
+   "benefit_sharing": "not_stated",
+   "evidence": "stated",
+   "approvals": [
+    {
+     "body": "College of Medicine Research Ethics Committee, University of Malawi",
+     "country": "MWI"
+    },
+    {
+     "body": "KEMRI Ethical Review Committee",
+     "country": "KEN"
+    },
+    {
+     "body": "Oxford Tropical Research Ethics Committee",
+     "country": "GBR"
+    },
+    {
+     "body": "The Hospital for Sick Children, Toronto",
+     "country": "CAN"
+    }
+   ],
+   "note": "Informed consent was obtained from parents."
+  },
+  "assays": [
+   {
+    "omics_type": "metabolomics",
+    "platform": "other",
+    "label": "Untargeted faecal VOC profiling by FAIMS",
+    "evidence": "stated",
+    "platform_other": "FAIMS (field asymmetric ion mobility spectrometry)",
+    "note": "Field asymmetric ion mobility spectrometry, without mass spectrometry."
+   }
+  ],
   "completeness": {
-   "percent": 25,
-   "filled": 2,
-   "total": 8,
+   "percent": 31,
+   "filled": 5,
+   "total": 16,
    "missing": [
     "Study design",
     "Sample types",
     "Number of individuals",
-    "Where the instruments were",
-    "Data availability",
-    "At least one assay described"
+    "Assay 1: How many samples were run in this assay?",
+    "Assay 1: Instrument",
+    "Assay 1: Quantification",
+    "Assay 1: Highest metabolite identification level reported",
+    "Assay 1: Database or library searched",
+    "Assay 1: Software used for processing and identification",
+    "Assay 1: Sample preparation in one or two lines",
+    "Assay 1: Quality control"
    ]
   },
-  "facets": {},
+  "facets": {
+   "platform": [
+    "other"
+   ]
+  },
   "organisations": [
    {
     "role": "first_author",
@@ -120933,32 +121626,32 @@
    },
    {
     "role": "funder",
-    "name": "Bill and Melinda Gates Foundation",
-    "ror": "https://ror.org/0456r8d26",
-    "ror_name": "Gates Foundation",
+    "name": "Thrasher Research Fund (9403)",
+    "ror": "https://ror.org/03hnrwx04",
+    "ror_name": "Thrasher Research Fund",
     "ror_country": "US",
     "ror_source": "ror_affiliation"
    },
    {
     "role": "funder",
-    "name": "Thrasher Research Fund",
-    "ror": "https://ror.org/03hnrwx04",
-    "ror_name": "Thrasher Research Fund",
-    "ror_country": "US",
+    "name": "Bill & Melinda Gates Foundation, through the CHAIN Network (OPP1131320)",
+    "ror": "https://ror.org/04gs0eq62",
+    "ror_name": "The Childhood Acute Illness and Nutrition Network",
+    "ror_country": "KE",
     "ror_source": "ror_affiliation"
    }
   ],
   "indicators": {
    "leadership": "external",
-   "measurement": "not_reviewed",
-   "data_custody": "not_reviewed",
+   "measurement": "abroad",
+   "data_custody": "not_deposited",
    "funding": "external",
-   "ethics": "not_reviewed",
-   "benefit_sharing": "not_reviewed"
+   "ethics": "in_sample_country",
+   "benefit_sharing": "not_stated"
   },
   "atlas_countries": [
-   "KEN",
-   "MWI"
+   "MWI",
+   "KEN"
   ]
  }
 ]
