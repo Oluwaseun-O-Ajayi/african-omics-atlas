@@ -285,9 +285,8 @@ def _repo_decisions() -> dict:
 def _decision_lost(cand: dict, recorded: dict) -> bool:
     """True when the store holds a decision that never reached the repository (for example a run whose commit
     did not land), so the sheet row is applied again instead of being counted as already decided."""
-    if cand["state"] in ("included", "excluded"):
-        return not (_ids(cand) & recorded[cand["state"]])
-    return False
+    kind = {"included": "included", "known": "included", "excluded": "excluded", "auto_excluded": "excluded"}.get(cand["state"])
+    return bool(kind) and not (_ids(cand) & recorded[kind])
 
 
 def methods_summary(assays: list[dict]) -> str:

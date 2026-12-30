@@ -205,6 +205,17 @@ def test_score_autoexclude_export_import_mints_ids(sandbox):
     lib.LEDGER.write_text("".join(lines[:-1]), encoding="utf-8")
     redo = TS.import_sheet(st, paths[0], "tester")
     assert redo["errors"] == [] and redo["included"] == ["AOA000007"] and len(lib.read_ledger()) == before + 1
+    # Run 44: a later step re-seeded the lost record as 'known'; with no record in the repository it is imported again.
+    (lib.STUDIES_DIR / "AOA000007.yaml").unlink()
+    lines = lib.LEDGER.read_text(encoding="utf-8").splitlines(keepends=True)
+    lib.LEDGER.write_text("".join(lines[:-1]), encoding="utf-8")
+    st.set(rows[0]["key"], state="known")
+    st.commit()
+    known = TS.import_sheet(st, paths[0], "tester")
+    assert known["errors"] == [] and known["included"] == ["AOA000007"]
+    # With the record present, the same row counts as decided and nothing is minted.
+    final = TS.import_sheet(st, paths[0], "tester")
+    assert final["included"] == [] and final["already_decided"] == 1 and len(lib.read_ledger()) == before + 1
 
 
 def test_resume_marks_runs(sandbox):
