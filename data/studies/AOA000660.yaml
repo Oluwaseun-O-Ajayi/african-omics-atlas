@@ -1,6 +1,6 @@
 id: AOA000660
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Biochemical Composition of Cumin Seeds, and Biorefining Study
 year: 2020
 journal: Biomolecules
@@ -17,11 +17,12 @@ platforms:
 organism_group: plant
 sample_origin:
   countries:
-  - DZA
-  - FRA
   - LBN
+  - FRA
+  - DZA
   - SYR
   evidence: stated
+  note: Cumin seeds bought from supermarkets, local stores or seed companies in four countries.
 authorship:
   first_author:
     name: Othmane Merah
@@ -43,31 +44,41 @@ authorship:
     institution: Université Toulouse III - Paul Sabatier
   author_count: 8
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. HP 5890 Series II GC with 5970 mass
+    spectrometer.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
-  - FRA
   - LBN
-  - MEX
+  - FRA
+  evidence: stated
   funders:
-  - Instituto Politécnico Nacional
-  - Université Libanaise
-  - Institut National Polytechnique de Toulouse
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
-    funding statement has not yet been checked by a curator.
+  - Lebanese University and National Polytechnic Institute of Toulouse (dual doctoral thesis grant)
+  note: The funding statement says no external funding; the acknowledgements name this doctoral grant.
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: 25 essential-oil components by GC-MS in cumin seeds from Algeria, France, Lebanon
-    and Syria.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC7407589):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-30'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS composition of cumin seed essential oils from four countries
+  evidence: stated

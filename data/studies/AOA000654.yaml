@@ -1,6 +1,6 @@
 id: AOA000654
 schema_version: '1.3'
-status: indexed
+status: verified
 title: In Vitro Study of Multi-Therapeutic Properties of Thymus bovei Benth. Essential Oil and Its Main
   Component for Promoting Their Use in Clinical Practice
 year: 2018
@@ -20,6 +20,8 @@ sample_origin:
   countries:
   - EGY
   evidence: stated
+  sites:
+  - El-Hammam region
 authorship:
   first_author:
     name: Sherif T. S. Hassan
@@ -40,27 +42,41 @@ authorship:
     institution: University of Veterinary Sciences Brno
   author_count: 6
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 6890N GC-FID and Agilent 5975
+    GC-MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - CZE
+  evidence: stated
   funders:
-  - Česká Zemědělská Univerzita v Praze
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
-    funding statement has not yet been checked by a curator.
+  - Internal Grant Agency, Faculty of Environmental Sciences, Czech University of Life Sciences Prague
+    (20154247/2015)
+  note: Named in the acknowledgements as partial support.
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: GC-MS metabolic profile (about 30 compounds); plants collected at El-Hammam,
-    Egypt.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC6162671):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-30'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-FID and GC-MS composition of Thymus bovei essential oil
+  evidence: stated

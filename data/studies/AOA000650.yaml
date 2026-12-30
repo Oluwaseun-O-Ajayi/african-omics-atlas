@@ -1,6 +1,6 @@
 id: AOA000650
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Seasonal Effect on the Chemical Composition, Insecticidal Properties and Other Biological Activities
   of Zanthoxylum leprieurii Guill. & Perr. Essential Oils
 year: 2020
@@ -20,6 +20,8 @@ sample_origin:
   countries:
   - CIV
   evidence: stated
+  sites:
+  - Adzope, south-eastern Cote d'Ivoire
 authorship:
   first_author:
     name: Amenan Evelyne Tanoh
@@ -43,26 +45,39 @@ authorship:
     institution: University of Liège
   author_count: 10
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 7890B GC with 5977B MSD.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
   - BEL
+  evidence: stated
   funders:
-  - European Education and Culture Executive Agency
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
-    funding statement has not yet been checked by a curator.
+  - Education, Audiovisual and Culture Executive Agency (EOHUB project 600873-EPP-1-2018-1ES-EPPKA2-KA)
+  note: European Union funds are recorded under Belgium (European Commission, Brussels).
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: GC/MS, 29 to 50 compounds per organ; plants collected at Adzope, Cote d''Ivoire.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC7278710):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-30'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC/MS composition of Zanthoxylum leprieurii essential oils by organ and season
+  evidence: stated

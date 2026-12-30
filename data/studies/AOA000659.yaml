@@ -1,6 +1,6 @@
 id: AOA000659
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Protective effects of Mentha piperita L. leaf essential oil against CCl4 induced hepatic oxidative
   damage and renal failure in rats
 year: 2018
@@ -20,6 +20,8 @@ sample_origin:
   countries:
   - TUN
   evidence: stated
+  sites:
+  - Local market, Sfax
 authorship:
   first_author:
     name: Khaled Bellassoued
@@ -38,20 +40,37 @@ authorship:
     institution: University of Sfax
   author_count: 7
   authors_with_african_affiliation: 6
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Hewlett-Packard 5890 Series II GC coupled
+    to a mass spectrometer.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: The article states all data generated or analysed are included in the article.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: stated
+  note: The funding statement reads 'Not applicable'.
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: 26 compounds by GC/MS; leaves from Sfax, Tunisia.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5761127):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: not_stated
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  note: Wistar rat study; the ethics statement reads 'Not applicable' and no approval is given.
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS composition of Mentha piperita leaf essential oil
+  evidence: stated

@@ -1,6 +1,6 @@
 id: AOA000648
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Antioxidant activities of essential oil of Bidens pilosa (Linn. Var. Radita) used for the preservation
   of food qualities in North Cameroon
 year: 2016
@@ -20,6 +20,8 @@ sample_origin:
   countries:
   - CMR
   evidence: stated
+  sites:
+  - Moutourwa, Far North Region
 authorship:
   first_author:
     name: Augustin Goudoum
@@ -41,21 +43,37 @@ authorship:
     institution: University of Maroua
   author_count: 5
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent HP-6820 GC-FID.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article has no funding statement.
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: GC-FID with retention indices, 27 compounds; plants from Moutourwa, Far North
-    Cameroon.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5011373):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: other
+  label: GC-FID composition of Bidens pilosa essential oil
+  evidence: stated
+  platform_other: GC-FID
+  note: GC-FID with identification by retention indices; 27 compounds.

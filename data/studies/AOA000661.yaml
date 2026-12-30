@@ -1,6 +1,6 @@
 id: AOA000661
 schema_version: '1.3'
-status: indexed
+status: verified
 title: A Predictive Strategy Based on Volatile Profile and Chemometric Analysis for Traceability and Authenticity
   of Sugarcane Honey on the Global Market
 year: 2021
@@ -18,11 +18,16 @@ platforms:
 organism_group: food
 sample_origin:
   countries:
-  - EGY
+  - PRT
   - ESP
+  - EGY
   - BRA
   - AUS
   evidence: stated
+  sites:
+  - Madeira Island, Portugal
+  note: Certified and regional Madeira sugarcane honeys, and market samples from Spain, Egypt, Brazil
+    and Australia.
 authorship:
   first_author:
     name: Pedro Silva
@@ -44,28 +49,40 @@ authorship:
     institution: Centro de Química da Madeira
   author_count: 4
   authors_with_african_affiliation: 0
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 6890N GC with 5975 MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: The data availability statement reads 'Not applicable'.
 funding:
   countries:
   - PRT
+  evidence: stated
   funders:
-  - Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação
-  - Fundação para a Ciência e a Tecnologia
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
-    funding statement has not yet been checked by a curator.
+  - Fundacao para a Ciencia e a Tecnologia (UIDB/00674/2020, UIDP/00674/2020)
+  - ARDITI (M1420-09-5369-FSE-000001)
+  - Madeira 14-20 Program (M1420-01-0145-FEDER-000005)
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: volatile fingerprint (volatomics) of sugarcane syrups from Spain, Egypt, Brazil
-    and Australia.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8305931):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-30'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: HS-SPME GC-MS volatile fingerprinting of sugarcane honeys with chemometrics
+  evidence: stated

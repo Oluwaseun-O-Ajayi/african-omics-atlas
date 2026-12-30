@@ -1,6 +1,6 @@
 id: AOA000657
 schema_version: '1.3'
-status: indexed
+status: verified
 title: Trypanosoma brucei Inhibition by Essential Oils from Medicinal and Aromatic Plants Traditionally
   Used in Cameroon (Azadirachta indica, Aframomum melegueta, Aframomum daniellii, Clausena anisata, Dichrostachys
   cinerea and Echinops giganteus)
@@ -21,6 +21,12 @@ sample_origin:
   countries:
   - CMR
   evidence: stated
+  sites:
+  - Guidiguis, North Region
+  - Near Foumban, West Region
+  - Baffou, Menoua Division
+  - Bamougoum
+  - Bafoussam market
 authorship:
   first_author:
     name: Stephane L. Ngahang Kamte
@@ -41,29 +47,41 @@ authorship:
     institution: Università di Camerino
   author_count: 15
   authors_with_african_affiliation: 5
-  evidence: structured_metadata
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Agilent 6890N GC with 5973N MS.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: not_stated
+  evidence: stated
+  note: No data availability statement.
 funding:
   countries:
-  - BRA
   - ITA
+  - BRA
+  evidence: stated
   funders:
-  - Conselho Nacional de Desenvolvimento Científico e Tecnológico
-  - Università degli Studi di Camerino
-  - Ciência sem Fronteiras
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
-    funding statement has not yet been checked by a curator.
+  - University of Camerino (FAR 2014/15, FPI000044)
+  - CNPq Science without Borders (scholarship, 206385/2014-5)
+  note: Named in the acknowledgements.
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: GC-MS, 35 to 100 components per oil; plants collected in northern Cameroon.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5551175):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-30'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: not_required
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+assays:
+- omics_type: metabolomics
+  platform: GC-MS
+  label: GC-MS composition of essential oils from six Cameroonian medicinal plants
+  evidence: stated

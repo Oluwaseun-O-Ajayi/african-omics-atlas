@@ -1,6 +1,6 @@
 id: AOA000653
 schema_version: '1.3'
-status: indexed
+status: verified
 title: MALDI-TOF MS identification of Anopheles gambiae Giles blood meal crushed on Whatman filter papers
 year: 2017
 journal: PLoS ONE
@@ -18,7 +18,13 @@ organism_group: animal
 sample_origin:
   countries:
   - COM
+  - FRA
   evidence: stated
+  sites:
+  - Ngazidja, Moheli and Anjouan, Comoros
+  - Insectarium, Aix-Marseille University, France
+  note: Field-collected engorged mosquitoes from the Comoros, and laboratory-reared Anopheles gambiae
+    fed on known blood sources in Marseille.
 authorship:
   first_author:
     name: Sirama Niaré
@@ -39,28 +45,43 @@ authorship:
     orcid: 0000-0002-1061-1927
     institution: Centre National de la Recherche Scientifique
   author_count: 9
-  authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: The article states all data are within the paper.
 funding:
   countries:
   - FRA
+  evidence: stated
   funders:
-  - Agence Nationale de la Recherche
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
-    funding statement has not yet been checked by a curator.
+  - A*MIDEX project (ANR-11-IDEX-0001-02), Investissements d'Avenir, French National Research Agency
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: MALDI-TOF MS profiles of laboratory and field-collected mosquitoes from the
-    Comoros.'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC5560667):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-30'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: approved
+  consent: not_stated
+  benefit_sharing: not_stated
+  evidence: stated
+  approvals:
+  - body: Human and animal ethics committees, Aix-Marseille University Institutional Animal Care and Use
+      Committee
+    country: FRA
+assays:
+- omics_type: proteomics
+  platform: MALDI-MS
+  label: MALDI-TOF MS profiles of mosquito blood meals on filter paper
+  evidence: stated

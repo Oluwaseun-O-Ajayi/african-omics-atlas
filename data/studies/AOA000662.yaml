@@ -1,6 +1,6 @@
 id: AOA000662
 schema_version: '1.3'
-status: indexed
+status: verified
 title: 'Sage, Salvia officinalis L., Constituents, Hepatoprotective Activity, and Cytotoxicity Evaluations
   of the Essential Oils Obtained from Fresh and Differently Timed Dried Herbs: A Comparative Analysis'
 year: 2021
@@ -20,6 +20,8 @@ sample_origin:
   countries:
   - SAU
   evidence: stated
+  sites:
+  - Ministry of Agriculture gardens, Qassim Province
 authorship:
   first_author:
     name: Hamdoon Abdelhamid Mohammed
@@ -31,8 +33,8 @@ authorship:
   senior_author:
     name: Mahmoud Zaki El-Readi
     countries:
-    - EGY
     - SAU
+    - EGY
     orcid: 0000-0001-8398-5412
     institution: Al-Azhar University
   corresponding_authors:
@@ -52,29 +54,46 @@ authorship:
     - SAU
     orcid: 0000-0003-0185-0149
     institution: Qassim University
-  author_count: 11
-  authors_with_african_affiliation: 4
-  evidence: structured_metadata
+  author_count: 12
+  authors_with_african_affiliation: 6
+  evidence: stated
 measurement:
   countries: []
-  evidence: not_reviewed
+  evidence: not_stated
+  note: The article does not say where the instrument is located. Perkin Elmer AutoSystem XL GC-FID.
 data:
-  status: not_reviewed
-  evidence: not_reviewed
+  status: supplement_only
+  evidence: stated
+  note: The article states the data are in the main text and supplementary file (GC-FID raw data).
 funding:
   countries:
   - SAU
+  evidence: stated
   funders:
-  - Qassim University
-  evidence: structured_metadata
-  note: Funders from the publisher's funding metadata (via OpenAlex), filled 2026-12-30. The article's
-    funding statement has not yet been checked by a curator.
+  - Deputyship for Research and Innovation, Ministry of Education, Saudi Arabia (QU-IF-1-2-2)
 provenance:
   source: openalex_harvest
   created: '2026-12-30'
   curators:
   - oluwaseun-o-ajayi
-  note: 'Scope, omics types, platforms, organism group and sample origin confirmed from title and abstract
-    at triage. Full text: GC-FID, 39 to 46 constituents per batch; plants from Qassim, Saudi Arabia (senior
-    author in Egypt).'
+  note: 'Verified on 2026-12-30 against the relevant sections of the open-access article (Europe PMC PMC8510068):
+    author list and affiliations, methods, data availability, funding, ethics and acknowledgements; every
+    field checked.'
   last_modified: '2026-12-30'
+  last_reviewed: '2026-12-30'
+ethics:
+  approval: approved
+  consent: not_applicable
+  benefit_sharing: not_stated
+  evidence: stated
+  approvals:
+  - body: Ethics Committee for Animal Care and Use, College of Pharmacy, Qassim University
+    country: SAU
+    reference: 2019-CP-11
+assays:
+- omics_type: metabolomics
+  platform: other
+  label: GC-FID composition of fresh and dried sage essential oil batches
+  evidence: stated
+  platform_other: GC-FID
+  note: GC-FID with identification by retention indices and comparison with published mass spectra.
