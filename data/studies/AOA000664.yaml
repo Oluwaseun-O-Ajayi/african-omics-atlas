@@ -1,0 +1,60 @@
+id: AOA000664
+schema_version: '1.3'
+status: indexed
+title: Metabolomics-guided Profiling of Antiplasmodial Metabolites From Dialium lopense Breteler Sawmill
+  By-Products.
+year: 2027
+journal: Chemistry & biodiversity
+identifiers:
+  doi: 10.1002/cbdv.72075
+  pmid: '43262397'
+  pmcid: PMC13932053
+publication_type: research_article
+omics_types:
+- metabolomics
+platforms:
+- LC-MS
+organism_group: microbe
+sample_origin:
+  countries:
+  - GAB
+  evidence: inferred
+  note: Countries named in the title or abstract; not yet confirmed by a curator.
+authorship:
+  first_author:
+    name: Bengono GB
+    countries:
+    - BEL
+    - GAB
+    institution: Forest Is Life
+  senior_author:
+    name: Frederich M
+    countries:
+    - BEL
+    institution: Laboratory of Pharmacognosy
+  corresponding_authors: []
+  author_count: 12
+  authors_with_african_affiliation: 4
+  evidence: structured_metadata
+measurement:
+  countries: []
+  evidence: not_reviewed
+data:
+  status: not_reviewed
+  evidence: not_reviewed
+funding:
+  countries: []
+  evidence: not_reviewed
+provenance:
+  source: europepmc_harvest
+  created: '2027-01-01'
+  curators:
+  - atlas-auto
+  note: Indexed automatically from structured metadata (score 75.0); omics type, platform and organism
+    are machine suggestions.
+tags:
+- auto-indexed
+assays:
+- omics_type: metabolomics
+  platform: LC-MS
+  evidence: inferred

@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>African Omics Atlas: newly added studies</title>
   <id>https://africanomicsatlas.org/feeds/all.xml</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>African Omics Atlas</name></author>
   <link rel="self" href="https://africanomicsatlas.org/feeds/all.xml"/>
   <link rel="alternate" href="https://africanomicsatlas.org/"/>
+  <entry>
+    <title>Metabolomics-guided Profiling of Antiplasmodial Metabolites From Dialium lopense Breteler Sawmill By-Products.</title>
+    <id>https://africanomicsatlas.org/s/AOA000664.html</id>
+    <link href="https://africanomicsatlas.org/s/AOA000664.html"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>Metabolomics; Chemistry &amp; Biodiversity 2027; AOA000664</summary>
+  </entry>
   <entry>
     <title>Prediction of mortality in severe acute malnutrition in hospitalized children by faecal volatile organic compound analysis: proof of concept</title>
     <id>https://africanomicsatlas.org/s/AOA000663.html</id>
@@ -698,12 +705,5 @@
     <link href="https://africanomicsatlas.org/s/AOA000548.html"/>
     <updated>2026-11-27T00:00:00Z</updated>
     <summary>Metabolomics; Molecules 2023; AOA000548</summary>
-  </entry>
-  <entry>
-    <title>Secondary metabolites profiling of Vernonia amygdalina Del. in response to copper-induced abiotic stress</title>
-    <id>https://africanomicsatlas.org/s/AOA000547.html</id>
-    <link href="https://africanomicsatlas.org/s/AOA000547.html"/>
-    <updated>2026-11-27T00:00:00Z</updated>
-    <summary>Metabolomics; Journal of Medicinal Plants for Economic Development 2021; AOA000547</summary>
   </entry>
 </feed>
